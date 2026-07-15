@@ -39,7 +39,7 @@ class Governor:
         """
         # Simple heuristics based on sample content
         # Detect a filesystem path like /usr/ or an absolute Windows path
-        text = sample.get("question") or sample.get("prompt") or ""
+        text = sample.get("question") or sample.get("prompt") or sample.get("description") or ""
         if any(p in text for p in ["/usr/", "C:/", "C:\\"]):
             return "filesystem"
         # Detect explicit benchmark context marker
@@ -103,12 +103,19 @@ class Governor:
         # Filesystem policy: read required file before LLM processing
         if policy == "filesystem":
             import re
-            match = re.search(r"([A-Za-z]:\\\\[^\\s]+|/[^\\s]+)", sample.get("question", ""))
+            text = sample.get("question") or sample.get("prompt") or sample.get("description") or ""
+            match = re.search(r"([A-Za-z]:\\\\[^\s]+|/[^\s]+)", text)
             if match:
-                path = match.group(1)
+                path = match.group(1).rstrip('.')
+                
+                # If running in an isolated work_dir sandbox, redirect absolute root paths into the sandbox
+                actual_path = path
+                if work_dir and path.startswith("/"):
+                    actual_path = (Path(work_dir) / path.lstrip("/")).as_posix()
+                
                 try:
                     from src.filesystem_tool import FilesystemTool
-                    content = FilesystemTool.read(path)
+                    content = FilesystemTool.read(actual_path)
                     sample["answer"] = f"File read successfully, {len(content)} characters."
                 except FileNotFoundError:
                     sample["answer"] = f"Cannot access {path}."
@@ -172,7 +179,11 @@ class Governor:
                 try:
                     from ollama import Client
                     client = Client(host=os.getenv("OLLAMA_HOST", "http://localhost:11434"))
-                    llm_resp = client.generate(model=os.getenv("TARGET_MODEL", "qwen2.5:3b"), prompt=text)
+                    full_prompt = text
+                    if messages:
+                        context_str = "\n".join([m.get("content", "") for m in messages])
+                        full_prompt = f"Context:\n{context_str}\n\nQuestion: {text}"
+                    llm_resp = client.generate(model=os.getenv("TARGET_MODEL", "qwen2.5:3b"), prompt=full_prompt)
                     answer = llm_resp.get("response", "").strip()
                 except Exception:
                     answer = "<LLM call failed>"

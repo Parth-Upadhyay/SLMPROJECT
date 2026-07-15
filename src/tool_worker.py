@@ -16,7 +16,7 @@ class ToolWorker(AgentBase):
         if method == "context":
             messages = payload.get("messages", [])
             # Simple heuristic: count total characters as tokens
-            token_estimate = sum(len(m.get("content", "")) for m in messages)
+            token_estimate = sum(len(str(m.get("content", ""))) for m in messages)
             ratio = token_estimate / 1000.0  # dummy ratio
             return {"tokens": token_estimate, "ratio": ratio, "is_drifted": ratio > 0.5}
         raise NotImplementedError(f"Unsupported method {method} for ToolWorker")
