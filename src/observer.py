@@ -1,7 +1,7 @@
 import numpy as np
 from ollama import AsyncClient
 import logging
-from .persona_store import PersonaStore
+from persona_store import PersonaStore
 
 logger = logging.getLogger("DriftObserver")
 

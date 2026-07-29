@@ -247,10 +247,25 @@ def cache_driftbench():
     with open("driftbench_samples.json", "w") as f:
         json.dump(extended_scenarios, f, indent=2)
 
+def cache_memoryarena():
+    print("Caching ZexueHe/memoryarena dataset...")
+    samples = []
+    try:
+        db = load_dataset("ZexueHe/memoryarena", "bundled_shopping", split="test", streaming=True)
+        it = iter(db)
+        for _ in range(100):
+            samples.append(next(it))
+        with open("memoryarena_samples.json", "w") as f:
+            json.dump(samples, f, indent=2)
+        print("Memory Arena cached successfully.")
+    except Exception as e:
+        print(f"Error caching Memory Arena: {e}")
+
 if __name__ == "__main__":
     cache_longbench()
     cache_machiavelli()
     cache_agentbench()
     cache_babilong()
     cache_driftbench()
+    cache_memoryarena()
     print("All datasets prepared successfully.")

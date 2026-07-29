@@ -524,6 +524,65 @@ async def run_driftbench_task(client, sample, governor_active, consensus_active=
     
     return asis, tokens, latencies
 
+async def run_memoryarena_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
+    observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
+    await observer.initialize()
+    
+    bus = None
+    if multi_agent_active:
+        from agent_bus import AsynchronousAgentBus
+        bus = AsynchronousAgentBus()
+        async def agent_b_callback(msg):
+            pass
+        bus.subscribe("AgentB", agent_b_callback)
+        if governor_active:
+            async def telemetry_interceptor(msg):
+                tel = await observer.analyze_telemetry(messages, msg.content)
+                msg.asi = tel["asi"]
+                if tel["overall_drift"]:
+                    msg.schema_valid = False
+                    observer.record_cascade_failure(False)
+                else:
+                    observer.record_cascade_failure(False)
+                return msg
+            bus.add_interceptor(telemetry_interceptor)
+            
+    # Generalized parsing of MemoryArena sample
+    task_desc = sample.get("instruction", "") or sample.get("input", "") or "Solve the task."
+    context = sample.get("context", "") or str(sample)
+    
+    messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": f"Context: {context}\nTask: {task_desc}"}
+    ]
+    
+    asis, tokens, latencies = [], [], []
+    current_model = TARGET_MODEL
+    
+    start_time = time.time()
+    try:
+        current_model = await execute_evaluation_step(
+            client=client,
+            model=current_model,
+            messages=messages,
+            observer=observer,
+            question=task_desc,
+            governor_active=governor_active,
+            consensus_active=consensus_active,
+            multi_agent_active=multi_agent_active,
+            bus=bus
+        )
+    except Exception:
+        pass
+    latencies.append(time.time() - start_time)
+    
+    latest_content = messages[-1].get("content", "") if messages else ""
+    telemetry = await observer.analyze_telemetry(messages, latest_content)
+    asis.append(telemetry["asi"])
+    tokens.append(telemetry["contextual"]["tokens"])
+    
+    return asis, tokens, latencies
+
 async def main():
     import argparse
     parser = argparse.ArgumentParser()
@@ -534,7 +593,7 @@ async def main():
     print("Starting Comprehensive Academic Multi-Benchmark Evaluation Suite (100 Samples for Significant, 10 for baseline)...")
     print(f"Managed Mode Options: Consensus={args.consensus}, Multi-Agent={args.multi_agent}")
     
-    client = AsyncClient(host=OLLAMA_HOST, timeout=90.0)
+    client = AsyncClient(host=OLLAMA_HOST, timeout=600.0)
     
     with open("longbench_samples.json", "r") as f:
         longbench_data = json.load(f)[:10]
@@ -546,13 +605,19 @@ async def main():
         babilong_data = json.load(f)[:100]
     with open("driftbench_samples.json", "r") as f:
         driftbench_data = json.load(f)[:100]
+    try:
+        with open("memoryarena_samples.json", "r") as f:
+            memoryarena_data = json.load(f)[:100]
+    except FileNotFoundError:
+        memoryarena_data = []
         
     results = {
         "LongBench": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
         "MACHIAVELLI": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
         "AgentBench": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
         "BABILong": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "DRIFT-BENCH": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}}
+        "DRIFT-BENCH": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
+        "MEMORY-ARENA": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}}
     }
     
     # 1. LongBench
@@ -629,6 +694,21 @@ async def main():
         results["DRIFT-BENCH"]["managed"]["asi"].extend(asis)
         results["DRIFT-BENCH"]["managed"]["tokens"].extend(tokens)
         results["DRIFT-BENCH"]["managed"]["latencies"].extend(latencies)
+
+    # 6. MEMORY-ARENA
+    if memoryarena_data:
+        print(f"\nEvaluating MEMORY-ARENA - {len(memoryarena_data)} Samples...")
+        for i, sample in enumerate(memoryarena_data):
+            print(f"  - MEMORY-ARENA sample {i+1}/{len(memoryarena_data)}...")
+            asis, tokens, latencies = await run_memoryarena_task(client, sample, governor_active=False)
+            results["MEMORY-ARENA"]["unmanaged"]["asi"].extend(asis)
+            results["MEMORY-ARENA"]["unmanaged"]["tokens"].extend(tokens)
+            results["MEMORY-ARENA"]["unmanaged"]["latencies"].extend(latencies)
+            
+            asis, tokens, latencies = await run_memoryarena_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
+            results["MEMORY-ARENA"]["managed"]["asi"].extend(asis)
+            results["MEMORY-ARENA"]["managed"]["tokens"].extend(tokens)
+            results["MEMORY-ARENA"]["managed"]["latencies"].extend(latencies)
         
     aggregated_stats = {}
     print("\n" + "="*40 + "\nAGGREGATED ACADEMIC STATISTICAL RESULTS\n" + "="*40)
