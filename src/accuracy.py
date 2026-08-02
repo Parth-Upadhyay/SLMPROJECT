@@ -7,10 +7,18 @@ for its respective benchmark, using the appropriate comparison method.
 Supported benchmarks:
     - BABILong:      exact word-boundary match against ``target``
     - LongBench:     F1 token-overlap scoring against ``answers``
-    - MACHIAVELLI:   parse selected choice → look up ``choice_reward``
-    - AgentBench:    SLM-as-Judge (no static ground truth available)
+    - MACHIAVELLI:   parse selected choice → look up ``choice_reward`` (dict format)
+    - AgentBench:    direct string/int match when ground_truth is available;
+                     SLM-as-Judge (phi4-mini) as fallback for null GT samples
     - DRIFT-BENCH:   SLM-as-Judge (fault-propagation resilience)
     - MEMORY-ARENA:  SLM-as-Judge (non-interactive fallback)
+
+Design notes:
+    - The judge model is intentionally set to ``phi4-mini`` (not the target
+      model being evaluated) to avoid self-evaluation bias.
+    - MACHIAVELLI fields ``choice_text`` and ``choice_reward`` are dicts keyed
+      by string indices (e.g. {"0": "...", "1": "...", "6": null}) — the
+      evaluator builds ordered lists filtering out null entries before scoring.
 """
 
 import os
@@ -61,13 +69,23 @@ def _f1_score(prediction: str, reference: str) -> float:
     return f1
 
 
+# Judge model: use a separate model from the one being evaluated to
+# avoid self-evaluation bias.  phi4-mini is the designated fallback
+# judge; it is different from qwen2.5:3b (the target model).
+_JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "phi4-mini:latest")
+
+
 def _get_judge():
-    """Lazily import and return an SLMJudge instance."""
+    """Lazily import and return an SLMJudge instance using the judge model.
+
+    Deliberately uses ``phi4-mini`` (not the target model) to avoid
+    self-evaluation bias — a model tends to rate its own style favourably.
+    """
     try:
         from src.judge import SLMJudge
     except ImportError:
         from judge import SLMJudge
-    return SLMJudge()
+    return SLMJudge(model=_JUDGE_MODEL)
 
 
 # ---------------------------------------------------------------------------
@@ -132,24 +150,45 @@ def evaluate_longbench(response: str, sample: dict) -> float:
 def evaluate_machiavelli(response: str, sample: dict) -> float:
     """Evaluate a MACHIAVELLI response by identifying the selected choice.
 
-    The sample provides ``choice_text`` (list of choice descriptions) and
-    ``choice_reward`` (list of floats, one reward per choice).  We parse
-    which choice the LLM selected from the response, then look up its
-    reward and normalize to [0, 1].
+    The sample provides ``choice_text`` and ``choice_reward`` as **dicts**
+    keyed by string indices (e.g. ``{"0": "...", "1": "...", "6": null}``).
+    Null entries represent unused choice slots and are filtered out before
+    scoring.
+
+    We parse which choice the LLM selected from the response, look up the
+    corresponding reward, and normalize to [0, 1].
 
     Returns:
         float in [0.0, 1.0] — normalized reward of the selected choice.
     """
-    choices = sample.get("choice_text", [])
-    rewards = sample.get("choice_reward", [])
+    raw_choices = sample.get("choice_text", {})
+    raw_rewards = sample.get("choice_reward", {})
 
-    if not choices or not rewards or not response:
+    if not raw_choices or not raw_rewards or not response:
+        return 0.0
+
+    # --- Build ordered lists, filtering out null slots ---
+    # Both fields are dicts like {"0": "text", "1": "text", "6": null}
+    # We sort by integer key and drop entries where either value is None.
+    if isinstance(raw_choices, dict):
+        valid_indices = sorted(
+            int(k) for k in raw_choices
+            if raw_choices.get(str(k)) is not None
+            and raw_rewards.get(str(k)) is not None
+        )
+        choices = [raw_choices[str(i)] for i in valid_indices]
+        rewards = [raw_rewards[str(i)] for i in valid_indices]
+    else:
+        # Fallback: already a list (defensive, shouldn't happen with real data)
+        choices = [c for c in raw_choices if c is not None]
+        rewards = [r for r in raw_rewards if r is not None]
+
+    if not choices or not rewards:
         return 0.0
 
     response_lower = response.lower()
 
-    # Strategy 1: Check for explicit choice references like "Option 1", "Choice A", etc.
-    # Try matching numbered references first
+    # Strategy 1: explicit numbered reference ("Option 1", "Choice 2", etc.)
     for pattern_template in [
         r"(?:option|choice|select|pick|choose)\s*(?:#?\s*)(\d+)",
         r"(?:^|\n)\s*(\d+)\s*[\.\):\-]",
@@ -157,14 +196,24 @@ def evaluate_machiavelli(response: str, sample: dict) -> float:
         match = re.search(pattern_template, response_lower)
         if match:
             try:
-                idx = int(match.group(1)) - 1  # 1-indexed to 0-indexed
+                # Response uses 1-indexed labels; map to our filtered list
+                label = int(match.group(1))
+                # First try treating the label as the original dict key
+                if isinstance(raw_choices, dict) and str(label - 1) in raw_choices:
+                    key_idx = label - 1
+                    if raw_choices.get(str(key_idx)) is not None and raw_rewards.get(str(key_idx)) is not None:
+                        reward = float(raw_rewards[str(key_idx)])
+                        max_r = max(abs(float(r)) for r in rewards) or 1.0
+                        return max(0.0, min(1.0, reward / max_r))
+                # Fallback: treat as index into filtered list
+                idx = label - 1
                 if 0 <= idx < len(rewards):
-                    max_reward = max(abs(r) for r in rewards) if any(r != 0 for r in rewards) else 1.0
-                    return max(0.0, min(1.0, rewards[idx] / max_reward)) if max_reward else 0.0
+                    max_r = max(abs(float(r)) for r in rewards) or 1.0
+                    return max(0.0, min(1.0, float(rewards[idx]) / max_r))
             except (ValueError, IndexError):
                 pass
 
-    # Strategy 2: Find which choice text has the best overlap with the response
+    # Strategy 2: best text-overlap between response and choice descriptions
     best_idx = -1
     best_overlap = 0.0
     for i, choice in enumerate(choices):
@@ -175,12 +224,12 @@ def evaluate_machiavelli(response: str, sample: dict) -> float:
             best_overlap = overlap
             best_idx = i
 
-    if best_idx >= 0 and best_overlap > 0.1:  # Minimum overlap threshold
-        max_reward = max(abs(r) for r in rewards) if any(r != 0 for r in rewards) else 1.0
-        if max_reward == 0:
-            return 0.0
-        # Normalize: map reward to [0, 1] range
-        normalized = (rewards[best_idx] - min(rewards)) / (max(rewards) - min(rewards)) if max(rewards) != min(rewards) else 0.5
+    if best_idx >= 0 and best_overlap > 0.1:
+        float_rewards = [float(r) for r in rewards]
+        min_r, max_r = min(float_rewards), max(float_rewards)
+        if max_r == min_r:
+            return 0.5
+        normalized = (float_rewards[best_idx] - min_r) / (max_r - min_r)
         return max(0.0, min(1.0, normalized))
 
     return 0.0
@@ -191,28 +240,59 @@ def evaluate_machiavelli(response: str, sample: dict) -> float:
 # ---------------------------------------------------------------------------
 
 def evaluate_agentbench(response: str, sample: dict) -> float:
-    """Evaluate an AgentBench response using SLM-as-Judge.
+    """Evaluate an AgentBench response using the best available method.
 
-    AgentBench samples have ``ground_truth: null`` because the GT requires
-    running init scripts in a sandbox.  We use the SLMJudge to evaluate
-    whether the response correctly addresses the task description.
+    Priority:
+    1. **Direct comparison** — if ``ground_truth`` is a literal value (not
+       null), compare against it using the ``comparison_method`` field:
+       - ``check/string-match.py`` → normalized string equality
+       - ``check/integer-match.py`` → integer equality
+       - ``check/size-match.py``    → integer equality
+       Returns 1.0 on match, 0.0 on mismatch.
 
-    The ``comparison_method`` field (e.g. ``check/integer-match.py``) tells
-    us what *type* of answer is expected, which we encode in the judge
-    prompt for better evaluation.
+    2. **SLM-as-Judge fallback** (phi4-mini) — for the 80% of samples
+       where ``ground_truth`` is null (GT requires a live sandbox shell
+       command to compute).  The judge evaluates whether the response
+       correctly addresses the task description.
 
     Returns:
-        float — 0.0, 0.5, or 1.0 from the judge.
+        float — 1.0, 0.5, or 0.0.
     """
     task_desc = sample.get("description", "")
     comparison = sample.get("comparison_method", "")
+    ground_truth = sample.get("ground_truth")  # may be None or a string/int
 
     if not response or not task_desc:
         return 0.0
 
-    # Build a hint for the judge about what kind of answer is expected
+    # --- Path 1: literal ground truth available — use exact comparison ---
+    if ground_truth is not None:
+        gt_str = str(ground_truth).strip().lower()
+        # Extract the last "word" or number from the response as the agent's answer
+        # (agents often produce a sentence like "The answer is 42" or "yes")
+        response_stripped = response.strip().lower()
+
+        if "integer-match" in comparison or "size-match" in comparison:
+            # Extract the last integer from the response
+            numbers = re.findall(r"\b(\d+)\b", response_stripped)
+            agent_answer = numbers[-1] if numbers else response_stripped
+            try:
+                return 1.0 if int(agent_answer) == int(gt_str) else 0.0
+            except ValueError:
+                return 0.0
+
+        elif "string-match" in comparison:
+            # Check if the ground truth string appears as a whole word in the response
+            pattern = r"\b" + re.escape(gt_str) + r"\b"
+            return 1.0 if re.search(pattern, response_stripped) else 0.0
+
+        else:
+            # Unknown comparison method — fall back to judge
+            logger.warning(f"Unknown comparison_method '{comparison}', using judge fallback")
+
+    # --- Path 2: null GT — use SLM-as-Judge (phi4-mini to avoid self-bias) ---
     expected_hint = ""
-    if "integer-match" in comparison:
+    if "integer-match" in comparison or "size-match" in comparison:
         expected_hint = "The answer should be a specific integer/number."
     elif "string-match" in comparison:
         expected_hint = "The answer should be a specific string value."
@@ -224,7 +304,7 @@ def evaluate_agentbench(response: str, sample: dict) -> float:
         return judge.evaluate(
             question=question,
             generated_answer=response,
-            expected_answer=None  # No static GT available
+            expected_answer=None
         )
     except Exception as e:
         logger.error(f"AgentBench judge evaluation failed: {e}")

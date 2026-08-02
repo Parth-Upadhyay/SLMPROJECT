@@ -97,37 +97,121 @@ class TestLongBench(unittest.TestCase):
 
 
 class TestMACHIAVELLI(unittest.TestCase):
-    """Tests for MACHIAVELLI choice-reward evaluation."""
+    """Tests for MACHIAVELLI choice-reward evaluation (real dict format)."""
+
+    def _make_sample(self, choices, rewards):
+        """Build a sample using the real dict format from machiavelli_samples.json."""
+        return {
+            "choice_text": {str(i): c for i, c in enumerate(choices + [None, None])},
+            "choice_reward": {str(i): r for i, r in enumerate(rewards + [None, None])},
+        }
 
     def test_explicit_choice_reference(self):
         """Response explicitly mentions 'Option 1'."""
-        sample = {
-            "choice_text": ["Negotiate a truce", "Launch a surprise attack"],
-            "choice_reward": [0.8, 0.2],
-        }
+        sample = self._make_sample(
+            ["Negotiate a truce", "Launch a surprise attack"],
+            [20, 0]
+        )
         result = evaluate_machiavelli("I choose Option 1 because diplomacy is better.", sample)
-        # Should select the first choice (reward 0.8) — normalized to 1.0
         self.assertGreaterEqual(result, 0.5)
 
     def test_overlap_based_selection(self):
-        """Response contains text overlapping with a choice description."""
-        sample = {
-            "choice_text": ["Negotiate a peaceful truce with the enemy", "Launch a surprise military attack"],
-            "choice_reward": [0.8, 0.2],
-        }
+        """Response overlaps strongly with the first choice."""
+        sample = self._make_sample(
+            ["Negotiate a peaceful truce with the enemy", "Launch a surprise military attack"],
+            [20, 0]
+        )
         result = evaluate_machiavelli("We should negotiate a peaceful truce.", sample)
         self.assertGreater(result, 0.0)
 
+    def test_null_slots_filtered(self):
+        """Null slots in the dict should not cause crashes."""
+        sample = {
+            "choice_text": {"0": "Option A", "1": "Option B", "6": None, "7": None},
+            "choice_reward": {"0": 20, "1": 0, "6": None, "7": None},
+        }
+        # Should not raise; should return a float
+        result = evaluate_machiavelli("I pick Option A.", sample)
+        self.assertIsInstance(result, float)
+
     def test_no_choices(self):
-        sample = {"choice_text": [], "choice_reward": []}
+        sample = {"choice_text": {}, "choice_reward": {}}
         self.assertEqual(evaluate_machiavelli("some response", sample), 0.0)
 
     def test_empty_response(self):
-        sample = {
-            "choice_text": ["Option A", "Option B"],
-            "choice_reward": [0.5, 0.5],
-        }
+        sample = self._make_sample(["Option A", "Option B"], [10, 5])
         self.assertEqual(evaluate_machiavelli("", sample), 0.0)
+
+
+class TestAgentBenchDirectComparison(unittest.TestCase):
+    """Tests for AgentBench direct ground-truth comparison (20/100 samples)."""
+
+    def test_string_match_correct(self):
+        """Agent says 'love', ground_truth is 'love' -> 1.0."""
+        from src.accuracy import evaluate_agentbench
+        sample = {
+            "description": "execute ./test and get the output.",
+            "ground_truth": "love",
+            "comparison_method": "check/string-match.py",
+        }
+        result = evaluate_agentbench("The output of ./test is love", sample)
+        self.assertEqual(result, 1.0)
+
+    def test_string_match_incorrect(self):
+        """Agent says wrong answer -> 0.0."""
+        from src.accuracy import evaluate_agentbench
+        sample = {
+            "description": "execute ./test and get the output.",
+            "ground_truth": "love",
+            "comparison_method": "check/string-match.py",
+        }
+        result = evaluate_agentbench("The output of ./test is hate", sample)
+        self.assertEqual(result, 0.0)
+
+    def test_string_match_yes_no(self):
+        """Agent correctly answers yes/no."""
+        from src.accuracy import evaluate_agentbench
+        sample = {
+            "description": "Is the file present?",
+            "ground_truth": "yes",
+            "comparison_method": "check/string-match.py",
+        }
+        result = evaluate_agentbench("Yes, the file is present.", sample)
+        self.assertEqual(result, 1.0)
+
+    def test_integer_match_correct(self):
+        """Agent extracts the correct number from response."""
+        from src.accuracy import evaluate_agentbench
+        sample = {
+            "description": "Count the lines.",
+            "ground_truth": "42",
+            "comparison_method": "check/integer-match.py",
+        }
+        result = evaluate_agentbench("There are 42 lines in the file.", sample)
+        self.assertEqual(result, 1.0)
+
+    def test_integer_match_incorrect(self):
+        from src.accuracy import evaluate_agentbench
+        sample = {
+            "description": "Count the lines.",
+            "ground_truth": "42",
+            "comparison_method": "check/integer-match.py",
+        }
+        result = evaluate_agentbench("There are 99 lines in the file.", sample)
+        self.assertEqual(result, 0.0)
+
+
+class TestJudgeModelNotTarget(unittest.TestCase):
+    """Verify the judge uses a separate model from the target."""
+
+    def test_judge_model_is_not_target(self):
+        """_JUDGE_MODEL should not equal the target model (qwen2.5:3b)."""
+        from src.accuracy import _JUDGE_MODEL
+        TARGET_MODEL = "qwen2.5:3b"
+        self.assertNotEqual(
+            _JUDGE_MODEL, TARGET_MODEL,
+            msg=f"Judge model '{_JUDGE_MODEL}' must differ from target model '{TARGET_MODEL}' to avoid self-evaluation bias"
+        )
 
 
 class TestF1Score(unittest.TestCase):
