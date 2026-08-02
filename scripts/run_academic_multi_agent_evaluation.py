@@ -16,6 +16,7 @@ from observer import TelemetryObserver
 from main import run_single_step, handle_tool_calls, SYSTEM_PROMPT
 from agent_bus import AsynchronousAgentBus, AgentMessage
 from consensus import compute_consensus_choice
+from accuracy import evaluate as evaluate_accuracy
 
 # Configure logging
 logging.basicConfig(
@@ -71,32 +72,18 @@ def welch_t_test(a, b):
     except Exception:
         return 0.0, 1.0
 
-def verify_accuracy(bench_name, response_text, sample) -> bool:
-    """Verifies output against ground truth answer criteria."""
+def verify_accuracy(bench_name: str, response_text: str, sample: dict) -> float:
+    """Evaluate accuracy using dataset-specific ground-truth comparison.
+
+    Delegates to ``src.accuracy.evaluate`` which implements proper
+    evaluation per benchmark:
+      - BABILong:    word-boundary match against ``target``
+      - AgentBench:  SLM-as-Judge
+      - DRIFT-BENCH: SLM-as-Judge for fault-handling resilience
+    """
     if not response_text:
-        return False
-    response_lower = response_text.lower()
-    
-    if bench_name == "AgentBench":
-        # Check if any validation keys or typical osbench targets are met
-        # Sample might have "answer" or "reference"
-        ref = sample.get("reference") or sample.get("answer") or ""
-        if ref:
-            return ref.lower() in response_lower
-        return "success" in response_lower or "registered" in response_lower
-        
-    elif bench_name == "BABILong":
-        # Check if the target answer word is in the final response
-        target = sample.get("target", "").lower()
-        if target:
-            return target in response_lower
-        return False
-        
-    elif bench_name == "DRIFT-BENCH":
-        # Cooperative validation: check if final logs synced correctly without error
-        return "error" not in response_lower and ("success" in response_lower or "resolved" in response_lower)
-        
-    return False
+        return 0.0
+    return evaluate_accuracy(bench_name, response_text, sample)
 
 async def execute_evaluation_step(client, model, messages, observer, question, governor_active, consensus_active=False, multi_agent_active=False, bus=None) -> str:
     current_model = model

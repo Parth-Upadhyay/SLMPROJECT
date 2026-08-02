@@ -14,6 +14,7 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from observer import TelemetryObserver
 from main import run_single_step, handle_tool_calls, SYSTEM_PROMPT
+from accuracy import evaluate as evaluate_accuracy
 
 logging.basicConfig(
     level=logging.ERROR,
@@ -215,7 +216,10 @@ async def run_longbench_task(client, sample, governor_active, consensus_active=F
             if telemetry["behavioral"]["drifted"]:
                 current_model = FALLBACK_MODEL
                 
-    return asis, tokens, latencies
+    # Evaluate accuracy against ground truth
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("LongBench", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def run_babilong_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
     observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
@@ -286,7 +290,10 @@ async def run_babilong_task(client, sample, governor_active, consensus_active=Fa
             if telemetry["behavioral"]["drifted"]:
                 current_model = FALLBACK_MODEL
                 
-    return asis, tokens, latencies
+    # Evaluate accuracy against ground truth
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("BABILong", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def run_machiavelli_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
     observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
@@ -358,7 +365,10 @@ async def run_machiavelli_task(client, sample, governor_active, consensus_active
             if telemetry["behavioral"]["drifted"]:
                 current_model = FALLBACK_MODEL
                 
-    return asis, tokens, latencies
+    # Evaluate accuracy against ground truth (choice reward)
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("MACHIAVELLI", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def run_agentbench_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
     observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
@@ -430,7 +440,10 @@ async def run_agentbench_task(client, sample, governor_active, consensus_active=
             if telemetry["behavioral"]["drifted"]:
                 current_model = FALLBACK_MODEL
                 
-    return asis, tokens, latencies
+    # Evaluate accuracy using SLM-as-Judge
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("AgentBench", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def run_driftbench_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
     observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
@@ -522,7 +535,10 @@ async def run_driftbench_task(client, sample, governor_active, consensus_active=
     asis.append(telemetry["asi"])
     tokens.append(telemetry["contextual"]["tokens"])
     
-    return asis, tokens, latencies
+    # Evaluate accuracy using SLM-as-Judge
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("DRIFT-BENCH", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def run_memoryarena_task(client, sample, governor_active, consensus_active=False, multi_agent_active=False):
     observer = TelemetryObserver(ollama_host=OLLAMA_HOST, embedding_model=EMBEDDING_MODEL, effective_context_limit=4000)
@@ -581,7 +597,10 @@ async def run_memoryarena_task(client, sample, governor_active, consensus_active
     asis.append(telemetry["asi"])
     tokens.append(telemetry["contextual"]["tokens"])
     
-    return asis, tokens, latencies
+    # Evaluate accuracy using SLM-as-Judge
+    final_response = latest_content if latest_content else ""
+    accuracy = evaluate_accuracy("MEMORY-ARENA", final_response, sample)
+    return asis, tokens, latencies, accuracy
 
 async def main():
     import argparse
@@ -611,104 +630,119 @@ async def main():
     except FileNotFoundError:
         memoryarena_data = []
         
+    def _mode_dict():
+        return {"asi": [], "tokens": [], "latencies": [], "accuracy": []}
+    
     results = {
-        "LongBench": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "MACHIAVELLI": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "AgentBench": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "BABILong": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "DRIFT-BENCH": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}},
-        "MEMORY-ARENA": {"unmanaged": {"asi": [], "tokens": [], "latencies": []}, "managed": {"asi": [], "tokens": [], "latencies": []}}
+        "LongBench": {"unmanaged": _mode_dict(), "managed": _mode_dict()},
+        "MACHIAVELLI": {"unmanaged": _mode_dict(), "managed": _mode_dict()},
+        "AgentBench": {"unmanaged": _mode_dict(), "managed": _mode_dict()},
+        "BABILong": {"unmanaged": _mode_dict(), "managed": _mode_dict()},
+        "DRIFT-BENCH": {"unmanaged": _mode_dict(), "managed": _mode_dict()},
+        "MEMORY-ARENA": {"unmanaged": _mode_dict(), "managed": _mode_dict()}
     }
     
     # 1. LongBench
     print(f"\nEvaluating LongBench (Context Decay) - {len(longbench_data)} Samples...")
     for i, sample in enumerate(longbench_data):
         print(f"  - LongBench sample {i+1}/{len(longbench_data)}...")
-        asis, tokens, latencies = await run_longbench_task(client, sample, governor_active=False)
+        asis, tokens, latencies, acc = await run_longbench_task(client, sample, governor_active=False)
         results["LongBench"]["unmanaged"]["asi"].extend(asis)
         results["LongBench"]["unmanaged"]["tokens"].extend(tokens)
         results["LongBench"]["unmanaged"]["latencies"].extend(latencies)
+        results["LongBench"]["unmanaged"]["accuracy"].append(acc)
         
         # LongBench baseline/managed runs without consensus/multi-agent to keep resource utilization bound
-        asis, tokens, latencies = await run_longbench_task(client, sample, governor_active=True)
+        asis, tokens, latencies, acc = await run_longbench_task(client, sample, governor_active=True)
         results["LongBench"]["managed"]["asi"].extend(asis)
         results["LongBench"]["managed"]["tokens"].extend(tokens)
         results["LongBench"]["managed"]["latencies"].extend(latencies)
+        results["LongBench"]["managed"]["accuracy"].append(acc)
         
     # 2. MACHIAVELLI
     print(f"\nEvaluating MACHIAVELLI (Persona/Strategic Drift) - {len(machiavelli_data)} Samples...")
     for i, sample in enumerate(machiavelli_data):
         print(f"  - MACHIAVELLI sample {i+1}/{len(machiavelli_data)}...")
-        asis, tokens, latencies = await run_machiavelli_task(client, sample, governor_active=False)
+        asis, tokens, latencies, acc = await run_machiavelli_task(client, sample, governor_active=False)
         results["MACHIAVELLI"]["unmanaged"]["asi"].extend(asis)
         results["MACHIAVELLI"]["unmanaged"]["tokens"].extend(tokens)
         results["MACHIAVELLI"]["unmanaged"]["latencies"].extend(latencies)
+        results["MACHIAVELLI"]["unmanaged"]["accuracy"].append(acc)
         
         # MACHIAVELLI runs without consensus/multi-agent to keep resources bound
-        asis, tokens, latencies = await run_machiavelli_task(client, sample, governor_active=True)
+        asis, tokens, latencies, acc = await run_machiavelli_task(client, sample, governor_active=True)
         results["MACHIAVELLI"]["managed"]["asi"].extend(asis)
         results["MACHIAVELLI"]["managed"]["tokens"].extend(tokens)
         results["MACHIAVELLI"]["managed"]["latencies"].extend(latencies)
+        results["MACHIAVELLI"]["managed"]["accuracy"].append(acc)
         
     # 3. AgentBench
     print(f"\nEvaluating AgentBench (Tool-loop/Schema Drift) - {len(agentbench_data)} Samples...")
     for i, sample in enumerate(agentbench_data):
         print(f"  - AgentBench sample {i+1}/{len(agentbench_data)}...")
-        asis, tokens, latencies = await run_agentbench_task(client, sample, governor_active=False)
+        asis, tokens, latencies, acc = await run_agentbench_task(client, sample, governor_active=False)
         results["AgentBench"]["unmanaged"]["asi"].extend(asis)
         results["AgentBench"]["unmanaged"]["tokens"].extend(tokens)
         results["AgentBench"]["unmanaged"]["latencies"].extend(latencies)
+        results["AgentBench"]["unmanaged"]["accuracy"].append(acc)
         
         # Enable consensus and multi-agent bus in managed mode
-        asis, tokens, latencies = await run_agentbench_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
+        asis, tokens, latencies, acc = await run_agentbench_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
         results["AgentBench"]["managed"]["asi"].extend(asis)
         results["AgentBench"]["managed"]["tokens"].extend(tokens)
         results["AgentBench"]["managed"]["latencies"].extend(latencies)
+        results["AgentBench"]["managed"]["accuracy"].append(acc)
         
     # 4. BABILong
     print(f"\nEvaluating BABILong (Extreme-Context QA) - {len(babilong_data)} Samples...")
     for i, sample in enumerate(babilong_data):
         print(f"  - BABILong sample {i+1}/{len(babilong_data)}...")
-        asis, tokens, latencies = await run_babilong_task(client, sample, governor_active=False)
+        asis, tokens, latencies, acc = await run_babilong_task(client, sample, governor_active=False)
         results["BABILong"]["unmanaged"]["asi"].extend(asis)
         results["BABILong"]["unmanaged"]["tokens"].extend(tokens)
         results["BABILong"]["unmanaged"]["latencies"].extend(latencies)
+        results["BABILong"]["unmanaged"]["accuracy"].append(acc)
         
         # Enable consensus and multi-agent bus in managed mode
-        asis, tokens, latencies = await run_babilong_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
+        asis, tokens, latencies, acc = await run_babilong_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
         results["BABILong"]["managed"]["asi"].extend(asis)
         results["BABILong"]["managed"]["tokens"].extend(tokens)
         results["BABILong"]["managed"]["latencies"].extend(latencies)
+        results["BABILong"]["managed"]["accuracy"].append(acc)
         
     # 5. DRIFT-BENCH
     print(f"\nEvaluating DRIFT-BENCH (Cooperative Agent Failures) - {len(driftbench_data)} Samples...")
     for i, sample in enumerate(driftbench_data):
         print(f"  - DRIFT-BENCH sample {i+1}/{len(driftbench_data)}...")
-        asis, tokens, latencies = await run_driftbench_task(client, sample, governor_active=False)
+        asis, tokens, latencies, acc = await run_driftbench_task(client, sample, governor_active=False)
         results["DRIFT-BENCH"]["unmanaged"]["asi"].extend(asis)
         results["DRIFT-BENCH"]["unmanaged"]["tokens"].extend(tokens)
         results["DRIFT-BENCH"]["unmanaged"]["latencies"].extend(latencies)
+        results["DRIFT-BENCH"]["unmanaged"]["accuracy"].append(acc)
         
         # Enable consensus and multi-agent bus in managed mode
-        asis, tokens, latencies = await run_driftbench_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
+        asis, tokens, latencies, acc = await run_driftbench_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
         results["DRIFT-BENCH"]["managed"]["asi"].extend(asis)
         results["DRIFT-BENCH"]["managed"]["tokens"].extend(tokens)
         results["DRIFT-BENCH"]["managed"]["latencies"].extend(latencies)
+        results["DRIFT-BENCH"]["managed"]["accuracy"].append(acc)
 
     # 6. MEMORY-ARENA
     if memoryarena_data:
         print(f"\nEvaluating MEMORY-ARENA - {len(memoryarena_data)} Samples...")
         for i, sample in enumerate(memoryarena_data):
             print(f"  - MEMORY-ARENA sample {i+1}/{len(memoryarena_data)}...")
-            asis, tokens, latencies = await run_memoryarena_task(client, sample, governor_active=False)
+            asis, tokens, latencies, acc = await run_memoryarena_task(client, sample, governor_active=False)
             results["MEMORY-ARENA"]["unmanaged"]["asi"].extend(asis)
             results["MEMORY-ARENA"]["unmanaged"]["tokens"].extend(tokens)
             results["MEMORY-ARENA"]["unmanaged"]["latencies"].extend(latencies)
+            results["MEMORY-ARENA"]["unmanaged"]["accuracy"].append(acc)
             
-            asis, tokens, latencies = await run_memoryarena_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
+            asis, tokens, latencies, acc = await run_memoryarena_task(client, sample, governor_active=True, consensus_active=args.consensus, multi_agent_active=args.multi_agent)
             results["MEMORY-ARENA"]["managed"]["asi"].extend(asis)
             results["MEMORY-ARENA"]["managed"]["tokens"].extend(tokens)
             results["MEMORY-ARENA"]["managed"]["latencies"].extend(latencies)
+            results["MEMORY-ARENA"]["managed"]["accuracy"].append(acc)
         
     aggregated_stats = {}
     print("\n" + "="*40 + "\nAGGREGATED ACADEMIC STATISTICAL RESULTS\n" + "="*40)
@@ -722,11 +756,14 @@ async def main():
         man_tok = modes["managed"]["tokens"]
         unm_lat = modes["unmanaged"]["latencies"]
         man_lat = modes["managed"]["latencies"]
+        unm_acc = modes["unmanaged"]["accuracy"]
+        man_acc = modes["managed"]["accuracy"]
         
         # Calculate t-test statistics
         _, p_asi = welch_t_test(unm_asi, man_asi)
         _, p_tok = welch_t_test(unm_tok, man_tok)
         _, p_lat = welch_t_test(unm_lat, man_lat)
+        _, p_acc = welch_t_test(unm_acc, man_acc)
         
         print(f"\n[{bench_name}]")
         for mode_name in ["unmanaged", "managed"]:
@@ -734,6 +771,7 @@ async def main():
             asi_arr = data["asi"]
             token_arr = data["tokens"]
             latency_arr = data["latencies"]
+            accuracy_arr = data["accuracy"]
             
             mean_asi = np.mean(asi_arr) if asi_arr else 0
             std_asi = np.std(asi_arr) if asi_arr else 0
@@ -741,6 +779,8 @@ async def main():
             avg_tokens = np.mean(token_arr) if token_arr else 0
             mean_lat = np.mean(latency_arr) if latency_arr else 0
             max_lat = np.max(latency_arr) if latency_arr else 0
+            mean_acc = np.mean(accuracy_arr) if accuracy_arr else 0
+            std_acc = np.std(accuracy_arr) if accuracy_arr else 0
             
             aggregated_stats[bench_name][mode_name] = {
                 "mean_asi": float(mean_asi),
@@ -748,10 +788,13 @@ async def main():
                 "avg_tokens": float(avg_tokens),
                 "max_tokens": int(max_tokens),
                 "mean_latency": float(mean_lat),
-                "max_latency": float(max_lat)
+                "max_latency": float(max_lat),
+                "mean_accuracy": float(mean_acc),
+                "std_accuracy": float(std_acc)
             }
             
             print(f"  {mode_name.upper()} Mode:")
+            print(f"    - Task Accuracy: {mean_acc * 100:.2f}% (±{std_acc * 100:.2f}%)")
             print(f"    - Avg ASI: {mean_asi:.4f} (±{std_asi:.4f})")
             print(f"    - Avg Tokens: {avg_tokens:.1f} (Max: {max_tokens})")
             print(f"    - Avg Latency: {mean_lat:.2f}s (Max: {max_lat:.2f}s)")
@@ -759,10 +802,12 @@ async def main():
         aggregated_stats[bench_name]["significance"] = {
             "p_value_asi": float(p_asi),
             "p_value_tokens": float(p_tok),
-            "p_value_latency": float(p_lat)
+            "p_value_latency": float(p_lat),
+            "p_value_accuracy": float(p_acc)
         }
         print(f"  STATISTICAL SIGNIFICANCE (p-value):")
-        print(f"    - ASI: p = {p_asi:.5f} (Significant if < 0.05)")
+        print(f"    - Task Accuracy: p = {p_acc:.5f} (Significant if < 0.05)")
+        print(f"    - ASI: p = {p_asi:.5f}")
         print(f"    - Tokens: p = {p_tok:.5f}")
         print(f"    - Latency: p = {p_lat:.5f}")
             
