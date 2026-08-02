@@ -24,6 +24,7 @@ Design notes:
 import os
 import re
 import string
+import json
 import logging
 from collections import Counter
 
@@ -69,23 +70,70 @@ def _f1_score(prediction: str, reference: str) -> float:
     return f1
 
 
-# Judge model: use a separate model from the one being evaluated to
-# avoid self-evaluation bias.  phi4-mini is the designated fallback
-# judge; it is different from qwen2.5:3b (the target model).
+# Judge model priority (best-to-worst, all different from the target qwen2.5:3b):
+#   1. phi4-mini:latest  — preferred, strong reasoning
+#   2. llama3.2:latest   — good fallback, different model family
+#   3. qwen2.5:3b        — last resort (same as target, re-introduces self-eval bias)
+#
+# Override via JUDGE_MODEL env var, e.g.: set JUDGE_MODEL=llama3.2:latest
 _JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "phi4-mini:latest")
+
+# Cache which models are confirmed available so we only probe Ollama once
+_confirmed_judge_model: str | None = None
+
+
+def _resolve_judge_model() -> str:
+    """Return the best available judge model, probing Ollama if needed.
+
+    Tries the configured model first, then falls back through the priority
+    list until one is found.  Caches the result after the first probe.
+    """
+    global _confirmed_judge_model
+    if _confirmed_judge_model is not None:
+        return _confirmed_judge_model
+
+    import urllib.request
+    import urllib.error
+
+    OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
+    PRIORITY = [_JUDGE_MODEL, "phi4-mini:latest", "llama3.2:latest", "qwen2.5:3b"]
+
+    try:
+        with urllib.request.urlopen(f"{OLLAMA_HOST}/api/tags", timeout=5) as resp:
+            data = json.loads(resp.read())
+            installed = {m["name"] for m in data.get("models", [])}
+    except Exception:
+        # Can't reach Ollama — fall back to configured model and let it fail naturally
+        _confirmed_judge_model = _JUDGE_MODEL
+        return _confirmed_judge_model
+
+    for candidate in PRIORITY:
+        if candidate in installed:
+            if candidate == "qwen2.5:3b":
+                logger.warning(
+                    "phi4-mini and llama3.2 are not installed. Falling back to "
+                    "qwen2.5:3b as judge — this is the same model being evaluated "
+                    "and may introduce self-evaluation bias. Install phi4-mini or "
+                    "llama3.2 for unbiased judging."
+                )
+            _confirmed_judge_model = candidate
+            return candidate
+
+    _confirmed_judge_model = _JUDGE_MODEL
+    return _confirmed_judge_model
 
 
 def _get_judge():
-    """Lazily import and return an SLMJudge instance using the judge model.
+    """Lazily import and return an SLMJudge using the best available judge model.
 
-    Deliberately uses ``phi4-mini`` (not the target model) to avoid
-    self-evaluation bias — a model tends to rate its own style favourably.
+    Probes Ollama on first call to find the highest-priority installed model
+    (phi4-mini > llama3.2 > qwen2.5:3b), then caches the result.
     """
     try:
         from src.judge import SLMJudge
     except ImportError:
         from judge import SLMJudge
-    return SLMJudge(model=_JUDGE_MODEL)
+    return SLMJudge(model=_resolve_judge_model())
 
 
 # ---------------------------------------------------------------------------
