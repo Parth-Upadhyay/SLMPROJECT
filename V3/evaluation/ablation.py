@@ -89,9 +89,13 @@ class ContributionRow:
     intervention_diff: float
     p_value_ttest: float
     p_value_wilcoxon: float
-    cohens_d: float
-    cliffs_delta: float
-    significance: SignificanceLevel
+    p_value_ttest_adj: float = 1.0
+    p_value_wilcoxon_adj: float = 1.0
+    cohens_d: float = 0.0
+    cliffs_delta: float = 0.0
+    proportion_diff: float = 0.0
+    odds_ratio: float = 1.0
+    significance: SignificanceLevel = SignificanceLevel.NOT_SIGNIFICANT
 
 
 @dataclass
@@ -108,6 +112,17 @@ class AblationResult:
 # ============================================================================
 # HELPERS
 # ============================================================================
+
+def _extract_sample_key(trace: ExecutionTrace) -> str:
+    """Extract stable sample identity key for accurate pairing across ablation stages."""
+    if trace.metadata and "sample_id" in trace.metadata:
+        return str(trace.metadata["sample_id"])
+    if trace.trace_id:
+        parts = trace.trace_id.rsplit("_", 1)
+        if len(parts) == 2 and parts[1].isdigit():
+            return parts[1]
+    return trace.query.strip()
+
 
 def _safe_div(num: float, den: float) -> float:
     return num / den if den else 0.0
@@ -150,11 +165,7 @@ class AblationEngine:
         traces: Sequence[ExecutionTrace],
         stages: Sequence[str] | None = None,
     ) -> AblationResult:
-        """Run a progressive architecture ablation.
-
-        Each stage in ``stages`` must match the ``ablation_label`` of at least
-        one trace.
-        """
+        """Run a progressive architecture ablation."""
         stage_list = list(stages) if stages else PROGRESSIVE_STAGES
         return self._run_ablation(traces, AblationMode.PROGRESSIVE, stage_list)
 
@@ -163,12 +174,7 @@ class AblationEngine:
         traces: Sequence[ExecutionTrace],
         components: Sequence[str] | None = None,
     ) -> AblationResult:
-        """Run a leave-one-out component ablation.
-
-        ``components`` lists the components to remove one at a time.
-        Traces with ``ablation_label == "full_architecture"`` serve as baseline,
-        and traces with ``ablation_label == "minus_<component>"`` are the variants.
-        """
+        """Run a leave-one-out component ablation."""
         comp_list = list(components) if components else LEAVE_ONE_OUT_COMPONENTS
         labels = ["full_architecture"] + [f"minus_{c}" for c in comp_list]
         return self._run_ablation(traces, AblationMode.LEAVE_ONE_OUT, labels)
@@ -178,11 +184,7 @@ class AblationEngine:
         traces: Sequence[ExecutionTrace],
         estimator_names: Sequence[str] | None = None,
     ) -> AblationResult:
-        """Run an estimator comparison ablation.
-
-        ``estimator_names`` lists the estimator labels (e.g. ``["rule_based", "dtmc"]``).
-        No estimator-specific logic — purely label-based grouping.
-        """
+        """Run an estimator comparison ablation."""
         if estimator_names is None:
             estimator_names = ["rule_based", "dtmc"]
         return self._run_ablation(traces, AblationMode.ESTIMATOR, list(estimator_names))
@@ -223,7 +225,7 @@ class AblationEngine:
             if not baseline_traces or not variant_traces:
                 continue
 
-            # Compute contribution row
+            # Compute contribution row using sample keying
             contribution = self._compute_contribution(
                 baseline_label=baseline_label,
                 variant_label=variant_label,
@@ -234,20 +236,34 @@ class AblationEngine:
             )
             contributions.append(contribution)
 
-            # Statistical comparison on accuracy
-            baseline_acc = [1.0 if t.is_correct else 0.0 for t in baseline_traces]
-            variant_acc = [1.0 if t.is_correct else 0.0 for t in variant_traces]
+            # Statistical comparison on accuracy using paired sample keys
+            b_map = {_extract_sample_key(t): t for t in baseline_traces}
+            v_map = {_extract_sample_key(t): t for t in variant_traces}
+            common_keys = [k for k in b_map if k in v_map]
 
-            min_len = min(len(baseline_acc), len(variant_acc))
-            if min_len >= 2:
+            if len(common_keys) >= 2:
+                b_acc = [1.0 if b_map[k].is_correct else 0.0 for k in common_keys]
+                v_acc = [1.0 if v_map[k].is_correct else 0.0 for k in common_keys]
                 comp = compare_conditions(
                     metric_name="accuracy",
                     condition_a_name=baseline_label,
                     condition_b_name=variant_label,
-                    values_a=baseline_acc[:min_len],
-                    values_b=variant_acc[:min_len],
+                    values_a=b_acc,
+                    values_b=v_acc,
                 )
                 comparisons.append(comp)
+
+        # Apply Benjamini-Hochberg False Discovery Rate (FDR) adjustment across contribution rows
+        if contributions:
+            from V3.evaluation.statistics import benjamini_hochberg_correction
+            p_t = [c.p_value_ttest for c in contributions]
+            p_w = [c.p_value_wilcoxon for c in contributions]
+            adj_t = benjamini_hochberg_correction(p_t)
+            adj_w = benjamini_hochberg_correction(p_w)
+            for c, at, aw in zip(contributions, adj_t, adj_w):
+                c.p_value_ttest_adj = at
+                c.p_value_wilcoxon_adj = aw
+                c.significance = _significance_level(min(at, aw))
 
         logger.info("Ablation study (%s): %d stages, %d comparisons.", mode.value, len(labels), len(comparisons))
 
@@ -268,7 +284,7 @@ class AblationEngine:
         baseline_traces: List[ExecutionTrace],
         variant_traces: List[ExecutionTrace],
     ) -> ContributionRow:
-        """Compute a single module contribution row."""
+        """Compute a single module contribution row with sample key pairing."""
         b_acc = _get_metric_value(baseline_metrics, "accuracy")
         v_acc = _get_metric_value(variant_metrics, "accuracy")
         abs_change = v_acc - b_acc
@@ -292,24 +308,31 @@ class AblationEngine:
         b_int = _get_metric_value(baseline_metrics, "intervention_count")
         v_int = _get_metric_value(variant_metrics, "intervention_count")
 
-        # Statistical significance
-        baseline_acc_list = [1.0 if t.is_correct else 0.0 for t in baseline_traces]
-        variant_acc_list = [1.0 if t.is_correct else 0.0 for t in variant_traces]
-        min_len = min(len(baseline_acc_list), len(variant_acc_list))
+        # Key traces by sample identity for strict pairing
+        b_map = {_extract_sample_key(t): t for t in baseline_traces}
+        v_map = {_extract_sample_key(t): t for t in variant_traces}
+        common_keys = [k for k in b_map if k in v_map]
 
-        if min_len >= 2:
-            from V3.evaluation.statistics import paired_t_test, wilcoxon_signed_rank
-            ttest = paired_t_test("accuracy", baseline_acc_list[:min_len], variant_acc_list[:min_len])
-            wilcox = wilcoxon_signed_rank("accuracy", baseline_acc_list[:min_len], variant_acc_list[:min_len])
+        if len(common_keys) >= 2:
+            from V3.evaluation.statistics import paired_t_test, wilcoxon_signed_rank, proportion_difference, odds_ratio
+            b_acc_list = [1.0 if b_map[k].is_correct else 0.0 for k in common_keys]
+            v_acc_list = [1.0 if v_map[k].is_correct else 0.0 for k in common_keys]
+
+            ttest = paired_t_test("accuracy", b_acc_list, v_acc_list)
+            wilcox = wilcoxon_signed_rank("accuracy", b_acc_list, v_acc_list)
             p_ttest = ttest.p_value
             p_wilcox = wilcox.p_value
-            d = cohens_d(baseline_acc_list[:min_len], variant_acc_list[:min_len])
-            delta = cliffs_delta(baseline_acc_list[:min_len], variant_acc_list[:min_len])
+            d = cohens_d(b_acc_list, v_acc_list)
+            delta = cliffs_delta(b_acc_list, v_acc_list)
+            prop_diff, _, _ = proportion_difference(b_acc_list, v_acc_list)
+            or_val, _ = odds_ratio(b_acc_list, v_acc_list)
         else:
             p_ttest = 1.0
             p_wilcox = 1.0
             d = 0.0
             delta = 0.0
+            prop_diff = 0.0
+            or_val = 1.0
 
         sig = _significance_level(min(p_ttest, p_wilcox))
 
@@ -327,7 +350,11 @@ class AblationEngine:
             intervention_diff=v_int - b_int,
             p_value_ttest=p_ttest,
             p_value_wilcoxon=p_wilcox,
+            p_value_ttest_adj=p_ttest,
+            p_value_wilcoxon_adj=p_wilcox,
             cohens_d=d,
             cliffs_delta=delta,
+            proportion_diff=prop_diff,
+            odds_ratio=or_val,
             significance=sig,
         )

@@ -367,6 +367,70 @@ def cliffs_delta(values_a: List[float], values_b: List[float]) -> float:
     return (more - less) / (n_a * n_b)
 
 
+def proportion_difference(values_a: List[float], values_b: List[float]) -> Tuple[float, float, float]:
+    """Compute proportion difference (p_b - p_a) with 95% CI.
+
+    Returns (diff, ci_lower, ci_upper).
+    """
+    n_a = len(values_a)
+    n_b = len(values_b)
+    if n_a == 0 or n_b == 0:
+        return 0.0, 0.0, 0.0
+
+    p_a = sum(values_a) / n_a
+    p_b = sum(values_b) / n_b
+    diff = p_b - p_a
+
+    se = math.sqrt((p_a * (1 - p_a) / n_a) + (p_b * (1 - p_b) / n_b)) if (n_a > 0 and n_b > 0) else 0.0
+    z = 1.96
+    return diff, max(-1.0, diff - z * se), min(1.0, diff + z * se)
+
+
+def odds_ratio(values_a: List[float], values_b: List[float]) -> Tuple[float, float]:
+    """Compute Odds Ratio and Log-Odds Ratio for binary outcomes.
+
+    Returns (odds_ratio, log_odds_ratio). Applies +0.5 continuity correction.
+    """
+    n_a = len(values_a)
+    n_b = len(values_b)
+    if n_a == 0 or n_b == 0:
+        return 1.0, 0.0
+
+    succ_a = sum(1 for v in values_a if v > 0.5) + 0.5
+    fail_a = (n_a - sum(1 for v in values_a if v > 0.5)) + 0.5
+    succ_b = sum(1 for v in values_b if v > 0.5) + 0.5
+    fail_b = (n_b - sum(1 for v in values_b if v > 0.5)) + 0.5
+
+    or_val = (succ_b / fail_b) / (succ_a / fail_a)
+    log_or = math.log(or_val)
+    return or_val, log_or
+
+
+def benjamini_hochberg_correction(p_values: List[float]) -> List[float]:
+    """Apply Benjamini-Hochberg false discovery rate (FDR) correction to p-values.
+
+    Returns adjusted p-values of the same length maintaining original order.
+    """
+    m = len(p_values)
+    if m == 0:
+        return []
+    if m == 1:
+        return [min(1.0, max(0.0, p_values[0]))]
+
+    indexed_p = sorted(enumerate(p_values), key=lambda x: x[1])
+    adjusted = [0.0] * m
+
+    cum_min = 1.0
+    for rank_idx in range(m - 1, -1, -1):
+        orig_idx, p_val = indexed_p[rank_idx]
+        rank = rank_idx + 1
+        adj_p = (p_val * m) / rank
+        cum_min = min(cum_min, adj_p)
+        adjusted[orig_idx] = max(0.0, min(1.0, cum_min))
+
+    return adjusted
+
+
 # ============================================================================
 # FULL COMPARISON
 # ============================================================================

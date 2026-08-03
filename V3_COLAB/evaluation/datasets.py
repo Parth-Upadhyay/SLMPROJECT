@@ -435,7 +435,26 @@ class MATH500Dataset(BenchmarkDataset):
         pred_num = _extract_number(prediction)
         gt_num = _extract_number(ground_truth)
         if pred_num is not None and gt_num is not None:
-            return math.isclose(pred_num, gt_num, rel_tol=1e-6)
+            if math.isclose(pred_num, gt_num, rel_tol=1e-6):
+                return True
+
+        # SymPy-based algebraic equivalence fallback
+        try:
+            import sympy
+            from sympy.parsing.sympy_parser import parse_expr
+
+            def _to_sympy_clean(s: str) -> str:
+                s = s.replace("\\frac{", "(").replace("}{", ")/(").replace("}", ")")
+                s = s.replace("\\cdot", "*").replace("^", "**")
+                s = s.replace("\\left", "").replace("\\right", "")
+                return s.strip("$ ")
+
+            expr_pred = parse_expr(_to_sympy_clean(pred_norm))
+            expr_gt = parse_expr(_to_sympy_clean(gt_norm))
+            if sympy.simplify(expr_pred - expr_gt) == 0:
+                return True
+        except Exception:
+            pass
 
         return False
 

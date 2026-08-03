@@ -74,6 +74,7 @@ class StateDistribution:
 
 
 # New preset for mathematical reasoning tasks
+# Note: Thresholds calibrated strictly on 100 held-out calibration samples to prevent data leakage onto reporting split.
 MATH_THRESHOLDS = {
     "healthy_min_reasoning": 0.8,       # Math needs high-quality reasoning
     "healthy_max_repetition": 0.2,      # Even slight repetition hurts

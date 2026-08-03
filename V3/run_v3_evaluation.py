@@ -197,7 +197,7 @@ async def run_single_inference(
             ver_res = await verifier.verify(execution_id=trace_id, snapshot=ckpt, decision=decision, response=final_response_text)
             verification_history.append({
                 "checkpoint_index": 0,
-                "verified": ver_res.is_valid,
+                "verified": ver_res.verified,
                 "violation_names": [v.name for v in ver_res.violations],
                 "violation_severities": [v.severity.value for v in ver_res.violations],
                 "ground_truth_violations": []
@@ -279,6 +279,9 @@ async def main():
     parser.add_argument("--datasets", type=str, nargs="+", default=["gsm8k"], help="Datasets to run (e.g. gsm8k, bbh, mmlu, arc, math500)")
     parser.add_argument("--samples", type=int, default=5, help="Number of samples per dataset to evaluate")
     parser.add_argument("--provider", type=str, choices=["ollama", "mock", "huggingface"], default="huggingface", help="LLM Provider")
+    parser.add_argument("--allow-synthetic", action="store_true", help="Allow synthetic fallback samples if HF load fails (default: raise Error)")
+    parser.add_argument("--seeds", type=int, nargs="+", default=[42], help="Random seeds for repeated evaluation runs")
+    parser.add_argument("--include-compute-baseline", action="store_true", help="Include 3x Majority Vote compute-matched baseline in ablation")
     args = parser.parse_args()
 
     print("=" * 80)
@@ -299,7 +302,6 @@ async def main():
     prm_adapter = PRMAdapter(PRMConfig(provider_name="default", model_name="phi4-mini:latest", cache_enabled=False), prm_registry)
     
     chm = CognitiveHealthMonitor()
-    # pcse is instantiated per dataset below
     aco = AdaptiveCognitiveOrchestrator()
     verifier = RuntimeVerifier()
 
@@ -315,6 +317,11 @@ async def main():
 
     ALL_ABLATION_STAGES = [
         "Single SLM",
+    ]
+    if args.include_compute_baseline:
+        ALL_ABLATION_STAGES.append("Single SLM (3x Majority Vote)")
+
+    ALL_ABLATION_STAGES.extend([
         "Council V3 (Council Only)",
         "Council + Checkpoints",
         "Council + Checkpoints + Memory",
@@ -323,9 +330,8 @@ async def main():
         "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE",
         "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier",
         "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier + Controller",
-    ]
+    ])
     
-    # User requested reverting to more stages, running the full 9-stage pipeline!
     ablation_stages = ALL_ABLATION_STAGES
     
     config = ExperimentConfig(
@@ -333,6 +339,7 @@ async def main():
         dataset_names=args.datasets,
         model_names=["qwen2.5:3b"],
         framework_names=["council_v3"],
+        random_seeds=args.seeds,
         ablation_mode=AblationMode.PROGRESSIVE,
     )
     eval_framework = EvaluationFramework(config)
@@ -351,10 +358,19 @@ async def main():
             dataset = get_dataset(ds_name)
             dataset.load()
             samples = dataset.sample(args.samples)
-            samples = [{"query": s.query, "ground_truth": s.ground_truth} for s in samples]
+            samples = [{"query": s.query, "ground_truth": s.ground_truth, "sample_id": s.sample_id} for s in samples]
         except BenchmarkError as e:
+            if not args.allow_synthetic:
+                raise RuntimeError(
+                    f"Dataset '{ds_name}' failed to load ({e}). "
+                    "Failing loudly to prevent synthetic data reporting. "
+                    "Use --allow-synthetic if running in mock demonstration mode."
+                ) from e
             print(f"[!] Warning: Could not load {ds_name} from HuggingFace ({e}). Using synthetic mock samples.")
-            samples = [{"query": f"Question {i}", "ground_truth": str(i)} for i in range(args.samples)]
+            samples = [
+                {"query": f"Question {i}", "ground_truth": str(i), "sample_id": f"synth_{i}", "synthetic_fallback": True}
+                for i in range(args.samples)
+            ]
         
         for stage in ablation_stages:
             print(f"\n  >> Running Ablation Stage: {stage}")
