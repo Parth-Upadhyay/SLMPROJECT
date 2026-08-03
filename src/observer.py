@@ -226,6 +226,45 @@ class TelemetryObserver:
             "overall_drift": sem_drift or ctx_drift or beh_drift
         }
 
+    async def predict_expected_state(self, messages: list) -> str:
+        """MASC Phase 1: Predict the logical next state given history."""
+        prompt = [
+            {"role": "system", "content": "You are a metacognitive observer. Based on the conversation history, predict the single most logical next step (e.g., specific tool call or final answer) the agent should take. Be concise and focus purely on the objective task."}
+        ]
+        prompt.extend(messages[-3:])
+        
+        try:
+            response = await self.client.chat(model="qwen2.5:3b", messages=prompt)
+            return response.get("message", {}).get("content", "")
+        except Exception as e:
+            logger.error(f"Failed to predict expected state: {e}")
+            return ""
+
+    async def check_masc_anomaly(self, messages: list, actual_response: str) -> tuple[float, bool]:
+        """
+        MASC Phase 2: Unsupervised anomaly detection.
+        Compare actual response to a predicted 'expected next state' to detect anomalies without ground truth.
+        Returns (anomaly_score, is_anomalous)
+        """
+        expected_state = await self.predict_expected_state(messages)
+        if not expected_state or not actual_response:
+            return 0.0, False
+            
+        try:
+            exp_emb = await self.client.embeddings(model=self.embedding_model, prompt=expected_state)
+            act_emb = await self.client.embeddings(model=self.embedding_model, prompt=actual_response)
+            
+            vec_exp = np.array(exp_emb["embedding"])
+            vec_act = np.array(act_emb["embedding"])
+            
+            dist = self.calculate_cosine_distance(vec_exp, vec_act)
+            # Threshold tuned based on MASC step-level bounds
+            is_anomalous = dist > 0.20 
+            return dist, is_anomalous
+        except Exception as e:
+            logger.error(f"Failed anomaly distance calculation: {e}")
+            return 0.0, False
+
     def record_swarm_completion(self, success: bool):
         self.swarm_completions.append(success)
 

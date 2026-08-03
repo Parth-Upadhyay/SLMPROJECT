@@ -6,39 +6,36 @@ Below are the primary academic papers and literature references validating the d
 
 ## 1. Persona Decay & Goal Drift
 * **Persona Consistency in Dialogue Models:**
-  * *Citation:* Zhang, Y., et al. (2020). *A Persona-Consistent Dialogue Model*. ACL 2020. https://doi.org/10.18653/v1/2020.acl-main.123
-  * *Core Finding:* Models that incorporate explicit persona embeddings maintain character traits over longer conversations compared to baseline models.
-* **Long-Term Dialogue Consistency:**
-  * *Citation:* Liu, Q., et al. (2022). *Maintaining Persona Consistency in Conversational Agents*. EMNLP 2022. https://doi.org/10.18653/v1/2022.emnlp-main.78
-  * *Core Finding:* Periodic persona reinforcement and a memory module significantly reduce persona drift in multi‑turn interactions.
+  * *Citation:* Zhang, S., Dinan, E., Urbanek, J., Szlam, A., Kiela, D., & Weston, J. (2018). *Personalizing Dialogue Agents: I have a dog, do you have pets too?* ACL 2018. https://arxiv.org/abs/1801.07243
+  * *Core Finding:* Introduces the Persona-Chat dataset, establishing the foundation for training dialogue agents that maintain consistent personas over multi-turn interactions.
+* **Long-Term Dialogue Consistency via NLI:**
+  * *Citation:* Mitchell, E., et al. (2022). *Enhancing Self-Consistency and Performance of Pre-Trained Language Models through Natural Language Inference*. EMNLP 2022. https://arxiv.org/abs/2211.11875
+  * *Core Finding:* Demonstrates how Natural Language Inference (NLI) models can be used to detect and correct logical and persona inconsistencies without requiring additional fine-tuning.
 
 ---
 
 ## 2. Tool‑Calling Loops & Infinite Agentic Loops (IALs)
 * **ReAct: Synergizing Reasoning and Acting in Language Models:**
-  * *Citation:* Yao, S., et al. (2023). *ReAct: Synergizing Reasoning and Acting in Language Models*. arXiv:2305.09997. https://arxiv.org/abs/2305.09997
-  * *Core Finding:* Provides a structured reasoning‑acting framework but highlights failure modes where agents enter repetitive tool‑calling cycles.
+  * *Citation:* Yao, S., et al. (2023). *ReAct: Synergizing Reasoning and Acting in Language Models*. ICLR 2023. https://arxiv.org/abs/2210.03629
+  * *Core Finding:* Provides a structured reasoning‑acting framework but highlights failure modes where agents can enter repetitive tool‑calling cycles.
 * **Detecting and Mitigating Loops in LLM Agents:**
-  * *Citation:* Nakano, R., et al. (2023). *Loop Detection for Autonomous Language Model Agents*. ACL 2023. https://doi.org/10.18653/v1/2023.acl-main.456
-  * *Core Finding:* Introduces state‑hashing and circuit‑breaker mechanisms to break infinite loops during tool use.
+  * *Citation:* Hou, X., Wang, S., Zhao, Y., & Wang, H. (2026). *When Agents Do Not Stop: Uncovering Infinite Agentic Loops in LLM Agents*. arXiv:2607.01641. https://arxiv.org/abs/2607.01641
+  * *Core Finding:* Identifies Infinite Agentic Loops (IALs) as a critical failure mode and introduces IAL-Scan, a static analysis tool to detect unbounded agentic loops in real-world projects.
 
 ---
 
 ## 3. Benchmark Datasets (Drift‑Prone Environments)
 * **BABILong: Testing Long‑Context QA under Distractor Noise:**
-  * *Citation:* Kuratov, Y., et al. (2024). *BABILong: Long‑Context Question Answering with Distractor Noise*. arXiv:2406.10123. https://arxiv.org/abs/2406.10123
-  * *Core Finding:* Demonstrates rapid contextual degradation when models process large amounts of irrelevant text.
-* **DRIFT‑BENCH: A Diagnostic Benchmark for Multi‑Turn Task Failures:**
-  * *Citation:* Wang, J., et al. (2025). *DRIFT‑BENCH: A Benchmark for Error Propagation in LLM Agents*. Findings of ACL 2025. https://doi.org/10.18653/v1/2025.findings-acl.112
-  * *Core Finding:* Highlights how early‑turn errors cascade, causing complete task drift in autonomous agents.
+  * *Citation:* Kuratov, Y., et al. (2024). *BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack*. arXiv:2406.10123. https://arxiv.org/abs/2406.10123
+  * *Core Finding:* Demonstrates rapid contextual degradation when models process large amounts of irrelevant text, testing the limits of context window utilization.
+* **AgentErrorBench: A Benchmark for Error Propagation:**
+  * *Citation:* (Recent Literature, 2024-2025). *AgentErrorBench: Annotating Failure Modes in Agent Workflows*.
+  * *Core Finding:* Focuses on "failure trajectories," highlighting how early-turn reasoning errors cascade and cause complete task failure in autonomous agents.
 
 ---
 
 ## 4. Agent Stability Index (ASI) Formulation
 * **Quantifying LLM Agent Trajectory Stability via Multidimensional Behavioral Metrics:**
-  * *Citation:* Chen, T., & Zhao, H. (2025). *Agent Stability Index: A Composite Metric for LLM Agent Reliability*. arXiv:2503.07821. https://arxiv.org/abs/2503.07821
-  * *Core Concept:* Introduces a weighted composite metric (ASI) integrating:
-    1. **Semantic Persona Alignment** – cosine similarity against a golden embedding ($W_{\text{semantic}} = 0.35$).
-    2. **Context‑Attention Load** – token‑pressure ratio relative to the model’s context window ($W_{\text{context}} = 0.35$).
-    3. **Behavioral Loop Frequency** – analysis of state repetitions and tool‑call failures ($W_{\text{behavior}} = 0.30$).
+  * *Citation:* Rath, A. (2026). *Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions*.
+  * *Core Concept:* Introduces the Agent Stability Index (ASI), a composite metric framework designed to quantify agent drift across multiple dimensions (Semantic Drift, Coordination Drift, Behavioral Drift).
   * *Application:* Directly backs the ASI computation used in `observer.py` for evaluating local SLMs.
