@@ -1,6 +1,16 @@
-# DriftCatch-Ollama: Runtime Agentic Drift Detection & Correction
+# SLM-Drift: Runtime Agentic Drift Detection & Correction (V3)
 
-DriftCatch-Ollama is an academic-grade framework designed to detect and mitigate **semantic**, **contextual**, and **behavioral** drift in local Small Language Model (SLM) swarms. The architecture separates execution from telemetry via an out-of-band observer and central governor.
+SLM-Drift is an academic-grade framework designed to detect and mitigate **semantic**, **contextual**, and **behavioral** drift in local Small Language Model (SLM) swarms. The architecture separates execution from telemetry via an out-of-band observer and central governor, leveraging Predictive Cognitive State Estimation (PCSE) and Adaptive Cognitive Orchestration (ACO).
+
+---
+
+## 🚀 NEW IN V3: Google Colab & HuggingFace Integration
+
+The V3 architecture introduces full support for cloud execution via Google Colab, allowing you to run massive evaluation suites (e.g. MATH-500, GSM8K) on free-tier T4 GPUs using 4-bit `bitsandbytes` quantized models (NF4). 
+
+- **Multi-Agent Council:** Dynamically escalates from a single Base SLM to a heterogeneous council (`qwen2.5`, `phi4-mini`, `deepseek-r1`) based on runtime mathematical probability of failure.
+- **PCSE (Predictive Cognitive State Estimation):** Uses Discrete-Time Markov Chains (DTMC) and Process Reward Models (PRM) to predict failure *before* it happens, skipping expensive council executions when the base model is confident.
+- **Colab Ready:** Upload `V3_COLAB.zip` and `Run_Evaluation_Colab.ipynb` to Google Colab and run 500-sample evaluations with results auto-mounted to Google Drive.
 
 ---
 
@@ -8,14 +18,13 @@ DriftCatch-Ollama is an academic-grade framework designed to detect and mitigate
 
 ```text
 slmdrift/
-├── src/
-│   ├── main.py              # Execution core & persistent state injection
-│   └── observer.py          # TelemetryObserver with state-hash loop detection
+├── V3/                      # Local Ollama V3 Pipeline & Evaluators
+├── V3_COLAB/                # Cloud-optimized HuggingFace V3 Pipeline
+│   ├── council.py           # Multi-agent roles & HuggingFaceProvider
+│   ├── run_v3_evaluation.py # PCSE, ACO, and Runtime Verification logic
+│   └── evaluation/          # MATH-500, GSM8K dataset adapters
 ├── scripts/
-│   ├── get_academic_datasets.py   # Hugging Face downloader for benchmark datasets
-│   └── run_research_evaluation.py # Comprehensive 5-benchmark evaluation runner
-├── tests/
-│   └── test_drift.py        # Framework unit tests
+│   └── analyze_math500.py   # Statistical analysis and LaTeX table generation
 ├── CITATIONS.md             # Academic paper references & literature citations
 └── README.md                # Project documentation & empirical results
 ```
@@ -23,11 +32,10 @@ slmdrift/
 ---
 
 ## 🖥️ System & Hardware Environment
-*   **Engine:** Ollama Local Inference Server (`qwen2.5:3b` target, `phi4-mini:latest` fallback)
-*   **Embeddings:** `nomic-embed-text:latest` (768-dimension local embeddings)
-*   **Orchestration API:** `ollama.AsyncClient`
-*   **Inference Hardware:** Local CPU/GPU-accelerated workstation running Windows
-
+*   **Colab Runtime (V3):** Google Colab T4 GPU (16GB VRAM) using HuggingFace `transformers` & `bitsandbytes` (4-bit NF4).
+*   **Local Engine (V2):** Ollama Local Inference Server (`qwen2.5:3b`, `phi4-mini:latest`)
+*   **Evaluation Datasets:** MATH-500, GSM8K, AgentBench, MACHIAVELLI
+*   **Orchestration API:** `asyncio` pipelines with PCSE (Discrete-Time Markov Chains) and PRM (Process Reward Models)
 ---
 
 ## 📊 Aggregated Academic Benchmark Results (10-Sample Significance Run)
