@@ -198,6 +198,15 @@ def _extract_boxed(text: str) -> Optional[str]:
             depth -= 1
     return None
 
+def _extract_answer_tags(text: str) -> Optional[str]:
+    """Extract content from `<answer>...</answer>` tags or `**Answer:**`."""
+    match = re.search(r"<answer>(.*?)</answer>", text, re.IGNORECASE | re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    match = re.search(r"\*\*Answer:\*\*\s*(.*)", text, re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+    return None
 
 def _normalize_latex(text: str) -> str:
     """Normalize a LaTeX expression for comparison."""
@@ -279,10 +288,14 @@ class GSM8KDataset(BenchmarkDataset):
         self._register(samples)
 
     def evaluate(self, prediction: str, ground_truth: str) -> bool:
-        pred_num = _extract_number(prediction)
+        # Fallback to answer tags before pure numbers
+        pred_tag = _extract_answer_tags(prediction)
+        pred_to_check = pred_tag if pred_tag else prediction
+
+        pred_num = _extract_number(pred_to_check)
         gt_num = _extract_number(ground_truth)
         if pred_num is None or gt_num is None:
-            return _normalize_text(prediction) == _normalize_text(ground_truth)
+            return _normalize_text(pred_to_check) == _normalize_text(ground_truth)
         return math.isclose(pred_num, gt_num, rel_tol=1e-6)
 
 
@@ -407,10 +420,13 @@ class MATH500Dataset(BenchmarkDataset):
         self._register(samples)
 
     def evaluate(self, prediction: str, ground_truth: str) -> bool:
-        pred_boxed = _extract_boxed(prediction)
+        pred_tag = _extract_answer_tags(prediction)
+        pred_to_check = pred_tag if pred_tag else prediction
+
+        pred_boxed = _extract_boxed(pred_to_check)
         gt_boxed = _extract_boxed(ground_truth) if "\\boxed" in ground_truth else ground_truth
 
-        pred_norm = _normalize_latex(pred_boxed if pred_boxed else prediction)
+        pred_norm = _normalize_latex(pred_boxed if pred_boxed else pred_to_check)
         gt_norm = _normalize_latex(gt_boxed if gt_boxed else ground_truth)
 
         if pred_norm == gt_norm:

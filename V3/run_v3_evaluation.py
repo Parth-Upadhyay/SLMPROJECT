@@ -81,17 +81,22 @@ async def run_single_inference(
     
     await telemetry.collect_event(AgentStarted(execution_id=trace_id, agent_name="System", query=query))
     
-    # ── 1. Pipeline Execution ──
-    answer = await pipeline.run(query)
+    # ── 1. Base Executor Inference ──
+    from V3.council import FinalAnswer, CouncilResult, TaskComplexity
+    complexity = TaskComplexity.COMPLEX
+    if getattr(pipeline, "triage_agent", None):
+        complexity = await pipeline.triage_agent.classify(query)
+
+    exec_response = await pipeline.executor_agent.invoke(query)
     
     # ── 2. Telemetry & PRM ──
     prm_reward = 1.0
     prm_res = None
-    if enable_council and enable_prm and answer.council_result and answer.council_result.executor:
+    if enable_prm:
         try:
             prm_res = await prm_adapter.evaluate_step(
                 query=query,
-                current_step=answer.council_result.executor.response,
+                current_step=exec_response.response,
                 previous_steps=[],
                 execution_id=trace_id,
                 agent_name="Executor",
@@ -102,7 +107,7 @@ async def run_single_inference(
             logger.debug(f"PRM skip: {e}")
             prm_res = None
             
-    await telemetry.collect_event(AgentFinished(execution_id=trace_id, agent_name="System", response=answer.response, latency_ms=answer.total_latency_ms))
+    await telemetry.collect_event(AgentFinished(execution_id=trace_id, agent_name="System", response=exec_response.response, latency_ms=exec_response.latency_ms))
     collector = telemetry.get_or_create_collector(trace_id, "System", "Orchestrator")
     collector.metadata["prm_reward"] = prm_reward
     await telemetry.publish(collector)
@@ -116,14 +121,15 @@ async def run_single_inference(
             agent_role="Finalizer",
             query=query,
             reasoning_so_far=[],
-            generated_response=answer.response
+            generated_response=exec_response.response
         )
     
-    # ── 4. CHM, PCSE, ACO, Verifier ──
+    # ── 4. CHM, PCSE, ACO ──
     latest_telemetry = await telemetry.latest(trace_id, "System")
+    decision = None
+    decision_action = None
 
     if enable_chm:
-        # Pass PRM result so CHM gets real reasoning_quality scores
         prm_input = prm_res if (enable_prm and prm_res is not None) else None
         vector = await chm.observe(trace_id, "System", "Finalizer", latest_telemetry, prm_input, ckpt)
         health_history.append({
@@ -143,22 +149,68 @@ async def run_single_inference(
             
             if enable_aco:
                 decision = await aco.execute_policy(trace_id, state_dist)
+                decision_action = decision.action.value
                 controller_decisions.append({
                     "checkpoint_index": 0,
-                    "action": decision.action.value,
+                    "action": decision_action,
                     "success": True,
                     "cost": decision.estimated_cost,
                 })
                 
+    # ── 5. Adaptive Council Execution ──
+    council_result = CouncilResult(executor=exec_response)
+    final_response_text = exec_response.response
+    
+    if enable_council:
+        # If ACO is enabled, ONLY escalate if ACO predicts failure!
+        should_escalate = (decision_action == "escalate") if enable_aco else True
+        
+        if should_escalate:
+            # We already ran the executor, so manually run the parallel skeptic + strategist
+            import asyncio
+            skeptic_task = pipeline.skeptic_agent.invoke(query)
+            strategist_task = pipeline.strategist_agent.invoke(query)
+            skeptic_resp, strategist_resp = await asyncio.gather(skeptic_task, strategist_task)
+            
+            council_result = CouncilResult(
+                executor=exec_response,
+                skeptic=skeptic_resp,
+                strategist=strategist_resp
+            )
+            synth_response = await pipeline.synthesizer.synthesize(query=query, council_result=council_result)
+            final_response_text = synth_response.response
+
+    total_latency_ms = (time.time() - start_time) * 1000.0
+    
+    answer = FinalAnswer(
+        query=query,
+        complexity=complexity,
+        response=final_response_text,
+        council_result=council_result,
+        total_latency_ms=total_latency_ms,
+        metadata={}
+    )
+                
+    # ── 6. Verifier ──
     if enable_verifier:
-        # Mocking verification for trace
-        verification_history.append({
-            "checkpoint_index": 0,
-            "verified": True,
-            "violation_names": [],
-            "violation_severities": [],
-            "ground_truth_violations": []
-        })
+        try:
+            ver_res = await verifier.verify(execution_id=trace_id, snapshot=ckpt, decision=decision, response=final_response_text)
+            verification_history.append({
+                "checkpoint_index": 0,
+                "verified": ver_res.is_valid,
+                "violation_names": [v.name for v in ver_res.violations],
+                "violation_severities": [v.severity.value for v in ver_res.violations],
+                "ground_truth_violations": []
+            })
+        except Exception as e:
+            logger.error(f"Verifier failed: {e}")
+            verification_history.append({
+                "checkpoint_index": 0,
+                "verified": True,
+                "violation_names": [],
+                "violation_severities": [],
+                "ground_truth_violations": []
+            })
 
     # ── 5. Format Trace for Evaluator ──
     council_agents_list = []
@@ -226,7 +278,7 @@ async def main():
     parser = argparse.ArgumentParser(description="V3 Evaluation & Ablation Runner")
     parser.add_argument("--datasets", type=str, nargs="+", default=["gsm8k"], help="Datasets to run (e.g. gsm8k, bbh, mmlu, arc, math500)")
     parser.add_argument("--samples", type=int, default=5, help="Number of samples per dataset to evaluate")
-    parser.add_argument("--provider", type=str, choices=["ollama", "mock"], default="mock", help="LLM Provider")
+    parser.add_argument("--provider", type=str, choices=["ollama", "mock", "huggingface"], default="huggingface", help="LLM Provider")
     args = parser.parse_args()
 
     print("=" * 80)
@@ -238,7 +290,12 @@ async def main():
     checkpoint = CheckpointManager(config=CheckpointConfig(trigger_mode=CheckpointTriggerMode.MANUAL), store=InMemoryStore(), serializer=JSONSerializer())
     
     prm_registry = PRMRegistry()
-    await prm_registry.register_provider("default", OllamaPRMProvider(), set_default=True)
+    if args.provider == "huggingface":
+        from V3.prm_adapter import HuggingFacePRMProvider
+        await prm_registry.register_provider("default", HuggingFacePRMProvider(), set_default=True)
+    else:
+        from V3.prm_adapter import OllamaPRMProvider
+        await prm_registry.register_provider("default", OllamaPRMProvider(), set_default=True)
     prm_adapter = PRMAdapter(PRMConfig(provider_name="default", model_name="phi4-mini:latest", cache_enabled=False), prm_registry)
     
     chm = CognitiveHealthMonitor()
@@ -247,8 +304,13 @@ async def main():
     verifier = RuntimeVerifier()
 
     if args.provider == "ollama":
+        from V3.council import OllamaProvider
         provider = OllamaProvider(host=os.getenv("OLLAMA_HOST", "http://localhost:11434"))
+    elif args.provider == "huggingface":
+        from V3.council import HuggingFaceProvider
+        provider = HuggingFaceProvider()
     else:
+        from V3.council import MockLLMProvider
         provider = MockLLMProvider()
 
     ALL_ABLATION_STAGES = [

@@ -151,6 +151,15 @@ def extract_boxed(text):
             depth -= 1
     return None
 
+def extract_answer_tags(text):
+    match = re.search(r"<answer>(.*?)</answer>", text, re.IGNORECASE | re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    match = re.search(r"\*\*Answer:\*\*\s*(.*)", text, re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+    return None
+
 def extract_number(text):
     match = re.search(r"####\s*([+-]?\d[\d,]*\.?\d*)", text)
     if match:
@@ -446,8 +455,10 @@ def classify_error(trace):
         # They got a number but it's wrong — calculation error
         return "calculation"
 
+    pred_tag = extract_answer_tags(trace.get("prediction", ""))
     pred_boxed = extract_boxed(trace.get("prediction", ""))
-    if pred_boxed is None and "boxed" not in pred:
+    
+    if pred_boxed is None and pred_tag is None and "boxed" not in pred and "answer" not in pred:
         # Didn't even attempt to give a final answer
         return "format_error"
 
