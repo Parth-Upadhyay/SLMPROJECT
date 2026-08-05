@@ -57,7 +57,8 @@ async def run_single_inference(
     verifier: RuntimeVerifier,
     ablation_label: str,
     trace_id: str,
-    dataset=None
+    dataset=None,
+    output_dir: str = "results"
 ) -> dict:
     """Run one query through the V3 pipeline and capture the trace dict."""
     start_time = time.time()
@@ -81,136 +82,193 @@ async def run_single_inference(
     
     await telemetry.collect_event(AgentStarted(execution_id=trace_id, agent_name="System", query=query))
     
-    # ── 1. Base Executor Inference ──
-    from V3_COLAB.council import FinalAnswer, CouncilResult, TaskComplexity
-    complexity = TaskComplexity.COMPLEX
-    if getattr(pipeline, "triage_agent", None):
-        complexity = await pipeline.triage_agent.classify(query)
+    MAX_VERIFIER_RETRIES = 2
+    current_query = query
 
-    exec_response = await pipeline.executor_agent.invoke(query)
-    
-    # ── 2. Telemetry & PRM ──
-    prm_reward = 1.0
-    prm_res = None
-    if enable_prm:
-        try:
-            prm_res = await prm_adapter.evaluate_step(
-                query=query,
-                current_step=exec_response.response,
-                previous_steps=[],
-                execution_id=trace_id,
-                agent_name="Executor",
-                agent_role="executor"
-            )
-            prm_reward = prm_res.overall_reward
-        except Exception as e:
-            logger.debug(f"PRM skip: {e}")
-            prm_res = None
-            
-    await telemetry.collect_event(AgentFinished(execution_id=trace_id, agent_name="System", response=exec_response.response, latency_ms=exec_response.latency_ms))
-    collector = telemetry.get_or_create_collector(trace_id, "System", "Orchestrator")
-    collector.metadata["prm_reward"] = prm_reward
-    await telemetry.publish(collector)
-    
-    # ── 3. Checkpointing ──
-    ckpt = None
-    if enable_checkpoints:
-        ckpt = await checkpoint.create_snapshot(
-            execution_id=trace_id,
-            agent_name="System",
-            agent_role="Finalizer",
-            query=query,
-            reasoning_so_far=[],
-            generated_response=exec_response.response
-        )
-    
-    # ── 4. CHM, PCSE, ACO ──
-    latest_telemetry = await telemetry.latest(trace_id, "System")
-    decision = None
-    decision_action = None
+    for attempt in range(MAX_VERIFIER_RETRIES + 1):
+        # ── 1. Base Executor Inference ──
+        from V3_COLAB.council import FinalAnswer, CouncilResult, TaskComplexity
+        complexity = TaskComplexity.COMPLEX
+        if getattr(pipeline, "triage_agent", None):
+            complexity = await pipeline.triage_agent.classify(current_query)
 
-    if enable_chm:
-        prm_input = prm_res if (enable_prm and prm_res is not None) else None
-        vector = await chm.observe(trace_id, "System", "Finalizer", latest_telemetry, prm_input, ckpt)
-        health_history.append({
-            "checkpoint_index": 0,
-            "health_score": getattr(vector, "reasoning_quality", 0.5) or 0.5,
-            "timestamp": time.time(),
-        })
+        exec_response = await pipeline.executor_agent.invoke(current_query)
         
-        if enable_pcse:
-            state_dist = await pcse.observe(vector)
-            state_history.append({
-                "checkpoint_index": 0,
-                "predicted_state": state_dist.current_state.value,
-                "failure_probability": state_dist.failure_probability,
-                "confidence": state_dist.transition_confidence,
+        # ── 2. Telemetry & PRM ──
+        prm_reward = 1.0
+        prm_res = None
+        if enable_prm:
+            try:
+                prm_res = await prm_adapter.evaluate_step(
+                    query=current_query,
+                    current_step=exec_response.response,
+                    previous_steps=[],
+                    execution_id=trace_id,
+                    agent_name="Executor",
+                    agent_role="executor"
+                )
+                prm_reward = prm_res.overall_reward
+            except Exception as e:
+                logger.debug(f"PRM skip: {e}")
+                prm_res = None
+                
+        await telemetry.collect_event(AgentFinished(execution_id=trace_id, agent_name="System", response=exec_response.response, latency_ms=exec_response.latency_ms))
+        collector = telemetry.get_or_create_collector(trace_id, "System", "Orchestrator")
+        collector.metadata["prm_reward"] = prm_reward
+        await telemetry.publish(collector)
+        
+        # ── 3. Checkpointing ──
+        ckpt = None
+        if enable_checkpoints:
+            ckpt = await checkpoint.create_snapshot(
+                execution_id=trace_id,
+                agent_name="System",
+                agent_role="Finalizer",
+                query=current_query,
+                reasoning_so_far=[],
+                generated_response=exec_response.response
+            )
+        
+        # ── 4. CHM, PCSE, ACO ──
+        latest_telemetry = await telemetry.latest(trace_id, "System")
+        decision = None
+        decision_action = None
+
+        if enable_chm:
+            prm_input = prm_res if (enable_prm and prm_res is not None) else None
+            vector = await chm.observe(trace_id, "System", "Finalizer", latest_telemetry, prm_input, ckpt)
+            health_history.append({
+                "checkpoint_index": attempt,
+                "health_score": getattr(vector, "reasoning_quality", 0.5) or 0.5,
+                "timestamp": time.time(),
             })
             
-            if enable_aco:
-                decision = await aco.execute_policy(trace_id, state_dist)
-                decision_action = decision.action.value
-                controller_decisions.append({
-                    "checkpoint_index": 0,
-                    "action": decision_action,
-                    "success": True,
-                    "cost": decision.estimated_cost,
+            if enable_pcse:
+                state_dist = await pcse.observe(vector)
+                state_history.append({
+                    "checkpoint_index": attempt,
+                    "predicted_state": state_dist.current_state.value,
+                    "failure_probability": state_dist.failure_probability,
+                    "confidence": state_dist.transition_confidence,
                 })
                 
-    # ── 5. Adaptive Council Execution ──
-    council_result = CouncilResult(executor=exec_response)
-    final_response_text = exec_response.response
-    
-    if enable_council:
-        # If ACO is enabled, ONLY escalate if ACO predicts failure!
-        should_escalate = (decision_action == "escalate") if enable_aco else True
+                if enable_aco:
+                    decision = await aco.execute_policy(trace_id, state_dist)
+                    decision_action = decision.action.value
+                    controller_decisions.append({
+                        "checkpoint_index": attempt,
+                        "action": decision_action,
+                        "success": True,
+                        "cost": decision.estimated_cost,
+                    })
+                    
+        # ── 5. Adaptive Council Execution ──
+        council_result = CouncilResult(executor=exec_response)
+        final_response_text = exec_response.response
         
-        if should_escalate:
-            # We already ran the executor, so manually run the parallel skeptic + strategist
-            import asyncio
-            skeptic_task = pipeline.skeptic_agent.invoke(query)
-            strategist_task = pipeline.strategist_agent.invoke(query)
-            skeptic_resp, strategist_resp = await asyncio.gather(skeptic_task, strategist_task)
+        if enable_council:
+            # If ACO is enabled, ONLY escalate if ACO predicts failure!
+            should_escalate = (decision_action == "escalate") if enable_aco else True
             
-            council_result = CouncilResult(
-                executor=exec_response,
-                skeptic=skeptic_resp,
-                strategist=strategist_resp
-            )
-            synth_response = await pipeline.synthesizer.synthesize(query=query, council_result=council_result)
-            final_response_text = synth_response.response
-
-    total_latency_ms = (time.time() - start_time) * 1000.0
-    
-    answer = FinalAnswer(
-        query=query,
-        complexity=complexity,
-        response=final_response_text,
-        council_result=council_result,
-        total_latency_ms=total_latency_ms,
-        metadata={}
-    )
+            if should_escalate:
+                # We already ran the executor, so manually run the parallel skeptic + strategist
+                import asyncio
+                skeptic_task = pipeline.skeptic_agent.invoke(current_query)
+                strategist_task = pipeline.strategist_agent.invoke(current_query)
+                skeptic_resp, strategist_resp = await asyncio.gather(skeptic_task, strategist_task)
                 
-    # ── 6. Verifier ──
-    if enable_verifier:
-        try:
-            ver_res = await verifier.verify(execution_id=trace_id, snapshot=ckpt, decision=decision, response=final_response_text)
-            verification_history.append({
-                "checkpoint_index": 0,
-                "verified": ver_res.verified,
-                "violation_names": [v.name for v in ver_res.violations],
-                "violation_severities": [v.severity.value for v in ver_res.violations],
-                "ground_truth_violations": []
-            })
-        except Exception as e:
-            logger.error(f"Verifier failed: {e}")
-            verification_history.append({
-                "checkpoint_index": 0,
-                "verified": True,
-                "violation_names": [],
-                "violation_severities": [],
-                "ground_truth_violations": []
-            })
+                council_result = CouncilResult(
+                    executor=exec_response,
+                    skeptic=skeptic_resp,
+                    strategist=strategist_resp
+                )
+                synth_response = await pipeline.synthesizer.synthesize(query=current_query, council_result=council_result)
+                final_response_text = synth_response.response
+
+        total_latency_ms = (time.time() - start_time) * 1000.0
+        
+        answer = FinalAnswer(
+            query=current_query,
+            complexity=complexity,
+            response=final_response_text,
+            council_result=council_result,
+            total_latency_ms=total_latency_ms,
+            metadata={}
+        )
+                    
+        # ── 6. Verifier ──
+        if enable_verifier:
+            try:
+                safe_decision = decision if decision is not None else None
+                ver_res = await verifier.verify(execution_id=trace_id, snapshot=ckpt, decision=safe_decision, response=final_response_text)
+                
+                # PRM Override: Evaluate final math (ONLY IF PHASE 5 IS ACTIVE)
+                if "PRM Critique" in ablation_label:
+                    final_prm_reward = 1.0
+                    if enable_prm:
+                        try:
+                            final_prm_res = await prm_adapter.evaluate_step(
+                                query=current_query,
+                                current_step=final_response_text,
+                                previous_steps=[],
+                                execution_id=trace_id,
+                                agent_name="System",
+                                agent_role="Finalizer"
+                            )
+                            final_prm_reward = final_prm_res.overall_reward
+                        except Exception as e:
+                            logger.debug(f"Final PRM skip: {e}")
+                    
+                    if ver_res.verified and final_prm_reward < 0.5:
+                        ver_res.verified = False
+                        prm_feedback = getattr(final_prm_res, "evaluation_text", "")
+                        if not prm_feedback:
+                            prm_feedback = "Mathematical reasoning was deemed incorrect or incomplete by the PRM."
+                            
+                        class MockSeverity:
+                            def __init__(self, value):
+                                self.value = value
+                        class MockViolation:
+                            def __init__(self, name, severity_val):
+                                self.name = name
+                                self.severity = MockSeverity(severity_val)
+                        
+                        # Pass the explicit PRM critique so the LLM isn't guessing!
+                        ver_res.violations.append(MockViolation(f"Low Math Score. PRM Critique: {prm_feedback}", 3))
+
+                verification_history.append({
+                    "checkpoint_index": attempt,
+                    "verified": ver_res.verified,
+                    "violation_names": [v.name for v in ver_res.violations],
+                    "violation_severities": [v.severity.value for v in ver_res.violations],
+                    "ground_truth_violations": []
+                })
+                
+                if ver_res.verified:
+                    break
+                else:
+                    if attempt < MAX_VERIFIER_RETRIES:
+                        violation_names = ", ".join([v.name for v in ver_res.violations]) if ver_res.violations else "Unspecified Invariant Failure"
+                        current_query = query + f"\n\n[System Note: Your previous attempt was rejected by the Runtime Verifier due to: {violation_names}. Please rethink your approach and correct the errors.]"
+                        continue
+                    else:
+                        break
+            except Exception as e:
+                logger.error(f"Verifier failed: {e}")
+                verification_history.append({
+                    "checkpoint_index": attempt,
+                    "verified": False,
+                    "violation_names": ["VerificationError"],
+                    "violation_severities": [3],
+                    "ground_truth_violations": []
+                })
+                if attempt < MAX_VERIFIER_RETRIES:
+                    current_query = query + "\n\n[System Note: Your previous attempt was rejected due to an internal verifier error. Please try a different approach.]"
+                    continue
+                else:
+                    break
+        else:
+            break
 
     # ── 5. Format Trace for Evaluator ──
     council_agents_list = []
@@ -264,9 +322,9 @@ async def run_single_inference(
     }
     
     # Safely write to disk immediately to prevent data loss
-    os.makedirs("results/traces", exist_ok=True)
+    os.makedirs(f"{output_dir}/traces", exist_ok=True)
     try:
-        with open(f"results/traces/{trace_id}.json", "w", encoding="utf-8") as f:
+        with open(f"{output_dir}/traces/{trace_id}.json", "w", encoding="utf-8") as f:
             json.dump(trace_out, f, indent=2)
     except Exception as e:
         logger.error(f"Failed to flush trace to disk: {e}")
@@ -282,6 +340,9 @@ async def main():
     parser.add_argument("--allow-synthetic", action="store_true", help="Allow synthetic fallback samples if HF load fails (default: raise Error)")
     parser.add_argument("--seeds", type=int, nargs="+", default=[42], help="Random seeds for repeated evaluation runs")
     parser.add_argument("--include-compute-baseline", action="store_true", help="Include 3x Majority Vote compute-matched baseline in ablation")
+    parser.add_argument("--stages", type=str, nargs="+", help="Specific ablation stages to run (overrides default progressive list)")
+    parser.add_argument("--output-dir", type=str, default="results", help="Directory to save traces and results")
+    parser.add_argument("--pcse-threshold", type=float, default=None, help="Override reasoning quality threshold for PCSE")
     args = parser.parse_args()
 
     print("=" * 80)
@@ -315,24 +376,27 @@ async def main():
         from V3_COLAB.council import MockLLMProvider
         provider = MockLLMProvider()
 
-    ALL_ABLATION_STAGES = [
-        "Single SLM",
-    ]
-    if args.include_compute_baseline:
-        ALL_ABLATION_STAGES.append("Single SLM (3x Majority Vote)")
+    if args.stages:
+        ablation_stages = args.stages
+    else:
+        ALL_ABLATION_STAGES = [
+            "Single SLM",
+        ]
+        if args.include_compute_baseline:
+            ALL_ABLATION_STAGES.append("Single SLM (3x Majority Vote)")
 
-    ALL_ABLATION_STAGES.extend([
-        "Council V3 (Council Only)",
-        "Council + Checkpoints",
-        "Council + Checkpoints + Memory",
-        "Council + Checkpoints + Memory + PRM",
-        "Council + Checkpoints + Memory + PRM + Health Monitor",
-        "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE",
-        "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier",
-        "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier + Controller",
-    ])
-    
-    ablation_stages = ALL_ABLATION_STAGES
+        ALL_ABLATION_STAGES.extend([
+            "Council V3 (Council Only)",
+            "Council + Checkpoints",
+            "Council + Checkpoints + Memory",
+            "Council + Checkpoints + Memory + PRM",
+            "Council + Checkpoints + Memory + PRM + Health Monitor",
+            "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE",
+            "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier",
+            "Council + Checkpoints + Memory + PRM + Health Monitor + PCSE + Runtime Verifier + Controller",
+        ])
+        
+        ablation_stages = ALL_ABLATION_STAGES
     
     config = ExperimentConfig(
         experiment_id="ablation_run_001",
@@ -353,6 +417,11 @@ async def main():
             pcse = DTMCStateEstimator(config=EstimatorConfig.for_math())
         else:
             pcse = DTMCStateEstimator()
+            
+        if args.pcse_threshold is not None:
+            pcse.config.thresholds["healthy_min_reasoning"] = min(1.0, args.pcse_threshold + 0.1)
+            pcse.config.thresholds["failure_max_quality"] = max(0.0, args.pcse_threshold - 0.2)
+            print(f"[*] Overriding PCSE reasoning_quality threshold derived from {args.pcse_threshold}")
             
         try:
             dataset = get_dataset(ds_name)
@@ -396,7 +465,7 @@ async def main():
                 trace_id = f"{ds_name}_{stage.replace(' ', '_')}_{i}"
                 print(f"     Processing sample {i+1}/{len(samples)}...")
                 
-                trace_path = f"results/traces/{trace_id}.json"
+                trace_path = f"{args.output_dir}/traces/{trace_id}.json"
                 if os.path.exists(trace_path):
                     print(f"     [RESUME] Skipping sample {i+1} (Loaded from existing trace)")
                     with open(trace_path, "r", encoding="utf-8") as f:
@@ -412,7 +481,8 @@ async def main():
                 else:
                     trace_dict = await run_single_inference(
                         query, gt, pipeline, telemetry, checkpoint, prm_adapter,
-                        chm, pcse, aco, verifier, ablation_label=stage, trace_id=trace_id
+                        chm, pcse, aco, verifier, ablation_label=stage, trace_id=trace_id,
+                        output_dir=args.output_dir
                     )
                 stage_results.append(trace_dict)
             
@@ -438,9 +508,9 @@ async def main():
     )
     
     # 4. Export
-    os.makedirs("results", exist_ok=True)
-    latex_table = await eval_framework.export_ablation(ablation_result, ExportFormat.LATEX, "results/ablation_table.tex")
-    print("\n[*] Ablation LaTeX Table generated at results/ablation_table.tex:")
+    os.makedirs(args.output_dir, exist_ok=True)
+    latex_table = await eval_framework.export_ablation(ablation_result, ExportFormat.LATEX, f"{args.output_dir}/ablation_table.tex")
+    print(f"\n[*] Ablation LaTeX Table generated at {args.output_dir}/ablation_table.tex:")
     print(latex_table)
     
     print("\n[*] Generating Leaderboard...")

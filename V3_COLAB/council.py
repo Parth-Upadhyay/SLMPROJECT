@@ -331,6 +331,7 @@ class HuggingFaceProvider(LLMProvider):
         self._models = {}
         self._tokenizers = {}
         self._lock = asyncio.Lock()
+        self._inference_lock = asyncio.Lock()
         
         # Mapping Ollama names to HF repo IDs
         self.MODEL_MAP = {
@@ -414,23 +415,13 @@ class HuggingFaceProvider(LLMProvider):
                 if temperature > 0.0:
                     gen_kwargs["temperature"] = temperature
                     
-                import sys, os
-                original_stdout = sys.stdout
-                original_stderr = sys.stderr
-                sys.stdout = open(os.devnull, 'w')
-                sys.stderr = open(os.devnull, 'w')
-                try:
-                    outputs = model.generate(**inputs, **gen_kwargs)
-                finally:
-                    sys.stdout.close()
-                    sys.stderr.close()
-                    sys.stdout = original_stdout
-                    sys.stderr = original_stderr
+                outputs = model.generate(**inputs, **gen_kwargs)
                     
             out_text = tokenizer.decode(outputs[0][inputs.input_ids.shape[1]:], skip_special_tokens=True)
             return out_text, inputs.input_ids.shape[1], (outputs[0].shape[0] - inputs.input_ids.shape[1])
             
-        out_text, prompt_tokens, completion_tokens = await loop.run_in_executor(None, run_inference)
+        async with self._inference_lock:
+            out_text, prompt_tokens, completion_tokens = await loop.run_in_executor(None, run_inference)
         
         usage = {
             "prompt_tokens": prompt_tokens,

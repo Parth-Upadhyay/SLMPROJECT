@@ -19,6 +19,7 @@ def main():
     parser = argparse.ArgumentParser(description="Calibrate PCSE threshold on a held-out calibration split.")
     parser.add_argument("--cal-split", type=int, default=100, help="Number of held-out samples for calibration (default: 100)")
     parser.add_argument("--traces-dir", type=str, default=None, help="Path to traces directory")
+    parser.add_argument("--save-threshold", type=str, default=None, help="File to save the optimal threshold to")
     args = parser.parse_args()
 
     traces_dir = args.traces_dir or os.path.join(os.path.dirname(__file__), "..", "results", "traces")
@@ -99,6 +100,12 @@ def main():
         
         print("\nEvaluation Set Confusion Matrix:")
         print(f"True Positive: {tp}, True Negative: {tn}, False Positive: {fp}, False Negative: {fn}")
+        
+        all_scores = np.concatenate((cal_scores, eval_scores))
+        all_labels = np.concatenate((cal_labels, eval_labels))
+        all_preds = (all_scores >= best_threshold).astype(int)
+        all_acc = np.mean(all_preds == all_labels)
+        print(f"\nCombined Overall Accuracy ({len(all_scores)} samples): {all_acc*100:.1f}%")
 
     print("\nRecommended MATH_THRESHOLDS configuration:")
     print("MATH_THRESHOLDS = {")
@@ -109,6 +116,11 @@ def main():
     print("    'hallucination_min_uncertainty': 0.6,")
     print("    'failure_min_repetition': 0.6")
     print("}")
+
+    if args.save_threshold:
+        with open(args.save_threshold, "w", encoding="utf-8") as f:
+            f.write(str(best_threshold))
+        print(f"\nSaved best threshold ({best_threshold}) to {args.save_threshold}")
 
 if __name__ == "__main__":
     main()
