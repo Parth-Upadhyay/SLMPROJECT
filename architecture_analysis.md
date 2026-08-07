@@ -114,3 +114,18 @@ The introduction of the **PCSE** represents a breakthrough in the framework. By 
 **Recommended Next Steps:**
 1. **Bayesian Optimization:** As discussed, running an offline Bayesian Optimizer on the PCSE thresholds (`failure_max_quality`, `drift_min_repetition`) could push the 64.50% ceiling even higher by mathematically perfecting when the Controller should intervene.
 2. **Adaptive Horizon (K-steps):** Currently, the PCSE predicts failure $K$ steps in the future. Dynamically adjusting $K$ based on the difficulty of the mathematical problem could optimize the Retry Loop latency in Phase 4.
+
+---
+
+## 5. Critical Flaws & Methodological Vulnerabilities
+
+While the PCSE appears to successfully reduce latency, there is a fundamental theoretical risk in its current implementation: **Signal Redundancy.**
+
+> [!WARNING]
+> **The Collinearity Problem:** Currently, the PCSE heavily relies on `reasoning_quality` (which is literally just the PRM score) to classify its state. If the PCSE detects failure primarily because the PRM score dropped, then the PCSE is essentially redundant. We are measuring the exact same signal twice.
+
+To definitively prove that the PCSE is not just a glorified wrapper around the PRM, we **must** run statistical tests to prove it extracts unique predictive value from the non-PRM telemetry (latency, entropy, repetition).
+
+**Required Validations:**
+1. **Granger Causality Test:** Does the full PCSE HealthVector (entropy + latency) Granger-cause PRM failure before the PRM score drops? We need to prove the PCSE leads the PRM, rather than lagging or mirroring it.
+2. **Direct Predictive Power Comparison:** Run a regression model using (A) PRM score alone vs. (B) PCSE states to predict ground-truth correctness. If adding PCSE does not significantly improve the $R^2$ or AUROC over the raw PRM baseline, then the PCSE is an unnecessary architectural layer.
