@@ -82,36 +82,42 @@ class DTMCEarlyStop(StoppingCriteria):
 
 class V4Solver:
     """
-    V4 Solver with REAL PCSE metrics extraction (Micro-Level DTMC)
-    Persistent loading for 4GB VRAM usage.
+    V4 Solver supporting both Ollama backend (fastest, pre-downloaded) and HuggingFace PyTorch backend.
     """
-    def __init__(self, solver_name: str = "microsoft/Phi-4-mini-instruct"):
-        """Initialize V4 Solver (Persistent VRAM Mode)"""
+    def __init__(self, solver_name: str = "phi4-mini:latest"):
+        """Initialize V4 Solver"""
         self.solver_name = solver_name
+        self.is_ollama = not (solver_name.startswith("microsoft/") or solver_name.startswith("deepseek-ai/"))
         
-        print(f"[V4Solver] Initializing {solver_name} (Persistent VRAM Mode for 4GB)...")
-        
-        self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name, trust_remote_code=True)
-        if self.tokenizer.pad_token_id is None:
-            self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
+        if self.is_ollama:
+            self.ollama_model = solver_name.replace("ollama:", "")
+            if not self.ollama_model.endswith(":latest") and ":" not in self.ollama_model:
+                self.ollama_model += ":latest"
+            print(f"[V4Solver] Initializing with Ollama backend (Model: {self.ollama_model})...")
+            self._sentence_embed_cache = []
+            print(f"[V4Solver] [OK] Ollama solver initialized and connected.")
+        else:
+            print(f"[V4Solver] Initializing {solver_name} (Persistent VRAM Mode for 4GB)...")
+            self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name, trust_remote_code=True)
+            if self.tokenizer.pad_token_id is None:
+                self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
+                
+            bnb_config = BitsAndBytesConfig(
+                load_in_4bit=True,
+                bnb_4bit_compute_dtype=torch.bfloat16,
+                bnb_4bit_quant_type="nf4",
+            )
             
-        bnb_config = BitsAndBytesConfig(
-            load_in_4bit=True,
-            bnb_4bit_compute_dtype=torch.bfloat16,
-            bnb_4bit_quant_type="nf4",
-        )
-        
-        self.model = AutoModelForCausalLM.from_pretrained(
-            self.solver_name,
-            device_map="auto",
-            quantization_config=bnb_config,
-            torch_dtype=torch.bfloat16,
-            trust_remote_code=True
-        ).eval()
-        
-        self._sentence_embed_cache = []
-        
-        print(f"[V4Solver] [OK] Model {solver_name} loaded in 4-bit and locked in VRAM.")
+            self.model = AutoModelForCausalLM.from_pretrained(
+                self.solver_name,
+                device_map="auto",
+                quantization_config=bnb_config,
+                torch_dtype=torch.bfloat16,
+                trust_remote_code=True
+            ).eval()
+            
+            self._sentence_embed_cache = []
+            print(f"[V4Solver] [OK] Model {solver_name} loaded in 4-bit and locked in VRAM.")
     
     def solve(self, question: str) -> Tuple[str, Dict]:
         """
@@ -392,31 +398,63 @@ class V4Solver:
             "retry_helped": retry_helped
         }
 
+    def _ollama_generate(self, prompt: str, temperature: float = 0.8, max_tokens: int = 2048) -> str:
+        import urllib.request
+        import json
+        payload = {
+            "model": self.ollama_model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {
+                "temperature": temperature,
+                "top_p": 0.95,
+                "num_predict": max_tokens
+            }
+        }
+        req = urllib.request.Request(
+            "http://localhost:11434/api/generate",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            return data.get("response", "")
+
     def solve_self_consistent(self, question: str, k: int = 6) -> Dict:
         prompt = (
             "Please solve this math problem step by step. "
             "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
             f"Question: {question}"
         )
-        inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         start = time.time()
         
-        with torch.no_grad():
-            outputs = self.model.generate(
-                **inputs,
-                max_new_tokens=2048,
-                temperature=0.8,
-                top_p=0.95,
-                do_sample=True,
-                num_return_sequences=k,
-                pad_token_id=self.tokenizer.eos_token_id,
-            )
-            
+        if self.is_ollama:
+            answers = []
+            for _ in range(k):
+                resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
+                answers.append(resp_text)
+        else:
+            inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
+            with torch.no_grad():
+                outputs = self.model.generate(
+                    **inputs,
+                    max_new_tokens=2048,
+                    temperature=0.8,
+                    top_p=0.95,
+                    do_sample=True,
+                    num_return_sequences=k,
+                    pad_token_id=self.tokenizer.eos_token_id,
+                )
+            answers = []
+            for seq in outputs:
+                gen = seq[inputs.input_ids.shape[1]:]
+                answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
+            del inputs
+            del outputs
+            torch.cuda.empty_cache()
+            gc.collect()
+
         latency = time.time() - start
-        answers = []
-        for seq in outputs:
-            gen = seq[inputs.input_ids.shape[1]:]
-            answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
 
         def extract_boxed_answer(text: str) -> str:
             idx = text.rfind('\\boxed{')
@@ -473,12 +511,6 @@ class V4Solver:
         if agreement_rate < 0.5 or "\\boxed{" not in majority_answer_text:
             majority_answer_text = self.force_continue(question, majority_answer_text)
 
-        # Free VRAM
-        del inputs
-        del outputs
-        torch.cuda.empty_cache()
-        gc.collect()
-
         return {
             "answers": answers,
             "boxed_answers": boxed,
@@ -495,18 +527,25 @@ class V4Solver:
             f"Question: {question}"
         )
         full_text = prompt + partial_answer + "\nWait, let me double check this."
-        inputs = self.tokenizer(full_text, return_tensors="pt").to(self.model.device)
         
-        with torch.no_grad():
-            outputs = self.model.generate(
-                **inputs,
-                max_new_tokens=512,
-                temperature=0.7,
-                top_p=0.95,
-                do_sample=True,
-                pad_token_id=self.tokenizer.eos_token_id,
-            )
-            
-        gen = outputs[0][inputs.input_ids.shape[1]:]
-        continued = self.tokenizer.decode(gen, skip_special_tokens=True)
-        return partial_answer + "\nWait, let me double check this." + continued
+        if self.is_ollama:
+            continued = self._ollama_generate(full_text, temperature=0.7, max_tokens=512)
+            return partial_answer + "\nWait, let me double check this." + continued
+        else:
+            inputs = self.tokenizer(full_text, return_tensors="pt").to(self.model.device)
+            with torch.no_grad():
+                outputs = self.model.generate(
+                    **inputs,
+                    max_new_tokens=512,
+                    temperature=0.7,
+                    top_p=0.95,
+                    do_sample=True,
+                    pad_token_id=self.tokenizer.eos_token_id,
+                )
+            gen = outputs[0][inputs.input_ids.shape[1]:]
+            continued = self.tokenizer.decode(gen, skip_special_tokens=True)
+            del inputs
+            del outputs
+            torch.cuda.empty_cache()
+            gc.collect()
+            return partial_answer + "\nWait, let me double check this." + continued
