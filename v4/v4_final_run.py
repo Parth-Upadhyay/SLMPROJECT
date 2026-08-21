@@ -21,9 +21,9 @@ def main():
     print("[FinalRun] Loading optimal threshold...")
     
     if len(sys.argv) > 1:
-        # Threshold provided as command-line argument
-        optimal_threshold = float(sys.argv[1])
-        print(f"[FinalRun] Using threshold from argument: {optimal_threshold:.4f}")
+        # k provided as command-line argument
+        optimal_k = int(sys.argv[1])
+        print(f"[FinalRun] Using k from argument: {optimal_k}")
     else:
         # Load from bayes_opt_results.json
         try:
@@ -36,13 +36,13 @@ def main():
             with open(opt_file) as f:
                 opt_data = json.load(f)
             
-            optimal_threshold = opt_data["optimal_threshold"]
-            print(f"[FinalRun] Loaded from results/bayes_opt_results.json: {optimal_threshold:.4f}")
+            optimal_k = opt_data["optimal_k"]
+            print(f"[FinalRun] Loaded from results/bayes_opt_results.json: {optimal_k}")
         except Exception as e:
-            print(f"ERROR: Could not load optimal threshold: {e}")
+            print(f"ERROR: Could not load optimal k: {e}")
             sys.exit(1)
     
-    print(f"[FinalRun] ✓ Optimal threshold: {optimal_threshold:.4f}\n")
+    print(f"[FinalRun] ✓ Optimal k: {optimal_k}\n")
     
     # Run final evaluation
     print(f"[FinalRun] Starting evaluation on 250 samples...")
@@ -50,7 +50,7 @@ def main():
     
     results = evaluate_v4(
         num_samples=250,
-        threshold=optimal_threshold,
+        k=optimal_k,
         test_name="final_v4_optimal"
     )
     
@@ -71,10 +71,7 @@ def main():
     print(f"============================================================")
     print(f"✅ Accuracy: {results['metrics']['accuracy_percent']:.2f}%")
     print(f"⏱️  Avg Latency: {results['metrics']['avg_latency_seconds']:.2f}s")
-    print(f"🔄 Escalation Rate: {results['metrics']['escalation_rate_percent']:.2f}%")
-    print(f"✨ Retry Success: {results['metrics']['retry_success_rate_percent']:.2f}%")
-    print(f"📊 Total Escalations: {results['metrics']['escalation_count']}")
-    print(f"✔️  Retries That Helped: {results['metrics']['retry_helps_count']}")
+    print(f"📊 Total Evaluated: {results['metrics']['total_samples']}")
     print(f"\n📝 Results: {results_path.name}")
     print(f"⚙️  Config: {config_path.name}")
     

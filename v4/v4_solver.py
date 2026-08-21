@@ -1,10 +1,22 @@
+import sys
+import io
 import torch
 import time
 import numpy as np
 import gc
 import re
-from transformers import AutoTokenizer, AutoModel, AutoModelForCausalLM, BitsAndBytesConfig, LogitsProcessor, LogitsProcessorList
-from typing import Dict, List, Tuple
+from typing import Dict, List, Tuple, TypedDict
+
+# Fix Windows unicode printing errors
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+
+# Compatibility patch for Phi-4-mini remote code on latest transformers
+import transformers.utils
+if not hasattr(transformers.utils, "LossKwargs"):
+    transformers.utils.LossKwargs = TypedDict("LossKwargs", {}, total=False)
+
+from transformers import AutoTokenizer, AutoModel, AutoModelForCausalLM, BitsAndBytesConfig, LogitsProcessor, LogitsProcessorList, StoppingCriteria, StoppingCriteriaList
 
 class PCSETelemetryProcessor(LogitsProcessor):
     """
@@ -39,28 +51,67 @@ class PCSETelemetryProcessor(LogitsProcessor):
         self.step_times.append(time.time() - self.start_time)
         return scores
 
+class DTMCEarlyStop(StoppingCriteria):
+    def __init__(self, telemetry_processor, chunk_size=50, floor=0.25, patience=2):
+        self.tp = telemetry_processor
+        self.chunk_size = chunk_size
+        self.floor = floor
+        self.patience = patience
+        self.bad_streak = 0
+        self.last_checked = 0
+
+    def __call__(self, input_ids, scores, **kwargs):
+        n = input_ids.shape[-1]
+        if n - self.last_checked < self.chunk_size:
+            return False
+        self.last_checked = n
+        
+        if len(self.tp.margin_history) < self.chunk_size:
+            return False
+            
+        recent_margin = np.mean(self.tp.margin_history[-self.chunk_size:])
+        recent_entropy = np.mean(self.tp.entropy_history[-self.chunk_size:])
+        proxy = 0.5 * np.clip(recent_margin, 0, 1) + 0.5 * (1 - np.clip(recent_entropy / np.log(100), 0, 1))
+        
+        if proxy < self.floor:
+            self.bad_streak += 1
+        else:
+            self.bad_streak = 0
+            
+        return self.bad_streak >= self.patience
+
 class V4Solver:
     """
     V4 Solver with REAL PCSE metrics extraction (Micro-Level DTMC)
     Persistent loading for 4GB VRAM usage.
     """
-    def __init__(self, solver_name: str = "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"):
+    def __init__(self, solver_name: str = "microsoft/Phi-4-mini-instruct"):
         """Initialize V4 Solver (Persistent VRAM Mode)"""
         self.solver_name = solver_name
         
-        print("[V4Solver] Initializing (Persistent VRAM Mode for 4GB)...")
-        print("[V4Solver] Loading DeepSeek-R1-1.5b into VRAM...")
+        print(f"[V4Solver] Initializing {solver_name} (Persistent VRAM Mode for 4GB)...")
         
-        self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name)
+        self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name, trust_remote_code=True)
+        if self.tokenizer.pad_token_id is None:
+            self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
+            
+        bnb_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_compute_dtype=torch.bfloat16,
+            bnb_4bit_quant_type="nf4",
+        )
         
         self.model = AutoModelForCausalLM.from_pretrained(
             self.solver_name,
             device_map="auto",
+            quantization_config=bnb_config,
             torch_dtype=torch.bfloat16,
             trust_remote_code=True
         ).eval()
         
-        print("[V4Solver] ✓ Model loaded (No quantization) and locked in VRAM.")
+        self._sentence_embed_cache = []
+        
+        print(f"[V4Solver] [OK] Model {solver_name} loaded in 4-bit and locked in VRAM.")
     
     def solve(self, question: str) -> Tuple[str, Dict]:
         """
@@ -76,6 +127,9 @@ class V4Solver:
         telemetry_processor = PCSETelemetryProcessor()
         logits_processor = LogitsProcessorList([telemetry_processor])
         
+        early_stop = DTMCEarlyStop(telemetry_processor, chunk_size=50, floor=0.25, patience=2)
+        stopping_criteria = StoppingCriteriaList([early_stop])
+        
         start_time = time.time()
         with torch.no_grad():
             outputs = self.model.generate(
@@ -85,6 +139,7 @@ class V4Solver:
                 top_p=0.95,
                 do_sample=True,
                 logits_processor=logits_processor,
+                stopping_criteria=stopping_criteria,
                 pad_token_id=self.tokenizer.eos_token_id,
                 return_dict_in_generate=True
             )
@@ -185,8 +240,9 @@ class V4Solver:
         if not hasattr(self, 'st_model'):
             try:
                 from sentence_transformers import SentenceTransformer
-                print("\n[V4Solver] Loading all-MiniLM-L6-v2 on CPU for semantic repetition...")
-                self.st_model = SentenceTransformer('all-MiniLM-L6-v2', device='cpu')
+                device = 'cuda' if torch.cuda.is_available() else 'cpu'
+                print(f"\n[V4Solver] Loading all-MiniLM-L6-v2 on {device} for semantic repetition...")
+                self.st_model = SentenceTransformer('all-MiniLM-L6-v2', device=device)
             except ImportError:
                 print("WARNING: sentence_transformers not installed. Returning 1.0 for semantic rep.")
                 return 1.0
@@ -195,16 +251,21 @@ class V4Solver:
         import re
         sentences = [s.strip() for s in re.split(r'[.!?\n]+', text) if len(s.strip()) > 5]
         
-        if len(sentences) < 2: return 1.0
+        if not sentences: return 1.0
         
-        embeddings = self.st_model.encode(sentences, convert_to_tensor=True)
-        cos_sim = torch.nn.functional.cosine_similarity(embeddings.unsqueeze(1), embeddings.unsqueeze(0), dim=-1)
+        new_embeddings = self.st_model.encode(sentences, convert_to_tensor=True)
+        if not self._sentence_embed_cache:
+            self._sentence_embed_cache.append(new_embeddings)
+            return 1.0
+            
+        all_prev = torch.cat(self._sentence_embed_cache, dim=0)
+        sims = torch.nn.functional.cosine_similarity(
+            new_embeddings.unsqueeze(1), all_prev.unsqueeze(0), dim=-1
+        )
+        self._sentence_embed_cache.append(new_embeddings)
+        max_sim_per_new = sims.max(dim=1).values.mean().item()
         
-        mask = torch.triu(torch.ones_like(cos_sim), diagonal=1) == 1
-        mean_sim = cos_sim[mask].mean().item()
-        
-        mean_sim = np.clip(mean_sim, 0, 1)
-        return float(1.0 - mean_sim)
+        return float(1.0 - np.clip(max_sim_per_new, 0, 1))
     
     # ===================================================================
     # DTMC SIMULATION: Calculate metrics over chunked windows
@@ -215,6 +276,7 @@ class V4Solver:
         we slice the telemetry history into 50-token windows post-generation 
         and calculate the Markov Chain trajectory.
         """
+        self._sentence_embed_cache = []
         chunk_size = 50
         tokens = telemetry["tokens"]
         conf_hist = telemetry.get("margin_history", []) # Backward compatible key naming
@@ -329,3 +391,122 @@ class V4Solver:
             "escalated": escalated,
             "retry_helped": retry_helped
         }
+
+    def solve_self_consistent(self, question: str, k: int = 6) -> Dict:
+        prompt = (
+            "Please solve this math problem step by step. "
+            "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
+            f"Question: {question}"
+        )
+        inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
+        start = time.time()
+        
+        with torch.no_grad():
+            outputs = self.model.generate(
+                **inputs,
+                max_new_tokens=2048,
+                temperature=0.8,
+                top_p=0.95,
+                do_sample=True,
+                num_return_sequences=k,
+                pad_token_id=self.tokenizer.eos_token_id,
+            )
+            
+        latency = time.time() - start
+        answers = []
+        for seq in outputs:
+            gen = seq[inputs.input_ids.shape[1]:]
+            answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
+
+        def extract_boxed_answer(text: str) -> str:
+            idx = text.rfind('\\boxed{')
+            if idx == -1:
+                return text.strip().split('\n')[-1].strip()
+            depth = 0
+            start = idx + len('\\boxed{')
+            for i in range(start, len(text)):
+                if text[i] == '{':
+                    depth += 1
+                elif text[i] == '}':
+                    if depth == 0:
+                        return text[start:i]
+                    depth -= 1
+            return text[start:]
+
+        boxed = [extract_boxed_answer(a) for a in answers]
+        
+        from math_verify import parse, verify
+        
+        def are_equivalent(a: str, b: str) -> bool:
+            try:
+                pa = parse(a)
+                pb = parse(b)
+                if verify(pa, pb):
+                    return True
+            except Exception:
+                pass
+            
+            def clean(s: str) -> str:
+                s = s.lower()
+                for tok in ['\\left', '\\right', '\\!', '\\,', '\\ ', '\\text{', '\\dfrac{',
+                            '\\tfrac{', '\\cfrac{', '\\frac{', ' ', ',', '$']:
+                    s = s.replace(tok, '' if not tok.endswith('{') else '(')
+                s = s.replace('}', ')')
+                return s.strip()
+            return clean(a) == clean(b) and bool(clean(a))
+
+        clusters = []
+        for b in boxed:
+            placed = False
+            for cluster in clusters:
+                if are_equivalent(b, cluster[0]):
+                    cluster.append(b)
+                    placed = True
+                    break
+            if not placed:
+                clusters.append([b])
+                
+        best_cluster = max(clusters, key=len)
+        majority_answer_text = answers[boxed.index(best_cluster[0])]
+        agreement_rate = len(best_cluster) / k
+
+        if agreement_rate < 0.5 or "\\boxed{" not in majority_answer_text:
+            majority_answer_text = self.force_continue(question, majority_answer_text)
+
+        # Free VRAM
+        del inputs
+        del outputs
+        torch.cuda.empty_cache()
+        gc.collect()
+
+        return {
+            "answers": answers,
+            "boxed_answers": boxed,
+            "majority_answer": majority_answer_text,
+            "agreement_rate": agreement_rate,
+            "latency_seconds": latency,
+            "k": k,
+        }
+
+    def force_continue(self, question: str, partial_answer: str) -> str:
+        prompt = (
+            "Please solve this math problem step by step. "
+            "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
+            f"Question: {question}"
+        )
+        full_text = prompt + partial_answer + "\nWait, let me double check this."
+        inputs = self.tokenizer(full_text, return_tensors="pt").to(self.model.device)
+        
+        with torch.no_grad():
+            outputs = self.model.generate(
+                **inputs,
+                max_new_tokens=512,
+                temperature=0.7,
+                top_p=0.95,
+                do_sample=True,
+                pad_token_id=self.tokenizer.eos_token_id,
+            )
+            
+        gen = outputs[0][inputs.input_ids.shape[1]:]
+        continued = self.tokenizer.decode(gen, skip_special_tokens=True)
+        return partial_answer + "\nWait, let me double check this." + continued

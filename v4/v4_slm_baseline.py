@@ -8,14 +8,14 @@ sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
 
 def main():
     print("="*60)
-    print("SLM BASELINE RUN (No Escalation)")
+    print("SLM NEW PIPELINE (Phi-4-mini Self-Consistency k=3, N=5)")
     print("="*60)
-    print("Running 500 samples with threshold=-1.0 to ensure SLM-only execution.")
     
     evaluate_v4(
-        num_samples=500,
-        threshold=-1.0,  # Negative threshold guarantees no escalation
-        test_name="slm_baseline_500"
+        num_samples=5,
+        k=3,
+        seed=42,
+        test_name="phi4_mini_n5_k3"
     )
 
 if __name__ == "__main__":
