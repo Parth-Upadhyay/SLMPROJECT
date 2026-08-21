@@ -1,0 +1,372 @@
+{
+  "sample_id": 4,
+  "question": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy]",
+  "predicted_answer": " To determine which student has the greatest average speed, I need to calculate the average speed for each runner. Average speed is equal to the total distance traveled divided by the total time taken.\n\nFirst, I'll identify the total distance and total time for each runner from the graph.\n\nStarting with the first runner, which is labeled \"Evelyn.\" From the Asymptote code, I can see that her dot is at (1.25, 4.5). Since the y-axis represents distance, her starting point is at (1.25, 0), and she ended at (1.25, 4.5). Therefore, her total distance is 4.5 units.\n\nTo find her total time, I'll look at the x-coordinate of her dot, which is 1.25. Since the graph is drawn from (0,0) to (8,0), the x-axis represents time. So, her total time is 1.25 units.\n\nNow, I'll compute her average speed: 4.5 divided by 1.25, which equals 3.6 units per time unit.\n\nMoving on to \"Briana,\" who is labeled at (2.5, 2.2). Her starting point is (2.5, 0), and she ended at (2.5, 2.2). So, her total distance is 2.2 units.\n\nHer total time is 2.5 units.\n\nCalculating her average speed: 2.2 divided by 2.5 equals 0.88 units per time unit.\n\nNext, \"Carla,\" who is at (4.25, 5.2). Her starting point is (4.25, 0), and she ended at (4.25, 5.2). Thus, her total distance is 5.2 units.\n\nHer total time is 4.25 units.\n\nComputing her average speed: 5.2 divided by 4.25 equals approximately 1.2105 units per time unit.\n\nThen, \"Debra,\" who is at (5.6, 2.8). Her starting point is (5.6, 0), and she ended at (5.6, 2.8). So, her total distance is 2.8 units.\n\nHer total time is 5.6 units.\n\nCalculating her average speed: 2.8 divided by 5.6 equals 0.5 units per time unit.\n\nFinally, \"Angela,\" who is at (6.8, 1.4). Her starting point is (6.8, 0), and she ended at (6.8, 1.4). Therefore, her total distance is 1.4 units.\n\nHer total time is 6.8 units.\n\nComputing her average speed: 1.4 divided by 6.8 equals approximately 0.20588235 units per time unit.\n\nNow, I'll compare all the average speeds:\n\n- Evyn: 3.6 units per time unit\n- Briana: 0.88 units per time unit\n- Carla: approximately 1.2105 units per time unit\n- Debra: 0.5 units per time unit\n- Angela: approximately 0.20588235 units per time unit\n\nFrom these calculations, Evyn has the highest average speed at 3.6 units per time unit.\n</think>\n\nTo determine which student has the greatest average speed, we need to calculate the average speed for each runner. Average speed is given by the formula:\n\n\\[\n\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}\n\\]\n\nFrom the graph, we can determine the total distance and total time for each runner.\n\n1. **Evelyn**:\n   - **Total Distance**: 4.5 units\n   - **Total Time**: 1.25 units\n   - **Average Speed**: \\(\\frac{4.5}{1.25} = 3.6\\) units per time unit\n\n2. **Briana**:\n   - **Total Distance**: 2.2 units\n   - **Total Time**: 2.5 units\n   - **Average Speed**: \\(\\frac{2.2}{2.5} = 0.88\\) units per time unit\n\n3. **Carla**:\n   - **Total Distance**: 5.2 units\n   - **Total Time**: 4.25 units\n   - **Average Speed**: \\(\\frac{5.2}{4.25} \\approx 1.21\\) units per time unit\n\n4. **Debra**:\n   - **Total Distance**: 2.8 units\n   - **Total Time**: 5.6 units\n   - **Average Speed**: \\(\\frac{2.8}{5.6} = 0.5\\) units per time unit\n\n5. **Angela**:\n   - **Total Distance**: 1.4 units\n   - **Total Time**: 6.8 units\n   - **Average Speed**: \\(\\frac{1.4}{6.8} \\approx 0.20588\\) units per time unit\n\n**Comparison of Average Speeds**:\n- **Evelyn**: 3.6 units per time unit\n- **Briana**: 0.88 units per time unit\n- **Carla**: \u2248 1.21 units per time unit\n- **Debra**: 0.5 units per time unit\n- **Angela**: \u2248 0.20588 units per time unit\n\n**Conclusion**:\nThe student with the greatest average speed is **Evelyn**.\n\n\\[\n\\boxed{\\text{Evelyn}}\n\\]",
+  "ground_truth": "\\text{Evelyn}",
+  "correct": false,
+  "health_score": 0.9133617458465851,
+  "health_components": {
+    "prm": 0.9165090712554473,
+    "repetition": 0.9591836734693877,
+    "entropy": 0.9913734659118036,
+    "confidence": 1.0,
+    "velocity": 1.0,
+    "consistency": 1.0,
+    "length_anomaly": 0.0
+  },
+  "dtmc_trajectory": [
+    {
+      "step": 50,
+      "health_score": 0.582399391706198,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.03677805261859741,
+        "repetition": 0.8571428571428571,
+        "entropy": 0.9488742059895517,
+        "confidence": 0.8751340244945727,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.22222222740740738
+      }
+    },
+    {
+      "step": 100,
+      "health_score": 0.6110389414553117,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.07355610523719482,
+        "repetition": 1.0,
+        "entropy": 0.9306872996335815,
+        "confidence": 0.8166187794584977,
+        "velocity": 0.9736266484251763,
+        "consistency": 1.0,
+        "length_anomaly": 0.33333333777777774
+      }
+    },
+    {
+      "step": 150,
+      "health_score": 0.6053746621348842,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.11033415785579222,
+        "repetition": 0.7551020408163265,
+        "entropy": 0.9569151823133,
+        "confidence": 0.8773290100850558,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.4444444481481481
+      }
+    },
+    {
+      "step": 200,
+      "health_score": 0.642537528333073,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.14711221047438963,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9451014338222167,
+        "confidence": 0.8388559112423345,
+        "velocity": 0.998645685027284,
+        "consistency": 1.0,
+        "length_anomaly": 0.5555555585185186
+      }
+    },
+    {
+      "step": 250,
+      "health_score": 0.6765537032451223,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.18389026309298703,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.9688648410657879,
+        "confidence": 0.9090612072693675,
+        "velocity": 0.9874537981091939,
+        "consistency": 1.0,
+        "length_anomaly": 0.6666666688888889
+      }
+    },
+    {
+      "step": 300,
+      "health_score": 0.6601145796230977,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.22066831571158443,
+        "repetition": 0.6530612244897959,
+        "entropy": 0.986975453691908,
+        "confidence": 1.0,
+        "velocity": 0.9798627843382471,
+        "consistency": 1.0,
+        "length_anomaly": 0.7777777792592593
+      }
+    },
+    {
+      "step": 350,
+      "health_score": 0.7126144485708399,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.25744636833018186,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9846312801313901,
+        "confidence": 0.9873643009286178,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.8888888896296296
+      }
+    },
+    {
+      "step": 400,
+      "health_score": 0.7066334935747018,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.29422442094877926,
+        "repetition": 0.7142857142857143,
+        "entropy": 0.9922125893554128,
+        "confidence": 1.0,
+        "velocity": 0.9768020069645997,
+        "consistency": 1.0,
+        "length_anomaly": 1.0
+      }
+    },
+    {
+      "step": 450,
+      "health_score": 0.735688896934591,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.3310024735673766,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9823209808837112,
+        "confidence": 0.9794369289749547,
+        "velocity": 0.9846909361325119,
+        "consistency": 1.0,
+        "length_anomaly": 0.8888888896296296
+      }
+    },
+    {
+      "step": 500,
+      "health_score": 0.7242074488884158,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.36778052618597407,
+        "repetition": 0.7142857142857143,
+        "entropy": 0.9963501241166994,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.7777777792592593
+      }
+    },
+    {
+      "step": 550,
+      "health_score": 0.7697492675999098,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.40455857880457147,
+        "repetition": 0.9795918367346939,
+        "entropy": 0.9959896350793288,
+        "confidence": 1.0,
+        "velocity": 0.9848321080176191,
+        "consistency": 1.0,
+        "length_anomaly": 0.6666666688888889
+      }
+    },
+    {
+      "step": 600,
+      "health_score": 0.7449863369128222,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.44133663142316887,
+        "repetition": 0.7551020408163265,
+        "entropy": 0.9965028791089215,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.5555555585185186
+      }
+    },
+    {
+      "step": 650,
+      "health_score": 0.7706299912462988,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.47811468404176627,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.9660194002452376,
+        "confidence": 0.9299972578098901,
+        "velocity": 0.9928744258609042,
+        "consistency": 1.0,
+        "length_anomaly": 0.4444444481481481
+      }
+    },
+    {
+      "step": 700,
+      "health_score": 0.7410492391447873,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.5148927366603637,
+        "repetition": 0.6326530612244898,
+        "entropy": 0.9951477016073179,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.33333333777777774
+      }
+    },
+    {
+      "step": 750,
+      "health_score": 0.7816487287681532,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.5516707892789611,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.9838221441796705,
+        "confidence": 0.9791226543878255,
+        "velocity": 0.972733765333929,
+        "consistency": 1.0,
+        "length_anomaly": 0.22222222740740738
+      }
+    },
+    {
+      "step": 800,
+      "health_score": 0.7926685099268834,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.5884488418975585,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9793994537207913,
+        "confidence": 0.9649083931195109,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.11111111703703702
+      }
+    },
+    {
+      "step": 850,
+      "health_score": 0.7815891776633361,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.6252268945161559,
+        "repetition": 0.7959183673469388,
+        "entropy": 0.9795275694560323,
+        "confidence": 0.9644287372890271,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 6.666666663157628e-09
+      }
+    },
+    {
+      "step": 900,
+      "health_score": 0.8113892467550233,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.6620049471347532,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9978375477229724,
+        "confidence": 1.0,
+        "velocity": 0.9837923003818949,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 950,
+      "health_score": 0.8292009967358297,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.6987829997533507,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.9995537951409107,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1000,
+      "health_score": 0.8265755231163217,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.7355610523719481,
+        "repetition": 0.7959183673469388,
+        "entropy": 0.998275997893994,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1050,
+      "health_score": 0.8278327083895237,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.7723391049905455,
+        "repetition": 0.7551020408163265,
+        "entropy": 0.999546645944107,
+        "confidence": 1.0,
+        "velocity": 0.9431671862876783,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1100,
+      "health_score": 0.8586923835165954,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.8091171576091429,
+        "repetition": 0.8367346938775511,
+        "entropy": 0.9999411618117522,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1150,
+      "health_score": 0.8806579168532594,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.8458952102277404,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9868508567536506,
+        "confidence": 0.9881186271968642,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "health_score": 0.8542708529119599,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.8826732628463377,
+        "repetition": 0.673469387755102,
+        "entropy": 0.9962472192470972,
+        "confidence": 1.0,
+        "velocity": 0.9487771986541195,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1246,
+      "health_score": 0.9133617458465851,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.9165090712554473,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.9913734659118036,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    }
+  ],
+  "latency_seconds": 311.6364743709564,
+  "escalated": false,
+  "retry_helped": false
+}

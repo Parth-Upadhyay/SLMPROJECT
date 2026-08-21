@@ -12,7 +12,7 @@ class PCSETelemetryProcessor(LogitsProcessor):
     DURING generation, without slowing it down or holding giant logit matrices in memory.
     """
     def __init__(self):
-        self.confidence_history = []
+        self.margin_history = []
         self.entropy_history = []
         self.step_times = []
         self.start_time = time.time()
@@ -21,15 +21,20 @@ class PCSETelemetryProcessor(LogitsProcessor):
         # scores shape: (batch_size, vocab_size)
         with torch.no_grad():
             probs = torch.softmax(scores, dim=-1)
-            log_probs = torch.log_softmax(scores, dim=-1)
             
-            # Confidence (Max prob)
-            max_prob = probs.max(dim=-1).values.item()
+            # Margin (Max prob - Second max prob)
+            top2_probs = torch.topk(probs, 2, dim=-1).values
+            max_prob = top2_probs[:, 0].item()
+            second_prob = top2_probs[:, 1].item()
+            margin = max_prob - second_prob
             
-            # Entropy: -sum(p * log(p))
-            entropy = -torch.sum(probs * log_probs, dim=-1).item()
+            # Top-100 Entropy
+            top100_logits = torch.topk(scores, 100, dim=-1).values
+            top100_probs = torch.softmax(top100_logits, dim=-1)
+            top100_log_probs = torch.log_softmax(top100_logits, dim=-1)
+            entropy = -torch.sum(top100_probs * top100_log_probs, dim=-1).item()
             
-        self.confidence_history.append(max_prob)
+        self.margin_history.append(margin)
         self.entropy_history.append(entropy)
         self.step_times.append(time.time() - self.start_time)
         return scores
@@ -47,6 +52,7 @@ class V4Solver:
         print("[V4Solver] Loading DeepSeek-R1-1.5b into VRAM...")
         
         self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name)
+        
         self.model = AutoModelForCausalLM.from_pretrained(
             self.solver_name,
             device_map="auto",
@@ -54,13 +60,17 @@ class V4Solver:
             trust_remote_code=True
         ).eval()
         
-        print("[V4Solver] ✓ Model loaded and locked in VRAM.")
+        print("[V4Solver] ✓ Model loaded (No quantization) and locked in VRAM.")
     
     def solve(self, question: str) -> Tuple[str, Dict]:
         """
         Generate solution AND capture real-time telemetry natively via HF Generate.
         """
-        prompt = f"Please solve this math problem step by step:\n\n{question}"
+        prompt = (
+            "Please solve this math problem step by step. "
+            "You MUST put your final mathematical answer inside a \\boxed{} at the very end of your response.\n\n"
+            f"Question: {question}"
+        )
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         
         telemetry_processor = PCSETelemetryProcessor()
@@ -86,11 +96,17 @@ class V4Solver:
         
         telemetry = {
             "tokens": generated_ids.tolist(),
-            "confidence_history": telemetry_processor.confidence_history,
+            "margin_history": telemetry_processor.margin_history,
             "entropy_history": telemetry_processor.entropy_history,
             "step_times": telemetry_processor.step_times,
             "latency": total_latency
         }
+        
+        # Free up VRAM after generation
+        del inputs
+        del outputs
+        torch.cuda.empty_cache()
+        gc.collect()
         
         return answer, telemetry
     
@@ -130,6 +146,12 @@ class V4Solver:
             
         print(f"[V4Solver] Self-Verification PRM Score: {prm_score:.3f}")
         
+        # Free up VRAM after generation
+        del inputs
+        del outputs
+        torch.cuda.empty_cache()
+        gc.collect()
+        
         return prm_score
     
     # ===================================================================
@@ -142,45 +164,47 @@ class V4Solver:
         if not bigrams: return 1.0
         return float(np.clip(len(set(bigrams)) / len(bigrams), 0, 1))
     
-    def compute_confidence_score(self, confidence_history: List[float], window: int = 50) -> float:
-        if not confidence_history: return 1.0
-        recent = confidence_history[-window:]
-        avg_conf = np.mean(recent)
-        return float(np.clip(avg_conf / 0.95, 0, 1))
+    def compute_margin_score(self, margin_history: List[float], window: int = 50) -> float:
+        if not margin_history: return 1.0
+        recent = margin_history[-window:]
+        avg_margin = np.mean(recent)
+        return float(np.clip(avg_margin, 0, 1))
     
     def compute_entropy_score(self, entropy_history: List[float], window: int = 50) -> float:
         if not entropy_history: return 1.0
         recent = entropy_history[-window:]
         avg_entropy = np.mean(recent)
-        max_entropy = np.log(151643) # Approx vocab size for Qwen
+        max_entropy = np.log(100) # Since we truncated to top-100
         normalized = avg_entropy / max_entropy
-        return float(1.0 - np.clip(normalized, 0, 1)) # Invert: high entropy = low score
+        return float(1.0 - np.clip(normalized, 0, 1))
     
-    def compute_velocity_score(self, step_times: List[float], window: int = 50) -> float:
-        if len(step_times) < window or len(step_times) < 4: return 1.0
-        recent = step_times[-window:]
-        # Calculate time taken for each token (delta)
-        deltas = [recent[i] - recent[i-1] for i in range(1, len(recent))]
-        mid = len(deltas) // 2
-        first_half = np.mean(deltas[:mid])
-        second_half = np.mean(deltas[mid:])
-        # 1.0 = steady or faster, <0.5 = slowdown
-        velocity_ratio = first_half / (second_half + 1e-6) 
-        return float(np.clip(velocity_ratio, 0, 1))
-    
-    def compute_self_consistency_score(self, tokens: List[int], tokenizer) -> float:
-        text = tokenizer.decode(tokens, skip_special_tokens=True).lower()
-        is_count = text.count(" is ")
-        not_count = text.count(" is not ")
-        total = is_count + not_count
-        if total == 0: return 1.0
-        contradictions = min(is_count, not_count)
-        return float(np.clip(1.0 - (contradictions / max(1, total)), 0, 1))
-    
-    def compute_length_anomaly_score(self, tokens: List[int], expected: int = 400, std: int = 150) -> float:
-        current = len(tokens)
-        z = abs((current - expected) / (std + 1e-6))
-        return float(max(0.0, 1.0 - (z / 3.0)))
+    def compute_semantic_repetition_score(self, tokens: List[int], window: int = 50) -> float:
+        if len(tokens) < window: return 1.0
+        recent_tokens = tokens[-window:]
+        
+        if not hasattr(self, 'st_model'):
+            try:
+                from sentence_transformers import SentenceTransformer
+                print("\n[V4Solver] Loading all-MiniLM-L6-v2 on CPU for semantic repetition...")
+                self.st_model = SentenceTransformer('all-MiniLM-L6-v2', device='cpu')
+            except ImportError:
+                print("WARNING: sentence_transformers not installed. Returning 1.0 for semantic rep.")
+                return 1.0
+                
+        text = self.tokenizer.decode(recent_tokens, skip_special_tokens=True)
+        import re
+        sentences = [s.strip() for s in re.split(r'[.!?\n]+', text) if len(s.strip()) > 5]
+        
+        if len(sentences) < 2: return 1.0
+        
+        embeddings = self.st_model.encode(sentences, convert_to_tensor=True)
+        cos_sim = torch.nn.functional.cosine_similarity(embeddings.unsqueeze(1), embeddings.unsqueeze(0), dim=-1)
+        
+        mask = torch.triu(torch.ones_like(cos_sim), diagonal=1) == 1
+        mean_sim = cos_sim[mask].mean().item()
+        
+        mean_sim = np.clip(mean_sim, 0, 1)
+        return float(1.0 - mean_sim)
     
     # ===================================================================
     # DTMC SIMULATION: Calculate metrics over chunked windows
@@ -193,35 +217,27 @@ class V4Solver:
         """
         chunk_size = 50
         tokens = telemetry["tokens"]
-        conf_hist = telemetry["confidence_history"]
+        conf_hist = telemetry.get("margin_history", []) # Backward compatible key naming
         ent_hist = telemetry["entropy_history"]
-        times = telemetry["step_times"]
         
-        tokenizer = AutoTokenizer.from_pretrained(self.solver_name)
         trajectory = []
         
         for i in range(chunk_size, len(tokens) + chunk_size, chunk_size):
             end_idx = min(i, len(tokens))
             chunk_tokens = tokens[:end_idx]
-            chunk_conf = conf_hist[:end_idx]
+            chunk_margin = conf_hist[:end_idx]
             chunk_ent = ent_hist[:end_idx]
-            chunk_times = times[:end_idx]
             
             rep = self.compute_repetition_score(chunk_tokens, chunk_size)
-            conf = self.compute_confidence_score(chunk_conf, chunk_size)
+            sem_rep = self.compute_semantic_repetition_score(chunk_tokens, chunk_size)
             ent = self.compute_entropy_score(chunk_ent, chunk_size)
-            vel = self.compute_velocity_score(chunk_times, chunk_size)
-            cons = self.compute_self_consistency_score(chunk_tokens, tokenizer)
-            lanom = self.compute_length_anomaly_score(chunk_tokens)
+            margin = self.compute_margin_score(chunk_margin, chunk_size)
             
-            # The PRM score technically is only for the final answer. 
-            # In a real real-time DTMC, this would be a step-level PRM. We approximate it:
-            step_prm = prm_score * (end_idx / len(tokens)) if len(tokens) > 0 else 0.5
-            if i >= len(tokens): step_prm = prm_score
+            # TODO: Fit Temperature T on 500-question labeled sweep
+            step_prm = float(prm_score)
             
-            # Weighted Health
-            h_score = (0.35*step_prm + 0.15*rep + 0.15*ent + 0.10*conf + 
-                       0.10*vel + 0.10*cons + 0.05*lanom)
+            # Weighted Health with 5 metrics (20% equal weighting)
+            h_score = (0.20 * step_prm + 0.20 * rep + 0.20 * sem_rep + 0.20 * ent + 0.20 * margin)
             h_score = float(np.clip(h_score, 0, 1))
             
             if h_score >= 0.75: state = "HEALTHY"
@@ -234,9 +250,8 @@ class V4Solver:
                 "health_score": h_score,
                 "state": state,
                 "components": {
-                    "prm": step_prm, "repetition": rep, "entropy": ent,
-                    "confidence": conf, "velocity": vel, "consistency": cons,
-                    "length_anomaly": lanom
+                    "prm": step_prm, "lexical_repetition": rep, "semantic_repetition": sem_rep, 
+                    "entropy": ent, "margin": margin
                 }
             })
             
@@ -246,6 +261,8 @@ class V4Solver:
     # FULL PIPELINE
     # ===================================================================
     def solve_with_adaptive_verification(self, question: str, threshold: float, max_retries: int = 1) -> Dict:
+        start_time_eval = time.time()
+        
         print(f"\n[V4Pipeline] Generating solution + gathering telemetry...")
         answer_1, telemetry_1 = self.solve(question)
         
@@ -298,13 +315,17 @@ class V4Solver:
             final_trajectory = trajectory_1
             retry_helped = False
             
+        end_time_eval = time.time()
+        total_eval_latency = end_time_eval - start_time_eval
+        
         return {
             "answer": final_answer,
             "prm_score": final_prm,
             "health_score": final_health,
             "health_components": final_components,
             "dtmc_trajectory": final_trajectory,
-            "latency_seconds": telemetry_1["latency"],
+            "generation_latency": telemetry_1["latency"],
+            "latency_seconds": total_eval_latency,
             "escalated": escalated,
             "retry_helped": retry_helped
         }

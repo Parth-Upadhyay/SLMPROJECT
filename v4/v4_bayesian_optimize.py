@@ -5,6 +5,11 @@ from skopt.space import Real
 import matplotlib.pyplot as plt
 from v4_evaluate import evaluate_v4
 
+import sys
+import io
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+
 class BayesianThresholdOptimizer:
     """
     Find optimal threshold using Bayesian Optimization

@@ -1,0 +1,596 @@
+{
+  "sample_id": 1,
+  "question": "Define\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2} \\quad \\text{and} \\quad q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]Find a way to write\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]in terms of $p$ and $q.$",
+  "predicted_answer": "\nStep 1: Define the problem.\n\nStep 2: Try to write the double sum as a combination of $p$ and $q$.\n\nStep 3: Recognize any patterns or relationships that might help in expressing the double sum in terms of $p$ and $q$.\n\nStep 4: Attempt to find a formula or expression that links the double sum to $p$ and $q$.\n\nStep 5: Verify your result by plugging in some small values or using known properties of series.\n\nAlright, let me try to tackle this step by step.\n\nFirst, I need to understand the problem. I have to find a way to write the double sum:\n\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]\n\nin terms of $p$ and $q$, where\n\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2}\\]\n\nand\n\n\\[q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]\n\nSo, $p$ is the sum of reciprocals of squares, which I know converges to $\\pi^2/6$. Similarly, $q$ is the sum of reciprocals of cubes, which converges to Ap\u00e9ry's constant, approximately 1.202.\n\nBut here, the double sum we're dealing with is over $j$ and $k$, each starting from 1, and each term is $1/(j + k)^3$. So, it's a double series where each term is the reciprocal of the cube of the sum of $j$ and $k$.\n\nI think I need to find a way to express this double sum in terms of the known series $p$ and $q$. So, maybe I can find some relation or identity that allows me to rewrite the double sum as a combination of $p$ and $q$.\n\nAlternatively, perhaps I can find a way to express $1/(j + k)^3$ in terms of $1/k^3$ and other terms that can be related to $p$ or $q$.\n\nLet me think about this. Let me try to express $1/(j + k)^3$ as a combination of $1/k^3$ and other terms. Maybe I can use partial fractions or some kind of telescoping series.\n\nWait, but the sum is over all $j$ and $k$, so maybe I can manipulate the sum to relate it to $p$ and $q$.\n\nLet me consider the double sum:\n\n\\[\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j + k)^3}\\]\n\nI can switch the order of summation, but perhaps that's not helpful here. Alternatively, perhaps I can change variables. Let me set $m = j + k$. Then, for each $m$, the number of ways to write $m$ as $j + k$ where $j$ and $k$ are positive integers is equal to the number of pairs $(j, k)$ such that $j + k = m$, which is equal to $m - 1$.\n\nWait, no. Let me think again. For each $m \\geq 2$, the number of pairs $(j, k)$ with $j + k = m$ is $m - 1$, because $j$ can be from 1 to $m - 1$, and $k$ would be $m - j$, which would be from $m - 1$ down to 1.\n\nWait, no, that's not correct. For each $m$, the number of pairs $(j, k)$ where $j + k = m$ is equal to $m - 1$, because $j$ can range from 1 to $m - 1$, and $k$ is determined as $m - j$, which would be from $m - 1$ down to 1. But in the double sum, for each $m$, we have $(j, k)$ such that $j + k = m$, so each term in the sum would be $1/m^3$, but we have to account for the number of times each term appears in the double sum.\n\nWait, no, perhaps that's the wrong approach. Let me think again.\n\nWait, perhaps I can express the double sum as a sum over $m$ of $(m - 1) \\times 1/m^3$, because for each $m$, there are $(m - 1)$ ways to write $m$ as $j + k$ where $j$ and $k$ are positive integers. So, the double sum would be equal to:\n\n\\[\\sum_{m=2}^\\infty (m - 1) \\times \\frac{1}{m^3}\\]\n\nBut let me check that. If $j + k = m$, then $j$ can be from 1 to $m - 1$, and $k = m - j$, so there are $(m - 1)$ terms. So, each term in the double sum where $j + k = m$ contributes $\\frac{1}{m^3}$, and there are $(m - 1)$ such terms. So, the total contribution for each $m$ is $(m - 1) \\times \\frac{1}{m^3}$.\n\nBut wait, that would mean that the double sum is equal to the sum from $m=2$ to infinity of $(m - 1)/m^3$. But let me compute that sum.\n\nLet me compute:\n\n\\[\\sum_{m=2}^\\infty \\frac{m - 1}{m^3} = \\sum_{m=2}^\\infty \\left( \\frac{m}{m^3} - \\frac{1}{m^3} \\right ) = \\sum_{m=2}^\\infty \\left( \\frac{1}{m^2} - \\frac{1}{m^3} \\right )\\]\n\nSo, this is equal to:\n\n\\[\\sum_{m=2}^\\infty \\frac{1}{m^2} - \\sum_{m=2}^\\infty \\frac{1}{m^3}\\]\n\nBut the sums from $m=2$ to infinity of $1/m^2$ is equal to $p - 1$, because $p$ is the sum from $m=1$ to infinity of $1/m^2$, so subtracting the $m=1$ term, which is 1, we get $p - 1$.\n\nSimilarly, the sum from $m=2$ to infinity of $1/m^3$ is $q - 1$, because $q$ is the sum from $m=1$ to infinity of $1/m^3$, so subtracting the $m=1$ term, which is 1, we get $q - 1$.\n\nTherefore, the double sum is:\n\n\\[(p - 1) - (q - 1) = p - 1 - q + 1 = p - q\\]\n\nWait, that can't be right, because that would mean the double sum equals $p - q$, but $p$ and $q$ are both positive, so $p - q$ could be positive or negative depending on which is larger.\n\nBut wait, let me check again.\n\nWait, I think I made a mistake in the substitution.\n\nWait, let me go back. I said that the double sum is equal to the sum from $m=2$ to infinity of $(m - 1)/m^3$, which I then expressed as $(1/m^2 - 1/m^3)$.\n\nBut then, the sum from $m=2$ to infinity of $1/m^2$ is $p - 1$, and the sum from $m=2$ to infinity of $1/m^3$ is $q - 1$.\n\nSo, the total sum is $(p - 1) - (q - 1) = p - q$.\n\nWait, but that seems too straightforward. Let me check if that makes sense.\n\nLet me compute the double sum numerically for small values and see if it aligns with $p - q$.\n\nFor example, let me compute the double sum up to $j=1$ and $k=1$, $2$, $3$, etc., and see if it's approximately $p - q$.\n\nWait, but I think that the way I transformed the double sum into a single sum is correct, but let me check.\n\nWait, let me take specific values. Let me compute the double sum for $j$ and $k$ up to 1.\n\nSo, for $j=1$, $k=1$, the term is $1/(2)^3 = 1/8$.\n\nSimilarly, for $j=1$, $k=2$, the term is $1/(3)^3 = 1/27$.\n\nFor $j=1$, $k=3$, it's $1/6^3 = 1/216$, and so on.\n\nSo, the double sum is the sum over $j=1$ to infinity and $k=1$ to infinity of $1/(j + k)^3$.\n\nBut when I switch variables to $m = j + k$, then for each $m$, the number of pairs $(j, k)$ with $j + k = m$ is $m - 1$, as before.\n\nTherefore, the double sum can be written as:\n\n",
+  "ground_truth": "p - q",
+  "correct": false,
+  "health_score": 0.9252415946242366,
+  "health_components": {
+    "prm": 1.0,
+    "repetition": 0.9387755102040817,
+    "entropy": 0.9655245599961755,
+    "confidence": 0.8959658409419813,
+    "velocity": 1.0,
+    "consistency": 1.0,
+    "length_anomaly": 0.0
+  },
+  "dtmc_trajectory": [
+    {
+      "step": 50,
+      "health_score": 0.5575119024378443,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.0244140625,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.8886094552052308,
+        "confidence": 0.6987057336066899,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.22222222740740738
+      }
+    },
+    {
+      "step": 100,
+      "health_score": 0.5743704767821177,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.048828125,
+        "repetition": 0.8163265306122449,
+        "entropy": 0.9312216581731432,
+        "confidence": 0.826374310882468,
+        "velocity": 0.9584430673717392,
+        "consistency": 1.0,
+        "length_anomaly": 0.33333333777777774
+      }
+    },
+    {
+      "step": 150,
+      "health_score": 0.6146500185492775,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.0732421875,
+        "repetition": 1.0,
+        "entropy": 0.9299863787125344,
+        "confidence": 0.7729507370998986,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.4444444481481481
+      }
+    },
+    {
+      "step": 200,
+      "health_score": 0.6284159037497427,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.09765625,
+        "repetition": 0.7959183673469388,
+        "entropy": 0.9934639191786058,
+        "confidence": 1.0,
+        "velocity": 0.9805109534498505,
+        "consistency": 1.0,
+        "length_anomaly": 0.5555555585185186
+      }
+    },
+    {
+      "step": 250,
+      "health_score": 0.6526918857642521,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.1220703125,
+        "repetition": 0.8571428571428571,
+        "entropy": 0.9870834291558612,
+        "confidence": 1.0,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.6666666688888889
+      }
+    },
+    {
+      "step": 300,
+      "health_score": 0.6698967417454272,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.146484375,
+        "repetition": 0.9387755102040817,
+        "entropy": 0.9717656034889912,
+        "confidence": 0.9387228652050622,
+        "velocity": 0.992848679579972,
+        "consistency": 1.0,
+        "length_anomaly": 0.7777777792592593
+      }
+    },
+    {
+      "step": 350,
+      "health_score": 0.6663216932095607,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.1708984375,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.932479096737865,
+        "confidence": 0.7831338007199138,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.8888888896296296
+      }
+    },
+    {
+      "step": 400,
+      "health_score": 0.680529335746146,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.1953125,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9454888266786058,
+        "confidence": 0.8457772142008732,
+        "velocity": 0.9801381328345145,
+        "consistency": 1.0,
+        "length_anomaly": 1.0
+      }
+    },
+    {
+      "step": 450,
+      "health_score": 0.6828329687975955,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.2197265625,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9458380111213904,
+        "confidence": 0.84994888086068,
+        "velocity": 0.9685853564602118,
+        "consistency": 1.0,
+        "length_anomaly": 0.8888888896296296
+      }
+    },
+    {
+      "step": 500,
+      "health_score": 0.6825585163245835,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.244140625,
+        "repetition": 0.9387755102040817,
+        "entropy": 0.9315732762006572,
+        "confidence": 0.7766809065090983,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.7777777792592593
+      }
+    },
+    {
+      "step": 550,
+      "health_score": 0.6792748626728884,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.2685546875,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9236401912726431,
+        "confidence": 0.7644070214346835,
+        "velocity": 0.9920555572826274,
+        "consistency": 1.0,
+        "length_anomaly": 0.6666666688888889
+      }
+    },
+    {
+      "step": 600,
+      "health_score": 0.6975891467945317,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.29296875,
+        "repetition": 0.8571428571428571,
+        "entropy": 0.9697125319360443,
+        "confidence": 0.9324399800677049,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.5555555585185186
+      }
+    },
+    {
+      "step": 650,
+      "health_score": 0.700954232092017,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.3173828125,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9570472161077078,
+        "confidence": 0.8633584085263705,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.4444444481481481
+      }
+    },
+    {
+      "step": 700,
+      "health_score": 0.7114624951228061,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.341796875,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.9583043204696451,
+        "confidence": 0.8754372289306239,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.33333333777777774
+      }
+    },
+    {
+      "step": 750,
+      "health_score": 0.7087559010046325,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.3662109375,
+        "repetition": 0.8571428571428571,
+        "entropy": 0.980587649380993,
+        "confidence": 0.9601012631466516,
+        "velocity": 0.9780125921601951,
+        "consistency": 1.0,
+        "length_anomaly": 0.22222222740740738
+      }
+    },
+    {
+      "step": 800,
+      "health_score": 0.7011483417094017,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.390625,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.9550698778756118,
+        "confidence": 0.8516013032511661,
+        "velocity": 0.95759546300071,
+        "consistency": 1.0,
+        "length_anomaly": 0.11111111703703702
+      }
+    },
+    {
+      "step": 850,
+      "health_score": 0.6888436082863553,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.4150390625,
+        "repetition": 0.7142857142857143,
+        "entropy": 0.9690939220200312,
+        "confidence": 0.9113331462207594,
+        "velocity": 0.9993967601008411,
+        "consistency": 1.0,
+        "length_anomaly": 6.666666663157628e-09
+      }
+    },
+    {
+      "step": 900,
+      "health_score": 0.7151557130466083,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.439453125,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.9343689222907287,
+        "confidence": 0.7831998119228765,
+        "velocity": 0.9899424874030324,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 950,
+      "health_score": 0.705270917057936,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.4638671875,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.9188689617526568,
+        "confidence": 0.7155808963273701,
+        "velocity": 0.9883508998628003,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1000,
+      "health_score": 0.743897103057434,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.48828125,
+        "repetition": 0.8979591836734694,
+        "entropy": 0.9731632530090766,
+        "confidence": 0.9233030005505211,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1050,
+      "health_score": 0.7543708749888389,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.5126953125,
+        "repetition": 1.0,
+        "entropy": 0.9610181443317122,
+        "confidence": 0.8809205506977282,
+        "velocity": 0.9268273889430935,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1100,
+      "health_score": 0.7488245003906903,
+      "state": "PLANNING_DRIFT",
+      "components": {
+        "prm": 0.537109375,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.960597644826813,
+        "confidence": 0.8720643143904837,
+        "velocity": 0.9790748791639544,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1150,
+      "health_score": 0.7676668070484561,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.5615234375,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9763193968231176,
+        "confidence": 0.9527191845994247,
+        "velocity": 0.977811228788215,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "health_score": 0.7666429048317867,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.5859375,
+        "repetition": 0.9387755102040817,
+        "entropy": 0.9456314532883842,
+        "confidence": 0.8139883003736798,
+        "velocity": 0.9750490527054891,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1250,
+      "health_score": 0.7602844383013692,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.6103515625,
+        "repetition": 0.6530612244897959,
+        "entropy": 0.9927146966249393,
+        "confidence": 1.0,
+        "velocity": 0.997950032591589,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1300,
+      "health_score": 0.7711958185987182,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.634765625,
+        "repetition": 0.673469387755102,
+        "entropy": 0.9943524118301461,
+        "confidence": 1.0,
+        "velocity": 0.9885457991093105,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1350,
+      "health_score": 0.7773262298901114,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.6591796875,
+        "repetition": 0.673469387755102,
+        "entropy": 0.9834856859467951,
+        "confidence": 0.9807007820982683,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1400,
+      "health_score": 0.7837381515607539,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.68359375,
+        "repetition": 0.7346938775510204,
+        "entropy": 0.9750837921174788,
+        "confidence": 0.9386623796663787,
+        "velocity": 0.9414745064384119,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1450,
+      "health_score": 0.8249396673960501,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.7080078125,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9849673234035855,
+        "confidence": 0.9775918144928782,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1500,
+      "health_score": 0.8340671474368415,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.732421875,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9845707358356054,
+        "confidence": 0.9840122775027627,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1550,
+      "health_score": 0.8222478751312887,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.7568359375,
+        "repetition": 0.7755102040816326,
+        "entropy": 0.9769151525355615,
+        "confidence": 0.9449149351370962,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1600,
+      "health_score": 0.8321081306154204,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.78125,
+        "repetition": 0.9795918367346939,
+        "entropy": 0.9273941878144811,
+        "confidence": 0.7697219252586365,
+        "velocity": 0.9565053440718067,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1650,
+      "health_score": 0.8529297616923982,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.8056640625,
+        "repetition": 0.9591836734693877,
+        "entropy": 0.952782133143412,
+        "confidence": 0.860701702770434,
+        "velocity": 0.9808229854843482,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1700,
+      "health_score": 0.8292432335849453,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.830078125,
+        "repetition": 0.6530612244897959,
+        "entropy": 0.974981507537086,
+        "confidence": 0.9450948003091311,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1750,
+      "health_score": 0.8507468489235753,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.8544921875,
+        "repetition": 0.8571428571428571,
+        "entropy": 0.9452087251571997,
+        "confidence": 0.8153936379834226,
+        "velocity": 0.9978248215522451,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1800,
+      "health_score": 0.8595003909894159,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.87890625,
+        "repetition": 0.8775510204081632,
+        "entropy": 0.9444625357676197,
+        "confidence": 0.8205301780449716,
+        "velocity": 0.9652815225855128,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1850,
+      "health_score": 0.8549789613138469,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.9033203125,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9026034181349245,
+        "confidence": 0.6626661717891693,
+        "velocity": 0.9940461999887508,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1900,
+      "health_score": 0.8840751573197227,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.927734375,
+        "repetition": 0.8367346938775511,
+        "entropy": 0.9626062355460083,
+        "confidence": 0.8946698665618896,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 1950,
+      "health_score": 0.8886562140223042,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.9521484375,
+        "repetition": 0.7346938775510204,
+        "entropy": 0.9844600833188804,
+        "confidence": 0.975311667668192,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 2000,
+      "health_score": 0.9099287282352702,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 0.9765625,
+        "repetition": 0.9183673469387755,
+        "entropy": 0.9564903049549434,
+        "confidence": 0.8690320545121243,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    },
+    {
+      "step": 2048,
+      "health_score": 0.9252415946242366,
+      "state": "HEALTHY",
+      "components": {
+        "prm": 1.0,
+        "repetition": 0.9387755102040817,
+        "entropy": 0.9655245599961755,
+        "confidence": 0.8959658409419813,
+        "velocity": 1.0,
+        "consistency": 1.0,
+        "length_anomaly": 0.0
+      }
+    }
+  ],
+  "latency_seconds": 541.2369384765625,
+  "escalated": false,
+  "retry_helped": false
+}
