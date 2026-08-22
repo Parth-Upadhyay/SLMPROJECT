@@ -1,0 +1,15 @@
+{
+  "sample_id": 353,
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "predicted_answer": "To solve this problem step by step, we will use combinatorial reasoning. Let's break down the solution:\n\n1. First, we will place the 4 non-math books on the shelf. These 4 non-math books can be arranged in \\(4!\\) ways.\n   \\[\n   4! = 24\n   \\]\n\n2. Next, we need to place the 2 math books in such a way that they are not next to each other. After placing the 4 non-math books, we have 5 possible positions to place the math books (one before each non-math book and one after the last non-math book).\n\n   These positions can be represented as follows (N denotes a non-math book, and _ denotes an empty position where a math book can be placed):\n   \\[\n   N \\_ N \\_ N \\_ N \\_\n   \\]\n\n3. We need to select 2 out of these 5 positions to place the math books. The number of ways to choose 2 positions out of 5 is given by the binomial coefficient \\(\\binom{5}{2}\\).\n   \\[\n   \\binom{5}{2} = \\frac{5!}{2!(5-2)!} = \\frac{5!}{2! \\cdot 3!} = \\frac{120}{2 \\cdot 6} = 10\n   \\]\n\n4. Finally, we need to arrange the 2 math books in the 2 chosen positions. The number of ways to arrange 2 math books is \\(2!\\).\n   \\[\n   2! = 2\n   \\]\n\n5. Now, we multiply the number of ways to arrange the non-math books, the number of ways to choose the positions for the math books, and the number of ways to arrange the math books in those positions.\n   \\[\n   \\text{Total ways} = 4! \\times \\binom{5}{2} \\times 2! = 24 \\times 10 \\times 2 = 480\n   \\]\n\nSo, the total number of ways to stack the 6 books on a shelf such that the 2 math books are not next to each other is \\(\\boxed{480}\\).",
+  "boxed_answers": [
+    "480",
+    "480",
+    "0"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "480",
+  "correct": true,
+  "latency_seconds": 79.72117114067078,
+  "k": 3
+}

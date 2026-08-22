@@ -1,0 +1,10 @@
+{
+  "sample_id": 353,
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "predicted_answer": "We can break down this problem into a few parts: First, find the total number of ways to arrange the 6 books on the shelf. Then, subtract the number of arrangements where the 2 math books are next to each other.\n\nStep 1: Find the total number of ways to arrange the 6 books.\nSince there are 6 books, there are $6! = 720$ ways to arrange them on the shelf.\n\nStep 2: Find the number of ways where the 2 math books are next to each other.\nIf the 2 math books are treated as a single entity, then we have 5 entities to arrange (the math books as a single unit and the other 4 books). There are $5! = 120$ ways to arrange these 5 entities.\nHowever, since the math books can be arranged among themselves in 2! ways, we multiply by 2.\nSo the total number of arrangements where the 2 math books are next to each other is $5! \\times 2! = 120 \\times 2 = 240$ ways.\n\nStep 3: Subtract the arrangements where the math books are next to each other from the total number of arrangements.\nSo the number of ways to arrange the books so that the math books are not next to each other is $720 - 240 = 480$ ways.\n\nTherefore, the number of ways to stack the 6 books on a shelf with the constraint that the 2 math books are not next to each other is $\\boxed{480}$ ways.",
+  "boxed_answer": "480",
+  "ground_truth": "480",
+  "correct": true,
+  "latency_seconds": 17.788759469985962,
+  "k": 1
+}

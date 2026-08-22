@@ -1,0 +1,15 @@
+{
+  "sample_id": 264,
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "predicted_answer": "In this diagram, we have a square and a rectangle with some given lengths. We are told that \\(CD = 3\\) units and that \\(BE = 5\\) units. We are asked to find \\(BH\\).\n\nFirst, let's label the coordinates of the vertices given the square and rectangle. We'll start with the square \\(CDEG\\):\n- \\(C = (3, 0)\\)\n- \\(D = (6, 0)\\)\n- \\(E = (6, 3)\\)\n- \\(G = (3, 3)\\)\n\nNext, let's position the rectangle \\(BEFH\\) with \\(B\\) somewhere along the x-axis. We know:\n- \\(B = (0, 0)\\)\n- \\(E = (6, 3)\\)\n- \\(F\\) is directly above \\(E\\) along the y-axis with a length equal to the side of the square, which is 3 units. Therefore, \\(F = (6, 6)\\).\n- \\(H\\) is directly to the left of \\(E\\) with a distance equal to \\(BE\\), which is 5 units. Therefore, \\(H = (1, 3)\\).\n\nNow we need to calculate \\(BH\\):\n- The coordinates of \\(B\\) are \\((0, 0)\\).\n- The coordinates of \\(H\\) are \\((1, 3)\\).\n\nWe use the distance formula to find the distance \\(BH\\):\n\\[\nBH = \\sqrt{(1-0)^2 + (3-0)^2} = \\sqrt{1^2 + 3^2} = \\sqrt{1 + 9} = \\sqrt{10}\n\\]\n\nTherefore, the distance \\(BH\\) is \\(\\sqrt{10}\\), which can also be expressed as a mixed number:\n\\[\nBH = 1 \\frac{1}{2} \\sqrt{10}\n\\]\n\nThus, the distance \\(BH\\) expressed as a mixed number is:\n\\[\n\\boxed{1 \\frac{1}{2} \\sqrt{10}}\n\\]\nWait, let me double check this.Let's carefully go through the problem again to ensure we are calculating the distance correctly.\n\nWe have the following points:\n- \\( B = (0, 0) \\)\n- \\( E = (6, 3) \\)\n- \\( H = (1, 3) \\)\n\nNow we need to calculate the distance \\( BH \\):\n- The coordinates of \\( B \\) are \\((0, 0)\\).\n- The coordinates of \\( H \\) are \\((1, 3)\\).\n\nWe use the distance formula to find the distance \\( BH \\):\n\\[\nBH = \\sqrt{(1-0)^2 + (3-0)^2} = \\sqrt{1^2 + 3^2} = \\sqrt{1 + 9} = \\sqrt{10}\n\\]\n\nThe distance \\( BH \\) is indeed \\(\\sqrt{10}\\), not a mixed number.\n\nTherefore, the correct final answer is:\n\\[\n\\boxed{\\sqrt{10}}\n\\]",
+  "boxed_answers": [
+    "1 \\frac{1}{2} \\sqrt{10}",
+    "4",
+    "3"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "1\\frac{4}{5}",
+  "correct": false,
+  "latency_seconds": 64.86802649497986,
+  "k": 3
+}

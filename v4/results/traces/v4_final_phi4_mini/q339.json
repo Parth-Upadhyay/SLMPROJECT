@@ -1,0 +1,15 @@
+{
+  "sample_id": 339,
+  "question": "The parabola with equation $y=ax^2+bx+c$ and vertex $(h,k)$ is reflected about the line $y=k$. This results in the parabola with equation $y=dx^2+ex+f$.  Express $a+b+c+d+e+f$ in terms of $k.$",
+  "predicted_answer": "Let $y=ax^2+bx+c.$  Then $y-k=a(x-h)^2+k.$  Thus, $$\\begin{aligned} y-k&=a(x-h)^2+k \\\\ y-a(x-h)^2&=0 \\end{aligned}$$\nNow let $y=dx^2+ex+f.$  Then $$\\begin{aligned} y-k&=dx^2+ex+f-k \\\\ y-dx^2-e(x-f+k)&=0 \\end{aligned}$$\nSince this equation must be equivalent to the first equation (the original parabola), we must have $a=d, b=e,$ and $c=f+k.$  Thus, $$a+b+c+d+e+f=a+b+c+a+e+c+k=a+2c+2a+e+k.$$\nWait, let me double check this.Let's go through the problem step by step and verify the calculations carefully. \n\nWe start with the equation of the original parabola:\n\\[ y = ax^2 + bx + c \\]\n\nGiven that the vertex of this parabola is at \\((h, k)\\), we can rewrite the equation in vertex form:\n\\[ y = a(x-h)^2 + k \\]\n\nNext, we reflect this parabola about the line \\( y = k \\). The reflection of a point \\((x, y)\\) about the line \\( y = k \\) results in the point \\((x, 2k - y)\\). Thus, the reflected parabola will have its equation:\n\\[ y - k = a(x-h)^2 \\]\n\nRewriting this gives:\n\\[ y = a(x-h)^2 + k \\]\n\nTo compare this with the reflected parabola given as \\( y = dx^2 + ex + f \\), we know that:\n\\[ dx^2 + ex + f = a(x-h)^2 + k \\]\n\nExpanding \\( a(x-h)^2 + k \\):\n\\[ a(x-h)^2 + k = a(x^2 - 2hx + h^2) + k = ax^2 - 2ahx + ah^2 + k \\]\n\nEquating coefficients with \\( dx^2 + ex + f \\), we get:\n\\[ d = a \\]\n\\[ e = -2ah \\]\n\\[ f = ah^2 + k \\]\n\nWe need to find the sum \\( a + b + c + d + e + f \\). Notice that \\( b = -2ah \\) and \\( c = ah^2 + k \\). Thus:\n\\[ a + b + c + d + e + f = a + (-2ah) + (ah^2 + k) + a + (-2ah) + (ah^2 + k) \\]\n\nCombining like terms:\n\\[ a + a + (-2ah) + (-2ah) + ah^2 + ah^2 + k + k \\]\n\\[ = 2a + (-4ah) + 2ah^2 + 2k \\]\n\\[ = 2a - 4ah + 2ah^2 + 2k \\]\n\nTherefore, the final expression is:\n\\[ \\boxed{2a - 4ah + 2ah^2 + 2k} \\]",
+  "boxed_answers": [
+    "Since this equation must be equivalent to the first equation (the original parabola), we must have $a=d, b=e,$ and $c=f+k.$  Thus, $$a+b+c+d+e+f=a+b+c+a+e+c+k=a+2c+2a+e+k.$$",
+    "2k",
+    "a+2b+c+2k"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "2k",
+  "correct": false,
+  "latency_seconds": 48.54446268081665,
+  "k": 3
+}

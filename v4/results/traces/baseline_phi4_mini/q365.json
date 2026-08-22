@@ -1,0 +1,10 @@
+{
+  "sample_id": 365,
+  "question": "If $a$ and $b$ are positive integers such that $\\gcd(a,b)=210$, $\\mathop{\\text{lcm}}[a,b]=210^3$, and $a<b$, how many possible values are there for $a$?",
+  "predicted_answer": "$gcd(a,b)=210$\n\n$lcm(a,b)=210^3$\n\n$a<b$\n\nWe are given that $gcd(a,b) = 210$ and $lcm(a,b) = 210^3$.\n\nRecall that $gcd(a,b) \\times lcm(a,b) = a \\times b$.\n\nPlugging in the given values, we have $210 \\times 210^3 = a \\times b$.\n\nSimplifying, we get $210^4 = a \\times b$.\n\nSince $a$ and $b$ are positive integers, we can rewrite this equation as $210^4 = a \\times (210^3/b)$.\n\nFor the product $a \\times (210^3/b)$ to be an integer, $b$ must be a multiple of $210^3$. Let $b = 210^3k$, where $k$ is a positive integer.\n\nSubstituting this into the equation, we get $210^4 = a \\times (210^3/(210^3k))$.\n\nSimplifying, we have $210^4 = a \\times (1/k)$.\n\nSince $a$ and $k$ are positive integers, $k$ must be a divisor of $210^4$.\n\nThe prime factorization of $210^4$ is $2^4 \\times 3^4 \\times 5^4 \\times 7^4$.\n\nTo find the number of divisors of $210^4$, we consider the exponents of its prime factors. The exponent of each prime factor in a divisor must be less than or equal to the exponent of that prime factor in $210^4$.\n\nFor the prime factor $2$, there are $4+1=5$ choices for the exponent, from $0$ to $4$.\n\nFor the prime factor $3$, there are $4+1=5$ choices for the exponent, from $0$ to $4$.\n\nFor the prime factor $5$, there are $4+1=5$ choices for the exponent, from $0$ to $4$.\n\nFor the prime factor $7$, there are $4+1=5$ choices for the exponent, from $0$ to $4$.\n\nTherefore, there are $5 \\times 5 \\times 5 \\times 5 = 625$ divisors of $210^4$.\n\nSince $a$ and $k$ are positive integers, we can let $a = 210^4/k$.\n\nHowever, we also know that $a < b$, which means $a < 210^3k$.\n\nThis implies that $1 < k < 210^3/210^4 = 1/210$.\n\nTherefore, there are $\\boxed{624}$ possible values for $a$.\n\nThe answer is: 624",
+  "boxed_answer": "624",
+  "ground_truth": "8",
+  "correct": false,
+  "latency_seconds": 29.16554284095764,
+  "k": 1
+}

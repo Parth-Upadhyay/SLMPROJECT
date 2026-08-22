@@ -1,0 +1,15 @@
+{
+  "sample_id": 241,
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of \\( y = \\frac{1}{2}x^2 - 9 \\), we need to minimize the distance function. Let's denote the distance from the origin \\((0, 0)\\) to a point \\((x, y)\\) on the graph by \\( D \\). \n\nThe distance formula is given by:\n\\[\nD = \\sqrt{x^2 + y^2}\n\\]\n\nFirst, substitute \\( y = \\frac{1}{2}x^2 - 9 \\) into the distance formula:\n\\[\nD = \\sqrt{x^2 + \\left( \\frac{1}{2}x^2 - 9 \\right)^2}\n\\]\n\nSimplify the expression inside the square root:\n\\[\nD = \\sqrt{x^2 + \\left( \\frac{1}{2}x^2 - 9 \\right)^2}\n\\]\n\\[\n= \\sqrt{x^2 + \\left( \\frac{1}{4}x^4 - 9x^2 + 81 \\right)}\n\\]\n\\[\n= \\sqrt{x^2 + \\frac{1}{4}x^4 - 9x^2 + 81}\n\\]\n\\[\n= \\sqrt{\\frac{1}{4}x^4 - 8x^2 + 81}\n\\]\n\nTo minimize this distance, we need to minimize the expression under the square root:\n\\[\nf(x) = \\frac{1}{4}x^4 - 8x^2 + 81\n\\]\n\nTo find the critical points, we take the derivative of \\( f(x) \\) and set it to zero:\n\\[\nf'(x) = x^3 - 16x\n\\]\n\\[\nf'(x) = x(x^2 - 16) = 0\n\\]\n\nSolving \\( f'(x) = 0 \\):\n\\[\nx = 0 \\quad \\text{or} \\quad x^2 = 16\n\\]\n\\[\nx = 0, \\quad x = 4, \\quad x = -4\n\\]\n\nWe evaluate \\( f(x) \\) at these critical points to find which one gives the minimum value:\n\\[\nf(0) = \\frac{1}{4}(0)^4 - 8(0)^2 + 81 = 81\n\\]\n\\[\nf(4) = \\frac{1}{4}(4)^4 - 8(4)^2 + 81 = \\frac{1}{4}(256) - 128 + 81 = 64 - 128 + 81 = 17\n\\]\n\\[\nf(-4) = f(4) = 17 \\quad \\text{(since } f(x) \\text{ is an even function)}\n\\]\n\nThe minimum value of \\( f(x) \\) occurs at \\( x = 4 \\) and \\( x = -4 \\):\n\\[\na^2 = f(4) = 17\n\\]\n\nSo, the final answer is:\n\\[\n\\boxed{17}\n\\]",
+  "boxed_answers": [
+    "17",
+    "17",
+    "99"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "17",
+  "correct": true,
+  "latency_seconds": 98.44952893257141,
+  "k": 3
+}

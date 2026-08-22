@@ -1,0 +1,10 @@
+{
+  "sample_id": 249,
+  "question": "Find the unique $\\textbf{odd}$ integer $t$ such that $0<t<23$ and $t+2$ is the inverse of $t$ modulo $23$.",
+  "predicted_answer": "To solve this problem, we need to understand that $t + 2$ being the inverse of $t$ modulo $23$ means that:\n\n$(t + 2) \\cdot t \\equiv 1 \\pmod{23}$\n\nThis is equivalent to saying that $t^2 + 2t \\equiv 1 \\pmod{23}$. We want to find an odd integer $t$ such that $0 < t < 23$ that satisfies this congruence.\n\nStep 1: List out all odd integers $t$ between $0$ and $23$.\n\nOdd integers between $0$ and $23$ are: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21.\n\nStep 2: Check each odd integer to see if it satisfies the congruence $t^2 + 2t \\equiv 1 \\pmod{23}$.\n\nWe start with $t = 1$ and go through the list:\n\nFor $t = 1$, $1^2 + 2 \\cdot 1 = 1 + 2 = 3$, which is not congruent to 1 modulo 23.\n\nFor $t = 3$, $3^2 + 2 \\cdot 3 = 9 + 6 = 15$, which is not congruent to 1 modulo 23.\n\nContinue this process until we find a $t$ that satisfies the congruence.\n\nFor $t = 11$, $11^2 + 2 \\cdot 11 = 121 + 22 = 143$, and $143 \\equiv 1 \\pmod{23}$ since $143 - 1 = 142$ is a multiple of 23.\n\nStep 3: Conclude that $t = 11$ is the unique odd integer satisfying the given conditions.\n\nTherefore, the unique odd integer $t$ such that $0 < t < 23$ and $t + 2$ is the inverse of $t$ modulo $23$ is $\\boxed{11}$.\n\nNote: You can verify that $11 + 2 = 13$ is indeed the multiplicative inverse of 11 modulo 23 by checking if $11 \\cdot 13 \\equiv 1 \\pmod{23}$, which is true.",
+  "boxed_answer": "11",
+  "ground_truth": "17",
+  "correct": false,
+  "latency_seconds": 26.559714555740356,
+  "k": 1
+}

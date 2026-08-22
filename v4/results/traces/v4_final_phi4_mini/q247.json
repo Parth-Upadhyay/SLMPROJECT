@@ -1,0 +1,15 @@
+{
+  "sample_id": 247,
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "predicted_answer": "To solve this problem, we'll break it down step by step:\n\n1. **Identify the given root and find the other root:**\n   Since \\(4 - \\sqrt{11}\\) is a root of the quadratic polynomial \\(p(x)\\), and the coefficients are integers, the other root must be its conjugate: \\(4 + \\sqrt{11}\\).\n\n2. **Construct the quadratic polynomial:**\n   A quadratic polynomial with roots \\(r_1\\) and \\(r_2\\) can be written as:\n   \\[\n   p(x) = a(x - r_1)(x - r_2)\n   \\]\n   where \\(a\\) is a leading coefficient (which we'll assume to be 1 for simplicity since it doesn't affect the ratio computation).\n\n   Substitute \\(r_1 = 4 - \\sqrt{11}\\) and \\(r_2 = 4 + \\sqrt{11}\\):\n   \\[\n   p(x) = (x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11}))\n   \\]\n\n3. **Expand the polynomial:**\n   Using the difference of squares formula:\n   \\[\n   (x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11})) = (x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11})\n   \\]\n   \\[\n   = [(x - 4) + \\sqrt{11}][(x - 4) - \\sqrt{11}]\n   \\]\n   \\[\n   = (x - 4)^2 - (\\sqrt{11})^2\n   \\]\n   \\[\n   = (x - 4)^2 - 11\n   \\]\n   \\[\n   = x^2 - 8x + 16 - 11\n   \\]\n   \\[\n   = x^2 - 8x + 5\n   \\]\n\n   Therefore, the quadratic polynomial is:\n   \\[\n   p(x) = x^2 - 8x + 5\n   \\]\n\n4. **Compute \\(p(3)\\) and \\(p(4)\\):**\n   Substitute \\(x = 3\\) into \\(p(x)\\):\n   \\[\n   p(3) = 3^2 - 8 \\cdot 3 + 5\n   \\]\n   \\[\n   = 9 - 24 + 5\n   \\]\n   \\[\n   = -10\n   \\]\n\n   Substitute \\(x = 4\\) into \\(p(x)\\):\n   \\[\n   p(4) = 4^2 - 8 \\cdot 4 + 5\n   \\]\n   \\[\n   = 16 - 32 + 5\n   \\]\n   \\[\n   = -11\n   \\]\n\n5. **Calculate the ratio \\(\\frac{p(3)}{p(4)}\\):**\n   \\[\n   \\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11}\n   \\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+  "boxed_answers": [
+    "\\frac{10}{11}",
+    "\\frac{10}{11}",
+    "\\frac{10}{11}"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "\\frac{10}{11}",
+  "correct": true,
+  "latency_seconds": 82.79345846176147,
+  "k": 3
+}

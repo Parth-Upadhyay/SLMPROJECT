@@ -1,0 +1,15 @@
+{
+  "sample_id": 289,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "predicted_answer": "We begin by expanding the expression\n\n\\[\n(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right)\n\\]\n\nto obtain\n\n\\[\n(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) = \\sum_{i=1}^4 \\sum_{j=1}^4 \\frac{a_i}{a_j},\n\\]\n\nwhere the indices \\( i \\) and \\( j \\) range over \\( 1, 2, 3, 4 \\), representing \\( a, b, c, d \\) respectively.\n\nTo simplify this expression further, we use the Arithmetic Mean-Geometric Mean (AM-GM) Inequality. According to the AM-GM Inequality for positive real numbers, we have:\n\n\\[\n\\frac{x_1 + x_2 + x_3 + x_4}{4} \\ge \\sqrt[4]{x_1 x_2 x_3 x_4}\n\\]\n\nfor any positive real numbers \\( x_1, x_2, x_3, x_4 \\).\n\nApplying this to our problem, consider the terms \\( a, b, c, d \\) individually. We know that:\n\n\\[\n\\frac{a + b + c + d}{4} \\ge \\sqrt[4]{abcd}.\n\\]\n\nSimilarly,\n\n\\[\n\\frac{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}}{4} \\ge \\sqrt[4]{\\frac{1}{abcd}} = \\sqrt[4]{\\frac{1}{abcd}} = \\frac{1}{\\sqrt[4]{abcd}}.\n\\]\n\nMultiplying these inequalities together gives:\n\n\\[\n\\left( \\frac{a + b + c + d}{4} \\right) \\left( \\frac{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}}{4} \\right) \\ge \\left( \\sqrt[4]{abcd} \\right) \\left( \\frac{1}{\\sqrt[4]{abcd}} \\right).\n\\]\n\nSimplifying the right-hand side, we get:\n\n\\[\n\\left( \\sqrt[4]{abcd} \\right) \\left( \\frac{1}{\\sqrt[4]{abcd}} \\right) = 1.\n\\]\n\nTherefore,\n\n\\[\n\\left( \\frac{a + b + c + d}{4} \\right) \\left( \\frac{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}}{4} \\right) \\ge 1.\n\\]\n\nMultiplying both sides by 16,\n\n\\[\n(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\ge 16.\n\\]\n\nEquality occurs when \\( a = b = c = d \\). Substituting \\( a = b = c = d \\) into the original expression, we have:\n\n\\[\n(a + a + a + a) \\left( \\frac{1}{a} + \\frac{1}{a} + \\frac{1}{a} + \\frac{1}{a} \\right) = 4a \\cdot \\frac{4}{a} = 16.\n\\]\n\nThus, the minimum value of the given expression is\n\n\\[\n\\boxed{16}.\n\\]",
+  "boxed_answers": [
+    "16",
+    "16",
+    "4"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "16",
+  "correct": true,
+  "latency_seconds": 73.25003504753113,
+  "k": 3
+}

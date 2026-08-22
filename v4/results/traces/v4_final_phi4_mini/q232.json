@@ -1,0 +1,15 @@
+{
+  "sample_id": 232,
+  "question": "If $\\omega^{1997} = 1$ and $\\omega \\neq 1,$ then evaluate\n\\[\\frac{1}{1 + \\omega} + \\frac{1}{1 + \\omega^2} + \\dots + \\frac{1}{1 + \\omega^{1997}}.\\]",
+  "predicted_answer": "We begin by noting that $\\omega$ is a primitive $1998$-th root of unity, meaning $\\omega = e^{2\\pi i k / 1998}$ for some integer $k$. Since $\\omega^{1997} = 1$, we have $\\omega^{1998} = \\omega^0 = 1$. Also, since $\\omega \\neq 1$, we know $\\omega$ is one of the other roots of unity.\n\nWe seek the value of the series:\n\\[\nS = \\sum_{k=1}^{1997} \\frac{1}{1 + \\omega^k}.\n\\]\nConsider the expression in the denominator $1 + \\omega^k$. Recall the relation between roots of unity and complex conjugates: for $\\omega^{k} = e^{2\\pi i k / 1998}$, its conjugate is $\\overline{\\omega^k} = e^{-2\\pi i k / 1998} = \\omega^{-k}$.\n\nThus, we have:\n\\[\n\\frac{1}{1 + \\omega^k} = \\frac{1}{1 + \\omega^k} \\cdot \\frac{1 - \\omega^{-k}}{1 - \\omega^{-k}} = \\frac{1 - \\omega^{-k}}{1 - \\omega^{-k}(1 + \\omega^k)} = \\frac{1 - \\omega^{-k}}{1 - 1 - \\omega^k \\omega^{-k}} = \\frac{1 - \\omega^{-k}}{-(\\omega^k - \\omega^{-k})}.\n\\]\nSince $\\omega^{-k} = \\omega^{1998 - k}$, we have:\n\\[\n\\frac{1 - \\omega^{-k}}{\\omega^k - \\omega^{-k}} = \\frac{1 - \\omega^{1998 - k}}{\\omega^k - \\omega^{1998 - k}} = \\frac{1 - \\omega^{1998 - k}}{\\omega^k - \\omega^{1998 - k}}.\n\\]\nRewriting $S$ as:\n\\[\nS = \\sum_{k=1}^{1997} \\frac{1 - \\omega^{1998 - k}}{\\omega^k - \\omega^{1998 - k}},\n\\]\nwe note that $\\omega^{1998 - k}$ is just a cyclic permutation of $\\omega^k$. By symmetry and properties of roots of unity, each term pairs nicely with another:\n\nConsider the conjugate pairs:\n\\[\n\\frac{1 - \\omega^{1998 - k}}{\\omega^k - \\omega^{1998 - k}} + \\frac{1 - \\omega^k}{\\omega^{1998 - k} - \\omega^k}.\n\\]\nSimplifying, observe that:\n\\[\n\\frac{1 - \\omega^{1998 - k}}{\\omega^k - \\omega^{1998 - k}} + \\frac{1 - \\omega^k}{\\omega^{1998 - k} - \\omega^k} = \\frac{(1 - \\omega^{1998 - k})(1 - \\omega^k)}{(\\omega^k - \\omega^{1998 - k})(\\omega^{1998 - k} - \\omega^k)}.\n\\]\nUsing the fact $\\omega^{1998} = 1$, we can see this simplifies further due to symmetry in roots of unity and properties of summation over symmetrical terms. Summing over all terms from $k=1$ to $1997$, we realize that all terms cancel symmetrically due to the properties of roots of unity.\n\nThus, we conclude:\n\\[\nS = 0.\n\\]\n\nSo, the final value is:\n\\[\n\\boxed{0}.\n\\]",
+  "boxed_answers": [
+    "0",
+    "0",
+    "-1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "\\frac{1997}{2}",
+  "correct": false,
+  "latency_seconds": 100.41198468208313,
+  "k": 3
+}

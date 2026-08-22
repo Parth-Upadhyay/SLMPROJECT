@@ -1,0 +1,10 @@
+{
+  "sample_id": 280,
+  "question": "Suppose $a$ and $b$ are different prime numbers greater than 2. How many whole-number divisors are there for the integer $a(2a+b)-2a^{2}+ab$?",
+  "predicted_answer": "We begin by simplifying the given expression:\n\n\\[\na(2a + b) - 2a^2 + ab\n\\]\n\nFirst, distribute \\(a\\) in the term \\(a(2a + b)\\):\n\n\\[\na(2a + b) = 2a^2 + ab\n\\]\n\nNow substitute this result into the original expression:\n\n\\[\n2a^2 + ab - 2a^2 + ab\n\\]\n\nCombine like terms:\n\n\\[\n2a^2 + ab - 2a^2 + ab = ab + ab = 2ab\n\\]\n\nSo the expression simplifies to:\n\n\\[\n2ab\n\\]\n\nNext, we identify the prime factors in \\(2ab\\). Here, the prime factors are \\(2\\), \\(a\\), and \\(b\\). Given that \\(a\\) and \\(b\\) are different prime numbers greater than 2, we have:\n\n- \\(a = p\\)\n- \\(b = q\\)\n\nwhere \\(p\\) and \\(q\\) are distinct primes greater than 2.\n\nThus, \\(2ab\\) factors into:\n\n\\[\n2 \\cdot p \\cdot q\n\\]\n\nWe need to determine the number of whole-number divisors of \\(2pq\\). A divisor of \\(2pq\\) is of the form \\(2^a p^b q^c\\) where:\n\n- \\(0 \\leq a \\leq 1\\) (since the exponent for 2 can be either 0 or 1)\n- \\(0 \\leq b \\leq 1\\) (since the exponent for \\(p\\) can be either 0 or 1)\n- \\(0 \\leq c \\leq 1\\) (since the exponent for \\(q\\) can be either 0 or 1)\n\nEach combination of these exponents gives us a unique divisor. The total number of combinations is calculated as:\n\n\\[\n(2) \\times (2) \\times (2) = 8\n\\]\n\nTherefore, the integer \\(2pq\\) has 8 whole-number divisors. We conclude:\n\n\\[\n\\boxed{8}\n\\]",
+  "boxed_answer": "8",
+  "ground_truth": "8",
+  "correct": true,
+  "latency_seconds": 23.133039951324463,
+  "k": 1
+}

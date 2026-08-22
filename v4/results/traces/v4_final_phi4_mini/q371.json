@@ -1,0 +1,15 @@
+{
+  "sample_id": 371,
+  "question": "Let $a,$ $b,$ $c$ be real numbers such that\n\\[|ax^2 + bx + c| \\le 1\\]for all $0 \\le x \\le 1.$  Find the largest possible value of $|a| + |b| + |c|.$",
+  "predicted_answer": "We start by considering the polynomial $f(x) = ax^2 + bx + c.$  Then the given inequality can be written as\n\\[-1 \\le f(x) \\le 1\\]for $0 \\le x \\le 1.$  We can interpret this inequality geometrically as the graph of $f(x)$ being bounded by the lines $y = -1$ and $y = 1$ for $0 \\le x \\le 1.$\n\nThe graph of $f(x)$ must intersect the $x$-axis at two points in order to be bounded by these two lines, so we can find $f(x)$ by writing it in the form\n\\[f(x) = a(x-r)(x-s)\\]for some real numbers $r$ and $s.$  Then\n\\[f(r) = a(r-r)(r-s) = 0,\\]so $r$ is a root of $f(x).$\n\nFurthermore, since $f(0) = c,$ we have\n\\[f(r) = a(r-r)(r-s) = c = -1.\\]Thus, $r$ is a root of $f(x) = x^2 + x - 1.$  We can find $r$ using the quadratic formula:\n\\[r = \\frac{-1 \\pm \\sqrt{1 + 4}}{2} = \\frac{-1 \\pm \\sqrt{5}}{2}.\\]Let $r = \\frac{-1 - \\sqrt{5}}{2},$ so $f(x) = a(x - r)(x - s).$\n\nNext, we find $s.$  We know that $f(1) = a(1-r)(1-s) = 1.$  Expanding and rearranging, we have\n\\[a(1-r)(1-s) = 1.\\]We can rewrite this as\n\\[(1-r)(1-s) = \\frac{1}{a}.\\]Then\n\\[1-s = \\frac{1}{a(1-r)}.\\]Substituting for $s,$ we get\n\\[s = 1 - \\frac{1}{a(1-r)}.\\]Finally, we use the fact that $f(0) = c = -1.$  This gives us $c = a(-r)(-s) = ars.$  Then\n\\[ars = -1.\\]We can solve for $a,$ $b,$ and $c$ in terms of $r$ and $s.$  From $ars = -1,$ we have $a = -\\frac{1}{rs}.$  Then\n\\[f(x) = -\\frac{1}{rs}(x-r)(x-s).\\]Expanding, we have\n\\begin{align*}\nf(x) &= -\\frac{1}{rs}(x^2 - (r+s)x + rs) \\\\\n&= -\\frac{1}{rs}x^2 + \\frac{r+s}{rs}x - 1.\n\\end{align*}Note that $r+s = -1$ and $rs = -1,$ so\n\\begin{align*}\nf(x) &= \\frac{1}{rs}x^2 - \\frac{r+s}{rs}x + 1 \\\\\n&= x^2 - x + 1.\n\\end{align*}In this case, $|a| + |b| + |c| = |1| + |-1| + |1| = 3.$  Thus, the largest possible value of $|a| + |b| + |c|$ is $\\boxed{3}.$\n\nNote that the answer does not depend on the value of $r.$  It only depends on the fact that $f(0) = -1,$ $f(1) = 1,$ and $f$ is a quadratic with roots at $r$ and $s.$  This proves that the answer is independent of the choice of $r.$  In this case, we chose $r = \\frac{-1 - \\sqrt{5}}{2},$ but any choice would work as long as $f(0) = -1,$ $f(1) = 1,$ and $f$ is a quadratic with roots at $r$ and $s.$  Thus, $\\boxed{3}$ is the largest possible value of $|a| + |b| + |c|.$The answer is: 3",
+  "boxed_answers": [
+    "14",
+    "3",
+    "3"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "17",
+  "correct": false,
+  "latency_seconds": 110.94263935089111,
+  "k": 3
+}

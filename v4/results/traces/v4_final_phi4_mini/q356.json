@@ -1,0 +1,15 @@
+{
+  "sample_id": 356,
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "predicted_answer": "To solve the inequality \\(-4 < x^4 + 4x^2 < 21\\), we will break it into two parts and analyze each separately. We need to find the values of \\(x\\) such that both inequalities are satisfied simultaneously.\n\n### Step 1: Solve \\(x^4 + 4x^2 > -4\\)\n\nNotice that \\(x^4 + 4x^2\\) is always non-negative (as it is a sum of squares and a positive term). Thus,\n\\[x^4 + 4x^2 \\geq 0\\]\nfor all real numbers \\(x\\). Consequently,\n\\[x^4 + 4x^2 > -4\\]\nis satisfied for all real \\(x\\).\n\n### Step 2: Solve \\(x^4 + 4x^2 < 21\\)\n\nWe need to solve for \\(x\\) in the inequality:\n\\[x^4 + 4x^2 < 21\\]\n\nLet \\(y = x^2\\). Then the inequality becomes:\n\\[y^2 + 4y < 21\\]\n\nRearrange this to form a standard quadratic inequality:\n\\[y^2 + 4y - 21 < 0\\]\n\nNext, we solve the quadratic equation:\n\\[y^2 + 4y - 21 = 0\\]\n\nUsing the quadratic formula \\(y = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\), where \\(a = 1\\), \\(b = 4\\), and \\(c = -21\\):\n\\[y = \\frac{-4 \\pm \\sqrt{4^2 - 4 \\cdot 1 \\cdot (-21)}}{2 \\cdot 1} = \\frac{-4 \\pm \\sqrt{16 + 84}}{2} = \\frac{-4 \\pm \\sqrt{100}}{2} = \\frac{-4 \\pm 10}{2}\\]\n\nThis gives us two solutions for \\(y\\):\n\\[y = \\frac{-4 + 10}{2} = 3\\]\n\\[y = \\frac{-4 - 10}{2} = -7\\]\n\nSince \\(y = x^2\\) must be non-negative, we discard \\(y = -7\\) and are left with:\n\\[y = 3\\]\n\nThe quadratic inequality \\(y^2 + 4y - 21 < 0\\) can be factored as:\n\\[(y - 3)(y + 7) < 0\\]\n\nConsidering the sign changes around the roots \\(y = -7\\) and \\(y = 3\\):\n- For \\(y < -7\\), both factors are negative, so the product is positive.\n- For \\(-7 < y < 3\\), the factor \\(y - 3\\) is negative and \\(y + 7\\) is positive, so the product is negative.\n- For \\(y > 3\\), both factors are positive, so the product is positive.\n\nThus, the inequality \\(y^2 + 4y - 21 < 0\\) holds when:\n\\[ -7 < y < 3 \\]\n\nSince \\(y = x^2\\), we have:\n\\[ -7 < x^2 < 3 \\]\n\nAgain, since \\(x^2 \\geq 0\\), we ignore the \\(-7\\) part and have:\n\\[0 \\leq x^2 < 3\\]\n\nTaking the square root (considering both positive and negative roots):\n\\[ -\\sqrt{3} < x < \\sqrt{3} \\]\n\n### Combining Results\n\nFrom both inequalities \\(-4 < x^4 + 4x^2 < 21\\), we conclude:\n\\[ -\\sqrt{3} < x < \\sqrt{3} \\]\n\nExpressed in interval notation:\n\\[\n\\boxed{(-\\sqrt{3}, \\sqrt{3})}\n\\]",
+  "boxed_answers": [
+    "(-\\sqrt{3}, \\sqrt{3})",
+    "(-\\sqrt{3}, \\sqrt{3})",
+    "(-\\sqrt{7}, \\sqrt{7})"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "correct": true,
+  "latency_seconds": 94.5735433101654,
+  "k": 3
+}

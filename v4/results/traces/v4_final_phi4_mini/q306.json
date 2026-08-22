@@ -1,0 +1,15 @@
+{
+  "sample_id": 306,
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "predicted_answer": "Let's start by assuming $c$ is a root of $x^2 + ax + b = 0$.\nSo we have $c^2 + ac + b = 0$.\nNow, let's consider $c^2 - 2$ as another root.\nPlugging it into the equation we get $(c^2 - 2)^2 + a(c^2 - 2) + b = 0$\nSimplifying this equation gives us $c^4 - 4c^2 + 4 + ac^2 - 2a + b = 0$\nNotice that $c^4 + ac^2 + b$ must equal $4c^2 - 2a - 4$ in order for $c$ to be a root.\nRearranging terms gives $c^4 + ac^2 + b - 4c^2 + 2a + 4 = 0$\nComparing this equation to the original quadratic equation $x^2 + ax + b = 0$, we can see that $c^2 + a - 4 = 0$.\nThis quadratic equation can have either 0, 1, or 2 real roots.\nIf it has 2 real roots, then the original quadratic equation must have 2 roots as well.\nIf it has 1 real root, then the original quadratic equation must have 1 root as well.\nIf it has 0 real roots, then the original quadratic equation must have 0 roots as well.\nIn conclusion, there are 3 possible numbers of quadratic equations that satisfy the given conditions: 0, 1, or 2. Therefore, the final answer is $\\boxed{3}$.The answer is: 3\nWait, let me double check this.Sure, let's double-check this step-by-step.\n\nWe are given that \\( c \\) is a root of \\( x^2 + ax + b = 0 \\), and \\( c^2 - 2 \\) is also a root of the equation.\n\n1. Start with the quadratic equation:\n   \\[\n   c^2 + ac + b = 0\n   \\]\n\n2. Since \\( c^2 - 2 \\) is also a root, substitute \\( c^2 - 2 \\) into the equation:\n   \\[\n   (c^2 - 2)^2 + a(c^2 - 2) + b = 0\n   \\]\n\n3. Simplify this equation:\n   \\[\n   (c^2 - 2)^2 + a(c^2 - 2) + b = 0\n   \\]\n   \\[\n   c^4 - 4c^2 + 4 + ac^2 - 2a + b = 0\n   \\]\n\n4. Group like terms together:\n   \\[\n   c^4 + (a - 4)c^2 + (b - 2a + 4) = 0\n   \\]\n\nWe know that \\( c^2 + ac + b = 0 \\). So \\( c^2 \\) is a root of the quadratic equation.\n\n5. Equate coefficients from the simplified form:\n   \\[\n   c^4 + (a - 4)c^2 + (b - 2a + 4) = 0\n   \\]\n   and\n   \\[\n   c^2 + ac + b = 0\n   \\]\n\n6. For \\( c^2 + ac + b = 0 \\) to hold for \\( c^2 - 2 \\), we get:\n   \\[\n   c^2 + a - 4 = 0\n   \\]\n\n7. Solving \\( c^2 + a - 4 = 0 \\) for \\( c^2 \\):\n   \\[\n   c^2 = 4 - a\n   \\]\n\nNow, let's check the possible values of \\( a \\) and \\( b \\):\n\n- If \\( c^2 = 4 - a \\), then substituting \\( c^2 \\) back into \\( c^2 + ac + b = 0 \\):\n  \\[\n  4 - a + a(4 - a) + b =",
+  "boxed_answers": [
+    "3",
+    "2",
+    "0"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "6",
+  "correct": false,
+  "latency_seconds": 91.32162547111511,
+  "k": 3
+}

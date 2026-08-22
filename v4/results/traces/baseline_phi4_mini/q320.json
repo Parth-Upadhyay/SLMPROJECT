@@ -1,0 +1,10 @@
+{
+  "sample_id": 320,
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "predicted_answer": "We know that $\\sin \\angle RPQ = \\frac{7}{25}$. This means that the opposite side is 7 and the hypotenuse is 25. \n\nWe can use the Pythagorean theorem to find the adjacent side:\n\n\\[a^2 + b^2 = c^2\\]\n\nIn this case, $a = 7$, $b = x$, and $c = 25$. So we have:\n\n\\[7^2 + x^2 = 25^2\\]\n\n\\[49 + x^2 = 625\\]\n\n\\[x^2 = 576\\]\n\n\\[x = 24\\]\n\nNow we can find $\\cos \\angle RPS$ using the adjacent side and hypotenuse:\n\n\\[\\cos \\angle RPS = \\frac{adjacent}{hypotenuse} = \\frac{24}{25}\\]\n\nThe answer is: $\\boxed{\\frac{24}{25}}$",
+  "boxed_answer": "\\frac{24}{25}",
+  "ground_truth": "-\\frac{24}{25}",
+  "correct": false,
+  "latency_seconds": 10.818421840667725,
+  "k": 1
+}

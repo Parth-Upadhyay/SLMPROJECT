@@ -1,0 +1,10 @@
+{
+  "sample_id": 344,
+  "question": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous.",
+  "predicted_answer": "To ensure the function \\( f(n) \\) is continuous at \\( n = a \\), the left-hand limit as \\( n \\) approaches \\( a \\) must equal the right-hand limit as \\( n \\) approaches \\( a \\), and both must equal the function value at \\( n = a \\).\n\nGiven the function:\n\n\\[\nf(n) =\n\\begin{cases}\n4n + 3 & \\text{if } n < a, \\\\\n7n - 12 & \\text{if } n \\ge a,\n\\end{cases}\n\\]\n\nwe need to ensure that:\n\n\\[\n\\lim_{n \\to a^-} f(n) = \\lim_{n \\to a^+} f(n) = f(a).\n\\]\n\nFirst, compute the left-hand limit as \\( n \\) approaches \\( a \\):\n\n\\[\n\\lim_{n \\to a^-} f(n) = \\lim_{n \\to a} (4n + 3) = 4a + 3.\n\\]\n\nNext, compute the right-hand limit as \\( n \\) approaches \\( a \\):\n\n\\[\n\\lim_{n \\to a^+} f(n) = \\lim_{n \\to a} (7n - 12) = 7a - 12.\n\\]\n\nFor the function to be continuous at \\( n = a \\), these two limits must be equal and also equal to \\( f(a) \\):\n\n\\[\n4a + 3 = 7a - 12.\n\\]\n\nSolve this equation for \\( a \\):\n\n1. Subtract \\( 4a \\) from both sides:\n   \\[\n   3 = 3a - 12.\n   \\]\n\n2. Add 12 to both sides:\n   \\[\n   15 = 3a.\n   \\]\n\n3. Divide both sides by 3:\n   \\[\n   a = 5.\n   \\]\n\nThus, the value of \\( a \\) that makes the function continuous is \\( a = 5 \\).\n\n\\[\n\\boxed{5}\n\\]",
+  "boxed_answer": "5",
+  "ground_truth": "5",
+  "correct": true,
+  "latency_seconds": 23.59577226638794,
+  "k": 1
+}

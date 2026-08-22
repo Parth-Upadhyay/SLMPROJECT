@@ -1,0 +1,15 @@
+{
+  "sample_id": 276,
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "predicted_answer": "Given the expression $\\sqrt{120-\\sqrt{x}}$, we want this expression to be an integer. Let this integer be $n$, so we have:\n\n$$\\sqrt{120-\\sqrt{x}} = n$$\n\nSquaring both sides, we get:\n\n$$120 - \\sqrt{x} = n^2$$\n\nNow we want to isolate $\\sqrt{x}$:\n\n$$\\sqrt{x} = 120 - n^2$$\n\nSquaring both sides again to get rid of the square root, we have:\n\n$$x = (120 - n^2)^2$$\n\nSince $x$ must be real and nonnegative for the square root to exist, we have:\n\n$$x \\geq 0$$\n\nThis implies that $120 - n^2 \\geq 0$, which further implies that $n^2 \\leq 120$.\n\nThe possible integer values for $n^2$ that are less than or equal to 120 are $0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121$. However, since $121 > 120$, we exclude it. This gives us 11 possible values for $n^2$.\n\nNow, for each possible value of $n^2$, we will find the corresponding $x$ value:\n\n$$x = (120 - n^2)^2$$\n\nThe possible values of $x$ and their corresponding $n$ are as follows:\n\n- For $n^2 = 0$, $x = (120 - 0)^2 = 14400$\n- For $n^2 = 1$, $x = (120 - 1)^2 = 14161$\n- For $n^2 = 4$, $x = (120 - 4)^2 = 13456$\n- For $n^2 = 9$, $x = (120 - 9)^2 = 12321$\n- For $n^2 = 16$, $x = (120 - 16)^2 = 10816$\n- For $n^2 = 25$, $x = (120 - 25)^2 = 9025$\n- For $n^2 = 36$, $x = (120 - 36)^2 = 7056$\n- For $n^2 = 49$, $x = (120 - 49)^2 = 5041$\n- For $n^2 = 64$, $x = (120 - 64)^2 = 3136$\n- For $n^2 = 81$, $x = (120 - 81)^2 = 1521$\n- For $n^2 = 100$, $x = (120 - 100)^2 = 400$\n\nEach of these values of $x$ corresponds to a different integer value of $n$, and since we have found 11 different values of $n^2$ that satisfy the condition, there are $\\boxed{11}$ real values of $x$ for which $\\sqrt{120-\\sqrt{x}}$ is an integer.",
+  "boxed_answers": [
+    "11",
+    "12",
+    "11"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "11",
+  "correct": true,
+  "latency_seconds": 78.86355233192444,
+  "k": 3
+}

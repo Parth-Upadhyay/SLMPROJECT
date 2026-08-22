@@ -1,0 +1,15 @@
+{
+  "sample_id": 372,
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "predicted_answer": "Let's denote the measure of angle BAC as x.\nWe know that AD = BD = CD.\nTherefore, triangle ADB is isosceles, and angle ADB = angle ABD = 40 degrees.\nSince the sum of angles in a triangle is 180 degrees, we have x + 40 + 40 = 180.\nSimplifying this equation, we get x + 80 = 180.\nSubtracting 80 from both sides, we have x = 100.\nTherefore, the measure of angle BAC is $\\boxed{100^\\circ}$.\nThe answer is: 100\nWait, let me double check this.Let's go through the problem step by step to ensure accuracy.\n\nGiven:\n- \\( AD = BD = CD \\)\n- \\(\\angle BCA = 40^\\circ\\)\n\nWe are asked to find the measure of \\(\\angle BAC\\).\n\n1. Since \\( AD = BD = CD \\), triangle \\( ADB \\) is isosceles, making \\(\\angle ADB = \\angle ABD\\).\n2. We also know that \\( D \\) is a common point and forms equal angles with \\( A \\) and \\( B \\).\n3. The given angle \\(\\angle BCA = 40^\\circ\\).\n\nFirst, let's consider triangle \\( BCD \\):\n- Since \\( BD = CD \\), triangle \\( BCD \\) is isosceles.\n- Thus, \\(\\angle BDC = \\angle BCD\\).\n\nSince the angles in a triangle sum to \\( 180^\\circ \\), we have:\n\\[\n\\angle BCD + \\angle BDC + \\angle DBC = 180^\\circ\n\\]\nGiven \\(\\angle BCA = 40^\\circ\\) and \\(\\angle BCD = \\angle BDC\\), let \\(\\angle BCD = \\angle BDC = y\\).\n\nSo,\n\\[\ny + y + 40^\\circ = 180^\\circ\n\\]\n\\[\n2y + 40^\\circ = 180^\\circ\n\\]\nSubtracting 40\u00b0 from both sides,\n\\[\n2y = 140^\\circ\n\\]\nDividing both sides by 2,\n\\[\ny = 70^\\circ\n\\]\nThus, \\(\\angle BCD = \\angle BDC = 70^\\circ\\).\n\nNext, let's consider triangle \\( ADB \\):\n- We know \\(\\angle ABD = 40^\\circ\\) from above.\n- Since \\( AD = BD \\), triangle \\( ADB \\) is isosceles, and \\(\\angle BAD = \\angle ABD = 40^\\circ\\).\n\nSince the angles in a triangle sum to \\( 180^\\circ \\), we have for triangle \\( ABD \\):\n\\[\n\\angle BAD + \\angle ABD + \\angle ADB = 180^\\circ\n\\]\n\\[\nx + 40^\\circ + 40^\\circ = 180^\\circ\n\\]\n\\[\nx + 80^\\circ = 180^\\circ\n\\]\nSubtracting 80\u00b0 from both sides,\n\\[\nx =",
+  "boxed_answers": [
+    "100^\\circ",
+    "110^\\circ",
+    "80^\\circ"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "90^\\circ",
+  "correct": false,
+  "latency_seconds": 74.77700161933899,
+  "k": 3
+}

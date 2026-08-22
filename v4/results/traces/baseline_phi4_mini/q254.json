@@ -1,0 +1,10 @@
+{
+  "sample_id": 254,
+  "question": "Pat is to select six cookies from a tray containing only chocolate chip, oatmeal, and peanut butter cookies. There are at least six of each of these three kinds of cookies on the tray. How many different assortments of six cookies can be selected? (Note that cookies of the same type are not distinguishable.)",
+  "predicted_answer": "To solve the problem, we need to determine the number of ways to select six cookies from three types (chocolate chip, oatmeal, and peanut butter) such that at least six cookies of each type are available. Since the cookies of the same type are not distinguishable, we need to find the number of combinations of selecting 6 cookies from 3 types, which can be represented using the stars and bars combinatorial method.\n\nThe general formula for the number of ways to distribute \\( n \\) indistinguishable items (cookies) into \\( k \\) distinguishable boxes (types of cookies) is given by:\n\n\\[\n\\binom{n+k-1}{k-1}\n\\]\n\nIn this problem:\n- \\( n = 6 \\) (the total number of cookies)\n- \\( k = 3 \\) (the three types of cookies)\n\nPlugging the values into the formula, we get:\n\n\\[\n\\binom{6+3-1}{3-1} = \\binom{8}{2}\n\\]\n\nNext, we calculate \\( \\binom{8}{2} \\):\n\n\\[\n\\binom{8}{2} = \\frac{8!}{2!(8-2)!} = \\frac{8!}{2! \\cdot 6!}\n\\]\n\nWe know that \\( 8! = 8 \\times 7 \\times 6! \\). Thus, we can cancel out \\( 6! \\) from the numerator and the denominator:\n\n\\[\n\\binom{8}{2} = \\frac{8 \\times 7 \\times 6!}{2! \\times 6!} = \\frac{8 \\times 7}{2!} = \\frac{8 \\times 7}{2 \\times 1} = \\frac{56}{2} = 28\n\\]\n\nTherefore, the number of different assortments of six cookies that can be selected from three types is:\n\n\\[\n\\boxed{28}\n\\]",
+  "boxed_answer": "28",
+  "ground_truth": "28",
+  "correct": true,
+  "latency_seconds": 20.993285179138184,
+  "k": 1
+}

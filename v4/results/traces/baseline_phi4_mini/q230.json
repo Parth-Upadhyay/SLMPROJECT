@@ -1,0 +1,10 @@
+{
+  "sample_id": 230,
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "predicted_answer": "We start by squaring the first equation:\n$(a + b + c + d + e)^2 = 8^2 = 64.$\nExpanding this, we get:\n$a^2 + b^2 + c^2 + d^2 + e^2 + 2(ab + ac + ad + ae + bc + bd + be + cd + ce + de) = 64.$\nSubstituting $a^2 + b^2 + c^2 + d^2 + e^2 = 16$ into the equation above, we have:\n$16 + 2(ab + ac + ad + ae + bc + bd + be + cd + ce + de) = 64.$\nSimplifying, we get:\n$2(ab + ac + ad + ae + bc + bd + be + cd + ce + de) = 48.$\nDividing by 2, we have:\n$ab + ac + ad + ae + bc + bd + be + cd + ce + de = 24.$\nNow, we want to maximize $e$. Note that each term in the above expression is nonnegative (since they are products of real numbers). Therefore, the maximum value of $e$ occurs when all other terms are 0.\nIn other words, we want to find the values of $a,$ $b,$ $c,$ and $d$ such that $ab + ac + ad + ae + bc + bd + cd = 0$ and $e = 24$.\nNote that if $e = 24$, then $a + b + c + d = 8 - 24 = -16$.\nAlso, if $e = 24$, then $a^2 + b^2 + c^2 + d^2 = 16 - 24^2 = -536.$\nHowever, this is not possible, as squares of real numbers cannot be negative.\nTherefore, there are no real numbers $a,$ $b,$ $c,$ $d,$ $e$ that satisfy the given conditions.\nThus, the maximum value of $e$ is $\\boxed{0}$.\nThe answer is: 0",
+  "boxed_answer": "0",
+  "ground_truth": "\\frac{16}{5}",
+  "correct": false,
+  "latency_seconds": 21.996347904205322,
+  "k": 1
+}

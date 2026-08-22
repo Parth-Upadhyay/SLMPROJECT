@@ -1,0 +1,15 @@
+{
+  "sample_id": 354,
+  "question": "The sum of 27 consecutive positive integers is $3^7$. What is their median?",
+  "predicted_answer": "To determine the median of a sequence of 27 consecutive positive integers whose sum equals \\(3^7\\), we can follow these steps:\n\n1. **Sum of Consecutive Integers**: Let the first integer in the sequence be \\(a\\). Then the sequence can be represented as \\(a, a+1, a+2, \\ldots, a+26\\).\n\n2. **Sum Formula**: The sum of these 27 consecutive integers can be expressed as:\n   \\[\n   \\sum_{i=0}^{26} (a + i) = 27a + \\sum_{i=0}^{26} i\n   \\]\n   where \\(\\sum_{i=0}^{26} i\\) is the sum of the first 27 natural numbers starting from 0, which can be computed using the formula for the sum of an arithmetic series:\n   \\[\n   \\sum_{i=0}^{26} i = \\frac{26 \\times (26 + 1)}{2} = \\frac{26 \\times 27}{2} = 351\n   \\]\n\n3. **Given Sum**: We know this sum equals \\(3^7\\):\n   \\[\n   27a + 351 = 3^7\n   \\]\n   First, calculate \\(3^7\\):\n   \\[\n   3^7 = 2187\n   \\]\n\n4. **Solve for \\(a\\)**:\n   \\[\n   27a + 351 = 2187\n   \\]\n   Subtract 351 from both sides:\n   \\[\n   27a = 2187 - 351\n   \\]\n   \\[\n   27a = 1836\n   \\]\n   Divide both sides by 27:\n   \\[\n   a = \\frac{1836}{27} = 68\n   \\]\n\n5. **Median of the Sequence**: For a sequence of 27 consecutive integers starting from \\(a\\), the median is the 14th term (since 27 is odd, the median is the middle term). The 14th term can be found as:\n   \\[\n   a + 13 = 68 + 13 = 81\n   \\]\n\nThus, the median of this sequence of 27 consecutive positive integers is \\(\\boxed{81}\\).",
+  "boxed_answers": [
+    "81",
+    "729",
+    "81"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "81",
+  "correct": true,
+  "latency_seconds": 77.59997415542603,
+  "k": 3
+}

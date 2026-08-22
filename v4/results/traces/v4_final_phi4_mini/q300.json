@@ -1,0 +1,15 @@
+{
+  "sample_id": 300,
+  "question": "Four distinct circles are drawn in a plane. What is the maximum number of points where at least two of the circles intersect?",
+  "predicted_answer": "We can reason through this problem step by step:\n\n1. Two circles can intersect at most at two points.\n2. With three circles, you can pair them up in C(3, 2) = 3 ways (as determined by the combination formula C(n, k) = n! / [k!(n - k)!], where \"!\" denotes factorial).\n3. Each pair of circles can intersect at two points, so this gives us 2 * 3 = 6 intersection points for the first three circles.\n4. Now, we introduce the fourth circle. This fourth circle can intersect each of the first three circles at most two new points each.\n\nTherefore, the fourth circle can add up to 2 * 3 = 6 new intersection points with the existing circles.\n\nAdding these up, the maximum number of intersection points is 6 (from the first three circles) + 6 (from the fourth circle) = 12.\n\nSo, the final answer is boxed as follows:\n\n\\boxed{12}",
+  "boxed_answers": [
+    "12",
+    "15",
+    "12"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "12",
+  "correct": true,
+  "latency_seconds": 48.95390295982361,
+  "k": 3
+}

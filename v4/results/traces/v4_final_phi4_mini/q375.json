@@ -1,0 +1,15 @@
+{
+  "sample_id": 375,
+  "question": "If $A$ is the sum of the positive divisors of $500$, what is the sum of the distinct prime divisors of $A$?",
+  "predicted_answer": "Step 1: Prime factorize 500.\nWe have \\(500 = 2^2 \\times 5^3\\).\n\nStep 2: Find the sum of divisors formula for each prime factor.\nFor a prime factor \\(p^k\\), the sum of divisors formula is \\(\\sigma(p^k) = 1 + p + p^2 + \\ldots + p^k\\).\n\nApplying this to our prime factors, we get:\n\\(\\sigma(2^2) = 1 + 2 + 4 = 7\\),\n\\(\\sigma(5^3) = 1 + 5 + 25 + 125 = 156\\).\n\nStep 3: Multiply the sums of divisors for each prime factor.\nNow we multiply the sums of divisors for \\(2^2\\) and \\(5^3\\) to find the sum of divisors for 500.\nSo, \\(A = \\sigma(2^2) \\times \\sigma(5^3) = 7 \\times 156 = 1092\\).\n\nStep 4: Find the sum of distinct prime divisors of $A$.\nPrime factorize $A = 1092$.\nWe can start by dividing by 2: \\(1092 \u00f7 2 = 546\\),\nThen divide 546 by 2 again: \\(546 \u00f7 2 = 273\\),\n273 is not divisible by 2, but it is divisible by 3: \\(273 \u00f7 3 = 91\\),\n91 is not divisible by 3, but it is divisible by 7: \\(91 \u00f7 7 = 13\\).\n\nSo, the prime factorization of $A = 1092$ is $2^2 \\times 3 \\times 7 \\times 13$.\n\nStep 5: Sum up the distinct prime factors.\nThe distinct prime factors of $A$ are 2, 3, 7, and 13.\nTheir sum is \\(2 + 3 + 7 + 13 = 25\\).\n\nFinal answer: The sum of the distinct prime divisors of $A$ is $\\boxed{25}$.",
+  "boxed_answers": [
+    "25",
+    "25",
+    "25"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "25",
+  "correct": true,
+  "latency_seconds": 98.62404942512512,
+  "k": 3
+}

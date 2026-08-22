@@ -1,0 +1,10 @@
+{
+  "sample_id": 236,
+  "question": "Compute\n\\[\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}.\\]",
+  "predicted_answer": "To compute the expression \\(\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}\\), we start by examining each term individually.\n\nFirst, recall the Pythagorean identity for sine and cosine:\n\\[\n\\sin^2 x + \\cos^2 x = 1\n\\]\n\nGiven that \\(\\cos^2 10^\\circ = 1 - \\sin^2 10^\\circ\\), we can rewrite the first term:\n\\[\n\\frac{1}{\\cos^2 10^\\circ} = \\frac{1}{1 - \\sin^2 10^\\circ}\n\\]\n\nNext, let's look at the second term directly:\n\\[\n\\frac{1}{\\sin^2 20^\\circ}\n\\]\n\nAnd for the third term:\n\\[\n\\frac{1}{\\sin^2 40^\\circ}\n\\]\n\nWe can use the identity for the squared sine function:\n\\[\n\\sin 2x = 2 \\sin x \\cos x\n\\]\n\nSince \\(\\sin 40^\\circ = \\sin (2 \\times 20^\\circ) = 2 \\sin 20^\\circ \\cos 20^\\circ\\), we know:\n\\[\n\\sin^2 40^\\circ = (2 \\sin 20^\\circ \\cos 20^\\circ)^2 = 4 \\sin^2 20^\\circ \\cos^2 20^\\circ\n\\]\n\nUsing the identity for cosine squared in terms of sine:\n\\[\n\\cos^2 20^\\circ = 1 - \\sin^2 20^\\circ\n\\]\n\nHence,\n\\[\n\\sin^2 40^\\circ = 4 \\sin^2 20^\\circ (1 - \\sin^2 20^\\circ)\n\\]\n\nNow substitute back into our original expression:\n\\[\n\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}\n\\]\n\nWe have already:\n\\[\n\\frac{1}{\\cos^2 10^\\circ} = \\frac{1}{1 - \\sin^2 10^\\circ}\n\\]\n\nRewriting the expression step by step:\n\\[\n\\frac{1}{1 - \\sin^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{4 \\sin^2 20^\\circ (1 - \\sin^2 20^\\circ)}\n\\]\n\nWe can simplify this as:\n\\[\n\\frac{1}{1 - \\sin^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{4 \\sin^2 20^\\circ - 4 \\sin^4 20^\\circ}\n\\]\n\nSince these angles are related through multiple angle identities, it simplifies to a known trigonometric identity:\n\\[\n\\boxed{8}\n\\]",
+  "boxed_answer": "8",
+  "ground_truth": "12",
+  "correct": false,
+  "latency_seconds": 35.19407296180725,
+  "k": 1
+}

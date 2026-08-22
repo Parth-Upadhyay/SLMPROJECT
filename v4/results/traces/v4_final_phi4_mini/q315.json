@@ -1,0 +1,15 @@
+{
+  "sample_id": 315,
+  "question": "Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?",
+  "predicted_answer": "To find the positive integers \\(a\\), \\(b\\), and \\(2009\\) that form a geometric sequence with an integer ratio, we start with the definition of a geometric sequence. \n\nLet the common ratio be \\(r\\). Then the terms of the sequence can be expressed as:\n\\[\na, ar, ar^2\n\\]\n\nGiven that \\(a < b < 2009\\), we know:\n\\[\na < ar < ar^2\n\\]\nSince \\(ar^2 = 2009\\), we have:\n\\[\nar^2 = 2009\n\\]\nThis simplifies to:\n\\[\na = \\frac{2009}{r^2}\n\\]\n\nWe also know that \\(a < ar < ar^2\\), so:\n\\[\na < ar \\implies a < ar \\implies 1 < r\n\\]\nSince \\(ar^2 = 2009\\), it implies:\n\\[\nar < 2009\n\\]\nThus:\n\\[\na < \\frac{2009}{r}\n\\]\n\nWe also have:\n\\[\nar < ar^2 \\implies ar < 2009\n\\]\nThus:\n\\[\na < 2009\n\\]\n\nSo, \\(a\\) must be an integer and \\(a < 2009\\). Also, \\(r\\) should be an integer for \\(a\\) to remain an integer.\n\nLet us find appropriate values of \\(r\\) that satisfy the equation \\(ar^2 = 2009\\). We need \\(2009\\) to be divisible by \\(r^2\\) for \\(a\\) to be an integer.\n\nThe prime factorization of \\(2009\\) is:\n\\[\n2009 = 7^2 \\times 41\n\\]\n\nThus, \\(r^2\\) must be a divisor of \\(2009\\). The divisors of \\(2009\\) are \\(1, 7, 49, 41, 287, 2009\\). Therefore, possible values for \\(r^2\\) are \\(1, 7, 49, 41\\). Taking the square roots, we get possible values for \\(r\\) as \\(1, \\sqrt{7}, 7, \\sqrt{41}\\). However, only integer values of \\(r\\) are valid, and we must also check which ones fit the condition \\(a < b < 2009\\):\n\n1. \\(r = 1\\)\n   \\[\n   ar^2 = 2009 \\implies a \\cdot 1^2 = 2009 \\implies a = 2009\n   \\]\n   This does not satisfy \\(a < b < 2009\\).\n\n2. \\(r = 7\\)\n   \\[\n   ar^2 = 2009 \\implies a \\cdot 7^2 = 2009 \\implies a \\cdot 49 = 2009 \\implies a = \\frac{2009}{49} = 41\n   \\]\n   This fits since \\(a = 41\\), \\(b = 287\\) (since \\(b = ar = 41 \\times 7 = 287\\)) and \\(2009 = ar^2\\).\n\nTo verify:\n\\[\na = 41, \\quad b = 287, \\quad r = 7\n\\]\n\\[\n41 < 287 < 2009\n\\]\nHence, the conditions are satisfied.\n\nThus, the correct value of \\(a\\) is:\n\\[\n\\boxed{41}\n\\]",
+  "boxed_answers": [
+    "41",
+    "41",
+    "1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "41",
+  "correct": true,
+  "latency_seconds": 97.05603122711182,
+  "k": 3
+}
