@@ -1,0 +1,15 @@
+{
+  "sample_id": 10,
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "predicted_answer": "To find the least positive integer multiple of 30 that consists only of the digits 0 and 2, we need to ensure that the number meets the following conditions:\n\n1. It must be divisible by 30, which means it must be divisible by both 3 and 10.\n2. Since the number must consist only of the digits 0 and 2, we can ignore numbers that start with 0 because they wouldn't be positive integers.\n3. For the number to be divisible by 10, it must end in 0.\n\nFor a number to be divisible by 3, the sum of its digits must be divisible by 3. As we are only using the digits 0 and 2, the sum of the digits must be a multiple of 3. The smallest digit sum that is a multiple of 3 and uses only the digits 0 and 2 is 2 + 2 = 4 (which is not divisible by 3), or 2 + 2 + 2 = 6 (which is divisible by 3). We can keep adding 2s to achieve the next multiple of 3 (9), but since we want the least positive integer that meets the criteria, let's start with the smallest multiple of 3 which is 6.\n\nSo, the smallest number made up of the digits 0 and 2 that is divisible by 3 and ends with 0 (to ensure divisibility by 10) is 220.\n\nLet's check if 220 meets all the criteria:\n- Divisible by 10: Yes, it ends in 0.\n- Divisible by 3: 2 + 2 + 0 = 4, which is not divisible by 3. We need to add more 2s.\n- Divisible by 30: We must add more 2s until the sum of the digits is a multiple of 3.\n\nAdding another 2 gives us 222, which now sums to 4 + 2 = 6, a multiple of 3. So 222 meets the divisibility rules for both 3 and 10.\n\nTherefore, the least positive integer multiple of 30 that can be written with only the digits 0 and 2 is \\boxed{222}.\nWait, let me double check this.Apologies for the confusion earlier. Let's re-evaluate step by step to ensure we correctly find the least positive integer multiple of 30 that consists only of the digits 0 and 2.\n\n1. **Divisibility by 10**: The number must end in 0.\n2. **Divisibility by 3**: The sum of the digits must be a multiple of 3.\n3. **Divisibility by 30**: The number must be divisible by both 10 and 3.\n\nGiven the digits 0 and 2, let's check possible combinations:\n\n- 20 is not divisible by 30 (not divisible by 10).\n- 220:\n  - Ends in 0 (divisible by 10).\n  - Sum of digits: 2 + 2 + 0 = 4 (not divisible by 3).\n\nNext combination:\n- 202:\n  - Ends in 0 (divisible by 10).\n  - Sum of digits: 2 + 0 + 2 = 4 (not divisible by 3).\n\nNext combination:\n- 222:\n  - Ends in 0 (divisible by 10).\n  - Sum of digits: 2 + 2 + 2 = 6 (divisible by 3).\n\n222 meets both criteria:\n- Divisible by 10: Yes.\n- Divisible by 3: Yes (sum of digits = 6).\n- Divisible by 30: Yes (since it meets both 10 and 3).\n\nThus, the least positive integer multiple of 30 that can be written with only the digits 0 and 2 is indeed \\boxed{222}.",
+  "boxed_answers": [
+    "222",
+    "2220",
+    "22200"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "2220",
+  "correct": false,
+  "latency_seconds": 74.07563519477844,
+  "k": 3
+}

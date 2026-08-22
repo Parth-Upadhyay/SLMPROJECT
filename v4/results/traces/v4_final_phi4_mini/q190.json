@@ -1,0 +1,15 @@
+{
+  "sample_id": 190,
+  "question": "Paul and Jesse each choose a number at random from the first six primes. What is the probability that the sum of the numbers they choose is even?",
+  "predicted_answer": "Let's first list the first six prime numbers: 2, 3, 5, 7, 11, 13. \n\nThe key to solving this problem is understanding the parity (evenness or oddness) of numbers. The only even prime number is 2, and all other primes are odd. \n\nWhen you add an even number and an odd number, the sum is odd. When you add two even numbers, the sum is even. When you add two odd numbers, the sum is also even. \n\nPaul has a 1/6 chance of choosing 2 (the only even prime), and a 5/6 chance of choosing an odd prime (3, 5, 7, 11, 13). \n\nJesse also has a 1/6 chance of choosing 2, and a 5/6 chance of choosing an odd prime.\n\nFor the sum of their chosen numbers to be even, either both must choose 2 (even + even = even), or both must choose an odd prime (odd + odd = even).\n\nThe probability that Paul chooses 2 is 1/6, and the probability that Jesse chooses 2 is also 1/6. Since these are independent events, the probability that both choose 2 is (1/6) * (1/6) = 1/36.\n\nThe probability that Paul chooses an odd prime is 5/6, and the probability that Jesse chooses an odd prime is also 5/6. The probability that both choose an odd prime is (5/6) * (5/6) = 25/36.\n\nTo find the total probability that the sum is even, we add the probability that both choose 2 to the probability that both choose an odd prime:\n\nTotal probability = Probability(Both choose 2) + Probability(Both choose odd primes)\nTotal probability = (1/36) + (25/36)\nTotal probability = 26/36\n\nThis fraction can be simplified by dividing both the numerator and denominator by their greatest common divisor, which is 2:\n\nTotal probability = 26/36 \u00f7 2/2\nTotal probability = 13/18\n\nSo the final answer is:\n\n\\boxed{\\frac{13}{18}}\n\nThe answer is: \\frac{13}{18}.",
+  "boxed_answers": [
+    "\\frac{13}{18}",
+    "\\frac{13}{18}",
+    "\\frac{5}{36}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "\\frac{13}{18}",
+  "correct": true,
+  "latency_seconds": 62.93305015563965,
+  "k": 3
+}

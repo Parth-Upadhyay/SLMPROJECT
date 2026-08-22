@@ -1,0 +1,15 @@
+{
+  "sample_id": 149,
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "predicted_answer": "Let's denote Rosa's age as \\( R \\). According to the problem, we have the following conditions:\n\n1. \\( R \\equiv 1 \\mod 2 \\)\n2. \\( R \\equiv 1 \\mod 3 \\)\n3. \\( R \\equiv 1 \\mod 4 \\)\n4. \\( R \\equiv 1 \\mod 6 \\)\n5. \\( R \\equiv 0 \\mod 7 \\)\n6. \\( R < 75 \\)\n\nFrom the first four congruences, we can see that Rosa's age leaves a remainder of 1 when divided by 2, 3, 4, and 6. This means that Rosa's age is 1 more than a common multiple of 2, 3, 4, and 6. To find this common multiple, we need to find the least common multiple (LCM) of 2, 3, 4, and 6.\n\nThe LCM of 2, 3, 4, and 6 is 12 because:\n- 2 = \\( 2^1 \\)\n- 3 = \\( 3^1 \\)\n- 4 = \\( 2^2 \\)\n- 6 = \\( 2^1 \\cdot 3^1 \\)\n\nThe LCM is the product of the highest powers of all prime factors present in the numbers: \\( 2^2 \\cdot 3^1 = 4 \\cdot 3 = 12 \\).\n\nSo, Rosa's age \\( R \\) is 1 more than a multiple of 12. We can write this as:\n\\( R = 12k + 1 \\), where \\( k \\) is a non-negative integer.\n\nNow, from the fifth condition, we know that \\( R \\) is divisible by 7. Since \\( R \\) is 1 more than a multiple of 12, it must be at least 13. We can check multiples of 12 plus 1 to see which one is divisible by 7 and less than 75.\n\nLet's start with \\( k = 1 \\):\n\\( R = 12 \\cdot 1 + 1 = 13 \\) (Not divisible by 7)\n\nLet's try \\( k = 2 \\):\n\\( R = 12 \\cdot 2 + 1 = 25 \\) (Not divisible by 7)\n\nLet's try \\( k = 3 \\):\n\\( R = 12 \\cdot 3 + 1 = 37 \\) (Not divisible by 7)\n\nLet's try \\( k = 4 \\):\n\\( R = 12 \\cdot 4 + 1 = 49 \\) (Divisible by 7)\n\n49 is less than 75 and is divisible by 7. Therefore, Rosa's age is 49 years old.\n\n\\boxed{49}",
+  "boxed_answers": [
+    "49",
+    "20",
+    "49"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "49",
+  "correct": true,
+  "latency_seconds": 89.38273406028748,
+  "k": 3
+}

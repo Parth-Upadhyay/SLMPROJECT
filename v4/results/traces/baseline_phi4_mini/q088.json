@@ -1,0 +1,10 @@
+{
+  "sample_id": 88,
+  "question": "Consider the function \\[ f(x) =\n\\begin{cases}\nax^2 & \\text{if } x \\geq a,\\\\\nax +2a& \\text{if } x <a,\n\\end{cases}\n\\]where $a$ is some number.\n\nWhat is the largest value of $a$ such that the graph of $y=f(x)$ intersects every horizontal line at least once?",
+  "predicted_answer": "The graph of $y=f(x)$ intersects every horizontal line at least once if the graph is continuous and $f(a) = f(a + \\epsilon)$ for any $\\epsilon > 0$.\n\nFor $x \\geq a$, $f(x) = ax^2$.\n\nFor $x < a$, $f(x) = ax + 2a$.\n\nFor $f(a) = f(a + \\epsilon)$, we have $a(a^2) = a(a + \\epsilon) + 2a$.\n\nSimplifying this equation, we get $a^3 - a^2 - a\\epsilon - 2a = 0$.\n\nSince the equation must hold for all $\\epsilon > 0$, we can choose $\\epsilon = 1$. Then we get $a^3 - a^2 - a - 2a = 0$.\n\nFactoring out $a$, we get $a(a^2 - a - 3) = 0$.\n\nThe roots of $a^2 - a - 3 = 0$ are $a = -1 \\pm \\sqrt{4}$.\n\nThe largest root is $a = -1 + \\sqrt{4}$.\n\nTherefore, the largest value of $a$ such that the graph of $y=f(x)$ intersects every horizontal line at least once is $\\boxed{-1 + \\sqrt{4}}$.The answer is: -1+sqrt{4}",
+  "boxed_answer": "-1 + \\sqrt{4}",
+  "ground_truth": "2",
+  "correct": false,
+  "latency_seconds": 15.793013095855713,
+  "k": 1
+}

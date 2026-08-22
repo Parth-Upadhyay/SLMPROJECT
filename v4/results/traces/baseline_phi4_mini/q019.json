@@ -1,0 +1,10 @@
+{
+  "sample_id": 19,
+  "question": "Let $a$ be a positive real number such that all the roots of\n\\[x^3 + ax^2 + ax + 1 = 0\\]are real.  Find the smallest possible value of $a.$",
+  "predicted_answer": "Let $r,$ $s,$ and $t$ be the roots of $x^3 + ax^2 + ax + 1 = 0.$  Then\n\\[r^3 + ar^2 + ar + 1 = s^3 + as^2 + as + 1 = t^3 + at^2 + at + 1 = 0.\\]Thus\n\\[r^3 + s^3 + t^3 = -a(r^2 + s^2 + t^2) - a(r + s + t) - 3.\\]Then by Vieta,\n\\begin{align*}\nr^3 + s^3 + t^3 &= -a(r^2 + s^2 + t^2) - a(r + s + t) - 3 \\\\\n&= -a(r^2 + s^2 + t^2) - a(-a) - 3 \\\\\n&= -a(r^2 + s^2 + t^2) + a^2 - 3.\n\\end{align*}Using the identity $r^3 + s^3 + t^3 - 3rst = (r + s + t)(r^2 + s^2 + t^2 - rs - rt - st)$, we get\n\\begin{align*}\na^2 - 3 - 3(-1) &= (r + s + t)(r^2 + s^2 + t^2 - rs - rt - st) \\\\\na^2 &= (r + s + t)(r^2 + s^2 + t^2 - rs - rt - st) \\\\\na^2 &= (r + s + t)(r - s)^2 + (r + s + t)(r - t)^2 + (r + s + t)(s - t)^2.\n\\end{align*}Since $r,$ $s,$ and $t$ are real, $a^2$ is nonnegative.  Therefore,\n\\[0 = (r + s + t)(r - s)^2 + (r + s + t)(r - t)^2 + (r + s + t)(s - t)^2.\\]Since $r + s + t = -a,$ we can divide both sides of the equation by $-a$ (which is nonzero because $a$ is positive), giving\n\\[(r - s)^2 + (r - t)^2 + (s - t)^2 = 0.\\]Since each square is nonnegative, this means $r = s = t.$  Then the original polynomial becomes $x^3 + ax^2 + ax + 1 = (x + 1)^3 = 0,$ whose roots are $r = s = t = -1,$ so $a = -(-1) - 1 = 0.$\n\nHowever, since the problem asks us to find the smallest possible value of $a,$ we must subtract $1$ from $0.$  Therefore, the smallest possible value of $a$ is $\\boxed{0}.$\n\nThe answer is: 0",
+  "boxed_answer": "0",
+  "ground_truth": "3",
+  "correct": false,
+  "latency_seconds": 32.43002486228943,
+  "k": 1
+}

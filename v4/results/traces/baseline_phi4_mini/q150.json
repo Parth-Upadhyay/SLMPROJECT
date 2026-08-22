@@ -1,0 +1,10 @@
+{
+  "sample_id": 150,
+  "question": "For every positive integer $n$, let $\\text{mod}_5 (n)$ be the remainder obtained when $n$ is divided by 5. Define a function $f: \\{0,1,2,3,\\dots\\} \\times \\{0,1,2,3,4\\} \\to \\{0,1,2,3,4\\}$ recursively as follows:\n\n\\[f(i,j) = \\begin{cases}\\text{mod}_5 (j+1) & \\text{ if } i = 0 \\text{ and } 0 \\le j \\le 4 \\text{,}\\\\ f(i-1,1) & \\text{ if } i \\ge 1 \\text{ and } j = 0 \\text{, and} \\\\ f(i-1, f(i,j-1)) & \\text{ if } i \\ge 1 \\text{ and } 1 \\le j \\le 4. \\end{cases}\\]What is $f(2015,2)$?",
+  "predicted_answer": "To solve for $f(2015,2)$, let's start by examining the base case and the recursive definition of the function $f(i,j)$.\n\nBase case:\n- $f(0,j) = \\text{mod}_5 (j+1)$ for $0 \\le j \\le 4$.\n\nRecursive definition:\n- If $i \\ge 1$ and $j = 0$, then $f(i,j) = f(i-1,1)$.\n- If $i \\ge 1$ and $1 \\le j \\le 4$, then $f(i,j) = f(i-1, f(i,j-1))$.\n\nWe are interested in $f(2015,2)$. According to the recursive definition, we have:\n\n$f(2015,2) = f(2014, f(2015,1))$\n\nNext, we need to find $f(2015,1)$:\n\n$f(2015,1) = f(2014, f(2015,0))$\n\nNow we need to find $f(2015,0)$:\n\n$f(2015,0) = f(2014,1)$ (since $j=0$)\n\nWe can continue this process, but we notice a pattern emerging. We can express $f(i,j)$ recursively as follows:\n\n$f(i,j) = f(i-1, f(i,j-1))$\n\nThis means we keep reducing the problem to smaller instances until we reach the base case. Let's find the first few terms:\n\n- $f(0,2) = \\text{mod}_5(2+1) = \\text{mod}_5(3) = 3$\n- $f(1,2) = f(0, f(1,1)) = f(0, f(1,1)) = f(0, f(1,0)) = f(0,1) = 1$\n- $f(2,2) = f(1, f(2,1)) = f(1, f(1, f(2,0))) = f(1, f(1, f(1,1))) = f(1, f(1,1)) = f(1,1) = 1$\n- $f(3,2) = f(2, f(3,1)) = f(2, f(2, f(3,0))) = f(2, f(2, f(2,1))) = f(2, f(2,1)) = f(2,1) = 1$\n- $f(4,2) = f(3, f(4,1)) = f(3, f(3, f(4,0))) = f(3, f(3, f(3,1))) = f(3, f(3,1)) = f(3,1) = 1$\n\nFrom this, we can see that for any $i \\ge 1$, $f(i,2) = 1$.\n\nTherefore, $f(2015,2) = 1$.\n\nSo the final answer is \\boxed{1}.",
+  "boxed_answer": "1",
+  "ground_truth": "1",
+  "correct": true,
+  "latency_seconds": 34.748257637023926,
+  "k": 1
+}

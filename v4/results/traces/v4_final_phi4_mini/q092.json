@@ -1,0 +1,15 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "To solve this problem, we need to use the binomial probability formula. The binomial probability formula is given by:\n\n\\[ P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k} \\]\n\nwhere:\n- \\( n \\) is the number of trials (islands in this case),\n- \\( k \\) is the number of successes (islands with treasure),\n- \\( p \\) is the probability of success on an individual trial (chance of treasure on an island),\n- \\( \\binom{n}{k} \\) is the binomial coefficient.\n\nGiven:\n- \\( n = 7 \\) (seven islands),\n- \\( k = 4 \\) (exactly 4 islands with treasure),\n- \\( p = \\frac{1}{5} \\) (chance of treasure on an island).\n\nFirst, we calculate the binomial coefficient \\( \\binom{7}{4} \\):\n\n\\[ \\binom{7}{4} = \\frac{7!}{4!(7-4)!} = \\frac{7!}{4! \\cdot 3!} = \\frac{7 \\cdot 6 \\cdot 5 \\cdot 4!}{4! \\cdot 3 \\cdot 2 \\cdot 1} = \\frac{7 \\cdot 6 \\cdot 5}{3 \\cdot 2 \\cdot 1} = 35 \\]\n\nNext, we calculate \\( p^k \\) and \\( (1-p)^{n-k} \\):\n\n\\[ p^k = \\left( \\frac{1}{5} \\right)^4 = \\frac{1}{625} \\]\n\n\\[ (1-p)^{n-k} = \\left( 1 - \\frac{1}{5} \\right)^{7-4} = \\left( \\frac{4}{5} \\right)^3 = \\left( \\frac{4}{5} \\right) \\cdot \\left( \\frac{4}{5} \\right) \\cdot \\left( \\frac{4}{5} \\right) = \\frac{64}{125} \\]\n\nNow we plug these values into the binomial probability formula:\n\n\\[ P(X = 4) = \\binom{7}{4} \\cdot p^4 \\cdot (1-p)^{7-4} \\]\n\n\\[ P(X = 4) = 35 \\cdot \\frac{1}{625} \\cdot \\frac{64}{125} \\]\n\nWe multiply these values together:\n\n\\[ P(X = 4) = 35 \\cdot \\frac{1}{625} \\cdot \\frac{64}{125} = 35 \\cdot \\frac{64}{625 \\cdot 125} = 35 \\cdot \\frac{64}{78125} = \\frac{35 \\cdot 64}{78125} = \\frac{2240}{78125} \\]\n\nFinally, we simplify the fraction:\n\n\\[ \\frac{2240}{78125} = \\frac{2240 \\div 5}{78125 \\div 5} = \\frac{448}{15625} \\]\n\nSo the probability that exactly 4 of the islands have treasure is:\n\n\\[ \\boxed{\\frac{448}{15625}} \\]\nWait, let me double check this.I reviewed the calculation and everything appears to be correct. The final probability that exactly 4 of the 7 islands have treasure is indeed:\n\n\\[ \\boxed{\\frac{448}{15625}} \\]",
+  "boxed_answers": [
+    "\\frac{448}{15625}",
+    "0.0288",
+    "\\frac{2240}{78125}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": true,
+  "latency_seconds": 87.94974660873413,
+  "k": 3
+}

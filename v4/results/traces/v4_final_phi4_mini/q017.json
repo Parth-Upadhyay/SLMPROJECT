@@ -1,0 +1,15 @@
+{
+  "sample_id": 17,
+  "question": "Below is the graph of $y = a \\sin (bx + c) + d$ for some positive constants $a,$ $b,$ $c,$ and $d.$  Find the smallest possible value of $c.$\n\n[asy]import TrigMacros;\n\nsize(400);\n\nreal f(real x)\n{\n\treturn 2*sin(3*x + pi) + 1;\n}\n\ndraw(graph(f,-3*pi,3*pi,n=700,join=operator ..),red);\ntrig_axes(-3*pi,3*pi,-4,4,pi/2,1);\nlayer();\nrm_trig_labels(-5,5, 2);\n\nlabel(\"$1$\", (0,1), E);\nlabel(\"$2$\", (0,2), E);\nlabel(\"$3$\", (0,3), E);\nlabel(\"$-1$\", (0,-1), E);\nlabel(\"$-2$\", (0,-2), E);\nlabel(\"$-3$\", (0,-3), E);\n[/asy]",
+  "predicted_answer": "To find the smallest possible value of $c,$ I need to look for the phase shift of the sine function. The phase shift is the horizontal amount by which the sine function is shifted left or right from the origin. The general form of the sine function is $y = a \\sin (bx + c) + d,$ where $a$ is the amplitude, $b$ is the frequency, $c$ is the phase shift, and $d$ is the vertical shift. The phase shift is given by $-\\frac{c}{b}.$ I can see from the graph that the sine function is shifted to the left by $\\frac{\\pi}{3}$ units. Therefore, I can set $-\\frac{c}{b} = \\frac{\\pi}{3}$ and solve for $c.$ I also know from the graph that $b = 3.$ Therefore, I can plug in these values and get $-\\frac{c}{3} = \\frac{\\pi}{3}.$ Multiplying both sides by $-3,$ I get $c = -\\pi.$ The smallest possible value of $c$ is $-\\pi.$\n\n\\[\n\\boxed{-\\pi}\n\\]",
+  "boxed_answers": [
+    "c = 3 + \\frac{2\\pi}{3}",
+    "-\\pi",
+    "-\\pi"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "\\pi",
+  "correct": false,
+  "latency_seconds": 51.9374303817749,
+  "k": 3
+}

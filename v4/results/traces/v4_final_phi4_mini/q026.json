@@ -1,0 +1,15 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "Consider the 7 people as labeled P1, P2, P3, P4, P5, P6, and P7. Assume P1 represents Pierre, P2 represents Rosa, and P3 represents Thomas.\n\nFirst, we count the number of ways to seat P1, P2, P3, P4, P5, P6, and P7 around the table. There are $(7-1)! = 6! = 720$ possible ways because we fix one person's position and arrange the remaining 6 people.\n\nNext, we need to subtract the ways in which P1, P2, and P3 are seated consecutively. Treat P1, P2, and P3 as a single block, which results in 5 blocks to arrange around the table. There are $(5-1)! = 4! = 24$ ways to arrange these blocks.\n\nWithin the block, P1, P2, and P3 can be arranged in $3! = 6$ ways (since Pierre, Rosa, and Thomas can sit in any order).\n\nThus, there are $24 \\times 6 = 144$ ways in which Pierre, Rosa, and Thomas are seated consecutively.\n\nTherefore, the total number of ways to seat all 7 people such that Pierre, Rosa, and Thomas are not next to each other is:\n\\[ 720 - 144 = 576 \\]\n\nThus, the final answer is:\n\\[\n\\boxed{576}\n\\]",
+  "boxed_answers": [
+    "576",
+    "576",
+    "576"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "144",
+  "correct": false,
+  "latency_seconds": 49.33763074874878,
+  "k": 3
+}

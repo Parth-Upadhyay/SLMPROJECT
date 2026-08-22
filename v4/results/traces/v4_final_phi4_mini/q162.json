@@ -1,0 +1,15 @@
+{
+  "sample_id": 162,
+  "question": "What is the probability that a randomly selected integer in the set $$\\{1,2,3,\\ldots,100\\}$$  is divisible by 2 and not divisible by 3? Express your answer as a common fraction.",
+  "predicted_answer": "To solve the problem, let's break it down into smaller steps.\n\n1. **Determine the total number of integers in the set**: \n   The set in question is \\(\\{1, 2, 3, \\ldots, 100\\}\\), which contains 100 integers.\n\n2. **Count the integers divisible by 2**: \n   These integers form the arithmetic sequence: \\(2, 4, 6, \\ldots, 100\\).\n   To find the number of terms in this sequence, use the formula for the \\(n\\)-th term of an arithmetic sequence:\n   \\[\n   a_n = a + (n-1)d\n   \\]\n   where \\(a = 2\\) (the first term), \\(d = 2\\) (the common difference), and \\(a_n = 100\\) (the last term).\n   Solving for \\(n\\):\n   \\[\n   100 = 2 + (n-1) \\cdot 2\n   \\]\n   \\[\n   100 = 2 + 2n - 2\n   \\]\n   \\[\n   100 = 2n\n   \\]\n   \\[\n   n = 50\n   \\]\n   So, there are 50 integers divisible by 2.\n\n3. **Count the integers divisible by both 2 and 3 (i.e., divisible by 6)**: \n   These integers form the arithmetic sequence: \\(6, 12, 18, \\ldots, 96\\).\n   Using the same formula for the \\(n\\)-th term:\n   \\[\n   a_n = a + (n-1)d\n   \\]\n   where \\(a = 6\\) and \\(d = 6\\), and \\(a_n = 96\\).\n   Solving for \\(n\\):\n   \\[\n   96 = 6 + (n-1) \\cdot 6\n   \\]\n   \\[\n   96 = 6 + 6n - 6\n   \\]\n   \\[\n   96 = 6n\n   \\]\n   \\[\n   n = 16\n   \\]\n   So, there are 16 integers divisible by both 2 and 3.\n\n4. **Determine the integers divisible by 2 and not divisible by 3**: \n   Subtract the number of integers divisible by both 2 and 3 from the number of integers divisible by 2:\n   \\[\n   50 - 16 = 34\n   \\]\n   So, there are 34 integers divisible by 2 and not divisible by 3.\n\n5. **Calculate the probability**: \n   The probability that a randomly selected integer from \\(\\{1, 2, 3, \\ldots, 100\\}\\) is divisible by 2 and not divisible by 3 is the number of favorable outcomes divided by the total number of outcomes:\n   \\[\n   \\frac{34}{100} = \\frac{17}{50}\n   \\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{17}{50}}\n\\]",
+  "boxed_answers": [
+    "\\frac{21}{50}",
+    "\\frac{17}{50}",
+    "\\frac{17}{50}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "\\dfrac{17}{50}",
+  "correct": true,
+  "latency_seconds": 76.87162017822266,
+  "k": 3
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 147,
+  "question": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]",
+  "predicted_answer": "We are given that \\(xyz = 2\\) and need to find the minimum value of \\(x^4 + 4y^2 + 4z^4\\).\n\nFirst, denote the function we want to minimize by \\(f(x, y, z) = x^4 + 4y^2 + 4z^4\\).\n\nUsing the method of Lagrange multipliers, we introduce a multiplier \\(\\lambda\\) for the constraint \\(g(x, y, z) = xyz - 2 = 0\\).\n\nThe Lagrange function is given by:\n\\[\n\\mathcal{L}(x, y, z, \\lambda) = x^4 + 4y^2 + 4z^4 + \\lambda (xyz - 2)\n\\]\n\nWe find the partial derivatives and set them equal to zero:\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial x} = 4x^3 + \\lambda yz = 0\n\\]\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial y} = 8y + \\lambda xz = 0\n\\]\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial z} = 16z^3 + \\lambda xy = 0\n\\]\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial \\lambda} = xyz - 2 = 0\n\\]\n\nFrom \\(\\frac{\\partial \\mathcal{L}}{\\partial x} = 4x^3 + \\lambda yz = 0\\):\n\\[\n\\lambda = -\\frac{4x^3}{yz}\n\\]\n\nFrom \\(\\frac{\\partial \\mathcal{L}}{\\partial y} = 8y + \\lambda xz = 0\\):\n\\[\n\\lambda = -\\frac{8y}{xz}\n\\]\n\nFrom \\(\\frac{\\partial \\mathcal{L}}{\\partial z} = 16z^3 + \\lambda xy = 0\\):\n\\[\n\\lambda = -\\frac{16z^3}{xy}\n\\]\n\nEquating \\(\\lambda\\) from the first and second equations:\n\\[\n-\\frac{4x^3}{yz} = -\\frac{8y}{xz}\n\\]\n\\[\n\\frac{4x^4}{yz^2} = 2y\n\\]\n\\[\n4x^4 = 2yz^2 \\implies 2x^4 = yz^2\n\\]\n\nEquating \\(\\lambda\\) from the second and third equations:\n\\[\n-\\frac{8y}{xz} = -\\frac{16z^3}{xy}\n\\]\n\\[\n\\frac{8y^2}{xz^2} = 16z^3\n\\]\n\\[\n8y^2 = 16xz^3\n\\]\n\\[\ny^2 = 2xz^3\n\\]\n\nFrom the constraint \\(xyz = 2\\), we substitute \\(y = \\frac{2}{xz}\\) into \\(y^2 = 2xz^3\\):\n\\[\n\\left(\\frac{2}{xz}\\right)^2 = 2xz^3\n\\]\n\\[\n\\frac{4}{x^2z^2} = 2xz^3\n\\]\n\\[\n4 = 2x^3z^5\n\\]\n\\[\n2 = x^3z^5\n\\]\n\nFrom the above equations, solve for \\(x\\), \\(y\\), and \\(z\\):\n\\[\nxyz = 2\n\\]\n\\[\nx^3z^5 = 2\n\\]\n\nAssuming \\(x = z\\) (without loss of generality for simplicity):\n\\[\nx^4 = 2\n\\]\n\\[\nx = \\sqrt[4]{2}\n\\]\n\\[\nz = \\sqrt[4]{2}\n\\]\n\\[\ny = \\frac{2}{x^2z} = \\frac{2}{(\\sqrt[4]{2})^2 \\cdot \\sqrt[4]{2}} = \\frac{2}{\\sqrt{2} \\cdot \\sqrt[4]{2}} = \\frac{2}{\\sqrt[4]{4}} = \\sqrt{2}\n\\]\n\nThus, substituting these into the function:\n\\[\nf(x, y, z) = x^4 + 4y^2 + 4z^4 = (\\sqrt[4]{2})^4 + 4(\\sqrt{2})^2 + 4(\\sqrt[4]{2})^4\n\\]\n\\[\n= 2 + 4 \\cdot 2 + 4 \\cdot 2 = 2 + 8 + 8 = 18\n\\]\n\nTherefore, the minimum value of \\(x^4 + 4y^2 + 4z^4\\) is \\(\\boxed{18}\\).",
+  "boxed_answers": [
+    "18",
+    "18",
+    "2^{20/7}(1 + 2^{9/7})"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "16",
+  "correct": false,
+  "latency_seconds": 200.05103611946106,
+  "k": 3
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": 222,
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "predicted_answer": "To solve this problem, let's follow these steps:\n\n1. Analyze the given triangle \\(\\triangle ABC\\) and its area.\n2. Identify the relationship between the points and lines.\n3. Calculate the area of \\(\\triangle CDE\\).\n\nLet's start with step 1:\n\nThe area of \\(\\triangle ABC\\) is given as 6 square centimeters.\n\nFrom the problem, we know \\(\\overline{AB} \\parallel \\overline{DE}\\) and \\(BD = 4BC\\).\n\nSince \\(\\overline{AB} \\parallel \\overline{DE}\\), triangles \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are similar by AA similarity (angle-angle similarity).\n\nTo establish similarity, let's denote:\n- \\(BC = x\\)\n- \\(BD = 4x\\) (since \\(BD = 4BC\\))\n\nSince \\(\\overline{AB} \\parallel \\overline{DE}\\), the corresponding sides are proportional:\n\\[\n\\frac{CD}{BC} = \\frac{DE}{AB} = \\frac{BC + CD}{BC + AB} = \\text{constant ratio} = k\n\\]\nGiven that \\(BD = 4BC\\), we have \\(CD = BD - BC = 4BC - BC = 3BC\\).\nHence, \\(k = 3\\).\n\nThe ratio of the areas of similar triangles is equal to the square of the ratio of corresponding sides. Therefore:\n\\[\n\\frac{\\text{Area of } \\triangle CDE}{\\text{Area of } \\triangle ABC} = k^2 = 3^2 = 9\n\\]\n\nGiven that the area of \\(\\triangle ABC\\) is 6 square centimeters, we can find the area of \\(\\triangle CDE\\) as follows:\n\\[\n\\text{Area of } \\triangle CDE = 9 \\times \\text{Area of } \\triangle ABC = 9 \\times 6 = 54 \\text{ square centimeters}\n\\]\n\nThus, the area of \\(\\triangle CDE\\) is:\n\\[\n\\boxed{54}\n\\]",
+  "boxed_answer": "54",
+  "ground_truth": "54",
+  "correct": true,
+  "latency_seconds": 22.031606197357178,
+  "k": 1
+}

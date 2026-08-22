@@ -1,0 +1,15 @@
+{
+  "sample_id": 142,
+  "question": "A Senate committee has 5 Democrats, 5 Republicans, and 1 Independent.  In how many ways can they sit around a circular table if all the members of each party all sit next to each other?  (Two seatings are considered equivalent if one is a rotation of the other.)",
+  "predicted_answer": "To solve this problem, we'll first consider the different blocks that we have: 5 Democrats (D), 5 Republicans (R), and 1 Independent (I). We need to arrange these blocks around a circular table such that members of each party sit next to each other.\n\n1. Treat the blocks as single entities initially: DDDDD, RRRRR, and I.\n2. Since it's a circular arrangement, we can fix one block to break the circular symmetry. Let's fix the Independent's block (I) in one position.\n\nNow we need to arrange the remaining two blocks (D and R) around the table with the Independent fixed in place.\n\nThere are 2 ways to arrange D and R around I:\n- D followed by R\n- R followed by D\n\n3. Within each block, we need to arrange the members of the block in a linear order (since it's a circular table, fixing one person eliminates the need for further arrangements within each block as the arrangement of a circular group is considered equivalent).\n\nFor the Democrats: There are 5! (factorial) ways to arrange the 5 Democrats.\nFor the Republicans: There are 5! (factorial) ways to arrange the 5 Republicans.\n\n4. So, we have:\n- 2 ways to arrange D and R around I.\n- 5! ways to arrange Democrats.\n- 5! ways to arrange Republicans.\n\nCalculating the factorial:\n\\[ 5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120 \\]\n\nSo, the total number of ways to arrange them is:\n\\[ 2 \\times 5! \\times 5! = 2 \\times 120 \\times 120 \\]\n\nCalculating this:\n\\[ 2 \\times 120 \\times 120 = 2 \\times 14400 = 28800 \\]\n\nThus, the total number of ways they can sit around the table is \\boxed{28800}.",
+  "boxed_answers": [
+    "384",
+    "28800",
+    "28800"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "28800",
+  "correct": true,
+  "latency_seconds": 42.678077697753906,
+  "k": 3
+}

@@ -398,7 +398,7 @@ class V4Solver:
             "retry_helped": retry_helped
         }
 
-    def _ollama_generate(self, prompt: str, temperature: float = 0.8, max_tokens: int = 2048) -> str:
+    def _ollama_generate(self, prompt: str, temperature: float = 0.8, max_tokens: int = 2048, retries: int = 3) -> str:
         import urllib.request
         import json
         payload = {
@@ -411,14 +411,24 @@ class V4Solver:
                 "num_predict": max_tokens
             }
         }
-        req = urllib.request.Request(
-            "http://localhost:11434/api/generate",
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"}
-        )
-        with urllib.request.urlopen(req, timeout=120) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            return data.get("response", "")
+        
+        for attempt in range(retries):
+            try:
+                req = urllib.request.Request(
+                    "http://localhost:11434/api/generate",
+                    data=json.dumps(payload).encode("utf-8"),
+                    headers={"Content-Type": "application/json"}
+                )
+                with urllib.request.urlopen(req, timeout=180) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                    return data.get("response", "")
+            except Exception as e:
+                print(f"[V4Solver] Ollama request attempt {attempt + 1}/{retries} failed: {e}")
+                if attempt < retries - 1:
+                    time.sleep(2 * (attempt + 1))
+                else:
+                    print(f"[V4Solver] All Ollama retries exhausted for prompt.")
+                    return ""
 
     def solve_self_consistent(self, question: str, k: int = 6) -> Dict:
         prompt = (

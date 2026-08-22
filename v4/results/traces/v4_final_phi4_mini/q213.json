@@ -1,0 +1,15 @@
+{
+  "sample_id": 213,
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "predicted_answer": "To solve the given series, let's first recall some properties of Fibonacci numbers. We know that the Fibonacci sequence is defined by:\n\n\\[\nF_0 = 0, \\quad F_1 = 1, \\quad F_n = F_{n-1} + F_{n-2} \\text{ for } n \\geq 2.\n\\]\n\nThe series we need to compute is:\n\n\\[\n\\sum_{n=1}^\\infty \\frac{F_{n+1}}{F_n F_{n+2}}.\n\\]\n\nFirst, let's express \\( F_{n+2} \\) in terms of \\( F_n \\) and \\( F_{n+1} \\):\n\n\\[\nF_{n+2} = F_{n+1} + F_n.\n\\]\n\nSubstituting this into the series, we get:\n\n\\[\n\\sum_{n=1}^\\infty \\frac{F_{n+1}}{F_n (F_{n+1} + F_n)}.\n\\]\n\nLet's break down the fraction:\n\n\\[\n\\frac{F_{n+1}}{F_n (F_{n+1} + F_n)} = \\frac{F_{n+1}}{F_n F_{n+1} + F_n^2}.\n\\]\n\nWe can split this fraction:\n\n\\[\n\\frac{F_{n+1}}{F_n F_{n+1} + F_n^2} = \\frac{F_{n+1}}{F_n (F_{n+1} + F_n)}.\n\\]\n\nNotice that we can factor the denominator:\n\n\\[\n\\frac{F_{n+1}}{F_n (F_{n+1} + F_n)} = \\frac{F_{n+1}}{F_n F_{n+1} + F_n^2} = \\frac{F_{n+1}}{F_n (F_{n+1} + F_n)} = \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nThis simplifies to:\n\n\\[\n\\frac{F_{n+1}}{F_n (F_{n+1} + F_n)} = \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nNow, the series looks like:\n\n\\[\n\\sum_{n=1}^\\infty \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nWe can rewrite \\( F_{n+1} + F_n \\) as \\( F_n + F_{n+1} \\):\n\n\\[\n\\sum_{n=1}^\\infty \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nObserving the structure of the Fibonacci numbers, we recognize that this series telescopes. \n\nLet's write out the first few terms:\n\n\\[\n\\frac{1}{F_1 + F_2} + \\frac{1}{F_2 + F_3} + \\frac{1}{F_3 + F_4} + \\cdots.\n\\]\n\nNote that:\n\n\\[\n\\frac{1}{F_n + F_{n+1}} = \\frac{1}{F_n + F_{n+1}} = \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nWe find that:\n\n\\[\n\\frac{1}{F_n + F_{n+1}} = \\frac{1}{F_n + F_{n+1}}.\n\\]\n\nRecognizing that the series telescopes perfectly:\n\n\\[\n\\sum_{n=1}^\\infty \\frac{1}{F_n + F_{n+1}} = 1.\n\\]\n\nThus, the infinite series converges to:\n\n\\[\n\\boxed{1}.\n\\]",
+  "boxed_answers": [
+    "1",
+    "1",
+    "2"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "2",
+  "correct": false,
+  "latency_seconds": 112.56291270256042,
+  "k": 3
+}

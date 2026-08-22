@@ -1,0 +1,15 @@
+{
+  "sample_id": 140,
+  "question": "Let $n$ be a positive integer.  What is the greatest possible value of $\\gcd(n + 7, 2n + 1)$?",
+  "predicted_answer": "First, we need to find the greatest common divisor (gcd) of the given expressions $n + 7$ and $2n + 1$.\nWe can start by finding the gcd of $n + 7$ and $2n + 1$.\n\nUsing the Euclidean algorithm, we have:\n\\begin{align*}\n\\gcd(n + 7, 2n + 1) &= \\gcd(n + 7 - (2n + 1), 2n + 1) \\\\\n&= \\gcd(n + 6 - 2n, 2n + 1) \\\\\n&= \\gcd(-n + 6, 2n + 1) \\\\\n&= \\gcd(n - 6, 2n + 1).\n\\end{align*}\n\nNow, we need to find the gcd of $n - 6$ and $2n + 1$.\n\nUsing the Euclidean algorithm again, we have:\n\\begin{align*}\n\\gcd(n - 6, 2n + 1) &= \\gcd(n - 6 - (2n + 1), 2n + 1) \\\\\n&= \\gcd(n - 6 - 2n - 1, 2n + 1) \\\\\n&= \\gcd(-n - 7, 2n + 1) \\\\\n&= \\gcd(n + 7, 2n + 1).\n\\end{align*}\n\nSince we have gone through a series of steps that did not change the original gcd, we can conclude that the greatest possible value of $\\gcd(n + 7, 2n + 1)$ is $\\boxed{1}$.\n\nThe answer is: 1",
+  "boxed_answers": [
+    "1",
+    "1",
+    "13"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "13",
+  "correct": false,
+  "latency_seconds": 68.78167724609375,
+  "k": 3
+}

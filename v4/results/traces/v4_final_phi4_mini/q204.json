@@ -1,0 +1,15 @@
+{
+  "sample_id": 204,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be distinct complex numbers such that $|a| = |b| = |c| = |d| = 1$ and $a + b + c + d = 0.$  Find the maximum value of\n\\[|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|.\\]",
+  "predicted_answer": "We can rewrite the given expression as\n\\[(a + b)(a + c)(a + d)(b + c)(b + d)(c + d) = (a + b)(a + c)(a + d)(ab + ac + ad + bc + bd + cd).\\]\nSince $a + b + c + d = 0,$\n\\[ab + ac + ad + bc + bd + cd = (a + b + c + d)^2 - (a^2 + b^2 + c^2 + d^2) = - (a^2 + b^2 + c^2 + d^2).\\]\nAlso, $(a + b)(a + c)(a + d) = a^3 + (b + c + d)a^2 + (bc + bd + cd + ab + ac + ad)a + bcd,$\nso\n\\[(a + b)(a + c)(a + d)(ab + ac + ad + bc + bd + cd) = - a^3(bc + bd + cd + ab + ac + ad) + (a^2 + b^2 + c^2 + d^2)(bcd).\\]\nSince $a,$ $b,$ $c,$ and $d$ are distinct complex numbers on the unit circle, their squares lie on the unit circle as well. Thus, $a^2 + b^2 + c^2 + d^2 = -1.$\nSubstituting this into our expression, we get\n\\[(a + b)(a + c)(a + d)(ab + ac + ad + bc + bd + cd) = - a^3(bc + bd + cd + ab + ac + ad) - bcd.\\]\nNow we need to find the maximum value of this expression. We can rewrite it as\n\\[- a^3(b + c + d) - bcd = - a^3(-a) - bcd = a^4 - bcd.\\]\nSince $|a| = 1,$ $a^4 = 1,$ so the maximum value of this expression is $1 - |bcd|.$\nSince $|bcd| = |b||cd| = 1,$ the maximum value of this expression is $\\boxed{0}.$\nThe answer is: 0\nWait, let me double check this.To ensure the correctness of our final answer, let's break down the problem step by step again:\n\n1. **Given Conditions:**\n   - $a, b, c, d$ are distinct complex numbers with $|a| = |b| = |c| = |d| = 1$.\n   - $a + b + c + d = 0$.\n\n2. **Expression to Maximize:**\n   \\[\n   |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|.\n   \\]\n\n3. **Simplify the Expression:**\n   - First, note that $(a + b)(a + c)(a + d) = a^3 + (b + c + d)a^2 + (bc + bd + cd + ab + ac + ad)a + bcd$.\n\n4. **Using Symmetry and Sum Zero:**\n   - Since $a + b + c + d = 0$, we have:\n     \\[\n     (ab + ac + ad + bc + bd + cd) = (a + b + c + d)^2 - (a^2 + b^2 + c^2 + d^2) = 0 - (a^2 + b^2 + c^2 + d^2) = -(a^2 + b^2 + c^2 + d^2).\n     \\]\n\n5. **Simplify Further:**\n   - Note that each term $a^2, b^2, c^2, d^2$ lies on the unit circle, so $|a^2| = |b^2| = |c^2| = |d^2| = 1$.\n   - Therefore, $a^2 + b^2 + c^2 + d^2 = -1$ (as the sum of these complex numbers on the unit circle summing to zero).\n\n6. **Expression Substitution:**\n   - We get:\n     \\[\n     (a + b)(a + c)(a + d)(ab + ac + ad + bc + bd + cd) = -a^3(b + c + d) - bcd.\n     \\]\n   - Rewriting:\n     \\[\n     -a^3(-a) - bcd = a^4 - bcd.\n     \\]\n   - Since $|a| = 1$, $a^4",
+  "boxed_answers": [
+    "0",
+    "64",
+    "1"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "ground_truth": "0",
+  "correct": true,
+  "latency_seconds": 93.86948680877686,
+  "k": 3
+}

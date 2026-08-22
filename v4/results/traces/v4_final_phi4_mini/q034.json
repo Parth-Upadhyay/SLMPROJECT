@@ -1,0 +1,15 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of the given expression, we must look for the term in the binomial expansion that does not contain any powers of x (i.e., the power of x is 0). \n\nUsing the Binomial Theorem, which states that for any positive integer \\( n \\) and any numbers \\( a \\) and \\( b \\),\n\n\\[\n(a + b)^n = \\sum_{k=0}^{n} {n \\choose k} a^{n-k} b^k\n\\]\n\nwe can expand our given expression:\n\n\\[\n\\left(10x^3-\\frac{1}{2x^2}\\right)^{5} = \\sum_{k=0}^{5} {5 \\choose k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k\n\\]\n\nLooking for the constant term, we need to find the values of \\( k \\) such that all powers of \\( x \\) cancel out. This happens when the exponent of \\( x \\) is zero:\n\n\\[\n(10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k = 10^{5-k} x^{3(5-k)} \\left(-\\frac{1}{2}\\right)^k x^{-2k}\n\\]\n\nSetting the exponent of \\( x \\) to zero gives us:\n\n\\[\n3(5-k) - 2k = 0\n\\]\n\nSolving for \\( k \\):\n\n\\[\n15 - 3k - 2k = 0 \\\\\n15 - 5k = 0 \\\\\n5k = 15 \\\\\nk = 3\n\\]\n\nNow that we have the correct value of \\( k \\) for the constant term, we plug it back into the binomial expression to find the constant term:\n\n\\[\n{5 \\choose 3} (10x^3)^{5-3} \\left(-\\frac{1}{2x^2}\\right)^3\n\\]\n\nCalculating each part:\n\n\\[\n{5 \\choose 3} = \\frac{5!}{3!(5-3)!} = \\frac{5 \\times 4}{2 \\times 1} = 10\n\\]\n\n\\[\n(10x^3)^{5-3} = 10^2 x^6\n\\]\n\n\\[\n\\left(-\\frac{1}{2x^2}\\right)^3 = -\\frac{1}{8} \\cdot x^{-6}\n\\]\n\nNow we multiply everything together:\n\n\\[\n10 \\times 10^2 \\times x^6 \\times -\\frac{1}{8} \\times x^{-6} = 10 \\times 100 \\times -\\frac{1}{8} = -1250\n\\]\n\nThus, the constant term in the expansion is \\(-1250\\).\n\nThe final mathematical answer in boxed format is:\n\n\\[\n\\boxed{-1250}\n\\]",
+  "boxed_answers": [
+    "-1250",
+    "-\\frac{10 \\cdot 10^2}{8} = -\\frac{1000}{8} = -\\frac{125}{1} = -125",
+    "-1250"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "-125",
+  "correct": false,
+  "latency_seconds": 95.96022534370422,
+  "k": 3
+}

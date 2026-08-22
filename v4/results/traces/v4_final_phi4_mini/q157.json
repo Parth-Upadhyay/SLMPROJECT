@@ -1,0 +1,15 @@
+{
+  "sample_id": 157,
+  "question": "Compute $a+b+c,$ given that $a,$ $b,$ and $c$ are the roots of \\[\\frac{1}{x} + 5x^2 = 6x - 24.\\]",
+  "predicted_answer": "To solve this problem, we start with the given equation:\n\n\\[\n\\frac{1}{x} + 5x^2 = 6x - 24\n\\]\n\nFirst, we eliminate the fraction by multiplying through by \\( x \\):\n\n\\[\n1 + 5x^3 = 6x^2 - 24x\n\\]\n\nNext, rearrange all terms to one side of the equation to set it to zero:\n\n\\[\n5x^3 - 6x^2 + 24x + 1 = 0\n\\]\n\nWe observe that this is a polynomial equation in terms of \\( x \\). Let \\( a, b, \\) and \\( c \\) be the roots of this polynomial. By Vieta's formulas for a cubic equation \\( ax^3 + bx^2 + cx + d = 0 \\), we know:\n\n- The sum of the roots taken one at a time (\\(a + b + c\\)) is given by \\(-\\frac{b}{a}\\).\n- The product of the roots taken three at a time (\\(abc\\)) is given by \\(-\\frac{d}{a}\\).\n- The sum of the products of the roots taken two at a time (\\(ab + bc + ca\\)) is given by \\(\\frac{c}{a}\\).\n\nFor our specific polynomial \\( 5x^3 - 6x^2 + 24x + 1 = 0 \\), we identify the coefficients:\n- \\( a = 5 \\)\n- \\( b = -6 \\)\n- \\( c = 24 \\)\n- \\( d = 1 \\)\n\nAccording to Vieta's formulas, the sum of the roots \\(a + b + c\\) can be calculated as:\n\n\\[\na + b + c = -\\frac{b}{a} = -\\frac{-6}{5} = \\frac{6}{5}\n\\]\n\nThus, the final answer is:\n\n\\[\n\\boxed{\\frac{6}{5}}\n\\]",
+  "boxed_answers": [
+    "\\frac{6}{5}",
+    "\\frac{6}{5}",
+    "-5"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "\\frac65",
+  "correct": false,
+  "latency_seconds": 45.17054200172424,
+  "k": 3
+}

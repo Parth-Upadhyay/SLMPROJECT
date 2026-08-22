@@ -1,0 +1,15 @@
+{
+  "sample_id": 136,
+  "question": "Let $(a_1, a_2, \\dots, a_n)$ be a sequence of positive real numbers, such that\n\\[\\sum_{i = 1}^n a_i = 96, \\quad \\sum_{i = 1}^n a_i^2 = 144, \\quad \\sum_{i = 1}^n a_i^3 = 216.\\]Find the sum of all possible values of $n.$",
+  "predicted_answer": "Given the sequence \\((a_1, a_2, \\dots, a_n)\\) of positive real numbers satisfying:\n\n\\[\n\\sum_{i=1}^n a_i = 96,\n\\]\n\n\\[\n\\sum_{i=1}^n a_i^2 = 144,\n\\]\n\n\\[\n\\sum_{i=1}^n a_i^3 = 216,\n\\]\n\nwe aim to find the sum of all possible values of \\(n\\).\n\nFirst, consider the relationship among the sums and the numbers \\(a_i\\). Let's examine the case where all \\(a_i\\) are equal. Assume \\(a_i = a\\) for all \\(i\\). Then,\n\n\\[\n\\sum_{i=1}^n a_i = na = 96 \\implies na = 96.\n\\]\n\n\\[\n\\sum_{i=1}^n a_i^2 = na^2 = 144 \\implies na^2 = 144.\n\\]\n\n\\[\n\\sum_{i=1}^n a_i^3 = na^3 = 216 \\implies na^3 = 216.\n\\]\n\nFrom \\(na = 96\\),\n\n\\[\na = \\frac{96}{n}.\n\\]\n\nSubstitute \\(a = \\frac{96}{n}\\) into \\(na^2 = 144\\):\n\n\\[\nn \\left(\\frac{96}{n}\\right)^2 = 144 \\implies n \\left(\\frac{96^2}{n^2}\\right) = 144 \\implies \\frac{96^2}{n} = 144 \\implies \\frac{9216}{n} = 144 \\implies n = \\frac{9216}{144} = 64.\n\\]\n\nThus, \\(n = 64\\) is a candidate. We verify this by substituting \\(n = 64\\) into \\(na^3 = 216\\):\n\n\\[\n64a^3 = 216 \\implies a^3 = \\frac{216}{64} = \\frac{27}{8} = \\left(\\frac{3}{2}\\right)^3.\n\\]\n\nThus,\n\n\\[\na = \\frac{3}{2}.\n\\]\n\nVerify all conditions with \\(n = 64\\):\n\n\\[\nna = 64 \\times \\frac{3}{2} = 96 \\quad \\text{(satisfied)},\n\\]\n\n\\[\nna^2 = 64 \\times \\left(\\frac{3}{2}\\right)^2 = 64 \\times \\frac{9}{4} = 144 \\quad \\text{(satisfied)},\n\\]\n\n\\[\nna^3 = 64 \\times \\left(\\frac{3}{2}\\right)^3 = 64 \\times \\frac{27}{8} = 216 \\quad \\text{(satisfied)}.\n\\]\n\nTherefore, \\(n = 64\\) is correct.\n\nSince the conditions uniquely determine \\(n = 64\\), there are no other possible values for \\(n\\).\n\nThus, the sum of all possible values of \\(n\\) is:\n\n\\[\n\\boxed{64}.\n\\]",
+  "boxed_answers": [
+    "3",
+    "64",
+    "64"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "64",
+  "correct": true,
+  "latency_seconds": 115.71139192581177,
+  "k": 3
+}

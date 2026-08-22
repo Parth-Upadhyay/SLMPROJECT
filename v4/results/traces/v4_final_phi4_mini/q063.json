@@ -1,0 +1,15 @@
+{
+  "sample_id": 63,
+  "question": "Let\n\\[x^8 + 3x^4 - 4 = p_1(x) p_2(x) \\dotsm p_k(x),\\]where each non-constant polynomial $p_i(x)$ is monic with integer coefficients, and cannot be factored further over the integers.  Compute $p_1(1) + p_2(1) + \\dots + p_k(1).$",
+  "predicted_answer": "Let's start by simplifying the given polynomial:\n\\[x^8 + 3x^4 - 4.\\]\n\nFirst, we note that we can rewrite this expression using a substitution. Let \\(y = x^4\\). Then the polynomial becomes:\n\\[y^2 + 3y - 4.\\]\n\nNext, we factorize the quadratic polynomial \\(y^2 + 3y - 4\\). We are looking for two numbers that multiply to \\(-4\\) and add up to \\(3\\). These numbers are \\(4\\) and \\(-1\\). So we can factorize it as:\n\\[y^2 + 3y - 4 = (y + 4)(y - 1).\\]\n\nSubstituting back \\(y = x^4\\), we get:\n\\[(x^4 + 4)(x^4 - 1).\\]\n\nNext, we factorize the difference of squares in the second factor:\n\\[x^4 - 1 = (x^2 + 1)(x^2 - 1).\\]\n\nFurther factorizing \\(x^2 - 1\\), we get:\n\\[x^2 - 1 = (x + 1)(x - 1).\\]\n\nPutting it all together, we have:\n\\[(x^4 + 4)(x^2 + 1)(x + 1)(x - 1).\\]\n\nThus, we have factored the original polynomial as:\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x + 1)(x - 1).\\]\n\nEach of these factors is a monic polynomial with integer coefficients, and none of them can be factored further over the integers. Therefore, we have:\n\\[p_1(x) = x^4 + 4,\\]\n\\[p_2(x) = x^2 + 1,\\]\n\\[p_3(x) = x + 1,\\]\n\\[p_4(x) = x - 1.\\]\n\nNow, we need to compute \\(p_1(1) + p_2(1) + p_3(1) + p_4(1)\\).\n\nFirst, evaluate each polynomial at \\(x = 1\\):\n\\[p_1(1) = 1^4 + 4 = 1 + 4 = 5,\\]\n\\[p_2(1) = 1^2 + 1 = 1 + 1 = 2,\\]\n\\[p_3(1) = 1 + 1 = 2,\\]\n\\[p_4(1) = 1 - 1 = 0.\\]\n\nAdding these values together, we get:\n\\[p_1(1) + p_2(1) + p_3(1) + p_4(1) = 5 + 2 + 2 + 0 = 9.\\]\n\nSo, the final answer is:\n\\[\\boxed{9}.\\]",
+  "boxed_answers": [
+    "4",
+    "9",
+    "9"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "10",
+  "correct": false,
+  "latency_seconds": 119.22937560081482,
+  "k": 3
+}

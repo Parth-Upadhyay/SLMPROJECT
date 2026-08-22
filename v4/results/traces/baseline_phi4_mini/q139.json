@@ -1,0 +1,10 @@
+{
+  "sample_id": 139,
+  "question": "Find the maximum value of\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2},\\]where $-1 \\le x,$ $y \\le 1.$",
+  "predicted_answer": "Let us consider the expression\n\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2}.\\]\n\nFirst, we need to find its maximum value within the given domain \\([-1, 1] \\times [-1, 1]\\). We will approach this by examining the function properties and applying certain techniques from multivariable calculus.\n\nConsider \\(x = \\cos \\theta\\) and \\(y = \\sin \\theta\\) for some \\(\\theta \\in [0, \\pi/2]\\). By using this trigonometric substitution, we can rewrite \\(f(x,y)\\) as follows:\n\n\\[ f(x,y) = \\cos \\theta \\sqrt{1 - \\sin^2 \\theta} + \\sin \\theta \\sqrt{1 - \\cos^2 \\theta}. \\]\n\nWe know that \\( \\sin^2 \\theta + \\cos^2 \\theta = 1 \\), so:\n\n\\[ 1 - \\sin^2 \\theta = \\cos^2 \\theta \\quad \\text{and} \\quad 1 - \\cos^2 \\theta = \\sin^2 \\theta. \\]\n\nThus, we can rewrite \\(f(x,y)\\) as:\n\n\\[ f(x,y) = \\cos \\theta \\cdot \\cos \\theta + \\sin \\theta \\cdot \\sin \\theta = \\cos^2 \\theta + \\sin^2 \\theta. \\]\n\nUsing the Pythagorean identity, we know that:\n\n\\[ \\cos^2 \\theta + \\sin^2 \\theta = 1. \\]\n\nThus, the function simplifies to:\n\n\\[ f(x,y) = 1. \\]\n\nThe next step is to check if this value indeed occurs within the specified domain. Since \\( \\cos^2 \\theta + \\sin^2 \\theta = 1 \\) for any \\(\\theta \\in [0, \\pi/2]\\), the maximum value of the function is 1.\n\nTherefore, the maximum value of \\(f(x,y)\\) over the domain \\([-1, 1] \\times [-1, 1]\\) is:\n\n\\[\n\\boxed{1}\n\\]",
+  "boxed_answer": "1",
+  "ground_truth": "1",
+  "correct": true,
+  "latency_seconds": 22.782466411590576,
+  "k": 1
+}

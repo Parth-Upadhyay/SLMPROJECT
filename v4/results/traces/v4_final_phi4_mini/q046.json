@@ -1,0 +1,15 @@
+{
+  "sample_id": 46,
+  "question": "What is the smallest positive integer $n$ such that all the roots of $z^4 + z^2 + 1 = 0$ are $n^{\\text{th}}$ roots of unity?",
+  "predicted_answer": "To solve this problem, we'll start by determining the roots of the equation \\( z^4 + z^2 + 1 = 0 \\).\n\nFirst, let us rewrite the equation as:\n\\[ z^4 + z^2 + 1 = 0. \\]\n\nWe can treat \\( z^2 \\) as a new variable, say \\( u \\), which gives us:\n\\[ u^2 + u + 1 = 0. \\]\n\nNow, we need to solve this quadratic equation for \\( u \\). The roots of the quadratic equation \\( u^2 + u + 1 = 0 \\) are found using the quadratic formula:\n\\[ u = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}, \\]\nwhere \\( a = 1 \\), \\( b = 1 \\), and \\( c = 1 \\).\n\nPlugging in these values, we get:\n\\[ u = \\frac{-1 \\pm \\sqrt{1^2 - 4 \\cdot 1 \\cdot 1}}{2 \\cdot 1} = \\frac{-1 \\pm \\sqrt{1 - 4}}{2} = \\frac{-1 \\pm \\sqrt{-3}}{2}. \\]\n\nThis simplifies to:\n\\[ u = \\frac{-1 \\pm \\sqrt{3}i}{2}. \\]\n\nNow, we have two solutions for \\( u \\):\n\\[ u_1 = \\frac{-1 + \\sqrt{3}i}{2}, \\quad u_2 = \\frac{-1 - \\sqrt{3}i}{2}. \\]\n\nRecall that \\( u = z^2 \\), so we must solve for \\( z \\) in the equations:\n\\[ z^2 = u_1 \\quad \\text{and} \\quad z^2 = u_2. \\]\n\nTo find \\( z \\), we need the square roots of \\( u_1 \\) and \\( u_2 \\). These roots will be the \\( n^{\\text{th}} \\) roots of unity. We must determine the \\( n \\) such that both roots \\( z \\) are \\( n^{\\text{th}} \\) roots of unity.\n\nFirst, recall the roots of unity are complex numbers of the form \\( e^{2\\pi ik/n} \\) for \\( k = 0, 1, \\ldots, n-1 \\).\n\nThe roots \\( u_1 \\) and \\( u_2 \\) can be represented in polar form. We know:\n\\[ u_1 = \\cos\\left(\\frac{2\\pi}{3}\\right) + i\\sin\\left(\\frac{2\\pi}{3}\\right) = e^{2\\pi i / 3}, \\]\n\\[ u_2 = \\cos\\left(-\\frac{2\\pi}{3}\\right) + i\\sin\\left(-\\frac{2\\pi}{3}\\right) = e^{-2\\pi i / 3}. \\]\n\nTaking the square roots, we find:\n\\[ z_1 = e^{2\\pi i / 6} = e^{i\\pi / 3}, \\]\n\\[ z_2 = e^{-2\\pi i / 6} = e^{-i\\pi / 3}. \\]\n\nThese roots correspond to \\( n = 6 \\) since \\( e^{i\\pi / 3} \\) and \\( e^{-i\\pi / 3} \\) are 6th roots of unity, and both roots \\( z_1 \\) and \\( z_2 \\) are indeed \\( 6^{\\text{th}} \\) roots of unity.\n\nThus, the smallest positive integer \\( n \\) such that all the roots of the given equation are \\( n^{\\text{th}} \\) roots of unity is \\( n = 6 \\).\n\nThe final answer is:\n\\[\n\\boxed{6}\n\\]",
+  "boxed_answers": [
+    "6",
+    "6",
+    "12"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "6",
+  "correct": true,
+  "latency_seconds": 111.38142204284668,
+  "k": 3
+}

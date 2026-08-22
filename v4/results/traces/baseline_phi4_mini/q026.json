@@ -1,0 +1,10 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "To solve this problem, we need to arrange 7 people around a round table with specific restrictions. Let's denote the 7 people as follows: \\( P_1, P_2, P_3, P_4, P_5, P_6, P_7 \\). Among them, Pierre (P), Rosa (R), and Thomas (T) cannot sit next to each other.\n\nFirst, we calculate the total number of ways to arrange 7 people around a round table without restrictions. This can be done using the formula for circular permutations:\n\\[\n\\text{Total arrangements} = (n-1)! = (7-1)! = 6! = 720\n\\]\n\nNext, we need to subtract the number of arrangements where Pierre, Rosa, and Thomas are seated next to each other. We treat Pierre, Rosa, and Thomas as a single block (PRT block). This reduces the problem to arranging 5 units (the block plus the remaining 4 people) around the table. The number of ways to arrange these 5 units around a circular table is:\n\\[\n\\text{Circular permutations of 5 units} = (5-1)! = 4! = 24\n\\]\n\nWithin the PRT block, Pierre, Rosa, and Thomas can be arranged in \\(3!\\) ways (since there are 3 people within the block):\n\\[\n\\text{Arrangements within the block} = 3! = 6\n\\]\n\nSo, the total number of arrangements where Pierre, Rosa, and Thomas are seated next to each other is:\n\\[\n\\text{Restricted arrangements} = 24 \\times 6 = 144\n\\]\n\nFinally, we subtract the restricted arrangements from the total arrangements to find the number of valid arrangements:\n\\[\n\\text{Valid arrangements} = 720 - 144 = 576\n\\]\n\nThus, the number of ways 7 people can sit around a round table with Pierre, Rosa, and Thomas not sitting next to each other is:\n\\[\n\\boxed{576}\n\\]",
+  "boxed_answer": "576",
+  "ground_truth": "144",
+  "correct": false,
+  "latency_seconds": 21.23391103744507,
+  "k": 1
+}

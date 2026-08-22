@@ -1,0 +1,15 @@
+{
+  "sample_id": 78,
+  "question": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$",
+  "predicted_answer": "We start with the given function \\( f(x) = x^3 + 3x^2 + 1 \\). To find \\( a \\) and \\( b \\) such that\n\n\\[\nf(x) - f(a) = (x - a)^2 (x - b),\n\\]\n\nwe first compute \\( f(a) \\):\n\n\\[\nf(a) = a^3 + 3a^2 + 1.\n\\]\n\nNext, we need to express \\( f(x) - f(a) \\):\n\n\\[\nf(x) - f(a) = (x^3 + 3x^2 + 1) - (a^3 + 3a^2 + 1) = x^3 + 3x^2 - a^3 - 3a^2.\n\\]\n\nWe are told that this expression equals \\( (x - a)^2 (x - b) \\). Expanding \\( (x - a)^2 (x - b) \\):\n\n\\[\n(x - a)^2 (x - b) = (x^2 - 2ax + a^2)(x - b) = x^3 - bx^2 - 2ax^2 + 2abx + a^2x - a^2b.\n\\]\n\nCollecting like terms, we get:\n\n\\[\nx^3 + (-b - 2a)x^2 + (2ab + a^2)x - a^2b.\n\\]\n\nWe equate this to \\( x^3 + 3x^2 - a^3 - 3a^2 \\):\n\n\\[\nx^3 + (-b - 2a)x^2 + (2ab + a^2)x - a^2b = x^3 + 3x^2 - a^3 - 3a^2.\n\\]\n\nMatching coefficients of \\( x \\) on both sides, we get:\n\n1. Coefficient of \\( x^3 \\): \\(-b - 2a = 3\\),\n2. Coefficient of \\( x^2 \\): \\(2ab + a^2 = 0\\),\n3. Coefficient of \\( x \\): \\(0 = -a^3 - 3a^2\\),\n4. Constant term: \\(-a^2b = -a^3 - 3a^2\\).\n\nFrom the third equation \\( a^2(a + 3) = 0 \\), this simplifies to \\( a(a + 3) = 0 \\), which gives \\( a = 0 \\) or \\( a = -3 \\). Since \\( a \\neq 0 \\), we have \\( a = -3 \\).\n\nSubstituting \\( a = -3 \\) into the first equation:\n\n\\[\n-b - 2(-3) = 3 \\Rightarrow -b + 6 = 3 \\Rightarrow -b = -3 \\Rightarrow b = 3.\n\\]\n\nChecking the second equation with \\( a = -3 \\):\n\n\\[\n2ab + a^2 = 2(-3)b + (-3)^2 = -6b + 9 = 0 \\Rightarrow -6b + 9 = 0 \\Rightarrow b = \\frac{3}{2}.\n\\]\n\nWe find the solution pair \\((a, b) = (-3, 3)\\).\n\nTherefore, the ordered pair \\((a, b)\\) is:\n\n\\[\n\\boxed{(-3, 3)}\n\\]",
+  "boxed_answers": [
+    "(-3, 3)",
+    "(-3, 3)",
+    "\\left(\\frac{3}{2}, -\\frac{2}{3}\\right)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "(-2,1)",
+  "correct": false,
+  "latency_seconds": 90.1737163066864,
+  "k": 3
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 124,
+  "question": "If $|x+5|-|3x-6|=0$, find the largest possible value of $x$. Express your answer as an improper fraction.",
+  "predicted_answer": "We start by analyzing the equation \\( |x+5| - |3x-6| = 0 \\). This implies:\n\n\\[\n|x+5| = |3x-6|\n\\]\n\nTo solve this equation, we must consider the different cases for the expressions inside the absolute values. \n\n**Case 1: \\( x+5 \\geq 0 \\) and \\( 3x-6 \\geq 0 \\)**\n\nIf \\( x+5 \\geq 0 \\), then \\( x \\geq -5 \\).\nIf \\( 3x-6 \\geq 0 \\), then \\( x \\geq 2 \\).\n\nCombining these, we have \\( x \\geq 2 \\). Under this condition, both expressions inside the absolute values are non-negative, so we can drop the absolute value signs:\n\n\\[\nx+5 = 3x-6\n\\]\n\nSolving for \\( x \\):\n\n\\[\nx + 5 = 3x - 6\n\\]\n\\[\n5 + 6 = 3x - x\n\\]\n\\[\n11 = 2x\n\\]\n\\[\nx = \\frac{11}{2}\n\\]\n\n**Case 2: \\( x+5 \\geq 0 \\) and \\( 3x-6 \\leq 0 \\)**\n\nIf \\( x+5 \\geq 0 \\), then \\( x \\geq -5 \\).\nIf \\( 3x-6 \\leq 0 \\), then \\( x \\leq 2 \\).\n\nCombining these conditions, we have \\( -5 \\leq x \\leq 2 \\). Within this interval, we need to consider the absolute values carefully. If we split it into two parts:\n\n- For \\( -5 \\leq x \\leq 2 \\) and \\( x+5 \\geq 0 \\), we have \\( |x+5| = x+5 \\).\n- For \\( -5 \\leq x \\leq 2 \\) and \\( 3x-6 \\leq 0 \\), we have \\( |3x-6| = -(3x-6) = -3x+6 \\).\n\nTherefore:\n\n\\[\nx+5 = -3x+6\n\\]\n\nSolving for \\( x \\):\n\n\\[\nx + 3x = 6 - 5\n\\]\n\\[\n4x = 1\n\\]\n\\[\nx = \\frac{1}{4}\n\\]\n\n**Case 3: \\( x+5 \\leq 0 \\) and \\( 3x-6 \\geq 0 \\)**\n\nIf \\( x+5 \\leq 0 \\), then \\( x \\leq -5 \\).\nIf \\( 3x-6 \\geq 0 \\), then \\( x \\geq 2 \\).\n\nThere is no overlap between these conditions (\\( x \\leq -5 \\) and \\( x \\geq 2 \\)), so there are no solutions in this case.\n\n**Case 4: \\( x+5 \\leq 0 \\) and \\( 3x-6 \\leq 0 \\)**\n\nIf \\( x+5 \\leq 0 \\), then \\( x \\leq -5 \\).\nIf \\( 3x-6 \\leq 0 \\), then \\( x \\leq 2 \\).\n\nCombining these conditions, we have \\( x \\leq -5 \\). Within this interval, we consider the absolute values:\n\n- If \\( x \\leq -5 \\), we have \\( |x+5| = -(x+5) = -x-5 \\).\n- If \\( x \\leq -5 \\), we have \\( |3x-6| = -(3x-6) = -3x+6 \\).\n\nTherefore:\n\n\\[\n-x - 5 = -3x + 6\n\\]\n\nSolving for \\( x \\):\n\n\\[\n-x + 3x = 6 + 5\n\\]\n\\[\n2x = 11\n\\]\n\\[\nx = \\frac{11}{2}\n\\]\n\nBut \\( x = \\frac{11}{2} \\) contradicts the condition \\( x \\leq -5 \\), so there are no solutions in this case either.\n\nThe only valid solutions are \\( x = \\frac{11}{2} \\) from Case 1 and \\( x = \\frac{1}{4} \\) from Case 2. Among these, the largest possible value of \\( x \\) is:\n\n\\[\n\\boxed{\\frac{11}{2}}\n\\]",
+  "boxed_answers": [
+    "\\frac{11}{2}",
+    "\\frac{11}{2}",
+    "\\frac{11}{2}"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "\\frac{11}{2}",
+  "correct": true,
+  "latency_seconds": 172.68184065818787,
+  "k": 3
+}

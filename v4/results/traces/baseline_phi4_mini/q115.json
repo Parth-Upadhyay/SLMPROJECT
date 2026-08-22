@@ -1,0 +1,10 @@
+{
+  "sample_id": 115,
+  "question": "Determine the number of ways to arrange the letters of the word ELLIPSE.",
+  "predicted_answer": "To find the number of ways to arrange the letters of the word \"ELLIPSE\", we must consider that there are 7 letters total, but there are repetitions of some letters: E appears 3 times, L appears 2 times, I appears 1 time, P appears 1 time, and S appears 1 time.\n\nThe formula for the number of arrangements (permutations) of a set of objects where there are repetitions is:\n\n\\[ \\frac{N!}{n_1! \\cdot n_2! \\cdot \\ldots \\cdot n_k!} \\]\n\nwhere:\n- \\( N \\) is the total number of objects,\n- \\( n_1, n_2, \\ldots, n_k \\) are the repetitions of each distinct object.\n\nIn this case, the total number of objects is 7 (letters in \"ELLIPSE\"), and the repetitions are as follows: E appears 3 times, L appears 2 times, and the rest appear only once.\n\nSo we have:\n\n\\[ N = 7, n_1 = 3 (for E), n_2 = 2 (for L), n_3 = n_4 = n_5 = n_6 = 1 (for I, P, S) \\]\n\nPlugging these values into the formula, we get:\n\n\\[ \\frac{7!}{3! \\cdot 2! \\cdot 1! \\cdot 1! \\cdot 1! \\cdot 1!} \\]\n\nCalculating the factorials:\n\n\\[ 7! = 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 5040 \\]\n\\[ 3! = 3 \\times 2 \\times 1 = 6 \\]\n\\[ 2! = 2 \\times 1 = 2 \\]\n\\[ 1! = 1 \\] (for each of I, P, S)\n\nNow, plugging in the values:\n\n\\[ \\frac{5040}{6 \\cdot 2 \\cdot 1 \\cdot 1 \\cdot 1 \\cdot 1} = \\frac{5040}{12} = 420 \\]\n\nSo, there are 420 ways to arrange the letters of the word ELLIPSE.\n\nThe final answer is:\n\n\\boxed{420}",
+  "boxed_answer": "420",
+  "ground_truth": "1260",
+  "correct": false,
+  "latency_seconds": 24.91311264038086,
+  "k": 1
+}

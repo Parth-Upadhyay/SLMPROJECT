@@ -1,0 +1,15 @@
+{
+  "sample_id": 15,
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "predicted_answer": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.\nTo rotate $z$ around $c$ by $\\frac{\\pi}{4}$ counter-clockwise, we first translate $z$ so that $c$ is at the origin. We do this by subtracting $c$ from $z$:\n\\begin{align*}\nz' &= z - c \\\\\n&= (2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i) - (2 - 3i) \\\\\n&= \\sqrt{2} - 3i - 3 \\sqrt{2}i + 3i \\\\\n&= \\sqrt{2} - 3 \\sqrt{2}i.\n\\end{align*}\nNext, we rotate $z'$ by $\\frac{\\pi}{4}$ counter-clockwise. We can do this by multiplying $z'$ by $e^{i \\frac{\\pi}{4}}$:\n\\begin{align*}\nw' &= z' \\cdot e^{i \\frac{\\pi}{4}} \\\\\n&= (\\sqrt{2} - 3 \\sqrt{2}i) \\cdot (\\cos \\frac{\\pi}{4} + i \\sin \\frac{\\pi}{4}) \\\\\n&= (\\sqrt{2} - 3 \\sqrt{2}i) \\cdot \\left(\\frac{1}{\\sqrt{2}} + i \\frac{1}{\\sqrt{2}}\\right) \\\\\n&= \\left(\\frac{\\sqrt{2}}{\\sqrt{2}} - \\frac{3 \\sqrt{2}i}{\\sqrt{2}}\\right) + \\left(\\frac{\\sqrt{2}i}{\\sqrt{2}} - \\frac{3 \\sqrt{2}i^2}{\\sqrt{2}}\\right) \\\\\n&= 1 - 3i + i - 3(-1) \\\\\n&= 4 - 2i.\n\\end{align*}\nFinally, we translate $w'$ back to the original position by adding $c$ to $w'$:\n\\begin{align*}\nw &= w' + c \\\\\n&= (4 - 2i) + (2 - 3i) \\\\\n&= 6 - 5i.\n\\end{align*}\nTherefore, $w = \\boxed{6 - 5i}.$The answer is: 6-5i",
+  "boxed_answers": [
+    "6 - 5i",
+    "i(1 + \\frac{3}{\\sqrt{2}})",
+    "6 - 5i"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "6 - 5i",
+  "correct": true,
+  "latency_seconds": 121.80943870544434,
+  "k": 3
+}

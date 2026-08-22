@@ -1,0 +1,15 @@
+{
+  "sample_id": 74,
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "predicted_answer": "To simplify the given expression, \\(\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}\\), we need to follow several steps involving trigonometric identities and algebraic manipulation.\n\n1. **Rewrite in terms of sine and cosine:**\n   Recall that \\(\\sec x = \\frac{1}{\\cos x}\\). Therefore, we can rewrite the given expression as:\n   \\[\n   \\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{\\frac{1}{\\cos x}}{\\sin x} - \\frac{\\sin x}{\\cos x}.\n   \\]\n\n2. **Simplify the first term:**\n   The first term \\(\\frac{\\frac{1}{\\cos x}}{\\sin x}\\) can be simplified by multiplying the numerator and the denominator by \\(\\cos x\\):\n   \\[\n   \\frac{\\frac{1}{\\cos x}}{\\sin x} = \\frac{1}{\\cos x} \\cdot \\frac{1}{\\sin x} = \\frac{1}{\\cos x \\sin x}.\n   \\]\n\n3. **Combine the terms:**\n   Now, we have the expression:\n   \\[\n   \\frac{1}{\\cos x \\sin x} - \\frac{\\sin x}{\\cos x}.\n   \\]\n   To combine these fractions, we need a common denominator. The common denominator here would be \\(\\cos x \\sin x\\). Rewrite the second term with this common denominator:\n   \\[\n   \\frac{\\sin x}{\\cos x} = \\frac{\\sin x \\cdot \\sin x}{\\cos x \\sin x} = \\frac{\\sin^2 x}{\\cos x \\sin x}.\n   \\]\n\n4. **Combine and simplify:**\n   Now we can combine the two fractions:\n   \\[\n   \\frac{1}{\\cos x \\sin x} - \\frac{\\sin^2 x}{\\cos x \\sin x} = \\frac{1 - \\sin^2 x}{\\cos x \\sin x}.\n   \\]\n\n5. **Use the Pythagorean identity:**\n   Recall the Pythagorean identity: \\(\\sin^2 x + \\cos^2 x = 1\\). This implies that \\(1 - \\sin^2 x = \\cos^2 x\\).\n\n6. **Substitute and simplify:**\n   Substitute \\(\\cos^2 x\\) for \\(1 - \\sin^2 x\\) in the numerator:\n   \\[\n   \\frac{1 - \\sin^2 x}{\\cos x \\sin x} = \\frac{\\cos^2 x}{\\cos x \\sin x} = \\frac{\\cos x}{\\sin x}.\n   \\]\n\n7. **Rewrite the simplified expression:**\n   Finally, we can rewrite the simplified expression as a single fraction:\n   \\[\n   \\frac{\\cos x}{\\sin x} = \\cot x.\n   \\]\n\nThus, the simplified form of the given expression is:\n\\[\n\\boxed{\\cot x}.\n\\]",
+  "boxed_answers": [
+    "\\cot x",
+    "\\cot x",
+    "\\cot x"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "\\cot x",
+  "correct": true,
+  "latency_seconds": 85.33744645118713,
+  "k": 3
+}

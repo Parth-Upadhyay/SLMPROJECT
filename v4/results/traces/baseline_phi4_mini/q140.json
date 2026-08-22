@@ -1,0 +1,10 @@
+{
+  "sample_id": 140,
+  "question": "Let $n$ be a positive integer.  What is the greatest possible value of $\\gcd(n + 7, 2n + 1)$?",
+  "predicted_answer": "Let's reason through this step-by-step:\n\n1. First, we need to find the greatest common divisor (gcd) of the two expressions: $n + 7$ and $2n + 1$.\n2. We can use the Euclidean algorithm to find the gcd. We start by dividing the larger expression by the smaller expression and find the remainder.\n3. Then, we divide the smaller expression by the remainder and find the next remainder.\n4. We continue this process until the remainder is 0. The last non-zero remainder is the gcd.\n\nLet's apply this process to our problem:\n\n1. We divide $2n + 1$ by $n + 7$ and find the remainder. The remainder is $(2n + 1) - (n + 7)(2)$ = $2n + 1 - 2n - 14$ = $-13$.\n2. Next, we divide $n + 7$ by $-13$ and find the remainder. Since $-13$ is a prime number, the remainder is 0.\n3. Therefore, the gcd of $n + 7$ and $2n + 1$ is 1.\n\nSo, the greatest possible value of $\\gcd(n + 7, 2n + 1)$ is $\\boxed{1}$.\nThe answer is: 1",
+  "boxed_answer": "1",
+  "ground_truth": "13",
+  "correct": false,
+  "latency_seconds": 14.86891770362854,
+  "k": 1
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": 89,
+  "question": "Find the greatest common divisor of $3339$, $2961$, and $1491$.",
+  "predicted_answer": "To find the greatest common divisor (GCD) of the numbers $3339$, $2961$, and $1491$, we can use the Euclidean algorithm. We'll start by finding the GCD of two numbers, and then use that result to find the GCD with the third number.\n\n1. Find GCD of $3339$ and $2961$:\n   \\[\n   \\begin{array}{r|rr}\n       3339 & 2961 & \\\\\n       2961 & 378 & 3339 \\\\\n       2961 & 1 & 0 & 444 \\\\\n   \\end{array}\n   \\]\n   The remainder is $444$. Now we find the GCD of $2961$ and $444$:\n   \\[\n   \\begin{array}{r|rr}\n       2961 & 444 & \\\\\n       444 & 1 & 444 \\\\\n   \\end{array}\n   \\]\n   The remainder is $1$. So, GCD($3339$, $2961$) = $1$.\n\n2. Next, find GCD of $1$ and $1491$:\n   \\[\n   \\begin{array}{r|rr}\n       1491 & 1 & \\\\\n       1 & 0 & 1491 \\\\\n   \\end{array}\n   \\]\n   The remainder is $0$. So, GCD($1$, $1491$) = $1$.\n\nTherefore, the GCD of $3339$, $2961$, and $1491$ is \\boxed{1}.",
+  "boxed_answer": "1",
+  "ground_truth": "21",
+  "correct": false,
+  "latency_seconds": 17.343207836151123,
+  "k": 1
+}

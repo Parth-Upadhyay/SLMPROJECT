@@ -1,0 +1,15 @@
+{
+  "sample_id": 112,
+  "question": "Simplify $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$. Your solution can be converted to the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$, where $A$, $B$, $C$, and $D$ are positive integers. What is $A+B+C+D$?",
+  "predicted_answer": "To simplify the expression \\(\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}\\), we first need to rationalize the denominator. We achieve this by multiplying both the numerator and the denominator by the conjugate of the denominator, which is \\(2-\\sqrt{3}\\).\n\nLet's proceed step-by-step:\n\n1. Multiply the numerator and denominator by the conjugate of the denominator:\n\\[\n\\frac{1+\\sqrt{2}}{2+\\sqrt{3}} \\times \\frac{2-\\sqrt{3}}{2-\\sqrt{3}} = \\frac{(1+\\sqrt{2})(2-\\sqrt{3})}{(2+\\sqrt{3})(2-\\sqrt{3})}\n\\]\n\n2. Simplify the denominator using the difference of squares formula:\n\\[\n(2+\\sqrt{3})(2-\\sqrt{3}) = 2^2 - (\\sqrt{3})^2 = 4 - 3 = 1\n\\]\nSo, the denominator becomes 1.\n\n3. Simplify the numerator by expanding the product:\n\\[\n(1+\\sqrt{2})(2-\\sqrt{3}) = 1 \\cdot 2 + 1 \\cdot (-\\sqrt{3}) + \\sqrt{2} \\cdot 2 + \\sqrt{2} \\cdot (-\\sqrt{3})\n\\]\n\\[\n= 2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{2} \\cdot \\sqrt{3}\n\\]\n\\[\n= 2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}\n\\]\n\n4. Combine the terms in the numerator:\n\\[\n= (2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6})\n\\]\n\n5. Therefore, the simplified expression is:\n\\[\n\\frac{2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}}{1} = 2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}\n\\]\n\nWe want this in the form \\(A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})\\).\n\nWe can see that \\(2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}\\) can be rewritten as:\n\\[\n2(1 + \\sqrt{2}) - (\\sqrt{3} + \\sqrt{6})\n\\]\n\nSo here:\n\\[\nA = 2, \\quad B = 2, \\quad C = 3, \\quad D = 6\n\\]\n\nTherefore,\n\\[\nA + B + C + D = 2 + 2 + 3 + 6 = 13\n\\]\n\nSo the final answer is:\n\\[\n\\boxed{13}\n\\]",
+  "boxed_answers": [
+    "13",
+    "13",
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "13",
+  "correct": true,
+  "latency_seconds": 80.53964281082153,
+  "k": 3
+}

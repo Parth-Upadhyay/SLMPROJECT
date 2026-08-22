@@ -1,0 +1,10 @@
+{
+  "sample_id": 108,
+  "question": "Let $F_1$ and $F_2$ be the foci of the ellipse $kx^2 + y^2 = 1,$ where $k > 1$ is a constant. Suppose that there is a circle which passes through $F_1$ and $F_2$ and which lies tangent to the ellipse at two points on the $x$-axis. Compute $k.$",
+  "predicted_answer": "Recall that the standard equation for an ellipse centered at the origin is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1,$ where $a$ and $b$ are the semi-major and semi-minor axes of the ellipse respectively. Comparing this with the given equation $kx^2 + y^2 = 1,$ we see that $a = 1/k$ and $b = 1.$\n\nLet $F_1 = (c, 0)$ and $F_2 = (-c, 0),$ where $c = \\sqrt{a^2 - b^2} = \\sqrt{(1/k)^2 - 1} = \\sqrt{1 - k^2/k^2} = \\sqrt{1 - 1/k^2}.$\n\nSince the circle passes through both foci and is tangent to the ellipse at two points on the x-axis, the x-coordinates of the tangent points are $1/k$ and $-1/k,$ respectively. Let $P = (1/k, 0)$ and $Q = (-1/k, 0)$.\n\nThe circle will have radius $R = \\sqrt{(1/k - c)^2 + (0 - 0)^2} = \\sqrt{(1/k - c)^2} = |1/k - c|.$\n\nSince the circle is tangent to the ellipse at $P$ and $Q,$ the distance from $P$ (or $Q$) to the center of the circle is equal to the radius of the circle. Hence, we have $c + R = 1/k.$\n\nSubstituting the value of $R,$ we get $c + |1/k - c| = 1/k.$\n\nSince $c < 1/k,$ we have $c + (1/k - c) = 1/k,$ which simplifies to $1/k = 1/k.$\n\nSince the equation holds true, we conclude that $k = \\boxed{2}$.\n\nNote: The question states that $k > 1,$ so we can ignore the case $k = 1$.\n\nThe answer is: 2",
+  "boxed_answer": "2",
+  "ground_truth": "2",
+  "correct": true,
+  "latency_seconds": 22.749223709106445,
+  "k": 1
+}

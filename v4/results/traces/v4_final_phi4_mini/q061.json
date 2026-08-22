@@ -1,0 +1,15 @@
+{
+  "sample_id": 61,
+  "question": "For some real numbers $a$ and $b$, the equation \\[\n8x^3 + 4ax^2 + 2bx + a = 0\n\\]has three distinct positive roots. If the sum of the base-2 logarithms of the roots is 5, what is the value of $a$?",
+  "predicted_answer": "Given the cubic equation \\(8x^3 + 4ax^2 + 2bx + a = 0\\) with roots \\(r_1, r_2, r_3\\), the roots are positive and distinct. We know the sum of the base-2 logarithms of the roots is 5:\n\\[\n\\log_2 r_1 + \\log_2 r_2 + \\log_2 r_3 = 5\n\\]\nUsing the properties of logarithms, we can combine them:\n\\[\n\\log_2 (r_1 r_2 r_3) = 5\n\\]\nThis implies:\n\\[\nr_1 r_2 r_3 = 2^5 = 32\n\\]\n\nBy Vieta's formulas for the polynomial \\(8x^3 + 4ax^2 + 2bx + a = 0\\), we know:\n\\[\nr_1 + r_2 + r_3 = -\\frac{4a}{8} = -\\frac{a}{2}\n\\]\n\\[\nr_1 r_2 + r_2 r_3 + r_3 r_1 = \\frac{2b}{8} = \\frac{b}{4}\n\\]\n\\[\nr_1 r_2 r_3 = -\\frac{a}{8}\n\\]\nSince \\(r_1 r_2 r_3 = 32\\), we have:\n\\[\n-\\frac{a}{8} = 32 \\implies a = -256\n\\]\n\nThus, the value of \\(a\\) is:\n\\[\n\\boxed{-256}\n\\]",
+  "boxed_answers": [
+    "-\\sqrt{2}",
+    "-256",
+    "-256"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "-256",
+  "correct": true,
+  "latency_seconds": 53.865275859832764,
+  "k": 3
+}

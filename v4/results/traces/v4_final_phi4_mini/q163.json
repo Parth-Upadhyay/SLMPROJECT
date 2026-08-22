@@ -1,0 +1,15 @@
+{
+  "sample_id": 163,
+  "question": "If $-6\\leq a \\leq -2$ and $3 \\leq b \\leq 5$, what is the greatest possible value of $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) $?  Express your answer as a common fraction.",
+  "predicted_answer": "To solve this problem, we need to find the maximum value of the expression $\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)$ within the given ranges for $a$ and $b$.\n\nFirst, let's expand the expression using the distributive property (FOIL method):\n\\begin{align*}\n\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) &= a\\left(\\frac{1}{b}-a\\right) + \\frac{1}{b}\\left(\\frac{1}{b}-a\\right) \\\\\n&= \\frac{a}{b} - a^2 + \\frac{1}{b^2} - \\frac{a}{b} \\\\\n&= \\frac{1}{b^2} - a^2.\n\\end{align*}\n\nNow, let's rewrite the expression as $-\\left(a^2 - \\frac{1}{b^2}\\right)$ to simplify our calculations.\n\nWe want to find the maximum value of $-\\left(a^2 - \\frac{1}{b^2}\\right)$, which is equivalent to minimizing $a^2 - \\frac{1}{b^2}$.\n\nSince $a$ is a negative number (as given $-6\\leq a \\leq -2$), $a^2$ will be positive. Therefore, to minimize $a^2 - \\frac{1}{b^2}$, we need to minimize $a^2$ and maximize $\\frac{1}{b^2}$.\n\nFrom the given range for $a$, we can see that the minimum value of $a^2$ is $(-2)^2=4$.\n\nFor $\\frac{1}{b^2}$, we want to maximize it, which means we want to minimize $b^2$. Since $b$ is positive (as given $3\\leq b \\leq 5$), the minimum value of $b^2$ is $3^2=9$. Therefore, the maximum value of $\\frac{1}{b^2}$ is $\\frac{1}{9}$.\n\nSubstituting these values into our expression, we get:\n\\begin{align*}\n-\\left(a^2 - \\frac{1}{b^2}\\right) &= -\\left(4 - \\frac{1}{9}\\right) \\\\\n&= -\\left(\\frac{36}{9} - \\frac{1}{9}\\right) \\\\\n&= -\\left(\\frac{35}{9}\\right) \\\\\n&= \\boxed{-\\frac{35}{9}}.\n\\end{align*}\n\nTherefore, the greatest possible value of $\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)$ is $-\\frac{35}{9}$.\n\nThe answer is: -\\frac{35}{9}",
+  "boxed_answers": [
+    "-\\frac{35}{9}",
+    "\\frac{325}{9}",
+    "-\\frac{35}{9}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "ground_truth": "-\\frac{35}{9}",
+  "correct": true,
+  "latency_seconds": 78.89535427093506,
+  "k": 3
+}

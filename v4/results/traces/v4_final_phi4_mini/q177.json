@@ -1,0 +1,15 @@
+{
+  "sample_id": 177,
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "predicted_answer": "Given four circles of radius 1 with centers \\( P, Q, R, \\) and \\( S \\) that are tangent to each other and to the sides of \\( \\triangle ABC \\), we are to find the degree measure of the smallest angle in triangle \\( PQS \\).\n\nFirst, let's analyze the geometry of the configuration:\n- Each circle has a radius of 1.\n- The centers \\( P, Q, R, \\) and \\( S \\) form a square inside the triangle, with side length \\( \\sqrt{2} \\) (since two radii of the circles form a right triangle with hypotenuse \\( \\sqrt{2} \\)).\n- The centers of the circles are 1 unit away from each other (since they are tangent).\n\nThus, \\( PQ = QS = SP = PR = QR = 1 \\).\n\nNext, we find the smallest angle in triangle \\( PQS \\):\n- Consider the distances involved in triangle \\( PQS \\). All sides \\( PQ, QS, \\) and \\( SP \\) are equal to 1.\n\nThe triangle formed by the points \\( P, Q, \\) and \\( S \\) is an equilateral triangle because all sides are equal:\n- Each internal angle of an equilateral triangle measures \\( 60^\\circ \\).\n\nTherefore, the smallest angle in triangle \\( PQS \\) is:\n\\[\n\\boxed{60^\\circ}\n\\]",
+  "boxed_answers": [
+    "60^\\circ",
+    "60^\\circ",
+    "60^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "ground_truth": "30^\\circ",
+  "correct": false,
+  "latency_seconds": 48.3408100605011,
+  "k": 3
+}
