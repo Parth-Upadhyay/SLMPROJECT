@@ -167,6 +167,83 @@ def evaluate_v4(
 
 from math_verify import parse, verify
 
+def normalize_latex(s: str) -> str:
+    """
+    Pre-normalize LaTeX expressions so that math_verify.parse() and string
+    fallback can handle shorthand notations and cosmetic differences.
+    """
+    import re
+
+    # 1. Unicode math symbols → LaTeX equivalents
+    unicode_map = {
+        '\u03c0': '\\pi', '\u03b1': '\\alpha', '\u03b2': '\\beta',
+        '\u03b3': '\\gamma', '\u03b4': '\\delta', '\u03b8': '\\theta',
+        '\u03bb': '\\lambda', '\u03bc': '\\mu', '\u03c3': '\\sigma',
+        '\u03c6': '\\phi', '\u03c9': '\\omega', '\u221e': '\\infty',
+        '\u221a': '\\sqrt', '\u00b2': '^{2}', '\u00b3': '^{3}',
+        '\u2264': '\\le', '\u2265': '\\ge', '\u2260': '\\ne',
+        '\u00d7': '\\times', '\u00f7': '\\div', '\u2212': '-',
+        '\u2026': '\\ldots',
+    }
+    for uc, latex in unicode_map.items():
+        s = s.replace(uc, latex)
+
+    # 2. Expand shorthand \frac, \sqrt, \binom (e.g. \frac12 → \frac{1}{2})
+    #    Handles: \frac43, \frac 5 9, \fracab, \frac1{2}, \frac{1}2
+    def expand_cmd2(match):
+        """Expand a two-argument LaTeX command like \\frac or \\binom."""
+        cmd = match.group(1)  # e.g. 'frac'
+        rest = match.group(2)
+        args = []
+        i = 0
+        while len(args) < 2 and i < len(rest):
+            # skip whitespace between arguments
+            while i < len(rest) and rest[i] == ' ':
+                i += 1
+            if i >= len(rest):
+                break
+            if rest[i] == '{':
+                # already braced, find matching close
+                depth = 1
+                start = i + 1
+                i += 1
+                while i < len(rest) and depth > 0:
+                    if rest[i] == '{': depth += 1
+                    elif rest[i] == '}': depth -= 1
+                    i += 1
+                args.append(rest[start:i-1])
+            else:
+                # single character argument
+                args.append(rest[i])
+                i += 1
+        remainder = rest[i:]
+        if len(args) == 2:
+            return f'\\{cmd}{{{args[0]}}}{{{args[1]}}}{remainder}'
+        return match.group(0)  # can't expand, return original
+
+    s = re.sub(r'\\(frac|binom|tfrac|dfrac|cfrac)\s*([^\\{\s](?:[^\\]|\\[a-zA-Z]+)*|{[^}]*}[^\\{\s]?|{[^}]*}{[^}]*}|.{0,20})', expand_cmd2, s)
+
+    # 3. Expand shorthand \sqrt (e.g. \sqrt2 → \sqrt{2})
+    s = re.sub(r'\\sqrt\s*([^{\s\\])', r'\\sqrt{\1}', s)
+
+    # 4. Strip unit suffixes: \text{ cm}, \text{cm}, \text{ degrees}, etc.
+    s = re.sub(r'\\text\s*\{\s*(cm|m|km|in|ft|yd|mi|kg|g|mg|lb|oz|s|min|hr|degrees?|°)\s*\}', '', s)
+
+    # 5. Strip standalone percent sign: 10\% → 10
+    s = re.sub(r'\\%', '', s)
+
+    # 6. Strip \text{...} wrapper around single letters or short text (e.g. \text{(E)} → E)
+    s = re.sub(r'\\text\s*\{\s*\(?([A-Za-z0-9]+)\)?\s*\}', r'\1', s)
+
+    # 7. Strip variable prefix: "x = 5" → "5", but only for simple "var = value" patterns
+    s = re.sub(r'^[a-zA-Z]\s*=\s*', '', s.strip())
+
+    # 8. Strip degree symbol suffix: 90^\circ → 90, 46° → 46
+    s = re.sub(r'\s*\\?\^\\?circ\b', '', s)
+    s = re.sub(r'\s*°', '', s)
+
+    return s.strip()
+
 def check_correctness(predicted: str, ground_truth: str) -> bool:
     import re
 
@@ -189,6 +266,20 @@ def check_correctness(predicted: str, ground_truth: str) -> bool:
     pred_str = extract_boxed(predicted)
     gt_str = ground_truth  # ground truth in math500_samples.json has no \boxed wrapper
 
+    # Normalize both sides before comparison
+    pred_norm = normalize_latex(pred_str)
+    gt_norm = normalize_latex(gt_str)
+
+    # Try math_verify on normalized strings first
+    try:
+        pred_parsed = parse(pred_norm)
+        gt_parsed = parse(gt_norm)
+        if verify(gt_parsed, pred_parsed):
+            return True
+    except Exception:
+        pass
+
+    # Try math_verify on original strings as fallback
     try:
         pred_parsed = parse(pred_str)
         gt_parsed = parse(gt_str)
@@ -206,7 +297,14 @@ def check_correctness(predicted: str, ground_truth: str) -> bool:
         s = s.replace('}', ')')
         return s.strip()
 
-    return clean(pred_str) == clean(gt_str) and bool(pred_str.strip())
+    if clean(pred_str) == clean(gt_str) and bool(pred_str.strip()):
+        return True
+
+    # Also try clean on normalized versions
+    if clean(pred_norm) == clean(gt_norm) and bool(pred_norm.strip()):
+        return True
+
+    return False
 
 if __name__ == "__main__":
     evaluate_v4(num_samples=100, k=6, seed=42, test_name="math500_eval_100q")

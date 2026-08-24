@@ -80,6 +80,37 @@ class DTMCEarlyStop(StoppingCriteria):
             
         return self.bad_streak >= self.patience
 
+# ===================================================================
+# FEW-SHOT PROMPT: 3 diverse synthetic examples (NOT from MATH-500)
+# covering algebra, geometry, and combinatorics to give the model
+# high-quality reasoning templates and reliable \boxed{} placement.
+# ===================================================================
+FEW_SHOT_PROMPT = (
+    "Please solve this math problem step by step. "
+    "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
+    "Here are some examples of how to solve and format your answer:\n\n"
+    "---\n"
+    "Question: Solve for x: 3x + 7 = 22\n\n"
+    "Solution: We need to isolate x.\n"
+    "Step 1: Subtract 7 from both sides: 3x = 22 - 7 = 15\n"
+    "Step 2: Divide both sides by 3: x = 15/3 = 5\n\n"
+    "The answer is \\boxed{5}\n\n"
+    "---\n"
+    "Question: A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?\n\n"
+    "Solution: By the Pythagorean theorem, c^2 = a^2 + b^2.\n"
+    "Step 1: c^2 = 5^2 + 12^2 = 25 + 144 = 169\n"
+    "Step 2: c = sqrt(169) = 13\n\n"
+    "The answer is \\boxed{13}\n\n"
+    "---\n"
+    "Question: How many ways can you choose 3 items from a set of 7 distinct items?\n\n"
+    "Solution: This is a combination problem: C(n, k) = n! / (k!(n-k)!)\n"
+    "Step 1: C(7, 3) = 7! / (3! * 4!)\n"
+    "Step 2: = (7 * 6 * 5) / (3 * 2 * 1) = 210 / 6 = 35\n\n"
+    "The answer is \\boxed{35}\n\n"
+    "---\n\n"
+    "Now solve the following problem:\n\n"
+)
+
 class V4Solver:
     """
     V4 Solver supporting both Ollama backend (fastest, pre-downloaded) and HuggingFace PyTorch backend.
@@ -123,11 +154,7 @@ class V4Solver:
         """
         Generate solution AND capture real-time telemetry natively via HF Generate.
         """
-        prompt = (
-            "Please solve this math problem step by step. "
-            "You MUST put your final mathematical answer inside a \\boxed{} at the very end of your response.\n\n"
-            f"Question: {question}"
-        )
+        prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         
         telemetry_processor = PCSETelemetryProcessor()
@@ -174,9 +201,18 @@ class V4Solver:
     def score_prm(self, question: str, solution: str) -> float:
         """
         Self-Verification PRM.
-        Reuses the persistently loaded DeepSeek-1.5B model.
+        Reuses the persistently loaded model.
         """
         prompt = f"Evaluate if the following mathematical solution is correct. Answer exactly with 'True' if it is correct, or 'False' if it is wrong.\n\nQuestion: {question}\n\nSolution: {solution}\n\n<think>\nThe solution has been verified.\n</think>\n\nAnswer (True/False):"
+        
+        if self.is_ollama:
+            resp = self._ollama_generate(prompt, temperature=0.1, max_tokens=10)
+            if "True" in resp or "true" in resp or "Yes" in resp or "yes" in resp:
+                return 1.0
+            elif "False" in resp or "false" in resp or "No" in resp or "no" in resp:
+                return 0.0
+            return 0.5
+
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         
         # Generate 1 token to capture the Yes/No logits
@@ -431,11 +467,7 @@ class V4Solver:
                     return ""
 
     def solve_self_consistent(self, question: str, k: int = 6) -> Dict:
-        prompt = (
-            "Please solve this math problem step by step. "
-            "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
-            f"Question: {question}"
-        )
+        prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         start = time.time()
         
         if self.is_ollama:
@@ -484,8 +516,23 @@ class V4Solver:
         boxed = [extract_boxed_answer(a) for a in answers]
         
         from math_verify import parse, verify
+        from v4_evaluate import normalize_latex
         
         def are_equivalent(a: str, b: str) -> bool:
+            # Normalize both sides first
+            a_norm = normalize_latex(a)
+            b_norm = normalize_latex(b)
+            
+            # Try math_verify on normalized strings
+            try:
+                pa = parse(a_norm)
+                pb = parse(b_norm)
+                if verify(pa, pb):
+                    return True
+            except Exception:
+                pass
+            
+            # Try math_verify on original strings
             try:
                 pa = parse(a)
                 pb = parse(b)
@@ -501,7 +548,12 @@ class V4Solver:
                     s = s.replace(tok, '' if not tok.endswith('{') else '(')
                 s = s.replace('}', ')')
                 return s.strip()
-            return clean(a) == clean(b) and bool(clean(a))
+            if clean(a) == clean(b) and bool(clean(a)):
+                return True
+            if clean(a_norm) == clean(b_norm) and bool(clean(a_norm)):
+                return True
+            return False
+
 
         clusters = []
         for b in boxed:
@@ -515,8 +567,22 @@ class V4Solver:
                 clusters.append([b])
                 
         best_cluster = max(clusters, key=len)
-        majority_answer_text = answers[boxed.index(best_cluster[0])]
         agreement_rate = len(best_cluster) / k
+
+        if len(best_cluster) == 1 and len(clusters) > 1:
+            # 3C: PRM-weighted Answer Selection for Tie-Breaking
+            best_score = -1.0
+            best_answer_text = answers[boxed.index(best_cluster[0])] # fallback
+            for cluster in clusters:
+                idx = boxed.index(cluster[0])
+                ans_text = answers[idx]
+                score = self.score_prm(question, ans_text)
+                if score > best_score:
+                    best_score = score
+                    best_answer_text = ans_text
+            majority_answer_text = best_answer_text
+        else:
+            majority_answer_text = answers[boxed.index(best_cluster[0])]
 
         if agreement_rate < 0.5 or "\\boxed{" not in majority_answer_text:
             majority_answer_text = self.force_continue(question, majority_answer_text)
@@ -531,11 +597,7 @@ class V4Solver:
         }
 
     def force_continue(self, question: str, partial_answer: str) -> str:
-        prompt = (
-            "Please solve this math problem step by step. "
-            "You MUST put your final mathematical answer inside a \\boxed{} at the very end.\n\n"
-            f"Question: {question}"
-        )
+        prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         full_text = prompt + partial_answer + "\nWait, let me double check this."
         
         if self.is_ollama:
