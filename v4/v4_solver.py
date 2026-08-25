@@ -7,10 +7,19 @@ import gc
 import re
 from typing import Dict, List, Tuple, TypedDict
 
+# Monkey-patch math_verify timeout on Windows to avoid multiprocessing crashes
+import os
+if os.name == 'nt':
+    try:
+        import math_verify.utils
+        math_verify.utils.timeout = lambda t=None: lambda f: f
+    except ImportError:
+        pass
+
 # Fix Windows unicode printing errors
 try:
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
-    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
 except Exception:
     pass
 
@@ -447,7 +456,8 @@ class V4Solver:
             "options": {
                 "temperature": temperature,
                 "top_p": 0.95,
-                "num_predict": max_tokens
+                "num_predict": max_tokens,
+                "stop": ["\n\n---", "\n\nQuestion:"]
             }
         }
         
@@ -469,38 +479,10 @@ class V4Solver:
                     print(f"[V4Solver] All Ollama retries exhausted for prompt.")
                     return ""
 
-    def solve_self_consistent(self, question: str, k: int = 6) -> Dict:
+    def solve_self_consistent(self, question: str, k_max: int = 3, prm_mode: str = "off") -> Dict:
         prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         start = time.time()
         
-        if self.is_ollama:
-            answers = []
-            for _ in range(k):
-                resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
-                answers.append(resp_text)
-        else:
-            inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
-            with torch.no_grad():
-                outputs = self.model.generate(
-                    **inputs,
-                    max_new_tokens=2048,
-                    temperature=0.8,
-                    top_p=0.95,
-                    do_sample=True,
-                    num_return_sequences=k,
-                    pad_token_id=self.tokenizer.eos_token_id,
-                )
-            answers = []
-            for seq in outputs:
-                gen = seq[inputs.input_ids.shape[1]:]
-                answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
-            del inputs
-            del outputs
-            torch.cuda.empty_cache()
-            gc.collect()
-
-        latency = time.time() - start
-
         def extract_boxed_answer(text: str) -> str:
             idx = text.rfind('\\boxed{')
             if idx == -1:
@@ -516,8 +498,6 @@ class V4Solver:
                     depth -= 1
             return text[start:]
 
-        boxed = [extract_boxed_answer(a) for a in answers]
-        
         from math_verify import parse, verify
         from v4_evaluate import normalize_latex
         
@@ -528,18 +508,18 @@ class V4Solver:
             
             # Try math_verify on normalized strings
             try:
-                pa = parse(a_norm)
-                pb = parse(b_norm)
-                if verify(pa, pb):
+                pa = parse(a_norm, parsing_timeout=0)
+                pb = parse(b_norm, parsing_timeout=0)
+                if verify(pa, pb, timeout_seconds=0):
                     return True
             except Exception:
                 pass
             
             # Try math_verify on original strings
             try:
-                pa = parse(a)
-                pb = parse(b)
-                if verify(pa, pb):
+                pa = parse(a, parsing_timeout=0)
+                pb = parse(b, parsing_timeout=0)
+                if verify(pa, pb, timeout_seconds=0):
                     return True
             except Exception:
                 pass
@@ -557,46 +537,159 @@ class V4Solver:
                 return True
             return False
 
-
-        clusters = []
-        for b in boxed:
-            placed = False
-            for cluster in clusters:
-                if are_equivalent(b, cluster[0]):
-                    cluster.append(b)
-                    placed = True
-                    break
-            if not placed:
-                clusters.append([b])
-                
-        best_cluster = max(clusters, key=len)
-        agreement_rate = len(best_cluster) / k
-
-        if len(best_cluster) == 1 and len(clusters) > 1:
-            # 3C: PRM-weighted Answer Selection for Tie-Breaking
-            best_score = -1.0
-            best_answer_text = answers[boxed.index(best_cluster[0])] # fallback
-            for cluster in clusters:
-                idx = boxed.index(cluster[0])
-                ans_text = answers[idx]
-                score = self.score_prm(question, ans_text)
-                if score > best_score:
-                    best_score = score
-                    best_answer_text = ans_text
-            majority_answer_text = best_answer_text
+        answers = []
+        k_used = 2
+        
+        # Step 1: always generate exactly 2 samples first
+        if self.is_ollama:
+            for idx in range(2):
+                print(f"\n       [Self-Consistency] Generating path {idx+1}/{k_max}...", end="", flush=True)
+                resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
+                print(" ✓ Done", end="", flush=True)
+                answers.append(resp_text)
         else:
-            majority_answer_text = answers[boxed.index(best_cluster[0])]
+            inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
+            with torch.no_grad():
+                outputs = self.model.generate(
+                    **inputs,
+                    max_new_tokens=2048,
+                    temperature=0.8,
+                    top_p=0.95,
+                    do_sample=True,
+                    num_return_sequences=2,
+                    pad_token_id=self.tokenizer.eos_token_id,
+                )
+            for seq in outputs:
+                gen = seq[inputs.input_ids.shape[1]:]
+                answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
+            del outputs
+            torch.cuda.empty_cache()
+            
+        boxed = [extract_boxed_answer(a) for a in answers]
+        
+        if k_max > 2 and are_equivalent(boxed[0], boxed[1]):
+            print(f"\n       [Self-Consistency] Early exit: first 2 agreed.")
+            k_used = 2
+            agreement_rate = 1.0
+            majority_answer_text = answers[0]
+            tie_break_applied = False
+            prm_calls_made = 0
+            
+            if k_max == 3:
+                confidence_tier = "HIGH"
+            else:
+                confidence_tier = "HIGH"
+                
+            if self.is_ollama:
+                print() # newline after paths
+            elif not self.is_ollama:
+                del inputs
+                gc.collect()
+                
+            clusters = [[boxed[0], boxed[1]]]
+        else:
+            # Escalate: generate remaining (k_max - 2) samples
+            remaining = k_max - 2
+            if remaining > 0:
+                if self.is_ollama:
+                    for idx in range(remaining):
+                        curr_idx = idx + 3
+                        print(f"\n       [Self-Consistency] Generating path {curr_idx}/{k_max}...", end="", flush=True)
+                        resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
+                        print(" ✓ Done", end="", flush=True)
+                        answers.append(resp_text)
+                    print()
+                else:
+                    with torch.no_grad():
+                        outputs = self.model.generate(
+                            **inputs,
+                            max_new_tokens=2048,
+                            temperature=0.8,
+                            top_p=0.95,
+                            do_sample=True,
+                            num_return_sequences=remaining,
+                            pad_token_id=self.tokenizer.eos_token_id,
+                        )
+                    for seq in outputs:
+                        gen = seq[inputs.input_ids.shape[1]:]
+                        answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
+                    del inputs
+                    del outputs
+                    torch.cuda.empty_cache()
+                    gc.collect()
+            
+            k_used = k_max
+            boxed = [extract_boxed_answer(a) for a in answers]
+            
+            clusters = []
+            for b in boxed:
+                placed = False
+                for cluster in clusters:
+                    if are_equivalent(b, cluster[0]):
+                        cluster.append(b)
+                        placed = True
+                        break
+                if not placed:
+                    clusters.append([b])
+                    
+            best_cluster = max(clusters, key=len)
+            agreement_rate = len(best_cluster) / k_max
+            
+            if k_max == 3:
+                if agreement_rate == 1.0: confidence_tier = "HIGH"
+                elif agreement_rate > 0.5: confidence_tier = "MEDIUM"
+                else: confidence_tier = "LOW"
+            else:
+                if agreement_rate >= 0.8: confidence_tier = "HIGH"
+                elif agreement_rate > 0.5: confidence_tier = "MEDIUM"
+                else: confidence_tier = "LOW"
+                
+            prm_calls_made = 0
+            if len(best_cluster) == 1 and len(clusters) > 1:
+                tie_break_applied = True
+                
+                if prm_mode in ["full", "capped"]:
+                    clusters_to_score = clusters
+                    if prm_mode == "capped":
+                        clusters_to_score = sorted(clusters, key=len, reverse=True)[:2]
+                        
+                    best_score = -1.0
+                    best_answer_text = answers[boxed.index(clusters_to_score[0][0])]
+                    for cluster in clusters_to_score:
+                        idx = boxed.index(cluster[0])
+                        ans_text = answers[idx]
+                        score = self.score_prm(question, ans_text)
+                        prm_calls_made += 1
+                        if score > best_score:
+                            best_score = score
+                            best_answer_text = ans_text
+                    majority_answer_text = best_answer_text
+                else:
+                    majority_answer_text = answers[boxed.index(best_cluster[0])]
+            else:
+                tie_break_applied = False
+                majority_answer_text = answers[boxed.index(best_cluster[0])]
 
-        if agreement_rate < 0.5 or "\\boxed{" not in majority_answer_text:
+        force_continue_applied = False
+        if confidence_tier == "LOW" or "\\boxed{" not in majority_answer_text:
             majority_answer_text = self.force_continue(question, majority_answer_text)
+            force_continue_applied = True
+
+        latency = time.time() - start
 
         return {
             "answers": answers,
             "boxed_answers": boxed,
             "majority_answer": majority_answer_text,
             "agreement_rate": agreement_rate,
+            "k_max": k_max,
+            "samples_used": k_used,
+            "confidence_tier": confidence_tier,
+            "tie_break_applied": tie_break_applied,
+            "force_continue_applied": force_continue_applied,
+            "prm_mode": prm_mode,
+            "prm_calls_made": prm_calls_made,
             "latency_seconds": latency,
-            "k": k,
         }
 
     def force_continue(self, question: str, partial_answer: str) -> str:

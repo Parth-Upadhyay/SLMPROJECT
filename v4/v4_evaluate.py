@@ -3,8 +3,8 @@ import io
 
 # Fix Windows unicode printing errors
 try:
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
-    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
 except Exception:
     pass
 
@@ -17,7 +17,8 @@ from pathlib import Path
 
 def evaluate_v4(
     num_samples: int = 50,
-    k: int = 6,
+    k_max: int = 3,
+    prm_mode: str = "off",
     seed: int = 42,
     test_name: str = "test"
 ):
@@ -25,7 +26,7 @@ def evaluate_v4(
     
     print(f"\n{'='*60}")
     print(f"EVALUATING V4 (SELF-CONSISTENCY)")
-    print(f"Samples: {num_samples} | k: {k} | seed: {seed}")
+    print(f"Samples: {num_samples} | k_max: {k_max} | prm_mode: {prm_mode} | seed: {seed}")
     print(f"{'='*60}\n")
     
     solver = V4Solver()
@@ -47,7 +48,8 @@ def evaluate_v4(
     results = {
         "config": {
             "num_samples": num_samples,
-            "k": k,
+            "k_max": k_max,
+            "prm_mode": prm_mode,
             "seed": seed,
             "test_name": test_name,
             "metrics_used": ["agreement_rate"]
@@ -75,7 +77,8 @@ def evaluate_v4(
         try:
             result = solver.solve_self_consistent(
                 question=sample["question"],
-                k=k
+                k_max=k_max,
+                prm_mode=prm_mode
             )
             
             is_correct = check_correctness(result["majority_answer"], sample["answer"])
@@ -88,7 +91,13 @@ def evaluate_v4(
                 "ground_truth": sample["answer"],
                 "correct": is_correct,
                 "agreement_rate": float(result["agreement_rate"]),
-                "k": result["k"],
+                "k_max": result["k_max"],
+                "samples_used": result["samples_used"],
+                "confidence_tier": result["confidence_tier"],
+                "tie_break_applied": result["tie_break_applied"],
+                "force_continue_applied": result["force_continue_applied"],
+                "prm_mode": result["prm_mode"],
+                "prm_calls_made": result["prm_calls_made"],
                 "boxed_answers": result["boxed_answers"],
                 "latency_seconds": float(result["latency_seconds"])
             }
@@ -275,18 +284,18 @@ def check_correctness(predicted: str, ground_truth: str) -> bool:
 
     # Try math_verify on normalized strings first
     try:
-        pred_parsed = parse(pred_norm)
-        gt_parsed = parse(gt_norm)
-        if verify(gt_parsed, pred_parsed):
+        pred_parsed = parse(pred_norm, parsing_timeout=0)
+        gt_parsed = parse(gt_norm, parsing_timeout=0)
+        if verify(gt_parsed, pred_parsed, timeout_seconds=0):
             return True
     except Exception:
         pass
 
     # Try math_verify on original strings as fallback
     try:
-        pred_parsed = parse(pred_str)
-        gt_parsed = parse(gt_str)
-        if verify(gt_parsed, pred_parsed):
+        pred_parsed = parse(pred_str, parsing_timeout=0)
+        gt_parsed = parse(gt_str, parsing_timeout=0)
+        if verify(gt_parsed, pred_parsed, timeout_seconds=0):
             return True
     except Exception:
         pass
@@ -310,4 +319,4 @@ def check_correctness(predicted: str, ground_truth: str) -> bool:
     return False
 
 if __name__ == "__main__":
-    evaluate_v4(num_samples=100, k=6, seed=42, test_name="math500_eval_100q")
+    evaluate_v4(num_samples=100, k_max=3, prm_mode="off", seed=42, test_name="math500_eval_100q")
