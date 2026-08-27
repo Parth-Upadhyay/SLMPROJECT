@@ -1,0 +1,16 @@
+{
+  "sample_id": 11,
+  "question": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$",
+  "predicted_answer": "Let's start by analyzing the given polynomial \\( p(x) \\) and the functional equation it satisfies:\n\n\\[ p(n) = \\frac{n}{n^2 - 1} \\]\n\nfor \\( n = 2, 3, 4, \\ldots, 7 \\).\n\nFirst, note that:\n\n\\[ \\frac{n}{n^2 - 1} = \\frac{n}{(n-1)(n+1)}. \\]\n\nThis suggests that we can express the polynomial \\( p(x) \\) in terms of partial fractions. Let's decompose \\( \\frac{n}{(n-1)(n+1)} \\):\n\n\\[ \\frac{n}{(n-1)(n+1)} = \\frac{A}{n-1} + \\frac{B}{n+1}. \\]\n\nMultiplying both sides by \\((n-1)(n+1)\\) to clear the denominators, we get:\n\n\\[ n = A(n+1) + B(n-1). \\]\n\nExpanding and grouping like terms, we have:\n\n\\[ n = An + A + Bn - B = (A + B)n + (A - B). \\]\n\nFor this equation to hold for all values of \\( n \\), the coefficients of \\( n \\) and the constant term must be equal on both sides. Thus, we get the system of equations:\n\n1. \\( A + B = 1 \\)\n2. \\( A - B = 0 \\)\n\nSolving this system, we add the two equations:\n\n\\[ (A + B) + (A - B) = 1 + 0 \\]\n\\[ 2A = 1 \\]\n\\[ A = \\frac{1}{2} \\]\n\nSubstituting \\( A = \\frac{1}{2} \\) into the second equation:\n\n\\[ \\frac{1}{2} - B = 0 \\]\n\\[ B = \\frac{1}{2} \\]\n\nThus, we have:\n\n\\[ \\frac{n}{(n-1)(n+1)} = \\frac{1/2}{n-1} + \\frac{1/2}{n+1} = \\frac{1}{2} \\left( \\frac{1}{n-1} + \\frac{1}{n+1} \\right). \\]\n\nWe can write \\( p(x) \\) as a sum of partial fractions:\n\n\\[ p(x) = \\frac{1}{2} \\left( \\frac{1}{x-1} + \\frac{1}{x+1} \\right). \\]\n\nTo find \\( p(8) \\):\n\n\\[ p(8) = \\frac{1}{2} \\left( \\frac{1}{8-1} + \\frac{1}{8+1} \\right) = \\frac{1}{2} \\left( \\frac{1}{7} + \\frac{1}{9} \\right). \\]\n\nCombining the fractions inside the parentheses:\n\n\\[ \\frac{1}{7} + \\frac{1}{9} = \\frac{9 + 7}{63} = \\frac{16}{63}. \\]\n\nThus,\n\n\\[ p(8) = \\frac{1}{2} \\left( \\frac{16}{63} \\right) = \\frac{16}{126} = \\frac{8}{63}. \\]\n\nThe final answer is:\n\n\\[ \\boxed{\\frac{8}{63}}. \\]",
+  "ground_truth": "\\frac{3}{56}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k": 4,
+  "boxed_answers": [
+    "\\frac{8}{63}",
+    "\\frac{8}{63}",
+    "\\frac{8}{63}",
+    "\\frac{8}{63}"
+  ],
+  "latency_seconds": 108.94906497001648
+}

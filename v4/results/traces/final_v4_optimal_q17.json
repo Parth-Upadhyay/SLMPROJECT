@@ -1,0 +1,15 @@
+{
+  "sample_id": 17,
+  "question": "Below is the graph of $y = a \\sin (bx + c) + d$ for some positive constants $a,$ $b,$ $c,$ and $d.$  Find the smallest possible value of $c.$\n\n[asy]import TrigMacros;\n\nsize(400);\n\nreal f(real x)\n{\n\treturn 2*sin(3*x + pi) + 1;\n}\n\ndraw(graph(f,-3*pi,3*pi,n=700,join=operator ..),red);\ntrig_axes(-3*pi,3*pi,-4,4,pi/2,1);\nlayer();\nrm_trig_labels(-5,5, 2);\n\nlabel(\"$1$\", (0,1), E);\nlabel(\"$2$\", (0,2), E);\nlabel(\"$3$\", (0,3), E);\nlabel(\"$-1$\", (0,-1), E);\nlabel(\"$-2$\", (0,-2), E);\nlabel(\"$-3$\", (0,-3), E);\n[/asy]",
+  "predicted_answer": "To determine the smallest possible value of \\( c \\) in the equation \\( y = a \\sin(bx + c) + d \\) given the graph, we need to analyze the function and identify the phase shift \\( c \\).\n\nFrom the graph provided, the sine function \\( y = 2 \\sin(3x + \\pi) + 1 \\) appears to be shifted horizontally.\n\n1. Identify the amplitude \\( a \\):\n   - Given: \\( a = 2 \\)\n\n2. Identify the period and frequency \\( b \\):\n   - The period of the sine function is given by \\( \\frac{2\\pi}{b} \\). Here, \\( b = 3 \\). \n   - Therefore, the period is \\( \\frac{2\\pi}{3} \\).\n\n3. Identify the vertical shift \\( d \\):\n   - Given: \\( d = 1 \\)\n\n4. Determine the phase shift \\( c \\):\n   - The graph of \\( y = 2 \\sin(3x + \\pi) + 1 \\) is shifted horizontally.\n   - In general, the sine function \\( \\sin(bx + c) \\) is shifted horizontally by \\( -\\frac{c}{b} \\).\n   - Comparing \\( y = 2 \\sin(3x + \\pi) + 1 \\) with the standard form \\( y = 2 \\sin(3x + c) + 1 \\), we get \\( c = \\pi \\).\n\nTherefore, the smallest possible value of \\( c \\) is \\( \\pi \\).\n\nThe final answer is:\n\n\\[\n\\boxed{\\pi}\n\\]",
+  "ground_truth": "\\pi",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "\\pi",
+    "\\frac{3\\pi}{2}",
+    "\\pi"
+  ],
+  "latency_seconds": 71.78591656684875
+}

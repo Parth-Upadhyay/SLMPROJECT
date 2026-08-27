@@ -1,0 +1,15 @@
+{
+  "sample_id": 11,
+  "question": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$",
+  "predicted_answer": "To solve the problem, we first observe that the given polynomial \\( p(x) \\) is of degree 5. We are given that\n\n\\[\np(n) = \\frac{n}{n^2 - 1}\n\\]\n\nfor \\( n = 2, 3, 4, \\dots, 7 \\).\n\nLet's begin by analyzing the expression \\( \\frac{n}{n^2 - 1} \\). We can factor the denominator:\n\n\\[\nn^2 - 1 = (n - 1)(n + 1)\n\\]\n\nSo,\n\n\\[\n\\frac{n}{n^2 - 1} = \\frac{n}{(n-1)(n+1)}\n\\]\n\nLet's rewrite this fraction in terms of partial fractions:\n\n\\[\n\\frac{n}{(n-1)(n+1)} = \\frac{A}{n-1} + \\frac{B}{n+1}\n\\]\n\nMultiplying both sides by \\((n-1)(n+1)\\) gives:\n\n\\[\nn = A(n+1) + B(n-1)\n\\]\n\nExpanding and combining like terms:\n\n\\[\nn = An + A + Bn - B\n\\]\n\nGrouping terms involving \\( n \\) and constants gives us:\n\n\\[\nn = (A + B)n + (A - B)\n\\]\n\nFor the coefficients to match on both sides, we must have:\n\n\\[\nA + B = 1 \\quad \\text{and} \\quad A - B = 0\n\\]\n\nSolving this system of equations:\n\nFrom \\( A - B = 0 \\), we get \\( A = B \\).\n\nSubstituting \\( A = B \\) into \\( A + B = 1 \\):\n\n\\[\nA + A = 1 \\quad \\Rightarrow \\quad 2A = 1 \\quad \\Rightarrow \\quad A = \\frac{1}{2} \\quad \\text{and} \\quad B = \\frac{1}{2}\n\\]\n\nThus,\n\n\\[\n\\frac{n}{(n-1)(n+1)} = \\frac{1/2}{n-1} + \\frac{1/2}{n+1}\n\\]\n\nTherefore,\n\n\\[\np(n) = \\frac{1}{2} \\left( \\frac{1}{n-1} + \\frac{1}{n+1} \\right)\n\\]\n\nSince \\( p(n) = \\frac{n}{n^2 - 1} \\), we can write:\n\n\\[\np(n) = \\frac{1}{2} \\left( \\frac{1}{n-1} + \\frac{1}{n+1} \\right)\n\\]\n\nWe want to find \\( p(8) \\):\n\n\\[\np(8) = \\frac{1}{2} \\left( \\frac{1}{8-1} + \\frac{1}{8+1} \\right) = \\frac{1}{2} \\left( \\frac{1}{7} + \\frac{1}{9} \\right)\n\\]\n\nCombining the fractions inside the parentheses:\n\n\\[\n\\frac{1}{7} + \\frac{1}{9} = \\frac{9 + 7}{63} = \\frac{16}{63}\n\\]\n\nTherefore,\n\n\\[\np(8) = \\frac{1}{2} \\left( \\frac{16}{63} \\right) = \\frac{16}{126} = \\frac{8}{63}\n\\]\n\nSo the final answer is:\n\n\\[\n\\boxed{\\frac{8}{63}}\n\\]",
+  "ground_truth": "\\frac{3}{56}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k": 3,
+  "boxed_answers": [
+    "\\frac{8}{63}",
+    "\\frac{8}{63}",
+    "\\frac{8}{63}"
+  ],
+  "latency_seconds": 79.33267378807068
+}

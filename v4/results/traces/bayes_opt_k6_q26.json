@@ -1,0 +1,18 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "To solve this problem, we will use combinatorial reasoning involving circular permutations and restrictions.\n\n1. **Total arrangements of 7 people around a round table without any restrictions**:\n\n   The total number of ways to arrange 7 people around a round table is given by the formula for circular permutations, which is \\((n-1)!\\), where \\(n\\) is the total number of people.\n\n   \\[\n   (7-1)! = 6! = 720\n   \\]\n\n2. **Arrangements where Pierre, Rosa, and Thomas sit next to each other**:\n\n   We treat Pierre, Rosa, and Thomas as a single block or unit. This reduces the problem to arranging 5 units (the block of 3 and the other 4 people) around the table.\n\n   The number of ways to arrange 5 units around a circular table is \\((5-1)!\\):\n\n   \\[\n   (5-1)! = 4! = 24\n   \\]\n\n   Within the block of Pierre, Rosa, and Thomas, there are \\(3!\\) ways to arrange them:\n\n   \\[\n   3! = 6\n   \\]\n\n   Therefore, the total number of ways in which Pierre, Rosa, and Thomas sit next to each other is:\n\n   \\[\n   24 \\times 6 = 144\n   \\]\n\n3. **Subtract the restricted arrangements from the total arrangements**:\n\n   The number of ways in which Pierre, Rosa, and Thomas do not sit next to each other is obtained by subtracting the restricted arrangements from the total arrangements:\n\n   \\[\n   720 - 144 = 576\n   \\]\n\nThus, the number of ways to arrange 7 people around a round table such that Pierre, Rosa, and Thomas do not sit next to each other is \\(\\boxed{576}\\).",
+  "ground_truth": "144",
+  "correct": false,
+  "agreement_rate": 0.8333333333333334,
+  "k": 6,
+  "boxed_answers": [
+    "576",
+    "576",
+    "576",
+    "576",
+    "576",
+    "144"
+  ],
+  "latency_seconds": 123.91722917556763
+}

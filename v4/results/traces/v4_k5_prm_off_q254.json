@@ -1,0 +1,20 @@
+{
+  "sample_id": 254,
+  "question": "Pat is to select six cookies from a tray containing only chocolate chip, oatmeal, and peanut butter cookies. There are at least six of each of these three kinds of cookies on the tray. How many different assortments of six cookies can be selected? (Note that cookies of the same type are not distinguishable.)",
+  "predicted_answer": "To solve this problem, we need to determine the number of ways to select 6 cookies from three kinds (chocolate chip, oatmeal, and peanut butter) with the condition that there are at least 6 of each type available on the tray.\n\nThis situation can be modeled as finding the number of non-negative integer solutions to the equation \\( x + y + z = 6 \\), where \\( x \\) represents the number of chocolate chip cookies, \\( y \\) represents the number of oatmeal cookies, and \\( z \\) represents the number of peanut butter cookies.\n\nWe can use the \"stars and bars\" theorem to solve this problem. The formula for the number of non-negative integer solutions to the equation \\( x + y + z = n \\) is given by:\n\n\\[\n\\binom{n + k - 1}{k - 1}\n\\]\n\nwhere \\( n \\) is the total number of items to be chosen (6 cookies), and \\( k \\) is the number of categories (3 types of cookies).\n\nFor our problem:\n\\[\nn = 6, \\quad k = 3\n\\]\n\nSo, we need to find the value of:\n\\[\n\\binom{6 + 3 - 1}{3 - 1} = \\binom{8}{2}\n\\]\n\nCalculating the binomial coefficient:\n\\[\n\\binom{8}{2} = \\frac{8!}{2!(8-2)!} = \\frac{8 \\times 7}{2 \\times 1} = 28\n\\]\n\nTherefore, there are 28 different assortments of six cookies that can be selected from the tray.\n\nThe answer is \\boxed{28}.",
+  "ground_truth": "28",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "28",
+    "28"
+  ],
+  "latency_seconds": 36.091121435165405
+}

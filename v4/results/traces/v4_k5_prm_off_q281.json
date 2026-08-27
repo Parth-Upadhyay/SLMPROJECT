@@ -1,0 +1,20 @@
+{
+  "sample_id": 281,
+  "question": "In regular pentagon $FGHIJ$, extending the sides of the pentagon, as shown, forms a star. What is the measure of angle $A$ in the figure?\n\n[asy]\ndraw((-42.4,30.8)--(-10,30.8)--(0,63.2)--(10,30.8)--(42.4,30.8)--(16.2,11.8)--(24.9,-18.1)--(0,0)--(-24.9,-18.1)--(-16.2,11.8)--cycle,linewidth(1));\ndraw((-10,30.8)--(10,30.8)--(16.2,11.8)--(0,0)--(-16.2,11.8)--cycle,linewidth(1));\nlabel(\"$A$\",(-42.4,30.8),W);\nlabel(\"$F$\",(-10,30.8),NW);\ndot((-10,30.8));\nlabel(\"$G$\",(10,30.8),NE);\ndot((10,30.8));\nlabel(\"$H$\",(16.2,11.8),E);\ndot((16.2,11.8));\nlabel(\"$I$\",(0,0),S);\ndot((0,0));\nlabel(\"$J$\",(-16.2,11.8),WSW);\ndot((-16.2,11.8));\n[/asy]",
+  "predicted_answer": "To solve for the measure of angle \\( A \\) in the given figure, we need to break down the problem step by step.\n\n1. Recognize that the figure involves both a regular pentagon and a star formed by extending the sides of the pentagon.\n\n2. In a regular pentagon, each interior angle measures \\( 108^\\circ \\). This is derived from the formula for the interior angle of a regular polygon: \\(\\frac{(n-2) \\times 180^\\circ}{n}\\), where \\( n \\) is the number of sides. Here \\( n = 5 \\).\n\n3. We need to understand how the star is formed and the angles involved. Let's label some points in the pentagon as \\( F, G, H, I, J \\).\n\n4. When we extend the sides of the pentagon to form the star, we create additional angles outside the pentagon. Each vertex of the pentagon forms an exterior angle with the extended lines. The sum of the interior angle and its corresponding exterior angle at each vertex is \\( 180^\\circ \\).\n\n5. Therefore, the exterior angle at each vertex of the pentagon is \\( 72^\\circ \\) because \\( 180^\\circ - 108^\\circ = 72^\\circ \\).\n\n6. Now, let's observe the star formed by extending these sides. The vertices of the star are connected in such a way that they form new interior angles. To find angle \\( A \\), we need to look at one of these new intersections within the star.\n\n7. Notice that angle \\( A \\) is actually formed by two of these extended lines intersecting. Each of these extended lines forms an exterior angle of \\( 72^\\circ \\) with the adjacent side of the pentagon.\n\n8. In the star, angle \\( A \\) is actually the supplementary angle to the sum of two such exterior angles. Therefore:\n   \\[\n   \\text{Angle } A = 180^\\circ - 2 \\times 72^\\circ\n   \\]\n   Simplifying this:\n   \\[\n   \\text{Angle } A = 180^\\circ - 144^\\circ = 36^\\circ\n   \\]\n\nThus, the measure of angle \\( A \\) is \\( \\boxed{36^\\circ} \\).",
+  "ground_truth": "36^\\circ",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "36^\\circ",
+    "36^\\circ"
+  ],
+  "latency_seconds": 70.7417221069336
+}

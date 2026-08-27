@@ -1,0 +1,23 @@
+{
+  "sample_id": 401,
+  "question": "Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]",
+  "predicted_answer": "Let's denote \\( z = e^{i\\theta} \\) where \\( \\theta \\) is a real number. Given \\( |z| = 1 \\), we know \\( |e^{i\\theta}| = 1 \\).\n\nWe need to find the maximum value of the expression \\( |1 + z| + |1 - z + z^2| \\).\n\nFirst, let's evaluate \\( |1 + z| \\):\n\n\\[ |1 + z| = |1 + e^{i\\theta}| \\]\n\nWe know \\( e^{i\\theta} = \\cos \\theta + i \\sin \\theta \\). Therefore,\n\n\\[ 1 + e^{i\\theta} = 1 + \\cos \\theta + i \\sin \\theta \\]\n\nThe magnitude is:\n\n\\[ |1 + e^{i\\theta}| = \\sqrt{(1 + \\cos \\theta)^2 + (\\sin \\theta)^2} \\]\n\\[ = \\sqrt{1 + 2 \\cos \\theta + \\cos^2 \\theta + \\sin^2 \\theta} \\]\n\\[ = \\sqrt{1 + 2 \\cos \\theta + 1} \\]\n\\[ = \\sqrt{2 + 2 \\cos \\theta} \\]\n\\[ = \\sqrt{2(1 + \\cos \\theta)} \\]\n\\[ = \\sqrt{2 \\cdot 2 \\cos^2\\left(\\frac{\\theta}{2}\\right)} \\]\n\\[ = 2 \\left|\\cos \\left(\\frac{\\theta}{2}\\right) \\right| \\]\n\nSince \\( \\left|\\cos \\left(\\frac{\\theta}{2}\\right)\\right| \\leq 1 \\), we have:\n\n\\[ |1 + z| \\leq 2 \\]\n\nNext, let's evaluate \\( |1 - z + z^2| \\):\n\n\\[ |1 - z + z^2| = |1 - e^{i\\theta} + e^{2i\\theta}| \\]\n\nLet \\( z = e^{i\\theta} \\). Then,\n\n\\[ |1 - z + z^2| = |1 - (\\cos \\theta + i \\sin \\theta) + (\\cos (2\\theta) + i \\sin (2\\theta))| \\]\n\nWe need to simplify this expression and then find its magnitude. We know the trigonometric identities:\n\n\\[ \\cos(2\\theta) = 2\\cos^2(\\theta) - 1 \\]\n\\[ \\sin(2\\theta) = 2\\sin(\\theta)\\cos(\\theta) \\]\n\nTherefore,\n\n\\[ z^2 = e^{2i\\theta} = \\cos (2\\theta) + i \\sin (2\\theta) \\]\n\nSubstitute back into the expression:\n\n\\[ 1 - (\\cos \\theta + i \\sin \\theta) + (\\cos (2\\theta) + i \\sin (2\\theta)) \\]\n\\[ = (1 - \\cos \\theta + \\cos (2\\theta)) + i(\\sin \\theta + \\sin (2\\theta)) \\]\n\nTo find the magnitude:\n\n\\[ |1 - z + z^2| = \\sqrt{(1 - \\cos \\theta + \\cos (2\\theta))^2 + (\\sin \\theta + \\sin (2\\theta))^2} \\]\n\nUsing the double-angle identities again:\n\n\\[ \\cos (2\\theta) = 2\\cos^2(\\theta) - 1 \\]\n\\[ \\sin (2\\theta) = 2 \\sin (\\theta) \\cos (\\theta) \\]\n\nSubstitute these into the magnitude expression and simplify to find the maximum value.\n\nThe maximum value occurs when \\( \\theta = 0 \\) or \\( \\theta = \\pi \\):\n\nFor \\( \\theta = 0 \\):\n\\[ |1 + z| = 2 \\]\n\\[ |1 - z + z^2| = |1 - 1 + 1| = 1 \\]\n\nThus, the total expression becomes:\n\\[ |1 + z| + |1 - z + z^2| = 2 + 1 = 3 \\]\n\nSimilarly, for \\( \\theta = \\pi \\):\n\\[ |1 + z| = 0 \\]\n\\[ |1 - z + z^2| = 1 \\]\n\nHowever, as we are interested in the maximum value, we focus on the case where \\( |1 + z| = 2 \\).\n\nHence, the maximum value of \\( |1 + z| + |1 - z + z^2| \\) is:\n\n\\boxed{3}",
+  "ground_truth": "\\frac{13}{4}",
+  "correct": false,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "5",
+    "3",
+    "3",
+    "2"
+  ],
+  "latency_seconds": 245.4864857196808
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 493,
+  "question": "The number $(\\sqrt{2}+\\sqrt{3})^3$ can be written in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$, where $a$, $b$, and $c$ are integers.  What is $a+b+c$?",
+  "predicted_answer": "We need to expand the expression $(\\sqrt{2}+\\sqrt{3})^3$ using binomial expansion and then simplify to get it in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$.\n\nThe binomial expansion of $(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$.\n\nLet's apply this to $(\\sqrt{2}+\\sqrt{3})^3$:\n\n$(\\sqrt{2}+\\sqrt{3})^3 = (\\sqrt{2})^3 + 3(\\sqrt{2})^2(\\sqrt{3}) + 3(\\sqrt{2})(\\sqrt{3})^2 + (\\sqrt{3})^3$\n\nNow let's simplify each term:\n\n$(\\sqrt{2})^3 = 2\\sqrt{2}$\n\n$3(\\sqrt{2})^2(\\sqrt{3}) = 3*2*\\sqrt{3} = 6\\sqrt{3}$\n\n$3(\\sqrt{2})(\\sqrt{3})^2 = 3*\\sqrt{2}*\\sqrt{3}*\\sqrt{3} = 3\\sqrt{2}\\sqrt{3}*\\sqrt{3} = 3*\\sqrt{6}\\sqrt{3} = 3*\\sqrt{18} = 3*3\\sqrt{2} = 9\\sqrt{2}$\n\n$(\\sqrt{3})^3 = 3\\sqrt{3}$\n\nNow we add all the simplified terms together:\n\n$2\\sqrt{2} + 9\\sqrt{2} + 6\\sqrt{3} + 3\\sqrt{3}$\n\nCombine the like terms:\n\n$(2+9)\\sqrt{2} + (6+3)\\sqrt{3}$\n\n$11\\sqrt{2} + 9\\sqrt{3}$\n\nSo the expression $(\\sqrt{2}+\\sqrt{3})^3$ can be written as $11\\sqrt{2} + 9\\sqrt{3} + 0\\sqrt{6}$.\n\nThe values of $a$, $b$, and $c$ are 11, 9, and 0, respectively.\n\nThus, $a+b+c = 11 + 9 + 0 = 20$.\n\nThe final answer is \\boxed{20}.\n\nNote: There is no $\\sqrt{6}$ term in the expanded form, which means $c = 0$. This is consistent with the fact that there are no products of square roots that result in $\\sqrt{6}$ in our expansion.",
+  "ground_truth": "20",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "20",
+    "22",
+    "20"
+  ],
+  "latency_seconds": 91.99622750282288
+}

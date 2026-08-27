@@ -1,0 +1,20 @@
+{
+  "sample_id": 36,
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "predicted_answer": "To find the roots of \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\), we start by simplifying and examining possible solutions.\n\nFirst, let's rewrite the equation:\n\\[\n(x - 3)^3 + (x - 7)^3 = (2x - 10)^3\n\\]\n\nWe can try to find a common factor by noticing that \\((2x - 10) = 2(x - 5)\\). Thus:\n\\[\n(2x - 10)^3 = [2(x - 5)]^3 = 8(x - 5)^3\n\\]\n\nRewriting the equation using this simplification:\n\\[\n(x - 3)^3 + (x - 7)^3 = 8(x - 5)^3\n\\]\n\nConsider setting \\( y = x - 5 \\). Then:\n\\[\n(x - 3) = (y + 2), \\quad (x - 7) = (y - 2), \\quad (x - 5) = y\n\\]\n\nSubstitute these into the equation:\n\\[\n(y + 2)^3 + (y - 2)^3 = 8y^3\n\\]\n\nExpanding the cubes:\n\\[\n(y + 2)^3 = y^3 + 3(y^2)(2) + 3(y)(2^2) + 2^3 = y^3 + 6y^2 + 12y + 8\n\\]\n\\[\n(y - 2)^3 = y^3 - 3(y^2)(2) + 3(y)(2^2) - 2^3 = y^3 - 6y^2 + 12y - 8\n\\]\n\nAdding these two expressions together:\n\\[\n(y + 2)^3 + (y - 2)^3 = (y^3 + 6y^2 + 12y + 8) + (y^3 - 6y^2 + 12y - 8)\n\\]\n\\[\n= y^3 + y^3 + 6y^2 - 6y^2 + 12y + 12y + 8 - 8\n\\]\n\\[\n= 2y^3 + 24y\n\\]\n\nSo, we now have:\n\\[\n2y^3 + 24y = 8y^3\n\\]\n\nDivide everything by 2:\n\\[\ny^3 + 12y = 4y^3\n\\]\n\nSubtract \\(y^3 + 12y\\) from both sides:\n\\[\n0 = 3y^3 - 12y\n\\]\n\nFactor out \\(y\\):\n\\[\n0 = y(3y^2 - 12)\n\\]\n\nThis gives us:\n\\[\ny = 0 \\quad \\text{or} \\quad 3y^2 - 12 = 0\n\\]\n\nSolve \\(3y^2 - 12 = 0\\):\n\\[\n3y^2 = 12\n\\]\n\\[\ny^2 = 4\n\\]\n\\[\ny = \\pm 2\n\\]\n\nThus, the solutions for \\(y\\) are \\(0, 2,\\) and \\(-2\\).\n\nRecall that \\(y = x - 5\\), so:\n\\[\nx - 5 = 0 \\quad \\Rightarrow \\quad x = 5\n\\]\n\\[\nx - 5 = 2 \\quad \\Rightarrow \\quad x = 7\n\\]\n\\[\nx - 5 = -2 \\quad \\Rightarrow \\quad x = 3\n\\]\n\nThus, the roots are \\(x = 3, 5, 7\\).\n\nThe final answer is:\n\\[\n\\boxed{3, 5, 7}\n\\]",
+  "ground_truth": "3, 5, 7",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3, 5, 7",
+    "3 \\text{ and } 7"
+  ],
+  "latency_seconds": 76.38335585594177
+}

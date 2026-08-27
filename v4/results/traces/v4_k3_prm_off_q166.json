@@ -1,0 +1,21 @@
+{
+  "sample_id": 166,
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "predicted_answer": "To find the degree measure of angle \\( BAC \\), we need to use the geometric properties of the square and the regular heptagon.\n\nFirst, let's summarize the given information:\n- A square \\( ABCD \\) shares a common side with a regular heptagon \\( ADEF \\).\n\n1. **Identify angles in the square:**\n   - In a square, each interior angle is \\( 90^\\circ \\).\n\n2. **Identify angles in the regular heptagon:**\n   - A regular heptagon has 7 equal sides and 7 equal angles.\n   - The measure of each interior angle of a regular heptagon is \\(\\frac{(7-2) \\times 180^\\circ}{7} = \\frac{5 \\times 180^\\circ}{7} = \\frac{900^\\circ}{7} = \\frac{900^\\circ}{7} \\approx 128.57^\\circ \\).\n\n3. **Calculate the angle formed at \\( A \\) by extending \\( AD \\):**\n   - The angle \\( FAD \\) is an exterior angle of the heptagon. Thus, it is equal to \\( 360^\\circ - \\frac{900^\\circ}{7} \\).\n\n\\[\nFAD = 360^\\circ - \\frac{900^\\circ}{7} = 360^\\circ - 128.57^\\circ = 231.43^\\circ\n\\]\n\n4. **Determine the measure of angle \\( BAC \\):**\n   - Since \\( AB \\) and \\( AD \\) are sides of the square, angle \\( BAD \\) is \\( 90^\\circ \\).\n   - Angle \\( BAC \\) is an angle formed by extending \\( AD \\) and moving towards \\( C \\).\n   - The measure of angle \\( BAC \\) is the supplementary angle to \\( BAD \\).\n\n\\[\n\\text{Angle } BAC = 180^\\circ - 90^\\circ = 90^\\circ\n\\]\n\nThus, the degree measure of angle \\( BAC \\) is \\( \\boxed{90^\\circ} \\).\nWait, let me double check this.Let's carefully re-evaluate the problem to ensure we get the correct angle measure for \\( \\angle BAC \\).\n\n1. **Square properties**:\n   - Each interior angle of the square \\( ABCD \\) is \\( 90^\\circ \\).\n\n2. **Regular heptagon properties**:\n   - Each interior angle of a regular heptagon (7 sides) is given by:\n   \\[\n   \\text{Interior angle} = \\frac{(7-2) \\times 180^\\circ}{7} = \\frac{5 \\times 180^\\circ}{7} = \\frac{900^\\circ}{7} \\approx 128.57^\\circ\n   \\]\n\n3. **Angle formed by extending \\( AD \\)**:\n   - Since \\( AD \\) is a side of the square, and \\( AEF \\) is part of the heptagon, we need to find the exterior angle at \\( A \\) formed by extending \\( AD \\) to meet \\( F \\).\n\n   - The exterior angle at \\( A \\) will be supplementary to the interior angle of the heptagon:\n   \\[\n   \\text{Exterior angle at } A = 180^\\circ - \\frac{900^\\circ}{7} = 180^\\circ - 128.57^\\circ = 51.43^\\circ\n   \\]\n\n4. **Angle \\( BAC \\)**:\n   - Since \\( AB \\) and \\( AD \\) are sides of the square and \\( AD \\) is extended to meet \\( F \\), we need to find the measure of angle \\( BAC \\).\n   - Given that \\( \\angle BAD = 90^\\circ \\), and knowing that \\( FAD \\) forms an angle of \\( 51.43^\\circ \\):\n   \\[\n   \\angle BAC = 90^\\circ - 51.43^\\circ = 38.57^\\circ\n   \\]\n\nTherefore, the correct measure of angle \\( BAC \\) is \\( \\boxed{38.57^\\circ} \\).",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "90^\\circ",
+    "51.43^\\circ",
+    "\\frac{225}{7}"
+  ],
+  "latency_seconds": 112.61917686462402
+}

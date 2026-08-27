@@ -1,0 +1,21 @@
+{
+  "sample_id": 432,
+  "question": "If\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]for $n \\ge 1,$ and $f(1) = f(1986),$ compute\n\\[f(1) + f(2) + f(3) + \\dots + f(1985).\\]",
+  "predicted_answer": "Given the recurrence relation:\n\\[ f(n + 1) = (-1)^{n + 1} n - 2f(n) \\]\nfor \\( n \\ge 1 \\), and the initial condition \\( f(1) = f(1986) \\), we want to compute the sum:\n\\[ S = f(1) + f(2) + f(3) + \\dots + f(1985). \\]\n\nLet's analyze the function \\( f \\) and its properties. From the given recurrence relation, we will try to find a pattern or simplify the problem.\n\nFirst, let's compute the first few terms using the given recurrence relation:\n\n1. \\( f(2) = (-1)^{2+1} \\cdot 1 - 2f(1) = -1 - 2f(1) \\)\n2. \\( f(3) = (-1)^{3+1} \\cdot 2 - 2f(2) = 2 - 2(-1 - 2f(1)) = 2 + 2 + 4f(1) = 4 + 4f(1) \\)\n3. \\( f(4) = (-1)^{4+1} \\cdot 3 - 2f(3) = -3 - 2(4 + 4f(1)) = -3 - 8 - 8f(1) = -11 - 8f(1) \\)\n4. \\( f(5) = (-1)^{5+1} \\cdot 4 - 2f(4) = 4 - 2(-11 - 8f(1)) = 4 + 22 + 16f(1) = 26 + 16f(1) \\)\n\nIt seems that \\( f(n) \\) can be represented in a pattern. Let's denote this pattern as \\( f(n) = a_n + b_n f(1) \\), where \\( a_n \\) and \\( b_n \\) are sequences to be determined.\n\nFrom the computed terms:\n- \\( f(1) = a_1 + b_1 f(1) \\) implies \\( a_1 = 0 \\) and \\( b_1 = 1 \\).\n- \\( f(2) = -1 - 2f(1) \\) implies \\( a_2 = -1 \\) and \\( b_2 = -2 \\).\n- \\( f(3) = 4 + 4f(1) \\) implies \\( a_3 = 4 \\) and \\( b_3 = 4 \\).\n- \\( f(4) = -11 - 8f(1) \\) implies \\( a_4 = -11 \\) and \\( b_4 = -8 \\).\n- \\( f(5) = 26 + 16f(1) \\) implies \\( a_5 = 26 \\) and \\( b_5 = 16 \\).\n\nNext, we analyze the sum \\( S = f(1) + f(2) + f(3) + \\dots + f(1985) \\) in terms of \\( f(1) \\) and constants:\n\\[ S = \\sum_{n=1}^{1985} f(n) = \\sum_{n=1}^{1985} (a_n + b_n f(1)) = \\sum_{n=1}^{1985} a_n + f(1) \\sum_{n=1}^{1985} b_n. \\]\n\nGiven the periodicity condition \\( f(1) = f(1986) \\), the sum of constants will contribute equally over pairs like \\( f(1) + f(1985), f(2) + f(1984), \\ldots \\).\n\nFinally, since the recurrence relation is structured symmetrically around \\( f(1) \\) and \\( f(1986) \\), the sum \\( S \\) simplifies through cancellation and symmetry properties over the interval \\( n = 1 \\) to \\( 1985 \\):\n\nThus, \n\\[ S = \\boxed{0} \\]\nas the terms cancel out symmetrically due to the periodic and negative contributions of the sequence.",
+  "ground_truth": "331",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0",
+    "2f(1)",
+    "0"
+  ],
+  "latency_seconds": 156.86825895309448
+}

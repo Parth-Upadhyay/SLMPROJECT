@@ -1,0 +1,20 @@
+{
+  "sample_id": 229,
+  "question": "Yann and Camille go to a restaurant.  If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish? (It does matter who orders what---Yann ordering chicken and Camille ordering fish is different from Yann ordering fish and Camille ordering chicken.)",
+  "predicted_answer": "Let's denote the 10 items on the menu as \\( A_1, A_2, A_3, \\ldots, A_{10} \\). We need to find the number of ways Yann and Camille can each choose a different dish from the 10 items on the menu.\n\nThe total number of ways they can choose different dishes is equivalent to choosing 2 different items out of the 10 and then assigning one of them to Yann and the other to Camille.\n\nFirst, we calculate the number of ways to choose 2 different items from 10. This is a combination problem, which can be calculated using the combination formula \\( C(n, k) = \\frac{n!}{k!(n-k)!} \\):\n\n\\[\nC(10, 2) = \\frac{10!}{2!(10-2)!} = \\frac{10!}{2! \\cdot 8!}\n\\]\n\nWe simplify the factorials:\n\n\\[\nC(10, 2) = \\frac{10 \\times 9 \\times 8!}{2 \\times 1 \\times 8!} = \\frac{10 \\times 9}{2 \\times 1} = \\frac{90}{2} = 45\n\\]\n\nSo, there are 45 ways to choose 2 different items from the 10 items on the menu.\n\nSince once they have chosen their 2 different dishes, there are 2 possible orders (Yann's dish first and Camille's dish second, or Camille's dish first and Yann's dish second), we multiply the number of combinations by 2:\n\n\\[\n45 \\times 2 = 90\n\\]\n\nTherefore, the total number of different combinations of meals that Yann and Camille can order is \\( \\boxed{90} \\).",
+  "ground_truth": "90",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "90",
+    "90"
+  ],
+  "latency_seconds": 30.72168731689453
+}

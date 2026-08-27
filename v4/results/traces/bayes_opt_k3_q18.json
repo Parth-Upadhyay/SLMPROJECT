@@ -1,0 +1,15 @@
+{
+  "sample_id": 18,
+  "question": "$\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. What is the number of degrees represented by $x$?\n\n[asy]\ndraw((0,0)--(10,0));\ndraw((0,3)--(10,3));\ndraw((2,3)--(8,0));\ndraw((2,3)--(4,0));\nlabel(\"$A$\",(2,3),N);\nlabel(\"$B$\",(4,0),S);\nlabel(\"$C$\",(8,0),S);\nlabel(\"$124^{\\circ}$\",(2,3),SW);\nlabel(\"$x^{\\circ}$\",(4.5,3),S);\n[/asy]",
+  "predicted_answer": "Given that \\( \\overline{BC} \\) is parallel to the segment through \\( A \\) and \\( AB = BC \\), we can analyze the angles in the triangles formed. We have the following setup:\n\n- Triangle \\( ABC \\) where \\( AB = BC \\).\n- \\( \\overline{BC} \\) is parallel to the segment through \\( A \\), implying a transversal scenario.\n- \\( \\angle BAC = 124^\\circ \\) is given.\n\nWe need to find the value of \\( x \\).\n\nFirst, let's observe the properties of the triangles involved:\n1. Since \\( AB = BC \\), triangle \\( ABC \\) is an isosceles triangle.\n2. The base angles of an isosceles triangle are equal. So, let \\( \\angle ABC = \\angle ACB = y \\).\n\nUsing the fact that the sum of angles in a triangle is \\( 180^\\circ \\), we have:\n\\[\n\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ\n\\]\n\\[\n124^\\circ + y + y = 180^\\circ\n\\]\n\\[\n124^\\circ + 2y = 180^\\circ\n\\]\n\\[\n2y = 56^\\circ\n\\]\n\\[\ny = 28^\\circ\n\\]\n\nNow, let's consider the segment through \\( A \\), parallel to \\( \\overline{BC} \\). Because of the parallel lines and transversal, the angles formed are corresponding angles. Thus:\n\\[\nx = \\angle BAC\n\\]\nFrom our previous calculations:\n\\[\nx = 124^\\circ\n\\]\n\nHence, the number of degrees represented by \\( x \\) is:\n\\[\n\\boxed{124}\n\\]",
+  "ground_truth": "28",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "28",
+    "124",
+    "124"
+  ],
+  "latency_seconds": 69.63790202140808
+}

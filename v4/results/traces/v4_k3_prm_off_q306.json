@@ -1,0 +1,21 @@
+{
+  "sample_id": 306,
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "predicted_answer": "Given a quadratic equation \\(x^2 + ax + b = 0\\), we want to find the number of such equations where if \\(c\\) is a root, then \\(c^2 - 2\\) is also a root.\n\nLet's denote the roots of the quadratic equation by \\(c\\) and \\(c^2 - 2\\). According to Vieta's formulas, for a quadratic equation \\(x^2 + ax + b = 0\\), the sum of the roots is equal to \\(-a\\) and the product of the roots is equal to \\(b\\).\n\nThus, we have:\n\n1. \\(c + (c^2 - 2) = -a\\)\n2. \\(c(c^2 - 2) = b\\)\n\nFirst, we simplify the sum of the roots:\n\n\\[\nc + (c^2 - 2) = c + c^2 - 2 = c^2 + c - 2\n\\]\n\nTherefore,\n\n\\[\na = -(c^2 + c - 2)\n\\]\n\nNext, we calculate the product of the roots:\n\n\\[\nc(c^2 - 2) = c^3 - 2c\n\\]\n\nSo,\n\n\\[\nb = c^3 - 2c\n\\]\n\nWe now have two equations for \\(a\\) and \\(b\\) in terms of \\(c\\):\n\n1. \\(a = -(c^2 + c - 2)\\)\n2. \\(b = c^3 - 2c\\)\n\nThe quadratic equation should hold for any \\(c\\) that satisfies these conditions. To find such values of \\(c\\), we must check whether the quadratic equation with roots \\(c\\) and \\(c^2 - 2\\) can indeed lead to the relations found above.\n\nWe substitute \\(c^2 + c - 2 = 0\\) into the quadratic formula to find possible values of \\(c\\):\n\n\\[\nc = \\frac{-1 \\pm \\sqrt{1^2 - 4 \\cdot 1 \\cdot (-2)}}{2 \\cdot 1} = \\frac{-1 \\pm \\sqrt{1 + 8}}{2} = \\frac{-1 \\pm \\sqrt{9}}{2} = \\frac{-1 \\pm 3}{2}\n\\]\n\nThis yields two possible roots for \\(c\\):\n\n\\[\nc = \\frac{-1 + 3}{2} = 1 \\quad \\text{and} \\quad c = \\frac{-1 - 3}{2} = -2\n\\]\n\nNext, we check if these roots \\(c = 1\\) and \\(c = -2\\) yield consistent values for \\(a\\) and \\(b\\).\n\n1. For \\(c = 1\\):\n\n\\[\na = -(1^2 + 1 - 2) = -(1 + 1 - 2) = 0\n\\]\n\\[\nb = 1^3 - 2 \\cdot 1 = 1 - 2 = -1\n\\]\n\nThus, one equation is:\n\n\\[\nx^2 + 0x - 1 = x^2 - 1 = 0\n\\]\n\n2. For \\(c = -2\\):\n\n\\[\na = -((-2)^2 - 2 - 2) = - (4 - 2 - 2) = 0\n\\]\n\\[\nb = (-2)^3 - 2(-2) = -8 + 4 = -4\n\\]\n\nThus, another equation is:\n\n\\[\nx^2 + 0x - 4 = x^2 - 4 = 0\n\\]\n\nThese lead to the quadratic equations \\(x^2 - 1 = 0\\) and \\(x^2 - 4 = 0\\).\n\nTherefore, there are exactly 2 quadratic equations that satisfy the given conditions.\n\nThe final answer is \\(\\boxed{2}\\).\nWait, let me double check this.Let's double-check the logic and calculations step-by-step to ensure accuracy.\n\nGiven a quadratic equation \\(x^2 + ax + b = 0\\), we need to find the number of equations such that if \\(c\\) is a root, then \\(c^2 - 2\\) is also a root.\n\n1. Suppose \\(c\\) is a root. Then \\(c^2 - 2\\) must also be a root.\n2. By Vieta's formulas for the quadratic equation \\(x^2 + ax + b = 0\\):\n   - The sum of the roots \\(c + (c^2 - 2) = -a\\)\n   - The product of the roots \\(c(c^2 - 2) = b\\)\n\nLet's denote the roots as \\(c\\) and \\(c^2 - 2\\).\n\nFrom the sum of the roots:\n\\[\nc + (c^2 - 2) = c^2 + c - 2 = -a\n\\]\nTherefore,\n\\[\na = -(c^2 + c - 2)\n\\]\n\nFrom the product of the roots:\n\\[\nc(c^2 - 2) = c^3 - 2c = b\n\\]\nTherefore,\n\\[\nb = c^3 - 2c\n\\]\n\nWe now need to find values of \\(c\\) that satisfy these equations.\n\nConsider the quadratic equation for the sum of roots:\n\\[\nc^2 + c - 2 = 0\n\\]\n\nSolving this quadratic equation using the quadratic formula:\n\\[\nc = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n\\]\nwhere \\(a = 1\\), \\(b = 1\\), and \\(c = -2\\):\n\n\\[\nc = \\frac{-1 \\pm \\sqrt{1^2 - 4 \\cdot 1 \\cdot (-2)}}{2 \\cdot 1} = \\frac{-1 \\pm \\sqrt{1 + 8}}{2} = \\frac{-1 \\pm \\sqrt{9}}{2} = \\frac{-1 \\pm 3}{2}\n\\]\n\nThis yields two possible roots for \\(c\\):\n\\[\nc = \\frac{-1 + 3}{2} = 1 \\quad \\text{and} \\quad c = \\frac{-1 - 3}{2} =",
+  "ground_truth": "6",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "3",
+    "1"
+  ],
+  "latency_seconds": 162.4152317047119
+}

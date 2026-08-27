@@ -1,0 +1,15 @@
+{
+  "sample_id": 17,
+  "question": "Below is the graph of $y = a \\sin (bx + c) + d$ for some positive constants $a,$ $b,$ $c,$ and $d.$  Find the smallest possible value of $c.$\n\n[asy]import TrigMacros;\n\nsize(400);\n\nreal f(real x)\n{\n\treturn 2*sin(3*x + pi) + 1;\n}\n\ndraw(graph(f,-3*pi,3*pi,n=700,join=operator ..),red);\ntrig_axes(-3*pi,3*pi,-4,4,pi/2,1);\nlayer();\nrm_trig_labels(-5,5, 2);\n\nlabel(\"$1$\", (0,1), E);\nlabel(\"$2$\", (0,2), E);\nlabel(\"$3$\", (0,3), E);\nlabel(\"$-1$\", (0,-1), E);\nlabel(\"$-2$\", (0,-2), E);\nlabel(\"$-3$\", (0,-3), E);\n[/asy]",
+  "predicted_answer": "The given equation is \\( y = a \\sin(bx + c) + d \\).\n\nFrom the graph, we can observe the following:\n- The amplitude (vertical stretch factor) is 2, implying \\( a = 2 \\).\n- The vertical shift (d) is 1, implying \\( d = 1 \\).\n- The period of the sine function is \\( \\frac{2\\pi}{b} \\), and observing the graph shows that it completes one cycle when \\( x \\) changes by \\( \\frac{2\\pi}{3} \\), implying \\( b = 3 \\).\n- The sine function has been horizontally shifted.\n\nTo find the smallest possible value of \\( c \\), we need to identify the horizontal shift. By examining the graph closely, we can see that the sine wave starts rising at \\( x = -\\frac{\\pi}{3} \\) (the starting point of the sine wave shifted left by this amount).\n\nThe general form of the sine function starting at \\(-\\frac{\\pi}{3}\\) as a phase shift can be written as:\n\\[ y = a \\sin(b(x - h)) + d \\]\n\nFrom our observations:\n- The sine wave starts rising at \\( x = -\\frac{\\pi}{3} \\), so \\( h = -\\frac{\\pi}{3} \\).\n\nThus,\n\\[ y = 2 \\sin(3(x + \\frac{\\pi}{3})) + 1 \\]\n\nComparing this with \\( y = 2 \\sin(3x + c) + 1 \\), we have:\n\\[ 3x + c = 3(x + \\frac{\\pi}{3}) \\]\nSolving for \\( c \\), we get:\n\\[ c = 3 \\cdot \\frac{\\pi}{3} = \\pi \\]\n\nThus, the smallest possible value of \\( c \\) is \\( \\pi \\).\n\nThe final answer is \\(\\boxed{\\pi}\\).",
+  "ground_truth": "\\pi",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "-\\frac{\\pi}{3}",
+    "\\pi",
+    "\\pi"
+  ],
+  "latency_seconds": 76.01055717468262
+}

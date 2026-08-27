@@ -1,0 +1,23 @@
+{
+  "sample_id": 131,
+  "question": "If $f(x)=ax^4-bx^2+x+5$ and $f(-3)=2,$ then what is the value of $f(3)$?",
+  "predicted_answer": "To solve this problem, we will use the given information and the symmetry properties of even and odd functions.\n\nGiven:\n\\[ f(x) = ax^4 - bx^2 + x + 5 \\]\nand \n\\[ f(-3) = 2 \\]\n\nWe are tasked with finding \\( f(3) \\).\n\n1. Identify the even and odd parts of the function:\n   - \\( ax^4 \\) and \\(-bx^2\\) are even functions because \\( ax^4(-x)^4 = ax^4 \\) and \\(-bx^2(-x)^2 = -bx^2\\).\n   - \\( x \\) is an odd function because \\( x(-x) = -x^2 \\).\n   - The constant term \\( 5 \\) is even as a constant function.\n\n2. Substitute \\( x = -3 \\) into the function to use the given information \\( f(-3) = 2 \\):\n\\[ f(-3) = a(-3)^4 - b(-3)^2 + (-3) + 5 \\]\n\\[ = a(81) - b(9) - 3 + 5 \\]\n\\[ = 81a - 9b + 2 \\]\nGiven that \\( f(-3) = 2 \\), we have:\n\\[ 81a - 9b + 2 = 2 \\]\nSubtract 2 from both sides:\n\\[ 81a - 9b = 0 \\]\nThus,\n\\[ 9(9a - b) = 0 \\]\n\\[ 9a - b = 0 \\]\n\\[ b = 9a \\]\n\n3. Substitute \\( x = 3 \\) into the function:\n\\[ f(3) = a(3)^4 - b(3)^2 + 3 + 5 \\]\n\\[ = a(81) - b(9) + 3 + 5 \\]\n\\[ = 81a - 9b + 8 \\]\n\nSubstitute \\( b = 9a \\) into the equation:\n\\[ f(3) = 81a - 9(9a) + 8 \\]\n\\[ = 81a - 81a + 8 \\]\n\\[ = 8 \\]\n\nTherefore, the value of \\( f(3) \\) is \\(\\boxed{8}\\).",
+  "ground_truth": "8",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "8",
+    "2",
+    "8",
+    "90a+8",
+    "8"
+  ],
+  "latency_seconds": 79.30716371536255
+}

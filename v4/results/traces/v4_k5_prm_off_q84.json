@@ -1,0 +1,23 @@
+{
+  "sample_id": 84,
+  "question": "The product of $3t^2+5t+a$ and $4t^2+bt-2$ is $12t^4+26t^3-8t^2-16t+6$. What is $a+b$?",
+  "predicted_answer": "To solve for $a + b$, we'll need to multiply out the given quadratic expressions and equate the result to the given polynomial. Then we'll compare the coefficients to find the values of $a$ and $b$.\n\nLet's denote the two quadratic expressions as $P(t) = 3t^2 + 5t + a$ and $Q(t) = 4t^2 + bt - 2$.\n\nThe product of $P(t)$ and $Q(t)$ is given by:\n\n\\[ P(t) \\cdot Q(t) = (3t^2 + 5t + a)(4t^2 + bt - 2) \\]\n\nExpanding this product, we get:\n\n\\[ = 3t^2(4t^2 + bt - 2) + 5t(4t^2 + bt - 2) + a(4t^2 + bt - 2) \\]\n\\[ = 12t^4 + 3bt^3 - 6t^2 + 20t^3 + 5bt^2 - 10t + 4at^2 + abt - 2a \\]\n\\[ = 12t^4 + (3b + 20)t^3 + (-6 + 5b + 4a)t^2 + (ab - 10)t - 2a \\]\n\nWe know that the product of $P(t)$ and $Q(t)$ is $12t^4 + 26t^3 - 8t^2 - 16t + 6$. Therefore, we can equate the coefficients of the like terms from both sides of the equation:\n\nFor $t^4$: Coefficients are equal, so nothing to solve.\nFor $t^3$: $3b + 20 = 26$\nFor $t^2$: $-6 + 5b + 4a = -8$\nFor $t$: $ab - 10 = -16$\nFor the constant term: $-2a = 6$\n\nFrom the constant term, we can directly solve for $a$:\n$-2a = 6 \\Rightarrow a = -3$\n\nNow we have $a$, we can solve for $b$ using the coefficient of $t^3$:\n$3b + 20 = 26 \\Rightarrow 3b = 6 \\Rightarrow b = 2$\n\nFinally, we can find $a + b$:\n$a + b = -3 + 2 = -1$\n\nSo the answer is $\\boxed{-1}$.",
+  "ground_truth": "-1",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-0.5",
+    "-1",
+    "-13",
+    "-1",
+    "-1"
+  ],
+  "latency_seconds": 134.10739398002625
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 444,
+  "question": "Rectangle $ABCD$ has center $O$ and $AB/AD=k$. A point is randomly chosen from the interior of rectangle $ABCD$. What is the probability that it is closer to $O$ than to any of the four vertices?  [asy]\nsize(200);\ndraw((-250,100)--(250,100)--(250,-100)--(-250,-100)--cycle);\ndot((0,0));\nlabel(\"$O$\",(0,0),N);\nlabel(\"$A$\",(-250,100),NW); label(\"$B$\",(250,100),NE); label(\"$C$\",(250,-100),SE); label(\"$D$\",(-250,-100),SW);[/asy]",
+  "predicted_answer": "To solve this problem, we need to determine the region inside rectangle \\(ABCD\\) that is closer to the center \\(O\\) than to any of the four vertices.\n\nFirst, let's understand the geometric setup:\n- The center \\(O\\) divides the rectangle into four smaller congruent rectangles.\n- Let \\(AB = x\\) and \\(AD = y\\). Then \\(O\\) is at \\((0, 0)\\) with \\(x/2\\) and \\(y/2\\) being half the dimensions.\n\nThe distance from any point \\((p, q)\\) inside the rectangle to \\(O\\) is given by the Euclidean distance:\n\\[ d_O = \\sqrt{p^2 + q^2} \\]\n\nThe distance from any point \\((p, q)\\) to the nearest vertex depends on the position. We need to find the locus of points that are closer to \\(O\\) than to any vertex. This will form circles centered at each vertex with radius equal to the distance from the vertex to \\(O\\). \n\nWe consider the distances to each vertex:\n- Distance to \\(A = (-x/2, y/2)\\): \\[ d_A = \\sqrt{\\left(p + \\frac{x}{2}\\right)^2 + \\left(q - \\frac{y}{2}\\right)^2} \\]\n- Distance to \\(B = (x/2, y/2)\\): \\[ d_B = \\sqrt{\\left(p - \\frac{x}{2}\\right)^2 + \\left(q - \\frac{y}{2}\\right)^2} \\]\n- Distance to \\(C = (x/2, -y/2)\\): \\[ d_C = \\sqrt{\\left(p - \\frac{x}{2}\\right)^2 + \\left(q + \\frac{y}{2}\\right)^2} \\]\n- Distance to \\(D = (-x/2, -y/2)\\): \\[ d_D = \\sqrt{\\left(p + \\frac{x}{2}\\right)^2 + \\left(q + \\frac{y}{2}\\right)^2} \\]\n\nWe want to find the region where \\(d_O < d_A\\), \\(d_O < d_B\\), \\(d_O < d_C\\), and \\(d_O < d_D\\). These inequalities describe circles centered at the vertices \\(A\\), \\(B\\), \\(C\\), and \\(D\\) with radii equal to the distance from the vertices to the center \\(O\\).\n\nEach radius of these circles is:\n\\[ \\text{radius} = \\sqrt{\\left(\\frac{x}{2}\\right)^2 + \\left(\\frac{y}{2}\\right)^2} = \\frac{\\sqrt{x^2 + y^2}}{2} \\]\n\nThe circles centered at each vertex intersect within the rectangle at points forming a smaller, central square.\n\nThe total area of the rectangle is:\n\\[ A_{\\text{rectangle}} = x \\cdot y \\]\n\nThe area of the central region where a point is closer to \\(O\\) is essentially the total area minus the area of the four corner sectors beyond the inscribed circle. Each sector has an angle of \\(90^\\circ\\) (or \\(\\frac{\\pi}{2}\\) radians). The area of one such sector is:\n\\[ A_{\\text{sector}} = \\frac{1}{4} \\pi \\left( \\frac{\\sqrt{x^2 + y^2}}{2} \\right)^2 = \\frac{1}{4} \\pi \\frac{x^2 + y^2}{4} = \\frac{\\pi (x^2 + y^2)}{16} \\]\n\nThe total area of the four sectors is:\n\\[ A_{\\text{sectors}} = 4 \\cdot \\frac{\\pi (x^2 + y^2)}{16} = \\frac{\\pi (x^2 + y^2)}{4} \\]\n\nThe area of the central square region is:\n\\[ A_{\\text{central square}} = A_{\\text{rectangle}} - A_{\\text{sectors}} = xy - \\frac{\\pi (x^2 + y^2)}{4} \\]\n\nThe probability that a randomly chosen point is closer to \\(O\\) than to any vertex is:\n\\[ P = \\frac{A_{\\text{central square}}}{A_{\\text{rectangle}}} = \\frac{xy - \\frac{\\pi (x^2 + y^2)}{4}}{xy} = 1 - \\frac{\\pi (x^2 + y^2)}{4xy} \\]\n\nSimplifying further,\n\\[ P = 1 - \\frac{\\pi (x^2 + y^2)}{4xy} \\]\n\nThus, the final answer is:\n\\[\n\\boxed{1 - \\frac{\\pi (x^2 + y^2)}{4xy}}\n\\]",
+  "ground_truth": "\\frac{1}{2}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1}{4}",
+    "1 - \\frac{\\pi (x^2 + y^2)}{4xy}",
+    "\\frac{k^2 + 1}{4k}"
+  ],
+  "latency_seconds": 149.4204478263855
+}

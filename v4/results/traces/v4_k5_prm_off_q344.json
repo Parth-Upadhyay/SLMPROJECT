@@ -1,0 +1,20 @@
+{
+  "sample_id": 344,
+  "question": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous.",
+  "predicted_answer": "To ensure that the function \\( f(n) \\) is continuous at \\( n = a \\), the left-hand limit as \\( n \\) approaches \\( a \\) must equal the right-hand limit as \\( n \\) approaches \\( a \\), and both must equal \\( f(a) \\).\n\nThe definition of the function is:\n\\[\nf(n) =\n\\begin{cases}\n4n+3 & \\text{if } n < a, \\\\\n7n-12 & \\text{if } n \\ge a.\n\\end{cases}\n\\]\n\nFor continuity at \\( n = a \\), we need:\n\\[\n\\lim_{n \\to a^-} f(n) = f(a) = \\lim_{n \\to a^+} f(n).\n\\]\n\n1. Calculate the left-hand limit:\n\\[\n\\lim_{n \\to a^-} f(n) = \\lim_{n \\to a^-} (4n + 3) = 4a + 3.\n\\]\n\n2. Calculate the right-hand limit:\n\\[\n\\lim_{n \\to a^+} f(n) = \\lim_{n \\to a^+} (7n - 12) = 7a - 12.\n\\]\n\n3. Set the left-hand limit equal to the right-hand limit:\n\\[\n4a + 3 = 7a - 12.\n\\]\n\n4. Solve for \\( a \\):\n\\[\n4a + 3 = 7a - 12,\n\\]\n\\[\n3 + 12 = 7a - 4a,\n\\]\n\\[\n15 = 3a,\n\\]\n\\[\na = 5.\n\\]\n\nThus, the value of \\( a \\) that makes the function continuous is \\( \\boxed{5} \\).",
+  "ground_truth": "5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "latency_seconds": 39.25371718406677
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 320,
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to use the given information about the sine of an angle and trigonometric identities. Let's follow these steps:\n\n1. First, recognize that $\\sin \\angle RPQ = \\frac{7}{25}$.\n2. We know that $\\sin \\angle RPQ = \\frac{\\text{opposite}}{\\text{hypotenuse}}$ in the right triangle $\\triangle RPQ$.\n3. Therefore, if $\\angle RPQ$ is $\\theta$, we can label the sides of this triangle as follows:\n   - Opposite side (PQ) = 7\n   - Hypotenuse (RP) = 25\n\n4. Using the Pythagorean theorem, find the length of the adjacent side (RQ):\n   \\[\n   RQ = \\sqrt{RP^2 - PQ^2} = \\sqrt{25^2 - 7^2} = \\sqrt{625 - 49} = \\sqrt{576} = 24\n   \\]\n\n5. Next, we need to find $\\cos \\angle RPS$. Notice that $\\angle RPQ$ and $\\angle RPS$ are supplementary angles because $\\angle RPS = 180^\\circ - \\angle RPQ$.\n6. In a supplementary angle situation, $\\cos(180^\\circ - x) = -\\cos(x)$.\n7. Therefore, $\\cos \\angle RPS = -\\cos \\angle RPQ$.\n\n8. Recall that $\\cos \\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$. For $\\angle RPQ$:\n   \\[\n   \\cos \\angle RPQ = \\frac{RQ}{RP} = \\frac{24}{25}\n   \\]\n\n9. Applying the supplementary angle relationship:\n   \\[\n   \\cos \\angle RPS = -\\cos \\angle RPQ = -\\frac{24}{25}\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{-\\frac{24}{25}}\n\\]",
+  "ground_truth": "-\\frac{24}{25}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-\\frac{24}{25}",
+    "-\\frac{24}{25}"
+  ],
+  "latency_seconds": 45.35871720314026
+}

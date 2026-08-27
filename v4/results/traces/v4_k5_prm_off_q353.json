@@ -1,0 +1,20 @@
+{
+  "sample_id": 353,
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, let's consider the total number of ways to arrange the 6 books without any restrictions.\n\nThe total number of arrangements of 6 books is given by the factorial of 6:\n\\[ 6! = 720 \\]\n\nNext, let's consider the arrangements where the 2 math books are next to each other. We can treat the pair of math books as a single \"super-book.\" This effectively reduces our problem to arranging 5 \"books\" (the 4 individual books plus the \"super-book\").\n\nThe number of ways to arrange 5 \"books\" is given by the factorial of 5:\n\\[ 5! = 120 \\]\n\nWithin the \"super-book,\" the 2 math books can be arranged in 2 ways (either Math1 then Math2, or Math2 then Math1). Therefore, the total number of ways to arrange the books such that the math books are next to each other is:\n\\[ 5! \\times 2 = 120 \\times 2 = 240 \\]\n\nNow, to find the number of ways to arrange the books such that the math books are not next to each other, we subtract the number of arrangements where the math books are next to each other from the total number of arrangements:\n\\[ 720 - 240 = 480 \\]\n\nTherefore, the number of ways to stack the 6 books such that the 2 math books are not next to each other is:\n\\[ \\boxed{480} \\]",
+  "ground_truth": "480",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "480",
+    "480"
+  ],
+  "latency_seconds": 35.28074026107788
+}

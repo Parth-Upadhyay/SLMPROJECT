@@ -1,0 +1,21 @@
+{
+  "sample_id": 114,
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "predicted_answer": "To solve for the product $CD$, we first need to find the values of $C$ and $D$. We can do this by comparing the given equation to the form of a partial fraction decomposition.\n\nGiven equation: \n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]\n\nThe denominator on the right side factors into $(x-3)(x+8)$. Therefore, we can rewrite the equation as:\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{(x-3)(x+8)}\\]\n\nNow, we need to find a common denominator for the left side of the equation to combine the fractions. The common denominator is $(x-3)(x+8)$, so we rewrite the left side as:\n\\[\\frac{C(x+8)+D(x-3)}{(x-3)(x+8)}\\]\n\nSince the denominators are now the same, we can equate the numerators of both sides:\n\\[C(x+8)+D(x-3) = 4x-23\\]\n\nTo find $C$ and $D$, we can set up a system of equations by comparing coefficients. Let's expand the left side and collect like terms:\n\\[Cx + 8C + Dx - 3D = 4x - 23\\]\n\\[(C+D)x + (8C - 3D) = 4x - 23\\]\n\nNow we have two equations:\n1. $C+D = 4$\n2. $8C - 3D = -23$\n\nWe can solve this system of equations to find the values of $C$ and $D$. Let's solve equation 1 for $D$:\n\\[D = 4 - C\\]\n\nNow we substitute $D$ in equation 2 with $4 - C$:\n\\[8C - 3(4 - C) = -23\\]\n\\[8C - 12 + 3C = -23\\]\n\\[11C = -23 + 12\\]\n\\[11C = -11\\]\n\\[C = -1\\]\n\nNow that we have $C$, we can find $D$ using equation 1:\n\\[D = 4 - C\\]\n\\[D = 4 - (-1)\\]\n\\[D = 5\\]\n\nNow we can find the product $CD$:\n\\[CD = (-1) \\cdot 5 = -5\\]\n\nThe final answer is $\\boxed{-5}$.",
+  "ground_truth": "-5",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-77",
+    "-5",
+    "-5"
+  ],
+  "latency_seconds": 74.1982831954956
+}

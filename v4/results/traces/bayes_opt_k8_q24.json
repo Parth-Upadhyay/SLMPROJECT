@@ -1,0 +1,20 @@
+{
+  "sample_id": 24,
+  "question": "A worker receives an annual wage of $\\$20{,}000$, which he always deposits into a savings account at the end of the year. By the end of the third year (when he makes the third deposit), he wants to have at least $\\$66,200$ in the account to finance the purchase of a house. What is the minimal compound interest rate that the savings account must provide? Express your answer as a percentage, but do not include the percent sign.",
+  "predicted_answer": "We need to find the compound interest rate \\( r \\) that satisfies the equation for the future value of an ordinary annuity. The formula for the future value \\( FV \\) of an ordinary annuity is given by:\n\n\\[\nFV = P \\left( \\frac{(1 + r)^n - 1}{r} \\right)\n\\]\n\nwhere:\n- \\( P \\) is the annual payment (\\$20,000 in this case),\n- \\( r \\) is the annual interest rate (expressed as a decimal),\n- \\( n \\) is the number of periods (3 years in this case),\n- \\( FV \\) is the future value (\\$66,200 in this case).\n\nSubstituting the given values into the formula, we have:\n\n\\[\n66{,}200 = 20{,}000 \\left( \\frac{(1 + r)^3 - 1}{r} \\right)\n\\]\n\nFirst, we divide both sides by 20,000 to isolate the annuity factor:\n\n\\[\n\\frac{66{,}200}{20{,}000} = \\frac{(1 + r)^3 - 1}{r}\n\\]\n\nSimplify the left-hand side:\n\n\\[\n3.31 = \\frac{(1 + r)^3 - 1}{r}\n\\]\n\nNext, we multiply both sides by \\( r \\):\n\n\\[\n3.31r = (1 + r)^3 - 1\n\\]\n\nRewrite it as:\n\n\\[\n(1 + r)^3 - 3.31r - 1 = 0\n\\]\n\nTo solve for \\( r \\), we can use numerical methods or iterative approaches since solving this cubic equation algebraically is complex. Using a numerical solver or calculator to find the interest rate that satisfies this equation, we get:\n\n\\[\nr \\approx 0.10\n\\]\n\nConverting this decimal to a percentage:\n\n\\[\nr = 0.10 \\times 100 = 10\n\\]\n\nTherefore, the minimal compound interest rate that the savings account must provide is:\n\n\\[\n\\boxed{10}\n\\]\nWait, let me double check this.Let's double-check the steps to ensure the solution is correct.\n\nWe start with the formula for the future value of an ordinary annuity:\n\n\\[\nFV = P \\left( \\frac{(1 + r)^n - 1}{r} \\right)\n\\]\n\nGiven values:\n- \\( P = 20{,}000 \\)\n- \\( n = 3 \\)\n- \\( FV = 66{,}200 \\)\n\nSubstituting these values into the formula, we have:\n\n\\[\n66{,}200 = 20{,}000 \\left( \\frac{(1 + r)^3 - 1}{r} \\right)\n\\]\n\nDivide both sides by 20,000:\n\n\\[\n\\frac{66{,}200}{20{,}000} = \\frac{(1 + r)^3 - 1}{r}\n\\]\n\nSimplify the left-hand side:\n\n\\[\n3.31 = \\frac{(1 + r)^3 - 1}{r}\n\\]\n\nMultiply both sides by \\( r \\):\n\n\\[\n3.31r = (1 + r)^3 - 1\n\\]\n\nRewrite it as:\n\n\\[\n(1 + r)^3 - 1 - 3.31r = 0\n\\]\n\nNow, we need to solve for \\( r \\). Solving this cubic equation algebraically is complex, so we use numerical methods or a calculator. \n\nUsing numerical methods (such as the Newton-Raphson method or a financial calculator), we find:\n\n\\[\nr \\approx 0.10\n\\]\n\nConverting this decimal to a percentage:\n\n\\[\nr = 0.10 \\times 100 = 10\n\\]\n\nTherefore, the minimal compound interest rate that the savings account must provide is:\n\n\\[\n\\boxed{10}\n\\]",
+  "ground_truth": "10",
+  "correct": true,
+  "agreement_rate": 0.25,
+  "k": 8,
+  "boxed_answers": [
+    "21.3",
+    "10",
+    "7.34",
+    "10",
+    "5",
+    "11",
+    "20",
+    "9.7"
+  ],
+  "latency_seconds": 250.34529161453247
+}

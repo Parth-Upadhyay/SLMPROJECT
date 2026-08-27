@@ -1,0 +1,20 @@
+{
+  "sample_id": 326,
+  "question": "Evaluate\n\\[\\sin (\\arcsin 0.4 + \\arcsin 0.5) \\cdot \\sin (\\arcsin 0.5 - \\arcsin 0.4).\\]",
+  "predicted_answer": "To solve \\(\\sin (\\arcsin 0.4 + \\arcsin 0.5) \\cdot \\sin (\\arcsin 0.5 - \\arcsin 0.4)\\), we can use the sine addition and subtraction formulas. Let's denote:\n\n\\[\na = \\arcsin 0.4 \\quad \\text{and} \\quad b = \\arcsin 0.5\n\\]\n\nWe need to evaluate:\n\n\\[\n\\sin(a + b) \\cdot \\sin(a - b)\n\\]\n\nUsing the sine addition and subtraction formulas, we have:\n\n\\[\n\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b\n\\]\n\\[\n\\sin(a - b) = \\sin a \\cos b - \\cos a \\sin b\n\\]\n\nGiven \\(a = \\arcsin 0.4\\), we have \\(\\sin a = 0.4\\) and \\(\\cos a = \\sqrt{1 - \\sin^2 a} = \\sqrt{1 - 0.4^2} = \\sqrt{0.84}\\).\n\nGiven \\(b = \\arcsin 0.5\\), we have \\(\\sin b = 0.5\\) and \\(\\cos b = \\sqrt{1 - \\sin^2 b} = \\sqrt{1 - 0.5^2} = \\sqrt{0.75}\\).\n\nNow substituting these values into the sine formulas:\n\n\\[\n\\sin(a + b) = 0.4 \\cdot \\sqrt{0.75} + \\sqrt{0.84} \\cdot 0.5\n\\]\n\\[\n\\sin(a + b) = 0.4 \\cdot \\sqrt{0.75} + 0.5 \\cdot \\sqrt{0.84}\n\\]\n\n\\[\n\\sin(a - b) = 0.4 \\cdot \\sqrt{0.75} - \\sqrt{0.84} \\cdot 0.5\n\\]\n\\[\n\\sin(a - b) = 0.4 \\cdot \\sqrt{0.75} - 0.5 \\cdot \\sqrt{0.84}\n\\]\n\nNext, multiply these results:\n\n\\[\n\\sin(a + b) \\cdot \\sin(a - b) = \\left(0.4 \\cdot \\sqrt{0.75} + 0.5 \\cdot \\sqrt{0.84}\\right) \\cdot \\left(0.4 \\cdot \\sqrt{0.75} - 0.5 \\cdot \\sqrt{0.84}\\right)\n\\]\n\nThis expression matches the form of the difference of squares:\n\n\\[\n(x + y)(x - y) = x^2 - y^2\n\\]\n\nLet \\(x = 0.4 \\cdot \\sqrt{0.75}\\) and \\(y = 0.5 \\cdot \\sqrt{0.84}\\):\n\n\\[\nx^2 = (0.4 \\cdot \\sqrt{0.75})^2 = 0.16 \\cdot 0.75 = 0.12\n\\]\n\n\\[\ny^2 = (0.5 \\cdot \\sqrt{0.84})^2 = 0.25 \\cdot 0.84 = 0.21\n\\]\n\nSo, we have:\n\n\\[\n\\sin(a + b) \\cdot \\sin(a - b) = x^2 - y^2 = 0.12 - 0.21 = -0.09\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{-0.09}\n\\]",
+  "ground_truth": "\\frac{9}{100}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-0.09",
+    "-0.09"
+  ],
+  "latency_seconds": 87.04104900360107
+}

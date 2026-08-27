@@ -1,0 +1,23 @@
+{
+  "sample_id": 43,
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "predicted_answer": "To minimize the expression \n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100},\n\\]\n\nwe start by examining the components individually and try to recognize geometric interpretations.\n\n1. \\(\\sqrt{x^2 + 400}\\):\n   - This represents the distance from the point \\((x, 0)\\) to the point \\((0, 20)\\).\n   - It can be rewritten as \\( \\sqrt{x^2 + 400} = \\sqrt{x^2 + 20^2} \\).\n   - Thus, this is the Euclidean distance from \\((x, 0)\\) to \\((0, 20)\\) plus the constant distance of \\(20\\).\n\n2. \\(\\sqrt{y^2 + 900}\\):\n   - This represents the distance from the point \\((0, y)\\) to the point \\((0, 30)\\).\n   - It can be rewritten as \\( \\sqrt{y^2 + 900} = \\sqrt{y^2 + 30^2} \\).\n   - Thus, this is the Euclidean distance from \\((0, y)\\) to \\((0, 30)\\) plus the constant distance of \\(30\\).\n\n3. \\(\\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\):\n   - This term can be rewritten and completed as a square.\n   - Consider the expression: \\(x^2 + y^2 - 80x - 100y + 4100\\).\n   - Completing the square for the \\(x\\) terms: \\(x^2 - 80x = (x - 40)^2 - 1600\\).\n   - Completing the square for the \\(y\\) terms: \\(y^2 - 100y = (y - 50)^2 - 2500\\).\n   - Thus, the expression becomes:\n     \\[\n     (x - 40)^2 - 1600 + (y - 50)^2 - 2500 + 4100 = (x - 40)^2 + (y - 50)^2.\n     \\]\n   - Therefore, \\(\\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\) simplifies to \\(\\sqrt{(x - 40)^2 + (y - 50)^2}\\), which is the Euclidean distance from \\((x, y)\\) to \\((40, 50)\\).\n\nNow we see the expression we need to minimize is:\n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{(x - 40)^2 + (y - 50)^2}.\n\\]\n\nTo minimize this, we need to choose \\(x\\) and \\(y\\) such that the sum of the distances is minimized. Consider the points \\((x, 0)\\), \\((0, y)\\), and \\((x, y)\\).\n\n1. The point \\((x, 0)\\) should be as close as possible to \\((0, 20)\\).\n2. The point \\((0, y)\\) should be as close as possible to \\((0, 30)\\).\n3. For the third term \\((x - 40)^2 + (y - 50)^2\\), we recognize that minimizing \\((x - 40)^2 + (y - 50)^2\\) is achieved when \\(x = 40\\) and \\(y = 50\\).\n\nTherefore, the minimum value occurs when \\((x, y) = (0, 0)\\), making the distances \\(20\\), \\(30\\), and \\(\\sqrt{(0 - 40)^2 + (0 - 50)^2} = \\sqrt{1600 + 2500} = \\sqrt{4100} = 10\\sqrt{41}\\).\n\nSumming them up:\n\n\\[\n20 + 30 + 10\\sqrt{41}.\n\\]\n\nThus, the minimum value is:\n\n\\[\n\\boxed{50 + 10\\sqrt{41}}.\n\\]\nWait, let me double check this.To confirm the solution, let's evaluate the expression step by step.\n\n1. The term \\(\\sqrt{x^2 + 400}\\):\n   - At \\(x = 0\\), this becomes \\(\\sqrt{0 + 400} = \\sqrt{400} = 20\\).\n\n2. The term \\(\\sqrt{y^2 + 900}\\):\n   - At \\(y = 0\\), this becomes \\(\\sqrt{0 + 900} = \\sqrt{900} = 30\\).\n\n3. The term \\(\\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\):\n   - At \\((x, y) = (0, 0)\\), this becomes \\(\\sqrt{0 + 0 - 80(0) - 100(0) + 4100} = \\sqrt{4100}\\).\n   - Simplifying \\(\\sqrt{4100}\\) gives us \\(10\\sqrt{41}\\) (as previously calculated).\n\nCombining these results, the minimum value of the entire expression is:\n\n\\[\n20 + 30 + 10\\sqrt{41} = 50 + 10\\sqrt{41}.\n\\]\n\nTherefore, the final boxed answer is:\n\n\\[\n\\boxed{50 + 10\\sqrt{41}}.\n\\]",
+  "ground_truth": "70 \\sqrt{2}",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "50 + 10\\sqrt{41}",
+    "50",
+    "115",
+    "93.6",
+    "114"
+  ],
+  "latency_seconds": 245.1018934249878
+}

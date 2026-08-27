@@ -1,0 +1,20 @@
+{
+  "sample_id": 7,
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "predicted_answer": "To find the angle between the two lines given by the equations \\(2x = 3y = -z\\) and \\(6x = -y = -4z\\), we need to first determine the direction vectors of each line.\n\nConsider the first set of equations:\n\\[2x = 3y = -z = k\\]\nwhere \\(k\\) is a constant.\n\nFrom \\(2x = k\\), we have:\n\\[x = \\frac{k}{2}\\]\n\nFrom \\(3y = k\\), we have:\n\\[y = \\frac{k}{3}\\]\n\nFrom \\(-z = k\\), we have:\n\\[z = -k\\]\n\nThus, a direction vector for the first line can be represented as:\n\\[\\vec{v_1} = \\left( \\frac{k}{2}, \\frac{k}{3}, -k \\right) = k \\left( \\frac{1}{2}, \\frac{1}{3}, -1 \\right)\\]\n\nFor simplicity, we can set \\(k = 6\\) to get a more manageable direction vector:\n\\[\\vec{v_1} = 6 \\left( \\frac{1}{2}, \\frac{1}{3}, -1 \\right) = (3, 2, -6)\\]\n\nNow consider the second set of equations:\n\\[6x = -y = -4z = m\\]\nwhere \\(m\\) is another constant.\n\nFrom \\(6x = m\\), we have:\n\\[x = \\frac{m}{6}\\]\n\nFrom \\(-y = m\\), we have:\n\\[y = -m\\]\n\nFrom \\(-4z = m\\), we have:\n\\[z = -\\frac{m}{4}\\]\n\nThus, a direction vector for the second line can be represented as:\n\\[\\vec{v_2} = \\left( \\frac{m}{6}, -m, -\\frac{m}{4} \\right) = m \\left( \\frac{1}{6}, -1, -\\frac{1}{4} \\right)\\]\n\nAgain, for simplicity, we can set \\(m = 12\\) to get a more manageable direction vector:\n\\[\\vec{v_2} = 12 \\left( \\frac{1}{6}, -1, -\\frac{1}{4} \\right) = (2, -12, -3)\\]\n\nNow we have the direction vectors of the two lines:\n\\[\\vec{v_1} = (3, 2, -6)\\]\n\\[\\vec{v_2} = (2, -12, -3)\\]\n\nTo find the angle \\(\\theta\\) between the two lines, we use the dot product formula:\n\\[\\cos \\theta = \\frac{\\vec{v_1} \\cdot \\vec{v_2}}{|\\vec{v_1}| |\\vec{v_2}|}\\]\n\nFirst, calculate the dot product \\(\\vec{v_1} \\cdot \\vec{v_2}\\):\n\\[\\vec{v_1} \\cdot \\vec{v_2} = (3)(2) + (2)(-12) + (-6)(-3) = 6 - 24 + 18 = 0\\]\n\nNext, calculate the magnitudes \\(|\\vec{v_1}|\\) and \\(|\\vec{v_2}|\\):\n\\[\n|\\vec{v_1}| = \\sqrt{3^2 + 2^2 + (-6)^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7\n\\]\n\\[\n|\\vec{v_2}| = \\sqrt{2^2 + (-12)^2 + (-3)^2} = \\sqrt{4 + 144 + 9} = \\sqrt{157}\n\\]\n\nUsing the dot product and magnitudes:\n\\[\n\\cos \\theta = \\frac{0}{7 \\sqrt{157}} = 0\n\\]\n\nThus,\n\\[\n\\theta = \\cos^{-1}(0) = 90^\\circ\n\\]\n\nThe angle between the two lines is \\(\\boxed{90}\\) degrees.",
+  "ground_truth": "90^\\circ",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "90",
+    "90"
+  ],
+  "latency_seconds": 91.00816869735718
+}

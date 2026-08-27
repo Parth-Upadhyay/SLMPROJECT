@@ -1,0 +1,20 @@
+{
+  "sample_id": 495,
+  "question": "What is the domain of the function $f(x) = \\frac{2-x}{\\log(2-\\log(x-2))}$, where $\\log$ is the base $10$ logarithm function? Express your answer in interval notation.",
+  "predicted_answer": "To find the domain of the function $f(x) = \\frac{2-x}{\\log(2-\\log(x-2))}$, we need to consider the restrictions imposed by the logarithm and the denominator.\n\nFirst, let's consider the denominator $\\log(2-\\log(x-2))$. For the logarithm to be defined, its argument must be positive. Thus, we have two conditions:\n\n1. $x-2 > 0$ (since the argument of the inner logarithm, $x-2$, must be positive)\n2. $2 - \\log(x-2) > 0$ (since the argument of the outer logarithm, $2-\\log(x-2)$, must be positive)\n\nFrom condition 1, we have $x > 2$.\n\nFrom condition 2, we need to solve for $x$:\n$2 > \\log(x-2)$\n$10^2 > x-2$ (since the base of the logarithm is 10)\n$100 > x-2$\n$x < 102$\n\nSo, we have two inequalities: $x > 2$ and $x < 102$. Combining these, we get the interval $(2, 102)$.\n\nHowever, we must also consider the restriction from the numerator $2-x$. The function $f(x)$ will be undefined when the denominator is zero, which would happen if $2-x = 0$. But this does not impose any further restrictions on the domain since it simply means that the function cannot be evaluated at $x = 2$.\n\nTherefore, the domain of the function $f(x)$ is all real numbers between 2 and 102, not including 2 and 102.\n\nIn interval notation, the domain is $\\boxed{(2, 102)}$.",
+  "ground_truth": "(2,12) \\cup (12,102)",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(2, 102)",
+    "(2, 12) \\cup (12, 102)"
+  ],
+  "latency_seconds": 42.51015257835388
+}

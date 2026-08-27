@@ -1,0 +1,23 @@
+{
+  "sample_id": 124,
+  "question": "If $|x+5|-|3x-6|=0$, find the largest possible value of $x$. Express your answer as an improper fraction.",
+  "predicted_answer": "To find the largest possible value of $x$, we first solve the absolute value equation $|x+5|-|3x-6|=0$.\n\nWe consider two cases for the absolute value expressions:\n\nCase 1: Both expressions inside the absolute values are non-negative.\nThis means $x+5 \\geq 0$ and $3x-6 \\geq 0$. Solving these inequalities gives us $x \\geq -5$ and $x \\geq 2$. Since the stricter condition is $x \\geq 2$, we have $x+5 = x+5$ and $3x-6 = 3x-6$. Thus, the equation becomes $x+5 - (3x-6) = 0$.\nSimplifying this we get $-2x + 11 = 0$, which gives us $x = \\frac{11}{2}$.\n\nCase 2: $x+5$ is non-negative and $3x-6$ is negative.\nThis means $x+5 \\geq 0$ and $3x-6 < 0$. Solving these inequalities gives us $x \\geq -5$ and $x < 2$. Since the stricter condition is $x < 2$, we have $x+5 = x+5$ and $-(3x-6) = 6-3x$. Thus, the equation becomes $x+5 - (6-3x) = 0$.\nSimplifying this we get $4x - 1 = 0$, which gives us $x = \\frac{1}{4}$.\n\nComparing the two solutions, we see that $\\frac{11}{2}$ is the largest possible value for $x$.\n\nThe answer is \\boxed{\\frac{11}{2}}.\n\n(Note: The problem actually doesn't need to be broken into two cases because it's a direct equation without the absolute value affecting the sign change. Instead, we can solve it as follows:)\n\n$|x+5| = |3x-6|$\n\nThis can happen in two scenarios:\n\nScenario 1: $x+5 = 3x-6$\nSolving for $x$ gives us $2x = 11$, so $x = \\frac{11}{2}$.\n\nScenario 2: $x+5 = -(3x-6)$\nSolving for $x$ gives us $-2x = -11$, so $x = \\frac{11}{2}$ again (same result as Scenario 1).\n\nThus, the largest possible value of $x$ is $\\boxed{\\frac{11}{2}}$.",
+  "ground_truth": "\\frac{11}{2}",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1}{4}",
+    "\\frac{11}{2}",
+    "\\frac{11}{2}",
+    "\\frac{11}{2}",
+    "\\frac{1}{4}"
+  ],
+  "latency_seconds": 160.46699357032776
+}

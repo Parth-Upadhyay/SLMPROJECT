@@ -1,0 +1,21 @@
+{
+  "sample_id": 15,
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "predicted_answer": "To solve this problem, we must first understand the process of rotating a complex number around another complex number by an angle of $\\theta$ counter-clockwise.\n\nLet $z = x + yi$ and $c = a + bi$.\n\nTo rotate $z$ around $c$ by an angle of $\\theta$, we apply the following steps:\n\n1. Translate $z$ to the origin by subtracting $c$: $z' = z - c = (x - a) + (y - b)i$.\n2. Rotate $z'$ counter-clockwise by an angle of $\\theta$ using complex multiplication by $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$.\n3. Translate $z'$ back to the original position by adding $c$: $w = z'' + c = [\\cos\\theta(x - a) - \\sin\\theta(y - b)] + i[\\sin\\theta(x - a) + \\cos\\theta(y - b)] + c$.\n\nGiven the problem statement, $z = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i$ and $c = 2 - 3i$.\n\nFirst, we translate $z$ to the origin: $z' = z - c = (2 + \\sqrt{2} - 2) + (-3 - 3\\sqrt{2} + 3)i = \\sqrt{2} - 3\\sqrt{2}i$.\n\nNext, we rotate $z'$ counter-clockwise by $\\frac{\\pi}{4}$ using $e^{i\\theta} = \\cos(\\frac{\\pi}{4}) + i\\sin(\\frac{\\pi}{4}) = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}$:\n\\begin{align*}\nz'' &= z' \\cdot (\\cos(\\frac{\\pi}{4}) + i\\sin(\\frac{\\pi}{4})) \\\\\n&= (\\sqrt{2} - 3\\sqrt{2}i) \\cdot (\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}) \\\\\n&= (\\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} - 3\\sqrt{2}i \\cdot \\frac{\\sqrt{2}}{2}) + i(\\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} + 3\\sqrt{2}i \\cdot \\frac{\\sqrt{2}}{2}) \\\\\n&= (1 - 3i) + i(1 + 3i) \\\\\n&= 1 - 3i + i + 3i^2 \\\\\n&= 1 - 3i + i - 3 \\\\\n&= -2 - 2i.\n\\end{align*}\n\nFinally, we translate $z''$ back to the original position by adding $c$: $w = z'' + c = (-2 - 2i) + (2 - 3i) = \\boxed{0 - 5i}$.\n\nThus, the complex number $w$ is $\\boxed{-5i}$.\nWait, let me double check this.Let's double-check the given problem and solve it step-by-step to ensure accuracy.\n\nGiven:\n\\( z = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i \\)\n\\( c = 2 - 3i \\)\n\nWe need to rotate \\( z \\) around \\( c \\) by \\( \\frac{\\pi}{4} \\) counter-clockwise.\n\nFirst, we translate \\( z \\) to the origin by subtracting \\( c \\):\n\\[ z' = z - c = (2 + \\sqrt{2} - 2) + (-3 - 3\\sqrt{2} + 3)i = \\sqrt{2} - 3\\sqrt{2}i \\]\n\nNext, we rotate \\( z' \\) counter-clockwise by \\( \\frac{\\pi}{4} \\) using the complex multiplication by \\( e^{i\\theta} = \\cos(\\frac{\\pi}{4}) + i\\sin(\\frac{\\pi}{4}) = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\):\n\\[ z'' = z' \\cdot \\left( \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\right) \\]\n\\[ z'' = (\\sqrt{2} - 3\\sqrt{2}i) \\cdot \\left( \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\right) \\]\n\\[ z'' = \\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} + \\sqrt{2} \\cdot i\\frac{\\sqrt{2}}{2} - 3\\sqrt{2}i \\cdot \\frac{\\sqrt{2}}{2} - 3\\sqrt{2}i \\cdot i\\frac{\\sqrt{2}}{2} \\]\n\\[ z'' = 1 + i - 3i - 3(-1) \\]\n\\[ z'' = 1 + i - 3i + 3 \\]\n\\[ z'' = 4 - 2i \\]\n\nFinally, we translate \\( z'' \\) back to the original position by adding \\( c \\):\n\\[ w = z'' + c = (4 - 2i) + (2 - 3i) = 4 + 2 -",
+  "ground_truth": "6 - 5i",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-5i",
+    "2 + 4i",
+    "6 - 5i"
+  ],
+  "latency_seconds": 189.3970386981964
+}

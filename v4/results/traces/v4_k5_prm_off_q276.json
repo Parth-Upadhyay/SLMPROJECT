@@ -1,0 +1,23 @@
+{
+  "sample_id": 276,
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "predicted_answer": "Solution:\n\nWe want the expression under the square root, $120 - \\sqrt{x}$, to be a perfect square because we want $\\sqrt{120-\\sqrt{x}}$ to be an integer. Let $y = \\sqrt{x}$, so we need $120 - y$ to be a perfect square. \n\nLet's denote the perfect square as $z^2$, where $z$ is an integer. Then we have:\n\n$120 - y = z^2$\n\nSolving for $y$ gives us:\n\n$y = 120 - z^2$\n\nSince $y = \\sqrt{x}$, we square both sides to get:\n\n$x = y^2 = (120 - z^2)^2$\n\nNow we need to find the integer values of $z$ such that $x$ is a real number. Since $x$ must be non-negative (because it is under a square root), we have:\n\n$(120 - z^2)^2 \\geq 0$\n\nThis inequality is always true for any real number $z$, so we just need to find the integer values of $z$ such that $120 - z^2$ is non-negative.\n\n$120 - z^2 \\geq 0$\n\n$z^2 \\leq 120$\n\n$-sqrt(120) \\leq z \\leq sqrt(120)$\n\nSince $z$ must be an integer, we look for integer values of $z$ that satisfy this inequality. The largest integer less than $sqrt(120)$ is 10, and the smallest integer greater than $-sqrt(120)$ is -10. Therefore, $z$ can take on the integer values from -10 to 10.\n\nThis gives us a total of $10 - (-10) + 1 = 21$ integer values for $z$.\n\nHowever, we need to check if all these values of $z$ will result in a non-negative value for $x$ when plugged back into the equation $x = (120 - z^2)^2$. If $z = 0$, then $x = (120 - 0)^2 = 14400$, which is non-negative. For any other value of $z$, $z^2$ will be positive, and since 120 is also positive and greater than any $z^2$ for $|z| \\leq 10$, $x$ will also be non-negative.\n\nTherefore, all 21 values of $z$ give us a non-negative $x$, and there are 21 real values of $x$ that make $\\sqrt{120-\\sqrt{x}}$ an integer.\n\nThe answer is \\boxed{21}.\nWait, let me double check this.Let's go through the problem step by step to confirm the solution.\n\nWe need to find for how many real values of \\( x \\) the expression \\( \\sqrt{120 - \\sqrt{x}} \\) is an integer. We are looking for \\( y = \\sqrt{x} \\) such that \\( 120 - y \\) is a perfect square.\n\nLet's denote the perfect square by \\( z^2 \\), where \\( z \\) is an integer. Then we have:\n\\[ 120 - y = z^2 \\]\nSolving for \\( y \\), we get:\n\\[ y = 120 - z^2 \\]\nSince \\( y = \\sqrt{x} \\), squaring both sides gives:\n\\[ x = y^2 = (120 - z^2)^2 \\]\n\nWe need to find the integer values of \\( z \\) such that \\( 120 - z^2 \\) is non-negative. This means:\n\\[ 120 - z^2 \\geq 0 \\]\n\\[ z^2 \\leq 120 \\]\n\nTaking the square root of both sides, we get:\n\\[ -\\sqrt{120} \\leq z \\leq \\sqrt{120} \\]\n\nSince \\( z \\) must be an integer, we look for integer values of \\( z \\) that satisfy this inequality. The largest integer less than \\( \\sqrt{120} \\) is 10 (since \\( \\sqrt{120} \\approx 10.95 \\)), and the smallest integer greater than \\( -\\sqrt{120} \\) is -10. Therefore, \\( z \\) can take on the integer values from -10 to 10, inclusive.\n\nThis gives us a total of \\( 10 - (-10) + 1 = 21 \\) integer values for \\( z \\).\n\nHowever, we need to ensure that for each of these values of \\( z \\), \\( x \\) is a non-negative real number. For each integer \\( z \\) from -10 to 10, we compute \\( x \\) as follows:\n\\[ x = (120 - z^2)^2 \\]\n\nSince \\( 120 - z^2 \\) is always non-negative for the values of \\( z \\) from -10 to 10 (because \\( z^2 \\) ranges from 0 to 120), \\( (120 - z^2)^2 \\) is always non-negative for these values of \\( z \\).\n\nTherefore, all 21 values of",
+  "ground_truth": "11",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0",
+    "10",
+    "21",
+    "21",
+    "11"
+  ],
+  "latency_seconds": 212.35760498046875
+}

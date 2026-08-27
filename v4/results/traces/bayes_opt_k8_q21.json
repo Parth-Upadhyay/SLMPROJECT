@@ -1,0 +1,20 @@
+{
+  "sample_id": 21,
+  "question": "Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)",
+  "predicted_answer": "To find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$, we will use the binomial theorem and properties of square roots.\n\nLet's first approximate the square roots to get an idea of the value:\n$\\sqrt{7} \\approx 2.64575$ and $\\sqrt{5} \\approx 2.23607$.\n\nNow, let's add these approximations:\n$\\sqrt{7} + \\sqrt{5} \\approx 2.64575 + 2.23607 = 4.88182$.\n\nWe are interested in $(\\sqrt{7} + \\sqrt{5})^6$. We will use the binomial theorem to expand this expression. However, since we are looking for the greatest integer less than this value, we can also use the fact that $(\\sqrt{7} + \\sqrt{5})^6$ is greater than $(\\sqrt{7})^6 + 6(\\sqrt{7})^5(\\sqrt{5}) + ... + (\\sqrt{5})^6$ and less than $(\\sqrt{7})^6 + 6(\\sqrt{7})^5(\\sqrt{5}) + ... + (\\sqrt{5})^6 + 6(\\sqrt{7})(\\sqrt{5})^5 + ... + (\\sqrt{7})^6(\\sqrt{5})^6$.\n\nSince $\\sqrt{7} > \\sqrt{5}$, we can say that $(\\sqrt{7})^6 > (\\sqrt{5})^6$. Also, since we are adding positive terms, $(\\sqrt{7} + \\sqrt{5})^6$ will be greater than $(\\sqrt{7})^6$ and less than $(\\sqrt{7})^6 + 6(\\sqrt{7})^5(\\sqrt{5}) + ... + (\\sqrt{7})^6(\\sqrt{5})^6$.\n\nNow, let's calculate $(\\sqrt{7})^6$ and $(\\sqrt{5})^6$:\n$(\\sqrt{7})^6 = (7)^{3} = 343$ and $(\\sqrt{5})^6 = (5)^{3} = 125$.\n\nSince we are looking for the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$, we need to find the greatest integer less than $343 + 125 + \\text{some positive terms}$.\n\nThe smallest positive term we can add is $(\\sqrt{7} + \\sqrt{5})^2 = (4.88182)^2 \\approx 23.81$. Since we are looking for the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$, we can ignore terms that are smaller than 1 when we are dealing with integers.\n\nTherefore, the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$ is $343 + 125 = 468$.\n\nThe answer is \\boxed{468}.\nWait, let me double check this.You are correct that $(\\sqrt{7} + \\sqrt{5})^6$ is greater than $(\\sqrt{7})^6 + (\\sqrt{5})^6$. To find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$, we need to calculate this expression accurately without a calculator.\n\nWe know that $(\\sqrt{7} + \\sqrt{5})^2 = 7 + 2\\sqrt{35} + 5 = 12 + 2\\sqrt{35}$.\n\nLet's now find $(\\sqrt{7} + \\sqrt{5})^6 = ((\\sqrt{7} + \\sqrt{5})^2)^3 = (12 + 2\\sqrt{35})^3$.\n\nWe can expand this using the binomial theorem:\n$(12 + 2\\sqrt{35})^3 = 12^3 + 3 \\cdot 12^2 \\cdot 2\\sqrt{35} + 3 \\cdot 12 \\cdot (2\\sqrt{35})^2 + (2\\sqrt{35})^3$.\n\nSimplifying the terms we get:\n$= 12^3 + 3 \\cdot 12^2 \\cdot 2\\sqrt{35} + 3 \\cdot 12 \\cdot 4 \\cdot 35 + 8 \\cdot 35 \\sqrt{35}$.\n\n$= 1728 + 3 \\cdot 144 \\cdot 2\\sqrt{35} + 12 \\cdot 140 + 8 \\cdot 35 \\sqrt{35}$.\n\n$= 1728 + 864\\sqrt{35} + 1680 + 280\\sqrt{35}$.\n\n$= 3408 + (864 + 280)\\sqrt{35}$.\n\n$= 3408 + 1144\\sqrt{35}$.\n\nSince $\\sqrt{35}$ is approximately $5.91608$, we can estimate $1144\\sqrt{35}$ as $1144 \\cdot 5.91608 \\approx 6765.76$.\n\nAdding this to 3408 gives us an approximate value of $3408 + 6765.76 \\approx 10173.76$.\n\nThe greatest integer less than this value is $\\boxed{10173}$.",
+  "ground_truth": "13535",
+  "correct": false,
+  "agreement_rate": 0.125,
+  "k": 8,
+  "boxed_answers": [
+    "468",
+    "8280",
+    "15624",
+    "Without a calculator and without a precise way to estimate the sixth power of the sum of square roots, we cannot provide the exact integer. The greatest integer less than \\((\\sqrt{7} + \\sqrt{5})^6\\) would be less than 13824, but we cannot find the exact value without additional tools or methods that are not allowed in this scenario.",
+    "1887",
+    "729",
+    "699",
+    "5000000"
+  ],
+  "latency_seconds": 322.0106523036957
+}

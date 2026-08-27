@@ -1,0 +1,20 @@
+{
+  "sample_id": 114,
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "predicted_answer": "We are given the equation:\n\n\\[\n\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{4x-23}{x^2+5x-24}\n\\]\n\nFirst, factor the denominator on the right-hand side:\n\n\\[\nx^2 + 5x - 24 = (x-3)(x+8)\n\\]\n\nSo the equation becomes:\n\n\\[\n\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{4x-23}{(x-3)(x+8)}\n\\]\n\nFor the left side to match the right side, the numerators must add to \\(4x - 23\\). Thus, we have:\n\n\\[\nC(x+8) + D(x-3) = 4x - 23\n\\]\n\nExpand the left-hand side:\n\n\\[\nCx + 8C + Dx - 3D = 4x - 23\n\\]\n\nCombine like terms:\n\n\\[\n(C + D)x + (8C - 3D) = 4x - 23\n\\]\n\nBy comparing coefficients, we obtain two equations:\n\n1. \\(C + D = 4\\)\n2. \\(8C - 3D = -23\\)\n\nWe solve this system of equations step by step. First, solve for \\(D\\) from the first equation:\n\n\\[\nD = 4 - C\n\\]\n\nSubstitute \\(D = 4 - C\\) into the second equation:\n\n\\[\n8C - 3(4 - C) = -23\n\\]\n\nSimplify and solve for \\(C\\):\n\n\\[\n8C - 12 + 3C = -23\n\\]\n\n\\[\n11C - 12 = -23\n\\]\n\n\\[\n11C = -11\n\\]\n\n\\[\nC = -1\n\\]\n\nUsing \\(D = 4 - C\\):\n\n\\[\nD = 4 - (-1) = 5\n\\]\n\nThus, we have \\(C = -1\\) and \\(D = 5\\). The product \\(CD\\) is:\n\n\\[\nCD = (-1)(5) = -5\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{-5}\n\\]",
+  "ground_truth": "-5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-5",
+    "-5"
+  ],
+  "latency_seconds": 58.1057710647583
+}

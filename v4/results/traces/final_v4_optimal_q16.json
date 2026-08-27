@@ -1,0 +1,14 @@
+{
+  "sample_id": 16,
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "predicted_answer": "Let's solve the given series step by step: \n\nThe series is:\n\\[ 1 - 2 + 3 - 4 + 5 - \\dots + 99 - 100 \\]\n\nWe can group the terms in pairs to simplify the calculation. Each pair consists of one positive and one negative number. Let's see how this works:\n\n1. \\( (1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100) \\)\n\nEach pair can be simplified as follows:\n- \\( 1 - 2 = -1 \\)\n- \\( 3 - 4 = -1 \\)\n- \\( 5 - 6 = -1 \\)\n- ...\n- \\( 99 - 100 = -1 \\)\n\nNotice a pattern: each pair sums to \\(-1\\).\n\nNext, we count the number of pairs. The sequence from 1 to 100 contains 100 terms. Since we are pairing terms, there will be 50 pairs (because \\( \\frac{100}{2} = 50 \\)).\n\nEach pair sums to \\(-1\\), and there are 50 such pairs. So the total sum is:\n\\[ 50 \\times (-1) = -50 \\]\n\nTherefore, the final result is:\n\\[ \\boxed{-50} \\]",
+  "ground_truth": "-50",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 2,
+  "boxed_answers": [
+    "-50",
+    "-50"
+  ],
+  "latency_seconds": 31.10672378540039
+}

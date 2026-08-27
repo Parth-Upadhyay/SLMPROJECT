@@ -1,0 +1,18 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\), we use the binomial theorem for expansion.\n\nThe binomial theorem states that:\n\\[\n(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k\n\\]\n\nIn our case, \\(a = 10x^3\\), \\(b = -\\frac{1}{2x^2}\\), and \\(n = 5\\). Therefore, the expansion is:\n\\[\n\\left(10x^3 - \\frac{1}{2x^2}\\right)^5 = \\sum_{k=0}^{5} \\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k\n\\]\n\nWe need to find the constant term. This constant term occurs when the powers of \\(x\\) cancel out, i.e., the exponent of \\(x\\) is zero.\n\nLet's look at each term in the expansion:\n\\[\n\\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k = \\binom{5}{k} 10^{5-k} x^{3(5-k)} \\left(-\\frac{1}{2}\\right)^k x^{-2k}\n\\]\n\\[\n= \\binom{5}{k} 10^{5-k} (-1)^k \\left(\\frac{1}{2}\\right)^k x^{15-3k-2k}\n\\]\n\\[\n= \\binom{5}{k} 10^{5-k} (-1)^k \\left(\\frac{1}{2}\\right)^k x^{15-5k}\n\\]\n\nThe exponent of \\(x\\) is given by \\(15 - 5k\\). We need this exponent to be zero for the term to be constant:\n\\[\n15 - 5k = 0\n\\]\n\\[\n5k = 15\n\\]\n\\[\nk = 3\n\\]\n\nSo, we need to find the term where \\(k = 3\\):\n\\[\n\\binom{5}{3} 10^{5-3} (-1)^3 \\left(\\frac{1}{2}\\right)^3\n\\]\n\\[\n= \\binom{5}{3} 10^2 (-1)^3 \\left(\\frac{1}{2}\\right)^3\n\\]\n\\[\n= 10 \\cdot 10^2 \\cdot (-1) \\cdot \\frac{1}{8}\n\\]\n\\[\n= 10 \\cdot 100 \\cdot (-1) \\cdot \\frac{1}{8}\n\\]\n\\[\n= 1000 \\cdot \\frac{(-1)}{8}\n\\]\n\\[\n= -125\n\\]\n\nTherefore, the constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\) is \\(\\boxed{-125}\\).",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 6,
+  "boxed_answers": [
+    "-125",
+    "-125",
+    "-125",
+    "-125",
+    "-125",
+    "-125"
+  ],
+  "latency_seconds": 208.1285331249237
+}

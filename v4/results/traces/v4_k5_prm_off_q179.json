@@ -1,0 +1,20 @@
+{
+  "sample_id": 179,
+  "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+  "predicted_answer": "To find the equation of the plane containing the points \\((0, -1, -1)\\), \\((-4, 4, 4)\\), and \\((4, 5, 1)\\), we can follow these steps:\n\n1. **Find two vectors in the plane** using the given points.\n   Let \\(\\mathbf{v}_1\\) be the vector from \\((0, -1, -1)\\) to \\((-4, 4, 4)\\).\n   Let \\(\\mathbf{v}_2\\) be the vector from \\((0, -1, -1)\\) to \\((4, 5, 1)\\).\n\n   \\[\n   \\mathbf{v}_1 = (-4 - 0, 4 - (-1), 4 - (-1)) = (-4, 5, 5)\n   \\]\n   \\[\n   \\mathbf{v}_2 = (4 - 0, 5 - (-1), 1 - (-1)) = (4, 6, 2)\n   \\]\n\n2. **Find the normal vector \\(\\mathbf{n}\\) to the plane** by taking the cross product of \\(\\mathbf{v}_1\\) and \\(\\mathbf{v}_2\\):\n\n   \\[\n   \\mathbf{n} = \\mathbf{v}_1 \\times \\mathbf{v}_2 = \\begin{vmatrix}\n   \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\\n   -4 & 5 & 5 \\\\\n   4 & 6 & 2 \\\\\n   \\end{vmatrix}\n   \\]\n\n   Calculating the determinant:\n\n   \\[\n   \\mathbf{n} = \\mathbf{i} (5 \\cdot 2 - 5 \\cdot 6) - \\mathbf{j} (-4 \\cdot 2 - 5 \\cdot 4) + \\mathbf{k} (-4 \\cdot 6 - 5 \\cdot 4)\n   \\]\n   \\[\n   = \\mathbf{i} (10 - 30) - \\mathbf{j} (-8 - 20) + \\mathbf{k} (-24 - 20)\n   \\]\n   \\[\n   = \\mathbf{i} (-20) - \\mathbf{j} (-28) + \\mathbf{k} (-44)\n   \\]\n   \\[\n   = -20 \\mathbf{i} + 28 \\mathbf{j} - 44 \\mathbf{k}\n   \\]\n\n   Therefore, the normal vector is:\n   \\[\n   \\mathbf{n} = (-20, 28, -44)\n   \\]\n\n3. **Form the equation of the plane** using the normal vector \\((-20, 28, -44)\\) and the point \\((0, -1, -1)\\):\n\n   The general equation of a plane is given by:\n   \\[\n   A(x - x_0) + B(y - y_0) + C(z - z_0) = 0\n   \\]\n\n   Substituting the normal vector components for \\(A\\), \\(B\\), and \\(C\\) and the coordinates of the given point:\n\n   \\[\n   -20(x - 0) + 28(y + 1) - 44(z + 1) = 0\n   \\]\n   \\[\n   -20x + 28y + 28 - 44z - 44 = 0\n   \\]\n   \\[\n   -20x + 28y - 44z - 16 = 0\n   \\]\n\n4. **Ensure the coefficients are in the correct form and simplified**:\n   - We want \\(A > 0\\), so we multiply the entire equation by -1 to change the sign of \\(A\\):\n\n   \\[\n   20x - 28y + 44z + 16 = 0\n   \\]\n\n   Thus, we have:\n   \\[\n   A = 20, \\quad B = -28, \\quad C = 44, \\quad D = 16\n   \\]\n\n   Simplifying to the gcd condition:\n   \\[\n   \\gcd(|20|, |28|, |44|, |16|) = 4\n   \\]\n\n   Dividing the entire equation by 4:\n   \\[\n   5x - 7y + 11z + 4 = 0\n   \\]\n\nThus, the equation of the plane is:\n\\[\n\\boxed{5x - 7y + 11z + 4 = 0}\n\\]",
+  "ground_truth": "5x - 7y + 11z + 4 = 0",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5x - 7y + 11z + 4 = 0",
+    "5x - 7y + 11z + 4 = 0"
+  ],
+  "latency_seconds": 96.96674180030823
+}

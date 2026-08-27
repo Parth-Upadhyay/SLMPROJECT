@@ -1,0 +1,23 @@
+{
+  "sample_id": 485,
+  "question": "What is the shortest distance that can be travelled if you start at any point, $A$, $B$, $C$, or $D$, and visit the other three points once?\n\n[asy]\npair A,B,C, D;\nA = (-3,3); B = (3,0); C = (0, -4); D = (0,0);\ndraw(D--B--C--cycle); draw(D--A--B--cycle);draw(D--A--C--cycle);\nlabel(\"$A$\", A, NW);label(\"$B$\", B, E); label(\"$C$\", C, S);label(\"$D$\", D, NE);\nlabel(\"3\", D--B, S); label(\"6\", A--B, NE); label(\"6\", A--C, SW); label(\"4\", D--C, NW+N);\nlabel(\"5\", A--D, SE+NE); label(\"5\", C--B, E);\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to determine the shortest distance that visits all four points \\( A \\), \\( B \\), \\( C \\), and \\( D \\) starting from any point and visiting the other three points exactly once.\n\nFirst, let's list the distances between the points as given:\n\n- Distance \\( AB = 6 \\)\n- Distance \\( AC = 6 \\)\n- Distance \\( AD = 5 \\)\n- Distance \\( BC = 5 \\)\n- Distance \\( BD = 3 \\)\n- Distance \\( CD = 4 \\)\n\nWe need to calculate the total distance for every possible route starting from each point and sum the distances.\n\n### Starting from \\( A \\):\n\n1. Route: \\( A \\to B \\to C \\to D \\)\n   - Distance = \\( AB + BC + CD = 6 + 5 + 4 = 15 \\)\n\n2. Route: \\( A \\to B \\to D \\to C \\)\n   - Distance = \\( AB + BD + DC = 6 + 3 + 4 = 13 \\)\n\n3. Route: \\( A \\to C \\to B \\to D \\)\n   - Distance = \\( AC + CB + BD = 6 + 5 + 3 = 14 \\)\n\n4. Route: \\( A \\to C \\to D \\to B \\)\n   - Distance = \\( AC + CD + DB = 6 + 4 + 3 = 13 \\)\n\n5. Route: \\( A \\to D \\to B \\to C \\)\n   - Distance = \\( AD + DB + BC = 5 + 3 + 5 = 13 \\)\n\n6. Route: \\( A \\to D \\to C \\to B \\)\n   - Distance = \\( AD + DC + CB = 5 + 4 + 5 = 14 \\)\n\n### Starting from \\( B \\):\n\n1. Route: \\( B \\to A \\to C \\to D \\)\n   - Distance = \\( BA + AC + CD = 6 + 6 + 4 = 16 \\)\n\n2. Route: \\( B \\to A \\to D \\to C \\)\n   - Distance = \\( BA + AD + DC = 6 + 5 + 4 = 15 \\)\n\n3. Route: \\( B \\to C \\to A \\to D \\)\n   - Distance = \\( BC + CA + AD = 5 + 6 + 5 = 16 \\)\n\n4. Route: \\( B \\to C \\to D \\to A \\)\n   - Distance = \\( BC + CD + DA = 5 + 4 + 5 = 14 \\)\n\n5. Route: \\( B \\to D \\to A \\to C \\)\n   - Distance = \\( BD + DA + AC = 3 + 5 + 6 = 14 \\)\n\n6. Route: \\( B \\to D \\to C \\to A \\)\n   - Distance = \\( BD + DC + CA = 3 + 4 + 6 = 13 \\)\n\n### Starting from \\( C \\):\n\n1. Route: \\( C \\to A \\to B \\to D \\)\n   - Distance = \\( CA + AB + BD = 6 + 6 + 3 = 15 \\)\n\n2. Route: \\( C \\to A \\to D \\to B \\)\n   - Distance = \\( CA + AD + DB = 6 + 5 + 3 = 14 \\)\n\n3. Route: \\( C \\to B \\to A \\to D \\)\n   - Distance = \\( CB + BA + AD = 5 + 6 + 5 = 16 \\)\n\n4. Route: \\( C \\to B \\to D \\to A \\)\n   - Distance = \\( CB + BD + DA = 5 + 3 + 5 = 13 \\)\n\n5. Route: \\( C \\to D \\to A \\to B \\)\n   - Distance = \\( CD + DA + AB = 4 + 5 + 6 = 15 \\)\n\n6. Route: \\( C \\to D \\to B \\to A \\)\n   - Distance = \\( CD + DB + BA = 4 + 3 + 6 = 13 \\)\n\n### Starting from \\( D \\):\n\n1. Route: \\( D \\to A \\to B \\to C \\)\n   - Distance = \\( DA + AB + BC = 5 + 6 + 5 = 16 \\)\n\n2. Route: \\( D \\to A \\to C \\to B \\)\n   - Distance = \\( DA + AC + CB = 5 + 6 + 5 = 16 \\)\n\n3. Route: \\( D \\to B \\to A \\to C \\)\n   - Distance = \\( DB + BA + AC = 3 + 6 + 6 = 15 \\)\n\n4. Route: \\( D \\to B \\to C \\to A \\)\n   - Distance = \\( DB + BC + CA = 3 + 5 + 6 = 14 \\)\n\n5. Route: \\( D \\to C \\to A \\to B \\)\n   - Distance = \\( DC + CA + AB = 4 + 6 + 6 = 16 \\)\n\n6. Route: \\( D \\to C \\to B \\to A \\)\n   - Distance = \\( DC + CB + BA = 4 + 5 + 6 = 15 \\)\n\nAfter evaluating all possible routes starting from each point, the shortest distance is found to be 13. This distance can be achieved with several routes:\n\n- Starting from \\( A \\): \\( A \\to B \\to D \\to C \\), \\( A \\to C \\to D \\to B \\), \\( A \\to D \\to B \\to C \\)\n- Starting from \\( B \\): \\( B \\to D \\to C \\to A \\)\n- Starting from \\( C \\): \\( C \\to B \\to D \\to A \\), \\( C \\to D \\to B \\to A \\)\n- Starting from \\( D \\): \\( D \\to B \\to C \\to A \\)\n\nThus, the shortest distance that can be travelled is \\( \\boxed{13} \\).",
+  "ground_truth": "13",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "14",
+    "12",
+    "13",
+    "13"
+  ],
+  "latency_seconds": 299.463547706604
+}

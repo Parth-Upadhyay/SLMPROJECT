@@ -1,0 +1,18 @@
+{
+  "sample_id": 15,
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "predicted_answer": "To solve this problem, we first need to understand that rotating a complex number around another complex number by an angle involves translating the complex plane so that the center of rotation becomes the origin, performing the rotation, and then translating back. \n\nThe complex number $z = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i$ is represented in the complex plane as the point $(2 + \\sqrt{2}, -3 - 3\\sqrt{2})$. The complex number $c = 2 - 3i$ is represented as the point $(2, -3)$. \n\nWe translate $z$ by adding $-c$ (or subtracting $c$), which moves the center of rotation to the origin. The translated $z$ becomes $z' = z - c = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i - (2 - 3i) = \\sqrt{2} - (3 + 3\\sqrt{2})i + 3i = \\sqrt{2} - 3i - 3\\sqrt{2}i + 3i = \\sqrt{2} - 3\\sqrt{2}i$. The translated $z'$ is represented as the point $(\\sqrt{2}, -3\\sqrt{2})$. \n\nNext, we rotate $z'$ by $\\frac{\\pi}{4}$ counter-clockwise around the origin. In the complex plane, this means multiplying $z'$ by $e^{i\\pi/4} = \\cos(\\pi/4) + i\\sin(\\pi/4) = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}$. \n\nMultiplying these gives us $w' = (\\sqrt{2} - 3\\sqrt{2}i) \\cdot (\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}) = 1 - 3i - 3i + 9i^2 = 1 - 6i - 9 = -8 - 6i$.\n\nFinally, we translate $w'$ back by adding $c$ to get $w = w' + c = -8 - 6i + 2 - 3i = -6 - 9i$.\n\nSo, the result of rotating $z$ around $c$ by $\\frac{\\pi}{4}$ counter-clockwise is $w = -6 - 9i$.\n\nThe answer is \\boxed{-6 - 9i}.\nWait, let me double check this.Let's go through the problem step by step to ensure accuracy.\n\nGiven:\n\\[ z = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i \\]\n\\[ c = 2 - 3i \\]\n\nWe need to rotate \\( z \\) around \\( c \\) by \\( \\frac{\\pi}{4} \\) counter-clockwise. \n\n### Step 1: Translate \\( z \\) by subtracting \\( c \\)\n\\[ z' = z - c = (2 + \\sqrt{2} - (3 + 3\\sqrt{2})i) - (2 - 3i) \\]\n\\[ z' = 2 + \\sqrt{2} - 2 - (3 + 3\\sqrt{2})i + 3i \\]\n\\[ z' = \\sqrt{2} - 3i - 3\\sqrt{2}i + 3i \\]\n\\[ z' = \\sqrt{2} - 3\\sqrt{2}i \\]\n\nSo, \\( z' \\) is represented as the point \\( (\\sqrt{2}, -3\\sqrt{2}) \\).\n\n### Step 2: Rotate \\( z' \\) by \\( \\frac{\\pi}{4} \\) counter-clockwise\nIn complex multiplication, rotating by \\( \\frac{\\pi}{4} \\) counter-clockwise means multiplying by \\( e^{i\\pi/4} = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\).\n\nSo, we multiply \\( z' \\) by \\( e^{i\\pi/4} \\):\n\\[ w' = (\\sqrt{2} - 3\\sqrt{2}i) \\cdot \\left( \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\right) \\]\n\nUsing the distributive property:\n\\[ w' = \\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} + \\sqrt{2} \\cdot i\\frac{\\sqrt{2}}{2} - 3\\sqrt{2}i \\cdot \\frac{\\sqrt{2}}{2} - 3\\sqrt{2}i \\cdot i\\frac{\\sqrt{2}}{2} \\]\n\\[ w' = \\frac{2}{2} + i\\frac{2}{2",
+  "ground_truth": "6 - 5i",
+  "correct": false,
+  "agreement_rate": 0.16666666666666666,
+  "k": 6,
+  "boxed_answers": [
+    "w",
+    "-6 - 9i",
+    "3 - 4i",
+    "0",
+    "6 - 5i",
+    "-5i"
+  ],
+  "latency_seconds": 290.18200635910034
+}

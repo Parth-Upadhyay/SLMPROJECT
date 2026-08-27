@@ -1,0 +1,15 @@
+{
+  "sample_id": 32,
+  "question": "In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?  (Two seatings are considered the same if one is a rotation of the other.)",
+  "predicted_answer": "To solve this problem, we can treat Pierre, Rosa, and Thomas as a single unit since they want to sit together. \n\nStep 1: Treat the group of Pierre, Rosa, and Thomas as one unit. This reduces the problem to arranging 6 units (the group of 3 people plus the remaining 5 individuals) around a round table.\nStep 2: In a circular arrangement, the number of ways to arrange n distinct items is (n-1)! because rotations of the same arrangement are considered identical.\nStep 3: Thus, the number of ways to arrange 6 units in a circular manner is (6-1)! = 5! = 120.\nStep 4: Within their group, Pierre, Rosa, and Thomas can sit in 3! = 6 different ways.\nStep 5: Therefore, the total number of ways to arrange the 8 people with Pierre, Rosa, and Thomas sitting together is 120 * 6 = 720.\n\nThe answer is \\boxed{720}.",
+  "ground_truth": "720",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 3,
+  "boxed_answers": [
+    "720",
+    "720",
+    "720"
+  ],
+  "latency_seconds": 43.377732276916504
+}

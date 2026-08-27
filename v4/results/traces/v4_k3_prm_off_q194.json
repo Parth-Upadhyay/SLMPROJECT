@@ -1,0 +1,21 @@
+{
+  "sample_id": 194,
+  "question": "Find the maximum value of\n\\[\\frac{x - y}{x^4 + y^4 + 6}\\]over all real numbers $x$ and $y.$",
+  "predicted_answer": "Solution:\nLet \\( f(x, y) = \\frac{x - y}{x^4 + y^4 + 6} \\).\nWe want to find the maximum value of this function over all real numbers \\( x \\) and \\( y \\).\n\nFirst, notice that the denominator \\( x^4 + y^4 + 6 \\) is always positive because it is the sum of non-negative terms \\( x^4 + y^4 \\geq 0 \\) and \\( 6 > 0 \\).\n\nNext, we consider the behavior of the function \\( f(x, y) \\) by analyzing some specific values and looking for symmetry or simplification. Consider the substitution \\( u = x - y \\) and \\( v = x + y \\). Then \\( x = \\frac{u+v}{2} \\) and \\( y = \\frac{v-u}{2} \\).\n\nSubstituting these into the function, we get:\n\\[\nf\\left(\\frac{u+v}{2}, \\frac{v-u}{2}\\right) = \\frac{\\frac{u+v}{2} - \\frac{v-u}{2}}{\\left(\\frac{u+v}{2}\\right)^4 + \\left(\\frac{v-u}{2}\\right)^4 + 6}\n\\]\n\\[\n= \\frac{\\frac{u+v - v + u}{2}}{\\left(\\frac{u+v}{2}\\right)^4 + \\left(\\frac{v-u}{2}\\right)^4 + 6}\n\\]\n\\[\n= \\frac{u}{\\left(\\frac{u+v}{2}\\right)^4 + \\left(\\frac{v-u}{2}\\right)^4 + 6}\n\\]\n\nThe numerator simplifies to \\( u \\). Now we focus on the behavior of the denominator.\n\nLet us test \\( u = 0 \\) (i.e., \\( x = y \\)):\n\\[\nf(x, y) = \\frac{0}{x^4 + y^4 + 6} = 0\n\\]\n\nTo further analyze, consider cases where either \\( x = 0 \\) or \\( y = 0 \\):\n- If \\( x = 0 \\), we get \\( f(0, y) = \\frac{-y}{y^4 + 6} \\). This function is negative for \\( y \\neq 0 \\) and approaches \\( 0 \\) as \\( y \\to 0 \\).\n- If \\( y = 0 \\), we get \\( f(x, 0) = \\frac{x}{x^4 + 6} \\). To find the maximum, we differentiate:\n  \\[\n  g(x) = \\frac{x}{x^4 + 6}\n  \\]\n  Let \\( g'(x) = 0 \\):\n  \\[\n  g'(x) = \\frac{(x^4 + 6) - x \\cdot 4x^3}{(x^4 + 6)^2} = \\frac{x^4 + 6 - 4x^4}{(x^4 + 6)^2} = \\frac{6 - 3x^4}{(x^4 + 6)^2}\n  \\]\n  Set \\( g'(x) = 0 \\):\n  \\[\n  6 - 3x^4 = 0 \\implies x^4 = 2 \\implies x = \\sqrt[4]{2} \\text{ or } x = -\\sqrt[4]{2}\n  \\]\n\n  Substituting back into \\( g(x) \\):\n  \\[\n  g\\left(\\sqrt[4]{2}\\right) = \\frac{\\sqrt[4]{2}}{(\\sqrt[4]{2})^4 + 6} = \\frac{\\sqrt[4]{2}}{2 + 6} = \\frac{\\sqrt[4]{2}}{8}\n  \\]\n  Simplifying further:\n  \\[\n  g\\left(\\sqrt[4]{2}\\right) = \\frac{\\sqrt[4]{2}}{8} = \\frac{2^{1/4}}{8} = \\frac{2^{1/4}}{2^3} = 2^{(1/4 - 3)} = 2^{-11/4}\n  \\]\n\nThus, the maximum value of \\( f(x, y) \\) over all real numbers \\( x \\) and \\( y \\) is:\n\n\\[\n\\boxed{2^{-11/4}}\n\\]\nWait, let me double check this.Let's double check the steps to ensure accuracy.\n\nWe want to maximize the function:\n\\[\nf(x, y) = \\frac{x - y}{x^4 + y^4 + 6}\n\\]\n\nFirst, observe that \\(x^4 + y^4 + 6 > 0\\) for all real numbers \\(x\\) and \\(y\\). Next, we consider the symmetry and potential simplifications by substituting specific values.\n\n1. Test \\( u = x - y \\) and \\( v = x + y \\):\n   \\[\n   f\\left(\\frac{u+v}{2}, \\frac{v-u}{2}\\right) = \\frac{\\frac{u+v - v + u}{2}}{\\left(\\frac{u+v}{2}\\right)^4 + \\left(\\frac{v-u}{2}\\right)^4 + 6}\n   \\]\n   Simplify:\n   \\[\n   = \\frac{u}{\\left(\\frac{u+v}{2}\\right)^4 + \\left(\\frac{v-u}{2}\\right)^4 + 6}\n   \\]\n\n2. Now consider when \\( u = 0 \\) (i.e., \\( x = y \\)):\n   \\[\n   f(x, y) = 0\n   \\]\n\n3. Consider \\( x = 0 \\) or \\( y = 0 \\):\n   - If \\( x = 0 \\):\n     \\[\n     f(0, y) = \\frac{-y}{y^4 + 6}\n     \\]\n     This function is negative for \\( y \\neq 0 \\) and approaches 0 as \\( y \\to 0 \\).\n\n   - If \\( y = 0 \\):\n     \\[\n     f(x, 0) = \\frac{x}{x^4 + 6}\n     \\]\n     Differentiate \\( g(x) = \\frac{x}{x^4 + 6} \\):\n     \\[\n     g'(x) = \\frac{(x^4 + 6) - 4x^4}{(x^4 + 6)^2} = \\frac{6 - 3x^4}{(x^4 + 6)^2}\n     \\]\n     Set \\( g'(x) = 0 \\):\n     \\[\n     6 - 3x^4 = 0 \\implies x^4 = 2 \\",
+  "ground_truth": "\\frac{1}{4}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2^{-11/4}",
+    "1",
+    "\\frac{1}{4}"
+  ],
+  "latency_seconds": 150.9961667060852
+}

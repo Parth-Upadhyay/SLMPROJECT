@@ -1,0 +1,20 @@
+{
+  "sample_id": 335,
+  "question": "The Fibonacci sequence is the sequence 1, 1, 2, 3, 5, $\\ldots$ where each term is the sum of the previous two terms. What is the remainder when the $100^{\\mathrm{th}}$ term of the sequence is divided by 4?",
+  "predicted_answer": "To find the remainder of the 100th term of the Fibonacci sequence when divided by 4, we need to observe the Fibonacci sequence modulo 4.\n\nFirst, let's list the Fibonacci sequence modulo 4:\nF(1) = 1\nF(2) = 1\nF(3) = 2\nF(4) = 3\nF(5) = 1\nF(6) = 0\nF(7) = 1\nF(8) = 1\nF(9) = 2\nF(10) = 3\nF(11) = 1\nF(12) = 0\nF(13) = 1\nF(14) = 1\nF(15) = 2\nF(16) = 3\nF(17) = 0\nF(18) = 3\nF(19) = 1\nF(20) = 0\nF(21) = 1\nF(22) = 1\nF(23) = 2\nF(24) = 3\nF(25) = 1\nF(26) = 0\nF(27) = 1\nF(28) = 1\nF(29) = 2\nF(30) = 3\nF(31) = 0\nF(32) = 3\nF(33) = 1\nF(34) = 0\nF(35) = 1\nF(36) = 1\nF(37) = 2\nF(38) = 3\nF(39) = 0\nF(40) = 3\nF(41) = 1\nF(42) = 0\nF(43) = 1\nF(44) = 1\nF(45) = 2\nF(46) = 3\nF(47) = 1\nF(48) = 0\nF(49) = 1\nF(50) = 1\nF(51) = 2\nF(52) = 3\nF(53) = 0\nF(54) = 3\nF(55) = 1\nF(56) = 0\nF(57) = 1\nF(58) = 1\nF(59) = 2\nF(60) = 3\nF(61) = 1\nF(62) = 0\nF(63) = 1\nF(64) = 1\nF(65) = 2\nF(66) = 3\nF(67) = 0\nF(68) = 3\nF(69) = 1\nF(70) = 0\nF(71) = 1\nF(72) = 1\nF(73) = 2\nF(74) = 3\nF(75) = 1\nF(76) = 0\nF(77) = 1\nF(78) = 1\nF(79) = 2\nF(80) = 3\nF(81) = 0\nF(82) = 3\nF(83) = 1\nF(84) = 0\nF(85) = 1\nF(86) = 1\nF(87) = 2\nF(88) = 3\nF(89) = 0\nF(90) = 3\nF(91) = 1\nF(92) = 0\nF(93) = 1\nF(94) = 1\nF(95) = 2\nF(96) = 3\nF(97) = 1\nF(98) = 0\nF(99) = 1\nF(100) = 1\n\nWe see that the Fibonacci sequence modulo 4 repeats every 6 terms: 1, 1, 2, 3, 0, 1.\n\nTherefore, we need to find the position of the 100th term in the repeating cycle. We do this by calculating \\( 100 \\mod 6 \\):\n\n\\( 100 \\mod 6 = 4 \\)\n\nSo, the 100th term corresponds to the 4th position in the repeating cycle (1, 1, 2, 3, 0, 1).\n\nHence, F(100) \u2261 F(4) (mod 4)\n\nSince F(4) = 3, the remainder is:\n\n\\boxed{3}",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "latency_seconds": 79.11613845825195
+}

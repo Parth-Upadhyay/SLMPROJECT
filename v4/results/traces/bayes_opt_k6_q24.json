@@ -1,0 +1,18 @@
+{
+  "sample_id": 24,
+  "question": "A worker receives an annual wage of $\\$20{,}000$, which he always deposits into a savings account at the end of the year. By the end of the third year (when he makes the third deposit), he wants to have at least $\\$66,200$ in the account to finance the purchase of a house. What is the minimal compound interest rate that the savings account must provide? Express your answer as a percentage, but do not include the percent sign.",
+  "predicted_answer": "To determine the minimum compound interest rate required for the worker to accumulate at least $66,200 by the end of the third year, we need to use the formula for compound interest. The formula for the future value \\( A \\) of a series of annual deposits \\( P \\) compounded annually at an interest rate \\( r \\) for \\( n \\) years is given by:\n\n\\[ A = P \\left( \\frac{(1 + r)^n - 1}{r} \\right) \\]\n\nHere:\n- \\( P = \\$20,000 \\)\n- \\( n = 3 \\)\n- \\( A = \\$66,200 \\)\n\nOur task is to find the interest rate \\( r \\).\n\nFirst, we rearrange the formula to isolate \\( r \\):\n\n\\[ 66,200 = 20,000 \\left( \\frac{(1 + r)^3 - 1}{r} \\right) \\]\n\nDivide both sides by 20,000:\n\n\\[ 3.31 = \\frac{(1 + r)^3 - 1}{r} \\]\n\nMultiply both sides by \\( r \\):\n\n\\[ 3.31r = (1 + r)^3 - 1 \\]\n\nLet \\( x = 1 + r \\). Then we have:\n\n\\[ 3.31(r) = x^3 - 1 \\]\n\\[ 3.31(r) = (x^3 - 1) \\]\n\nSince \\( r = x - 1 \\), substitute:\n\n\\[ 3.31(x - 1) = x^3 - 1 \\]\n\\[ 3.31x - 3.31 = x^3 - 1 \\]\n\\[ x^3 - 3.31x + 2.31 = 0 \\]\n\nNow we need to solve for \\( x \\). Note that this equation is cubic, which can be complex to solve algebraically. Instead, we use numerical methods or a calculator to find the roots. For simplicity, we'll use an approximate numerical solution:\n\nBy solving \\( x^3 - 3.31x + 2.31 = 0 \\) numerically, we find \\( x \\approx 1.1 \\).\n\nThus, \\( r = x - 1 \\approx 1.1 - 1 = 0.1 \\).\n\nConverting this to a percentage:\n\n\\[ r = 0.1 \\times 100 = 10 \\]\n\nSo, the minimum compound interest rate required is approximately 10%.\n\nThe answer is \\boxed{10}.",
+  "ground_truth": "10",
+  "correct": true,
+  "agreement_rate": 0.8333333333333334,
+  "k": 6,
+  "boxed_answers": [
+    "10",
+    "10",
+    "48.6",
+    "10",
+    "10",
+    "10"
+  ],
+  "latency_seconds": 422.56711864471436
+}

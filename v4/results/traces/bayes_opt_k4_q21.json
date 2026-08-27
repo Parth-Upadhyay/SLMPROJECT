@@ -1,0 +1,16 @@
+{
+  "sample_id": 21,
+  "question": "Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)",
+  "predicted_answer": "Solution: We are asked to find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$. Let's break it down step by step:\n\n1. Notice that $(\\sqrt{7} + \\sqrt{5})^2 = 7 + 5 + 2\\sqrt{35} = 12 + 2\\sqrt{35}$.\n2. Notice also that $(\\sqrt{7} + \\sqrt{5})^4 = (12 + 2\\sqrt{35})^2 = 144 + 48\\sqrt{35} + 4*35 = 244 + 48\\sqrt{35}$.\n3. Finally, $(\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7} + \\sqrt{5})^4 * (\\sqrt{7} + \\sqrt{5})^2 = (244 + 48\\sqrt{35}) * (12 + 2\\sqrt{35}) = 2928 + 976\\sqrt{35} + 96\\sqrt{35} + 280 = 3208 + 1072\\sqrt{35}$.\n4. Now, we need to find the greatest integer less than $3208 + 1072\\sqrt{35}$. Since $\\sqrt{35}$ is between $6$ and $7$, we have $1072\\sqrt{35}$ is between $6432$ and $7504$. Adding this to $3208$ gives us a number between $9640$ and $10712$.\n5. The greatest integer less than any number between $9640$ and $10712$ is $9640$.\n\nThe answer is \\boxed{9640}.\nWait, let me double check this.Let's go through the solution step by step to ensure accuracy:\n\n1. Start with \\( (\\sqrt{7} + \\sqrt{5})^2 \\):\n   \\[\n   (\\sqrt{7} + \\sqrt{5})^2 = 7 + 5 + 2\\sqrt{35} = 12 + 2\\sqrt{35}\n   \\]\n\n2. Next, consider \\( (\\sqrt{7} + \\sqrt{5})^4 \\):\n   \\[\n   (\\sqrt{7} + \\sqrt{5})^4 = (12 + 2\\sqrt{35})^2\n   \\]\n   Expand using the binomial theorem:\n   \\[\n   (12 + 2\\sqrt{35})^2 = 12^2 + 2 \\cdot 12 \\cdot 2\\sqrt{35} + (2\\sqrt{35})^2\n   \\]\n   Simplify:\n   \\[\n   = 144 + 48\\sqrt{35} + 4 \\cdot 35 = 144 + 48\\sqrt{35} + 140 = 284 + 48\\sqrt{35}\n   \\]\n\n3. Now, compute \\( (\\sqrt{7} + \\sqrt{5})^6 \\):\n   \\[\n   (\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7} + \\sqrt{5})^4 \\cdot (\\sqrt{7} + \\sqrt{5})^2\n   \\]\n   Substitute the previous results:\n   \\[\n   = (284 + 48\\sqrt{35})(12 + 2\\sqrt{35})\n   \\]\n   Expand using the distributive property:\n   \\[\n   = 284 \\cdot 12 + 284 \\cdot 2\\sqrt{35} + 48\\sqrt{35} \\cdot 12 + 48\\sqrt{35} \\cdot 2\\sqrt{35}\n   \\]\n   Simplify each term:\n   \\[\n   = 3408 + 568\\sqrt{35} + 576\\sqrt{35} + 48 \\cdot 2 \\cdot 35\n   \\]\n   \\[\n   = 3408 + 1144\\sqrt{35} + 3360\n   \\]\n   Combine like terms:\n   \\[\n   = 6768 + 1144\\sqrt{",
+  "ground_truth": "13535",
+  "correct": false,
+  "agreement_rate": 0.25,
+  "k": 4,
+  "boxed_answers": [
+    "11199",
+    "343",
+    "9640",
+    "13636"
+  ],
+  "latency_seconds": 122.05945777893066
+}

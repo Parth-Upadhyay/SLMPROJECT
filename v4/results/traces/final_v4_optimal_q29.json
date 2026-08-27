@@ -1,0 +1,14 @@
+{
+  "sample_id": 29,
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "predicted_answer": "To solve this problem, we need to determine how many different combinations of battalions can be formed using the available upper class soldiers and lower class soldiers.\n\nStep 1: Identify the constraints for upper class soldiers and lower class soldiers for a battalion.\n- Each battalion needs 4 upper class soldiers.\n- Each battalion needs 8 lower class soldiers.\n\nStep 2: Determine the number of ways to select 4 upper class soldiers from 5 available upper class soldiers.\nThe number of combinations is given by C(n, k) = n! / (k!(n-k)!)\nC(5, 4) = 5! / (4!(5-4)!) = 5! / (4! * 1!) = (5 * 4 * 3 * 2 * 1) / ((4 * 3 * 2 * 1) * 1) = 5 / 1 = 5\n\nSo, there are 5 ways to choose 4 upper class soldiers from 5 available upper class soldiers.\n\nStep 3: Determine the number of ways to select 8 lower class soldiers from 10 available lower class soldiers.\nThe number of combinations is given by C(n, k) = n! / (k!(n-k)!)\nC(10, 8) = 10! / (8!(10-8)!) = 10! / (8! * 2!) = (10 * 9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1) / ((8 * 7 * 6 * 5 * 4 * 3 * 2 * 1) * (2 * 1)) = (10 * 9) / (2 * 1) = 90 / 2 = 45\n\nSo, there are 45 ways to choose 8 lower class soldiers from 10 available lower class soldiers.\n\nStep 4: Multiply the number of combinations of upper class soldiers by the number of combinations of lower class soldiers to get the total number of different battalions that can be sent.\n\nTotal combinations = 5 * 45 = 225\n\nThe answer is \\boxed{225}. There are 225 different battalions that can be sent.",
+  "ground_truth": "225",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 2,
+  "boxed_answers": [
+    "225",
+    "225"
+  ],
+  "latency_seconds": 49.49487495422363
+}

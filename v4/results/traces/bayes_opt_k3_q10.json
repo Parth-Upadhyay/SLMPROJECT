@@ -1,0 +1,15 @@
+{
+  "sample_id": 10,
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "predicted_answer": "To find the least positive integer multiple of 30 that can be written with only the digits 0 and 2, we need to ensure the resulting number meets the following criteria:\n1. It is a multiple of 30, which means it must be divisible by both 3 and 10.\n2. It consists only of the digits 0 and 2.\n\nFirstly, for a number to be divisible by 10, its last digit must be 0. Therefore, the number must end in 0.\n\nSecondly, for a number to be divisible by 3, the sum of its digits must be divisible by 3.\n\nSince the digits can only be 0 and 2, let's consider the possible combinations and find the smallest number that meets all the criteria:\n\n- Start with the smallest possible number consisting only of 0s and 2s: 2, 20, 22, 200, 202, 220, 222, 2000, 2020, 2200, 2220, 20002, etc.\n\nWe need to check for the number that ends in 0 and meets the divisibility rule for 3.\n\n- 200: Sum of digits = 2 + 0 + 0 = 2 (Not divisible by 3)\n- 202: Sum of digits = 2 + 0 + 2 = 4 (Not divisible by 3)\n- 220: Sum of digits = 2 + 2 + 0 = 4 (Not divisible by 3)\n- 222: Sum of digits = 2 + 2 + 2 = 6 (Divisible by 3)\n- 2000: Sum of digits = 2 + 0 + 0 + 0 = 2 (Not divisible by 3)\n- 2020: Sum of digits = 2 + 0 + 2 + 0 = 4 (Not divisible by 3)\n- 2200: Sum of digits = 2 + 2 + 0 + 0 = 4 (Not divisible by 3)\n- 2220: Sum of digits = 2 + 2 + 2 + 0 = 6 (Divisible by 3)\n\nAmong these, 2220 is the smallest number that ends in 0 and the sum of its digits (which is 6) is divisible by 3.\n\nTherefore, the least positive integer multiple of 30 that can be written with only the digits 0 and 2 is \\boxed{2220}.",
+  "ground_truth": "2220",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "2220",
+    "2222220",
+    "2220"
+  ],
+  "latency_seconds": 77.71841359138489
+}

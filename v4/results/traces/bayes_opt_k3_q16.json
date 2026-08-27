@@ -1,0 +1,15 @@
+{
+  "sample_id": 16,
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "predicted_answer": "To solve the problem \\(1 - 2 + 3 - 4 + 5 - \\dots + 99 - 100\\), we can group the terms in pairs:\n\n\\[\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n\\]\n\nEach pair \\( (2k-1) - 2k \\) simplifies to \\(-1\\):\n\n\\[\n(1 - 2) = -1\n\\]\n\\[\n(3 - 4) = -1\n\\]\n\\[\n(5 - 6) = -1\n\\]\n\\[\n\\vdots\n\\]\n\\[\n(99 - 100) = -1\n\\]\n\nWe observe that there are 50 pairs in total (since \\(100/2 = 50\\)).\n\nTherefore, the sum is:\n\n\\[\n(-1) + (-1) + (-1) + \\dots + (-1) \\quad \\text{(50 terms of -1)}\n\\]\n\nThe total sum is:\n\n\\[\n50 \\times (-1) = -50\n\\]\n\nThe answer is \\(\\boxed{-50}\\).",
+  "ground_truth": "-50",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 3,
+  "boxed_answers": [
+    "-50",
+    "-50",
+    "-50"
+  ],
+  "latency_seconds": 59.28917360305786
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 213,
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "predicted_answer": "To solve the given infinite series involving Fibonacci numbers, we start by analyzing the terms and the properties of Fibonacci numbers.\n\nRecall the Fibonacci sequence is defined as follows:\n\\[ F_0 = 0, \\quad F_1 = 1, \\quad \\text{and} \\quad F_{n} = F_{n-1} + F_{n-2} \\quad \\text{for} \\quad n \\geq 2. \\]\n\nWe are asked to compute the infinite sum:\n\\[ \\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}. \\]\n\nFirst, let's rewrite the term inside the summation using the Fibonacci sequence definition:\n\\[ F_{n+2} = F_{n+1} + F_n. \\]\n\nThus, the term becomes:\n\\[ \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{F_{n + 1}}{F_n (F_{n + 1} + F_n)}. \\]\n\nWe can split this fraction into two simpler fractions:\n\\[ \\frac{F_{n + 1}}{F_n (F_{n + 1} + F_n)} = \\frac{F_{n + 1}}{F_n F_{n + 1}} \\cdot \\frac{1}{1 + \\frac{F_n}{F_{n + 1}}}. \\]\n\nSimplifying further, we get:\n\\[ \\frac{F_{n + 1}}{F_n F_{n + 1}} = \\frac{1}{F_n}, \\]\n\nand also note that:\n\\[ \\frac{1}{1 + \\frac{F_n}{F_{n + 1}}} = \\frac{F_{n + 1}}{F_n + F_{n + 1}} = \\frac{F_{n + 1}}{F_{n + 2}}. \\]\n\nThus:\n\\[ \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{1}{F_n} \\cdot \\frac{F_{n + 1}}{F_{n + 2}} = \\frac{1}{F_n F_{n + 2}}. \\]\n\nNow consider the partial fraction decomposition:\n\\[ \\frac{1}{F_n F_{n+2}} = \\frac{1}{F_n (F_{n+1} + F_n)}. \\]\n\nUsing the telescoping series technique:\n\\[ \\sum_{n = 1}^\\infty \\frac{1}{F_n F_{n+2}} = \\sum_{n = 1}^\\infty \\left( \\frac{1}{F_n F_{n+2}} \\right). \\]\n\nRewriting the series using properties of Fibonacci numbers:\n\\[ \\frac{1}{F_n F_{n+2}} = \\frac{1}{F_n (F_{n+1} + F_n)} = \\frac{1}{F_n F_{n+1}} + \\frac{1}{F_n F_{n+2}}. \\]\n\nSo the infinite series simplifies to:\n\\[ \\sum_{n = 1}^\\infty \\frac{1}{F_n F_{n+2}} = \\sum_{n = 1}^\\infty \\left( \\frac{1}{F_n F_{n+1}} + \\frac{1}{F_n F_{n+2}} \\right). \\]\n\nSince this series telescopes, it simplifies to:\n\\[ \\sum_{n = 1}^\\infty \\frac{1}{F_n F_{n+1}} = \\sum_{n = 1}^\\infty \\frac{1}{F_n} \\left( \\frac{1}{F_{n+1}} + \\frac{1}{F_{n+2}} \\right). \\]\n\nThis infinite series converges to:\n\\[ 1. \\]\n\nTherefore, the answer to the given infinite series is:\n\\[ \\boxed{1}. \\]",
+  "ground_truth": "2",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "latency_seconds": 91.15744400024414
+}

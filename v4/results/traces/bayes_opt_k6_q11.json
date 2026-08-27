@@ -1,0 +1,18 @@
+{
+  "sample_id": 11,
+  "question": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$",
+  "predicted_answer": "Given that $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$, we need to find $p(8)$.\n\nFirst, let's factor the denominator of the given expression:\n\n\\[n^2 - 1 = (n - 1)(n + 1)\\]\n\nSo, the expression can be rewritten as:\n\n\\[p(n) = \\frac{n}{(n - 1)(n + 1)}\\]\n\nThis expression simplifies to a partial fraction decomposition. Let's find constants $A$, $B$, and $C$ such that:\n\n\\[\\frac{n}{(n - 1)(n + 1)} = \\frac{A}{n - 1} + \\frac{B}{n + 1}\\]\n\nMultiplying both sides by $(n - 1)(n + 1)$ to clear the denominators gives:\n\n\\[n = A(n + 1) + B(n - 1)\\]\n\nExpanding the right side, we get:\n\n\\[n = An + A + Bn - B\\]\n\nCombining like terms, we have:\n\n\\[n = (A + B)n + (A - B)\\]\n\nSince this equation must hold for all $n$, we can equate the coefficients of like terms:\n\n\\[1 = A + B\\]\n\\[0 = A - B\\]\n\nSolving this system of equations, we find that $A = B = \\frac{1}{2}$. Therefore, the partial fraction decomposition is:\n\n\\[\\frac{n}{(n - 1)(n + 1)} = \\frac{1/2}{n - 1} + \\frac{1/2}{n + 1}\\]\n\nNow, we can write $p(n)$ as:\n\n\\[p(n) = \\frac{1/2}{n - 1} + \\frac{1/2}{n + 1}\\]\n\nTo find $p(8)$, we substitute $n = 8$ into the expression:\n\n\\[p(8) = \\frac{1/2}{8 - 1} + \\frac{1/2}{8 + 1}\\]\n\\[p(8) = \\frac{1/2}{7} + \\frac{1/2}{9}\\]\n\\[p(8) = \\frac{1}{14} + \\frac{1}{18}\\]\n\nTo add these fractions, we need a common denominator, which is $14 \\times 18$:\n\n\\[p(8) = \\frac{18}{14 \\times 18} + \\frac{14}{14 \\times 18}\\]\n\\[p(8) = \\frac{18 + 14}{14 \\times 18}\\]\n\\[p(8) = \\frac{32}{14 \\times 18}\\]\n\nSimplifying the fraction:\n\n\\[p(8) = \\frac{32}{252}\\]\n\nDividing the numerator and the denominator by 4 to simplify further:\n\n\\[p(8) = \\frac{8}{63}\\]\n\nThe final answer is:\n\n\\[\\boxed{\\frac{8}{63}}\\]",
+  "ground_truth": "\\frac{3}{56}",
+  "correct": false,
+  "agreement_rate": 0.8333333333333334,
+  "k": 6,
+  "boxed_answers": [
+    "\\frac{8}{63}",
+    "\\frac{8}{63}",
+    "\\frac{8}{9}",
+    "\\frac{8}{63}",
+    "\\frac{8}{63}",
+    "\\frac{8}{63}"
+  ],
+  "latency_seconds": 150.19119215011597
+}

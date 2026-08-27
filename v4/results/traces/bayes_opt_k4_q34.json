@@ -1,0 +1,16 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "Let's find the constant term in the expansion of \\( \\left( 10x^3 - \\frac{1}{2x^2} \\right)^{5} \\).\n\nTo find the constant term in the expansion of a binomial expression \\( (a + b)^n \\), we need to determine the term in the expansion where the powers of \\( x \\) cancel out.\n\nThe general term in the expansion of \\( (a + b)^n \\) is given by:\n\n\\[ T_{k+1} = \\binom{n}{k} a^{n-k} b^k \\]\n\nFor our binomial expansion \\( (10x^3 - \\frac{1}{2x^2})^5 \\):\n\n- \\( a = 10x^3 \\)\n- \\( b = -\\frac{1}{2x^2} \\)\n- \\( n = 5 \\)\n\nThe general term \\( T_{k+1} \\) in this expansion is:\n\n\\[ T_{k+1} = \\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k \\]\n\nSimplifying this term, we get:\n\n\\[ T_{k+1} = \\binom{5}{k} (10^{5-k} x^{3(5-k)}) \\left(-\\frac{1}{2^k} x^{-2k}\\right) \\]\n\nCombining the terms with \\( x \\):\n\n\\[ T_{k+1} = \\binom{5}{k} 10^{5-k} (-1)^k \\frac{1}{2^k} x^{3(5-k) - 2k} \\]\n\nWe need to find the value of \\( k \\) such that the exponent of \\( x \\) is zero (i.e., \\( 3(5-k) - 2k = 0 \\)):\n\n\\[ 3(5-k) - 2k = 0 \\]\n\\[ 15 - 3k - 2k = 0 \\]\n\\[ 15 - 5k = 0 \\]\n\\[ 5k = 15 \\]\n\\[ k = 3 \\]\n\nSo, the constant term is the term when \\( k = 3 \\):\n\n\\[ T_4 = \\binom{5}{3} 10^{5-3} (-1)^3 \\frac{1}{2^3} \\]\n\nCalculating the constants:\n\n\\[ \\binom{5}{3} = \\frac{5!}{3!2!} = 10 \\]\n\\[ 10^{5-3} = 10^2 = 100 \\]\n\\[ (-1)^3 = -1 \\]\n\\[ \\frac{1}{2^3} = \\frac{1}{8} \\]\n\nPutting it all together:\n\n\\[ T_4 = 10 \\cdot 100 \\cdot (-1) \\cdot \\frac{1}{8} \\]\n\\[ T_4 = 1000 \\cdot (-1) \\cdot \\frac{1}{8} \\]\n\\[ T_4 = -\\frac{1000}{8} \\]\n\\[ T_4 = -125 \\]\n\nThe constant term in the expansion of \\( \\left( 10x^3 - \\frac{1}{2x^2} \\right)^5 \\) is \\boxed{-125}.",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 4,
+  "boxed_answers": [
+    "-125",
+    "-125",
+    "-125",
+    "-125"
+  ],
+  "latency_seconds": 148.38403463363647
+}

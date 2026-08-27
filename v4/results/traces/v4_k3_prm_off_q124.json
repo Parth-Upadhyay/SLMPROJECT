@@ -1,0 +1,20 @@
+{
+  "sample_id": 124,
+  "question": "If $|x+5|-|3x-6|=0$, find the largest possible value of $x$. Express your answer as an improper fraction.",
+  "predicted_answer": "Solution: We need to analyze the absolute values separately and consider different cases for $x$.\n\nCase 1: $x + 5 \\geq 0$ and $3x - 6 \\geq 0$\n\nIn this case, we can drop the absolute value signs and solve the equation $x + 5 - (3x - 6) = 0$:\n$x + 5 - 3x + 6 = 0$\n$-2x + 11 = 0$\n$x = \\frac{11}{2}$\n\nHowever, we need to check if this solution satisfies the original conditions $x + 5 \\geq 0$ and $3x - 6 \\geq 0$:\n$x + 5 = \\frac{11}{2} + 5 = \\frac{21}{2} > 0$\n$3x - 6 = 3(\\frac{11}{2}) - 6 = \\frac{33}{2} - 6 = \\frac{21}{2} > 0$\n\nSo $x = \\frac{11}{2}$ is a valid solution in this case.\n\nCase 2: $x + 5 < 0$ and $3x - 6 < 0$\n\nIn this case, we need to reverse the signs of the expressions inside the absolute values:\n$-(x + 5) - (-(3x - 6)) = 0$\n$-x - 5 + 3x - 6 = 0$\n$2x - 11 = 0$\n$x = \\frac{11}{2}$\n\nHowever, this solution does not satisfy the original conditions $x + 5 < 0$ and $3x - 6 < 0$:\n$x + 5 = \\frac{11}{2} + 5 = \\frac{21}{2} > 0$\n$3x - 6 = 3(\\frac{11}{2}) - 6 = \\frac{33}{2} - 6 = \\frac{21}{2} > 0$\n\nSo there are no valid solutions in this case.\n\nCase 3: $x + 5 \\geq 0$ and $3x - 6 < 0$\n\nIn this case, we can drop the absolute value sign for $x + 5$ but reverse the sign for $3x - 6$:\n$x + 5 - (-(3x - 6)) = 0$\n$x + 5 + 3x - 6 = 0$\n$4x - 1 = 0$\n$x = \\frac{1}{4}$\n\nHowever, this solution does not satisfy the original condition $3x - 6 < 0$:\n$3x - 6 = 3(\\frac{1}{4}) - 6 = \\frac{3}{4} - 6 = -\\frac{21}{4} < 0$\n\nSo $x = \\frac{1}{4}$ is a valid solution in this case.\n\nCase 4: $x + 5 < 0$ and $3x - 6 \\geq 0$\n\nIn this case, we need to reverse the sign of the expressions inside the absolute values:\n$-(x + 5) - (3x - 6) = 0$\n$-x - 5 - 3x + 6 = 0$\n$-4x + 1 = 0$\n$x = \\frac{1}{4}$\n\nHowever, this solution does not satisfy the original conditions $x + 5 < 0$ and $3x - 6 \\geq 0$:\n$x + 5 = \\frac{1}{4} + 5 = \\frac{21}{4} > 0$\n$3x - 6 = 3(\\frac{1}{4}) - 6 = \\frac{3}{4} - 6 = -\\frac{21}{4} < 0$\n\nSo there are no valid solutions in this case.\n\nComparing the valid solutions from Case 1 and Case 3, we find that $x = \\frac{11}{2}$ is the largest possible value of $x$.\n\nThe final answer is \\boxed{\\frac{11}{2}}.",
+  "ground_truth": "\\frac{11}{2}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{11}{2}",
+    "\\frac{11}{2}"
+  ],
+  "latency_seconds": 90.72921395301819
+}

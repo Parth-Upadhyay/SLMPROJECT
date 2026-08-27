@@ -1,0 +1,23 @@
+{
+  "sample_id": 372,
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "predicted_answer": "Given that \\( AD = BD = CD \\) and \\(\\angle BCA = 40^\\circ\\), we need to find the measure of \\(\\angle BAC\\).\n\nFirst, observe that since \\( AD = BD = CD \\), triangle \\( ADB \\) and triangle \\( BDC \\) are isosceles triangles. \n\nLabel the vertices as follows:\n- \\( A \\) is the top vertex of the triangle.\n- \\( B \\) is the bottom-left vertex.\n- \\( C \\) is the bottom-right vertex.\n- \\( D \\) is the midpoint of the base \\( BC \\).\n\nBecause \\(\\angle BCA = 40^\\circ\\), and \\( D \\) is the midpoint, triangle \\( BCD \\) is an isosceles triangle with \\(\\angle BCD = \\angle CBD = x^\\circ\\).\n\nSince the sum of the angles in \\(\\triangle BCD\\) is \\(180^\\circ\\):\n\\[\nx + x + 40 = 180\n\\]\n\\[\n2x + 40 = 180\n\\]\n\\[\n2x = 140\n\\]\n\\[\nx = 70\n\\]\n\nThus, \\(\\angle BCD = 70^\\circ\\) and \\(\\angle CBD = 70^\\circ\\).\n\nNow consider \\(\\triangle ABD\\). We know \\( AD = BD \\), and \\(\\angle BAD = \\theta\\). Since \\( D \\) is the midpoint of \\( BC \\), \\(\\angle ADB\\) is also \\(70^\\circ\\) due to symmetry and isosceles properties.\n\nTherefore, in \\(\\triangle ABD\\):\n\\[\n\\theta + 70^\\circ + 70^\\circ = 180^\\circ\n\\]\n\\[\n\\theta + 140^\\circ = 180^\\circ\n\\]\n\\[\n\\theta = 40^\\circ\n\\]\n\nHence, the measure of \\(\\angle BAC\\) is:\n\\[\n\\boxed{40^\\circ}\n\\]\nWait, let me double check this.Let's double-check the problem step by step:\n\nGiven:\n- \\( AD = BD = CD \\)\n- \\(\\angle BCA = 40^\\circ\\)\n\nWe need to find \\(\\angle BAC\\).\n\nFirst, observe that since \\( AD = BD = CD \\), triangle \\( ADB \\) and triangle \\( BDC \\) are isosceles triangles.\n\nLabel the vertices as follows:\n- \\( A \\) is the top vertex of the triangle.\n- \\( B \\) is the bottom-left vertex.\n- \\( C \\) is the bottom-right vertex.\n- \\( D \\) is the midpoint of the base \\( BC \\).\n\nBecause \\(\\angle BCA = 40^\\circ\\), and \\( D \\) is the midpoint, triangle \\( BCD \\) is an isosceles triangle with \\(\\angle BCD = \\angle CBD = x^\\circ\\).\n\nSince the sum of the angles in \\(\\triangle BCD\\) is \\(180^\\circ\\):\n\\[\nx + x + 40 = 180\n\\]\n\\[\n2x + 40 = 180\n\\]\n\\[\n2x = 140\n\\]\n\\[\nx = 70\n\\]\n\nThus, \\(\\angle BCD = 70^\\circ\\) and \\(\\angle CBD = 70^\\circ\\).\n\nNow consider \\(\\triangle ABD\\). We know \\( AD = BD \\), and \\(\\angle BAD = \\theta\\). Since \\( D \\) is the midpoint of \\( BC \\), \\(\\angle ADB\\) is also \\(70^\\circ\\) due to symmetry and isosceles properties.\n\nTherefore, in \\(\\triangle ABD\\):\n\\[\n\\theta + 70^\\circ + 70^\\circ = 180^\\circ\n\\]\n\\[\n\\theta + 140^\\circ = 180^\\circ\n\\]\n\\[\n\\theta = 40^\\circ\n\\]\n\nHence, the measure of \\(\\angle BAC\\) is:\n\\[\n\\boxed{40^\\circ}\n\\]\n\nUpon reviewing the problem and the solution, it appears the initial solution was correct. The measure of \\(\\angle BAC\\) is indeed \\(\\boxed{40^\\circ}\\).",
+  "ground_truth": "90^\\circ",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "140^\\circ",
+    "80^\\circ",
+    "40^\\circ",
+    "40^\\circ",
+    "120^\\circ"
+  ],
+  "latency_seconds": 173.84664511680603
+}

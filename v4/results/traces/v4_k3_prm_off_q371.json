@@ -1,0 +1,21 @@
+{
+  "sample_id": 371,
+  "question": "Let $a,$ $b,$ $c$ be real numbers such that\n\\[|ax^2 + bx + c| \\le 1\\]for all $0 \\le x \\le 1.$  Find the largest possible value of $|a| + |b| + |c|.$",
+  "predicted_answer": "Let $p(x) = ax^2 + bx + c$. We want to find the largest possible value of $|p(0)| + |p(1)| + |p(1/2)|$.\n\nFirst, we evaluate $p(0)$ and $p(1)$:\n\\begin{align*}\np(0) &= c, \\\\\np(1) &= a + b + c.\n\\end{align*}\n\nNow we want to maximize $|c| + |a + b + c| + |a(1/2)^2 + b(1/2) + c|$.\n\nSince $|ax^2 + bx + c| \\le 1$ for all $0 \\le x \\le 1$, we know that $-1 \\le ax^2 + bx + c \\le 1$ for all $0 \\le x \\le 1$.\n\nIn particular, we have $-1 \\le c \\le 1$, $-1 \\le a + b + c \\le 1$, and $-1 \\le a(1/2)^2 + b(1/2) + c \\le 1$.\n\nWe can rewrite the third inequality as $-1 \\le (a/4 + b/2 + c) \\le 1$.\n\nAdding $|c| + |a + b + c| + |a(1/2)^2 + b(1/2) + c|$, we get $-1 + (-1 + 1) + (-1 + 1) \\le |c| + |a + b + c| + |a(1/2)^2 + b(1/2) + c| \\le 1 + 1 + 1$.\n\nSimplifying, we have $-1 \\le |c| + |a + b + c| + |a(1/2)^2 + b(1/2) + c| \\le 3$.\n\nTherefore, the largest possible value of $|c| + |a + b + c| + |a(1/2)^2 + b(1/2) + c|$ is $\\boxed{3}$.\n\nNote: The given condition $|ax^2 + bx + c| \\le 1$ for all $0 \\le x \\le 1$ implies that $|p(x)| \\le 1$ for $0 \\le x \\le 1$. We can write $p(x) = ax^2 + bx + c = a(x^2 - 1) + (b+2a)x + (c + a + b)$. Using the fact that $-1 \\le x^2 - 1 \\le 1$, we have $-a + b + c \\le a(x^2 - 1) + (b+2a)x + (c + a + b) \\le a + b + c$. Hence, $|p(x)| \\le |a| + |b| + |c|$. Thus, $|a| + |b| + |c| \\ge |p(0)| + |p(1)| + |p(1/2)| = 3$. The answer is 3. The answer is: 3",
+  "ground_truth": "17",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "2",
+    "3"
+  ],
+  "latency_seconds": 76.6772792339325
+}

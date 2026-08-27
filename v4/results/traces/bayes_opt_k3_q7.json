@@ -1,0 +1,15 @@
+{
+  "sample_id": 7,
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "predicted_answer": "To find the angle between the two lines given by the equations \\(2x = 3y = -z\\) and \\(6x = -y = -4z\\), we'll first need to determine the direction vectors of the lines.\n\nLet's start with the first equation: \\(2x = 3y = -z\\).\n\n1. Let \\(k\\) be a parameter such that:\n   \\[ 2x = k, \\quad 3y = k, \\quad -z = k. \\]\n2. Solving for \\(x, y,\\) and \\(z\\) in terms of \\(k\\):\n   \\[ x = \\frac{k}{2}, \\quad y = \\frac{k}{3}, \\quad z = -k. \\]\n   The direction vector \\(\\mathbf{v}_1\\) for the first line is given by the coefficients of \\(k\\):\n   \\[ \\mathbf{v}_1 = \\left( \\frac{1}{2}, \\frac{1}{3}, -1 \\right). \\]\n\nNow, let's proceed with the second equation: \\(6x = -y = -4z\\).\n\n1. Let \\(m\\) be a parameter such that:\n   \\[ 6x = m, \\quad -y = m, \\quad -4z = m. \\]\n2. Solving for \\(x, y,\\) and \\(z\\) in terms of \\(m\\):\n   \\[ x = \\frac{m}{6}, \\quad y = -m, \\quad z = -\\frac{m}{4}. \\]\n   The direction vector \\(\\mathbf{v}_2\\) for the second line is given by the coefficients of \\(m\\):\n   \\[ \\mathbf{v}_2 = \\left( \\frac{1}{6}, -1, -\\frac{1}{4} \\right). \\]\n\nTo find the angle \\(\\theta\\) between the direction vectors \\(\\mathbf{v}_1\\) and \\(\\mathbf{v}_2\\), we use the dot product formula:\n\\[ \\mathbf{v}_1 \\cdot \\mathbf{v}_2 = \\left( \\frac{1}{2} \\right) \\left( \\frac{1}{6} \\right) + \\left( \\frac{1}{3} \\right) (-1) + (-1) \\left( -\\frac{1}{4} \\right). \\]\n\nCalculating the dot product:\n\\[ \\mathbf{v}_1 \\cdot \\mathbf{v}_2 = \\frac{1}{12} - \\frac{1}{3} + \\frac{1}{4} = \\frac{1}{12} - \\frac{4}{12} + \\frac{3}{12} = 0. \\]\n\nSince \\(\\mathbf{v}_1 \\cdot \\mathbf{v}_2 = 0\\), the vectors are orthogonal, which means the angle between them is \\(90^\\circ\\).\n\nThus, the angle between the two lines is \\(\\boxed{90^\\circ}\\).",
+  "ground_truth": "90^\\circ",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 3,
+  "boxed_answers": [
+    "90^\\circ",
+    "90^\\circ",
+    "90^\\circ"
+  ],
+  "latency_seconds": 117.80249047279358
+}

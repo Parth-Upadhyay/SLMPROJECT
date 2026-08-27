@@ -1,0 +1,20 @@
+{
+  "sample_id": 364,
+  "question": "If each point of the circle $x^2 + y^2 = 25$ is reflected in the point $(4,1),$ the set of image points satisfies the equation\n\\[x^2 + ay^2 + bx + cy + d = 0.\\]Compute the ordered quadruple $(a,b,c,d)$ of real numbers.",
+  "predicted_answer": "To find the equation of the image points after reflection in the point \\((4,1)\\), we start with the given equation of the circle:\n\n\\[ x^2 + y^2 = 25. \\]\n\nLet \\((x', y')\\) be the coordinates of a point on the circle after reflection in the point \\((4,1)\\). The reflection formula states that if a point \\((x, y)\\) is reflected over \\((a, b)\\), the new point \\((x', y')\\) is given by:\n\n\\[ x' = 2a - x, \\]\n\\[ y' = 2b - y. \\]\n\nIn this case, \\((a, b) = (4, 1)\\). Thus, for any point \\((x, y)\\) on the circle, the reflected point \\((x', y')\\) will have coordinates:\n\n\\[ x' = 2(4) - x = 8 - x, \\]\n\\[ y' = 2(1) - y = 2 - y. \\]\n\nSubstitute \\(x' = 8 - x\\) and \\(y' = 2 - y\\) into the circle's equation \\(x^2 + y^2 = 25\\):\n\n\\[ (8 - x)^2 + (2 - y)^2 = 25. \\]\n\nNow we expand and simplify this equation:\n\n\\[ (8 - x)^2 = 64 - 16x + x^2, \\]\n\\[ (2 - y)^2 = 4 - 4y + y^2, \\]\n\\[ 64 - 16x + x^2 + 4 - 4y + y^2 = 25. \\]\n\nCombine like terms:\n\n\\[ x^2 + y^2 - 16x - 4y + 68 = 25. \\]\n\nSubtract 25 from both sides to get the desired equation in the form \\(x^2 + ay^2 + bx + cy + d = 0\\):\n\n\\[ x^2 + y^2 - 16x - 4y + 43 = 0. \\]\n\nThus, the coefficients are:\n\n\\[ a = 1, \\]\n\\[ b = -16, \\]\n\\[ c = -4, \\]\n\\[ d = 43. \\]\n\nThe ordered quadruple \\((a, b, c, d)\\) is:\n\n\\[\n\\boxed{(1, -16, -4, 43)}.\n\\]",
+  "ground_truth": "(1,-16,-4,43)",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(1, -16, -4, 43)",
+    "(1, -16, -4, 43)"
+  ],
+  "latency_seconds": 58.90620017051697
+}

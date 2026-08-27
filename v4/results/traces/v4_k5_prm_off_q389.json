@@ -1,0 +1,20 @@
+{
+  "sample_id": 389,
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "predicted_answer": "We start by analyzing the given information in the problem. In $\\triangle{RST}$, we know that $\\sin{R} = \\frac{2}{5}$. We are asked to find $\\sin{T}$.\n\nRecall that in any right triangle, the sum of the angles is \\(180^\\circ\\). Since $\\triangle{RST}$ is a right triangle with $\\angle RST = 90^\\circ$, it follows that $\\angle R + \\angle T = 90^\\circ$.\n\nFrom the properties of complementary angles in a right triangle, we know that $\\sin(\\theta) = \\cos(90^\\circ - \\theta)$ for any angle $\\theta$.\n\nTherefore, we have:\n\\[\n\\sin{T} = \\cos{R}\n\\]\n\nNext, we'll use the given information to find $\\cos{R}$. We know:\n\\[\n\\sin{R} = \\frac{2}{5}\n\\]\n\nWe can use the Pythagorean identity for sine and cosine:\n\\[\n\\sin^2{R} + \\cos^2{R} = 1\n\\]\n\nSubstituting $\\sin{R} = \\frac{2}{5}$ into the identity:\n\\[\n\\left(\\frac{2}{5}\\right)^2 + \\cos^2{R} = 1\n\\]\n\nThis simplifies to:\n\\[\n\\frac{4}{25} + \\cos^2{R} = 1\n\\]\n\nSolving for $\\cos^2{R}$, we get:\n\\[\n\\cos^2{R} = 1 - \\frac{4}{25} = \\frac{25}{25} - \\frac{4}{25} = \\frac{21}{25}\n\\]\n\nTaking the positive square root (since cosine of an angle in a right triangle is always positive):\n\\[\n\\cos{R} = \\sqrt{\\frac{21}{25}} = \\frac{\\sqrt{21}}{5}\n\\]\n\nTherefore, we have:\n\\[\n\\sin{T} = \\cos{R} = \\frac{\\sqrt{21}}{5}\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{\\sqrt{21}}{5}}\n\\]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "latency_seconds": 44.76272797584534
+}

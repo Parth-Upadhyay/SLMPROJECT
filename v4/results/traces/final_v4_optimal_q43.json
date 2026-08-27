@@ -1,0 +1,15 @@
+{
+  "sample_id": 43,
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "predicted_answer": "To find the minimum value of \n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100},\\]\nwe can start by analyzing each term separately.\n\n1. Consider the term \\(\\sqrt{x^2 + 400}\\):\n   \\[\\sqrt{x^2 + 400} = \\sqrt{x^2 + 20^2} = \\sqrt{(x + 20)(x - 20)}.\\]\n   The minimum value occurs when \\(x = 0\\), which gives \\(\\sqrt{0 + 400} = 20\\).\n\n2. Consider the term \\(\\sqrt{y^2 + 900}\\):\n   \\[\\sqrt{y^2 + 900} = \\sqrt{y^2 + 30^2} = \\sqrt{(y + 30)(y - 30)}.\\]\n   The minimum value occurs when \\(y = 0\\), which gives \\(\\sqrt{0 + 900} = 30\\).\n\n3. Consider the term \\(\\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\):\n   We can rewrite this expression by completing the square:\n   \\[x^2 - 80x + y^2 - 100y + 4100 = (x^2 - 80x + 1600) + (y^2 - 100y + 2500) + 4100 - 1600 - 2500\\]\n   \\[(x - 40)^2 + (y - 50)^2 + 4100 - 4100 = (x - 40)^2 + (y - 50)^2.\\]\n   Thus, the term becomes \\(\\sqrt{(x - 40)^2 + (y - 50)^2}\\), which represents a circle's radius centered at \\((40, 50)\\).\n\n   The minimum value of this term occurs when \\(x = 40\\) and \\(y = 50\\), which gives:\n   \\[\\sqrt{(40 - 40)^2 + (50 - 50)^2} = \\sqrt{0 + 0} = 0.\\]\n\nCombining these minimum values together, we get:\n\\[20 + 30 + 0 = 50.\\]\n\nTherefore, the minimum value of the given expression is \\(\\boxed{50}\\).",
+  "ground_truth": "70 \\sqrt{2}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "20\\sqrt{5} + 10\\sqrt{34} + 20\\sqrt{7}",
+    "50",
+    "50"
+  ],
+  "latency_seconds": 121.6429877281189
+}

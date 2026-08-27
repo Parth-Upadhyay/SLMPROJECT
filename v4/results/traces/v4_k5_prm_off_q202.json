@@ -1,0 +1,23 @@
+{
+  "sample_id": 202,
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "predicted_answer": "To find the probability that Alice wins the game, we need to consider the sequence of coin flips. Let's denote the probability that Alice wins as \\( P_A \\). We can break down the problem into cases based on who starts the game and their subsequent outcomes.\n\n1. Alice starts first.\n2. Bob starts first.\n\nLet's start with Alice's first turn:\n- The probability of Alice winning on her first turn is \\( \\frac{1}{2} \\) (since there's a 50% chance of getting heads).\n- If Alice doesn't win on her first turn (which happens with probability \\( \\frac{1}{2} \\)), then it's Bob's turn.\n\nNow let's consider Bob's turn:\n- The probability of Bob winning on his first turn (i.e., getting tails) is also \\( \\frac{1}{2} \\).\n- If Bob doesn't win on his first turn (which happens with probability \\( \\frac{1}{2} \\)), then it's back to Alice's turn.\n\nFor Alice to eventually win after Bob doesn't win on his first turn, Alice needs to win her subsequent turns. We can express this with the following recursive equation:\n\n\\[ P_A = \\frac{1}{2} + \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot P_A \\]\n\nLet's break this down:\n- The first term \\( \\frac{1}{2} \\) accounts for Alice winning on her first turn.\n- The second term \\( \\frac{1}{2} \\cdot \\frac{1}{2} \\) accounts for Bob not winning on his first turn, and then Alice getting another chance to win.\n\nThis simplifies to:\n\\[ P_A = \\frac{1}{2} + \\frac{1}{4} P_A \\]\n\nNow, let's solve for \\( P_A \\):\n\\[ P_A - \\frac{1}{4} P_A = \\frac{1}{2} \\]\n\\[ \\frac{3}{4} P_A = \\frac{1}{2} \\]\n\\[ P_A = \\frac{1}{2} \\times \\frac{4}{3} \\]\n\\[ P_A = \\frac{2}{3} \\]\n\nThus, the probability that Alice wins the game is \\boxed{\\frac{2}{3}}.\nWait, let me double check this.Sure, let's go through the problem again step by step to ensure accuracy:\n\nAlice and Bob are playing a game where Alice starts first. Alice wins if she flips heads, and Bob wins if he flips tails.\n\n1. Alice's turn:\n   - Probability of Alice winning: \\( \\frac{1}{2} \\)\n   - Probability of Alice losing (tails): \\( \\frac{1}{2} \\)\n\n2. If Alice loses, it's now Bob's turn:\n   - Probability of Bob winning (tails): \\( \\frac{1}{2} \\)\n   - Probability of Bob losing (heads): \\( \\frac{1}{2} \\)\n\nIf Bob loses, it's back to Alice's turn again. So, we can summarize the probability \\( P_A \\) that Alice wins as follows:\n\n- Alice wins on her first turn: \\( \\frac{1}{2} \\)\n- Alice does not win on her first turn, but then Bob doesn't win either: \\( \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4} \\)\n\nIf both don't win initially, the game repeats itself in the same manner, meaning the probability \\( P_A \\) that Alice wins can be expressed as:\n\n\\[ P_A = \\frac{1}{2} + \\frac{1}{2} \\times \\frac{1}{2} \\times P_A \\]\n\\[ P_A = \\frac{1}{2} + \\frac{1}{4} P_A \\]\n\nTo solve for \\( P_A \\), we rearrange the equation:\n\n\\[ P_A - \\frac{1}{4} P_A = \\frac{1}{2} \\]\n\\[ \\frac{3}{4} P_A = \\frac{1}{2} \\]\n\\[ P_A = \\frac{1}{2} \\times \\frac{4}{3} \\]\n\\[ P_A = \\frac{2}{3} \\]\n\nThus, the probability that Alice wins the game is \\(\\boxed{\\frac{2}{3}}\\).",
+  "ground_truth": "\\frac{2}{3}",
+  "correct": true,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{2}{3}",
+    "\\frac{3}{4}",
+    "1",
+    "\\frac{1}{2}",
+    "\\frac{2}{3}"
+  ],
+  "latency_seconds": 285.1823341846466
+}

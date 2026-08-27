@@ -1,0 +1,20 @@
+{
+  "sample_id": 29,
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "predicted_answer": "To find the number of different battalions that can be sent, we need to calculate the number of combinations for choosing 4 upper class soldiers from 5 and 8 lower class soldiers from 10.\n\n1. Calculate the number of ways to choose 4 upper class soldiers from 5.\n\nThe number of combinations can be given by:\n\\[ C(5, 4) = \\frac{5!}{4!(5-4)!} = \\frac{5!}{4! \\cdot 1!} \\]\n\nCalculating the factorials:\n\\[ 5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120 \\]\n\\[ 4! = 4 \\times 3 \\times 2 \\times 1 = 24 \\]\n\\[ 1! = 1 \\]\n\nNow substitute these values into the combination formula:\n\\[ C(5, 4) = \\frac{120}{24 \\times 1} = \\frac{120}{24} = 5 \\]\n\n2. Calculate the number of ways to choose 8 lower class soldiers from 10.\n\nThe number of combinations can be given by:\n\\[ C(10, 8) = \\frac{10!}{8!(10-8)!} = \\frac{10!}{8! \\cdot 2!} \\]\n\nCalculating the factorials:\n\\[ 10! = 10 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 3,628,800 \\]\n\\[ 8! = 8 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 40,320 \\]\n\\[ 2! = 2 \\times 1 = 2 \\]\n\nNow substitute these values into the combination formula:\n\\[ C(10, 8) = \\frac{3,628,800}{40,320 \\times 2} = \\frac{3,628,800}{80,640} = 45 \\]\n\n3. Combine the results of the two combinations to find the total number of different battalions.\n\nSince the number of different battalions is the product of the combinations of choosing 4 upper class soldiers and 8 lower class soldiers:\n\\[ \\text{Total different battalions} = C(5, 4) \\times C(10, 8) = 5 \\times 45 = 225 \\]\n\nThe answer is \\boxed{225}.",
+  "ground_truth": "225",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 8,
+  "boxed_answers": [
+    "225",
+    "225",
+    "225",
+    "225",
+    "225",
+    "225",
+    "225",
+    "225"
+  ],
+  "latency_seconds": 189.3254623413086
+}

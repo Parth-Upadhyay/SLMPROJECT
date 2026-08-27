@@ -1,0 +1,20 @@
+{
+  "sample_id": 280,
+  "question": "Suppose $a$ and $b$ are different prime numbers greater than 2. How many whole-number divisors are there for the integer $a(2a+b)-2a^{2}+ab$?",
+  "predicted_answer": "Solution: First, let's simplify the given expression by expanding and then factoring when possible:\n\n\\[ a(2a+b) - 2a^{2} + ab = 2a^{2} + ab - 2a^{2} + ab = 2ab \\]\n\nSince $a$ and $b$ are different prime numbers greater than 2, the simplest factorization of $2ab$ is just $2$, $a$, and $b$ itself.\n\nNow let's find the divisors of $2ab$:\n\n- The number $2$ is a prime factor.\n- The numbers $a$ and $b$ are prime factors.\n\nTo count the divisors, we use the fact that if a number $n = p_1^{e_1}p_2^{e_2}...p_k^{e_k}$ is expressed as a product of its prime factors raised to their respective powers, then the total number of divisors of $n$ is given by $(e_1 + 1)(e_2 + 1)...(e_k + 1)$.\n\nIn our case, the prime factorization of $2ab$ is $2^1 \\cdot a^1 \\cdot b^1$. Since each prime factor is raised to the power of $1$, the total number of divisors is:\n\n\\[ (1 + 1)(1 + 1)(1 + 1) = 2 \\cdot 2 \\cdot 2 = 8 \\]\n\nSo, the expression $a(2a+b) - 2a^{2} + ab$ has $\\boxed{8}$ whole-number divisors.",
+  "ground_truth": "8",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "8",
+    "8"
+  ],
+  "latency_seconds": 33.23094177246094
+}

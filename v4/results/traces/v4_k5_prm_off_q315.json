@@ -1,0 +1,20 @@
+{
+  "sample_id": 315,
+  "question": "Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?",
+  "predicted_answer": "To solve this problem, let us denote the terms of the geometric sequence as \\( a \\), \\( b \\), and \\( 2009 \\), with \\( a < b < 2009 \\) and an integer ratio \\( r \\).\n\nSince the numbers form a geometric sequence, we have:\n\\[ b = ar \\]\n\\[ 2009 = ar^2 \\]\n\nFrom \\( 2009 = ar^2 \\), we can express \\( a \\) in terms of \\( r \\) as:\n\\[ a = \\frac{2009}{r^2} \\]\n\nSince \\( a \\), \\( b \\), and \\( 2009 \\) are positive integers, \\( r^2 \\) must be a divisor of \\( 2009 \\). Let's factorize \\( 2009 \\):\n\n\\[ 2009 = 7^2 \\times 41 \\]\n\nThe divisors of \\( 2009 \\) are \\( 1, 7, 49, 41, 287, 2009 \\). We are interested in \\( r^2 \\) being one of these divisors, and \\( r \\) must also be an integer. Hence, \\( r^2 \\) can be \\( 1, 7, 49, 41 \\).\n\nLet's analyze these cases:\n\n1. If \\( r^2 = 1 \\), then \\( r = 1 \\). This is not possible because \\( a < b < 2009 \\).\n\n2. If \\( r^2 = 7 \\), then \\( r = \\sqrt{7} \\), which is not an integer.\n\n3. If \\( r^2 = 49 \\), then \\( r = 7 \\). Substituting \\( r = 7 \\) into the equations:\n\\[ b = ar = a \\times 7 \\]\n\\[ 2009 = ar^2 = a \\times 49 \\]\nThus,\n\\[ a = \\frac{2009}{49} = 41 \\]\nSince this satisfies \\( a < b < 2009 \\), \\( a = 41 \\) works. Verifying:\n\\[ b = 41 \\times 7 = 287 \\]\nSo, the numbers 41, 287, and 2009 form a geometric sequence with a common ratio of 7.\n\n4. If \\( r^2 = 41 \\), then \\( r = \\sqrt{41} \\), which is not an integer.\n\nTherefore, the only valid solution for \\( a \\) is:\n\\[ \\boxed{41} \\]",
+  "ground_truth": "41",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "41",
+    "41"
+  ],
+  "latency_seconds": 64.41151642799377
+}

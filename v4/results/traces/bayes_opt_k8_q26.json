@@ -1,0 +1,20 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "To solve this problem, we need to count the valid seating arrangements around a round table such that Pierre, Rosa, and Thomas do not sit next to each other. Let's break this down step by step.\n\n1. **Total arrangements without any restrictions:**\n\n   For 7 people seated around a round table, the number of unique arrangements is given by \\((7-1)!\\) because rotations are considered identical.\n\n   \\[\n   (7-1)! = 6! = 720\n   \\]\n\n2. **Counting arrangements where Pierre, Rosa, and Thomas sit together:**\n\n   We treat Pierre, Rosa, and Thomas as a single \"block.\" This reduces the problem to arranging 5 \"blocks\" around the table (the block of Pierre, Rosa, and Thomas plus the other 4 people).\n\n   The number of ways to arrange these 5 blocks around a round table is \\((5-1)!\\):\n\n   \\[\n   (5-1)! = 4! = 24\n   \\]\n\n   Within this block, Pierre, Rosa, and Thomas can be arranged among themselves in \\(3!\\) ways:\n\n   \\[\n   3! = 6\n   \\]\n\n   Therefore, the total number of arrangements where Pierre, Rosa, and Thomas sit together is:\n\n   \\[\n   4! \\times 3! = 24 \\times 6 = 144\n   \\]\n\n3. **Valid arrangements (excluding cases where Pierre, Rosa, and Thomas are together):**\n\n   Subtract the invalid arrangements from the total arrangements to get the valid arrangements:\n\n   \\[\n   720 - 144 = 576\n   \\]\n\nThus, the number of ways 7 people can sit around a round table such that Pierre, Rosa, and Thomas do not sit next to each other is:\n\n\\[\n\\boxed{576}\n\\]",
+  "ground_truth": "144",
+  "correct": false,
+  "agreement_rate": 0.625,
+  "k": 8,
+  "boxed_answers": [
+    "576",
+    "576",
+    "684",
+    "576",
+    "576",
+    "672",
+    "576",
+    "480"
+  ],
+  "latency_seconds": 167.063414812088
+}

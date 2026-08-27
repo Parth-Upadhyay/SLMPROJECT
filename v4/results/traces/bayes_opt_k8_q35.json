@@ -1,0 +1,20 @@
+{
+  "sample_id": 35,
+  "question": "If $n \\equiv 2 \\pmod{7}$, then find the remainder when $(n + 2)(n + 4)(n + 6)$ is divided by 7.",
+  "predicted_answer": "Given $n \\equiv 2 \\pmod{7}$, we can rewrite $n$ as $n = 7k + 2$, for some integer $k$. We need to find the remainder when $(n + 2)(n + 4)(n + 6)$ is divided by 7.\n\nFirst, substitute $n = 7k + 2$ into each term:\n- $n + 2 = (7k + 2) + 2 = 7k + 4$\n- $n + 4 = (7k + 2) + 4 = 7k + 6$\n- $n + 6 = (7k + 2) + 6 = 7k + 8 = 7k + 7 + 1 = 7(k + 1) + 1$\n\nNow, multiply them together: $(n + 2)(n + 4)(n + 6) = (7k + 4)(7k + 6)(7(k + 1) + 1)$\n\nNotice that $(7k + 4)$ and $(7k + 6)$ have a common factor of 7 when they are expanded, as they are both $7k + 2 + 2$ and $7k + 2 + 4$, respectively. This means that $7k$ will disappear when we divide by 7, leaving us with the constant terms only.\n\nSo when we divide $(7k + 4)(7k + 6)(7(k + 1) + 1)$ by 7, we are left with $4 \\cdot 6 \\cdot 1 = 24$.\n\nFinally, we need to find the remainder when 24 is divided by 7. We can do this by simple division:\n\n$24 = 7 \\times 3 + 3$\n\nThus, the remainder is 3.\n\nThe answer is \\boxed{3}.",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 8,
+  "boxed_answers": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+  ],
+  "latency_seconds": 188.8363175392151
+}

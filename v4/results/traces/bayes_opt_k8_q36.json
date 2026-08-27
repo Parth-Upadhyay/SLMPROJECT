@@ -1,0 +1,20 @@
+{
+  "sample_id": 36,
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "predicted_answer": "To solve the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\), we can follow these steps:\n\n### Step 1: Recognize a Common Structure\nNotice that we can rewrite \\((2x - 10)\\) as \\(2(x - 5)\\). Thus, the equation transforms into:\n\n\\[\n(x - 3)^3 + (x - 7)^3 = [2(x - 5)]^3\n\\]\n\n### Step 2: Let \\( y = x - 5 \\)\nTo simplify the equation, let \\( y = x - 5 \\). Then we have:\n\\[\nx = y + 5\n\\]\n\nSubstitute \\( x = y + 5 \\) into the equation:\n\n\\[\n(y + 2)^3 + (y - 2)^3 = (2y)^3\n\\]\n\n### Step 3: Expand the Cubes\nExpand both sides of the equation:\n\\[\n(y + 2)^3 = y^3 + 3(y^2)(2) + 3(y)(2^2) + 2^3 = y^3 + 6y^2 + 12y + 8\n\\]\n\\[\n(y - 2)^3 = y^3 - 3(y^2)(2) + 3(y)(2^2) - 2^3 = y^3 - 6y^2 + 12y - 8\n\\]\n\\[\n(2y)^3 = 8y^3\n\\]\n\n### Step 4: Combine and Simplify\nCombine the left-hand side of the equation:\n\n\\[\n(y + 2)^3 + (y - 2)^3 = (y^3 + 6y^2 + 12y + 8) + (y^3 - 6y^2 + 12y - 8) = 2y^3 + 24y\n\\]\n\nThus, our equation becomes:\n\n\\[\n2y^3 + 24y = 8y^3\n\\]\n\n### Step 5: Solve for \\( y \\)\nRearrange to isolate terms involving \\( y \\):\n\n\\[\n2y^3 + 24y - 8y^3 = 0\n\\]\n\nCombine like terms:\n\n\\[\n-6y^3 + 24y = 0\n\\]\n\nFactor out the common term \\( y \\):\n\n\\[\ny(-6y^2 + 24) = 0\n\\]\n\nThis gives us two cases to solve:\n\n\\[\ny = 0 \\quad \\text{or} \\quad -6y^2 + 24 = 0\n\\]\n\nSolve for \\( y \\):\n\n\\[\ny = 0\n\\]\n\\[\n-6y^2 + 24 = 0 \\implies -6y^2 = -24 \\implies y^2 = 4 \\implies y = \\pm 2\n\\]\n\nThus, we have three solutions for \\( y \\):\n\n\\[\ny = 0, \\quad y = 2, \\quad y = -2\n\\]\n\n### Step 6: Convert back to \\( x \\)\n\nRecall \\( y = x - 5 \\):\n\n\\[\ny = 0 \\implies x - 5 = 0 \\implies x = 5\n\\]\n\\[\ny = 2 \\implies x - 5 = 2 \\implies x = 7\n\\]\n\\[\ny = -2 \\implies x - 5 = -2 \\implies x = 3\n\\]\n\n### Final Answer\nThe roots of the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\) are:\n\n\\[\n\\boxed{3, 5, 7}\n\\]\nWait, let me double check this.Let's double-check the solution step by step to ensure accuracy.\n\n### Step 1: Recognize a Common Structure\nRewrite \\((2x - 10)\\) as \\(2(x - 5)\\):\n\\[\n(x - 3)^3 + (x - 7)^3 = [2(x - 5)]^3\n\\]\n\n### Step 2: Let \\( y = x - 5 \\)\nThen \\( x = y + 5 \\) and substitute into the equation:\n\\[\n(y + 2)^3 + (y - 2)^3 = (2y)^3\n\\]\n\n### Step 3: Expand the Cubes\nExpand both sides:\n\\[\n(y + 2)^3 = y^3 + 6y^2 + 12y + 8\n\\]\n\\[\n(y - 2)^3 = y^3 - 6y^2 + 12y - 8\n\\]\n\\[\n(2y)^3 = 8y^3\n\\]\n\n### Step 4: Combine and Simplify\nCombine the left-hand side:\n\\[\n(y + 2)^3 + (y - 2)^3 = y^3 + 6y^2 + 12y + 8 + y^3 - 6y^2 + 12y - 8 = 2y^3 + 24y\n\\]\nThus, we have:\n\\[\n2y^3 + 24y = 8y^3\n\\]\n\n### Step 5: Solve for \\( y \\)\nRearrange the equation:\n\\[\n2y^3 + 24y - 8y^3 = 0\n\\]\nCombine like terms:\n\\[\n-6y^3 + 24y = 0\n\\]\nFactor out the common term \\( y \\):\n\\[\ny(-6y^2 + 24) = 0\n\\]\n\nSolve for \\( y \\):\n\\[\ny = 0\n\\]\n\\[\n-6y^2 + 24 = 0 \\implies -6y^2 = -24 \\implies y^2 = 4 \\implies y = \\pm 2\n\\]\n\nThus, we have three solutions for \\( y \\):\n\\[\ny = 0, \\quad y = 2, \\quad y = -2\n\\]\n\n### Step 6: Convert back to \\( x \\)\nRecall \\( y",
+  "ground_truth": "3, 5, 7",
+  "correct": true,
+  "agreement_rate": 0.375,
+  "k": 8,
+  "boxed_answers": [
+    "3, 5, 7",
+    "\\frac{15 - 3\\sqrt{11}}{2}",
+    "15 - 9\\sqrt{2}",
+    "\\text{All real numbers}",
+    "5 - \\sqrt{11}i",
+    "\\text{All real numbers}",
+    "(x - 3 + x -7)(x - 3)^2 - (x - 7)^2)(",
+    "3, 5, 7"
+  ],
+  "latency_seconds": 454.15290451049805
+}

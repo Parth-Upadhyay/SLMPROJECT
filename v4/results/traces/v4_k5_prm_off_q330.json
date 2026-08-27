@@ -1,0 +1,20 @@
+{
+  "sample_id": 330,
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "predicted_answer": "To solve this problem, we need to count the number of ways to form a subcommittee of 5 members that includes at least one Republican and one Democrat. We will use complementary counting to simplify the problem.\n\nFirst, let's calculate the total number of ways to choose 5 members from the 14 members (8 Republicans + 6 Democrats):\n\n\\[\n\\binom{14}{5} = \\frac{14!}{5!(14-5)!} = \\frac{14!}{5! \\cdot 9!}\n\\]\n\nCalculating the factorials:\n\n\\[\n\\binom{14}{5} = \\frac{14 \\times 13 \\times 12 \\times 11 \\times 10}{5 \\times 4 \\times 3 \\times 2 \\times 1} = 2002\n\\]\n\nNext, we will subtract the number of ways to form a subcommittee with members from only one party. We need to consider two cases: all Republicans or all Democrats.\n\n1. All Republicans:\n\\[\n\\binom{8}{5} = \\frac{8!}{5!(8-5)!} = \\frac{8!}{5! \\cdot 3!}\n\\]\n\nCalculating the factorials:\n\n\\[\n\\binom{8}{5} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56\n\\]\n\n2. All Democrats:\n\\[\n\\binom{6}{5} = \\frac{6!}{5!(6-5)!} = \\frac{6!}{5! \\cdot 1!}\n\\]\n\nCalculating the factorials:\n\n\\[\n\\binom{6}{5} = \\frac{6}{1} = 6\n\\]\n\nAdding these two cases together, the total number of ways to form a subcommittee with members from only one party is:\n\n\\[\n56 + 6 = 62\n\\]\n\nFinally, we subtract this from the total number of ways to form a subcommittee:\n\n\\[\n2002 - 62 = 1940\n\\]\n\nThe number of ways to form a subcommittee of 5 members with at least one member from each party is:\n\n\\[\n\\boxed{1940}\n\\]",
+  "ground_truth": "1940",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1940",
+    "1940"
+  ],
+  "latency_seconds": 69.78931283950806
+}

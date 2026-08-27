@@ -1,0 +1,20 @@
+{
+  "sample_id": 74,
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "predicted_answer": "To simplify the given expression, we will start by converting all trigonometric functions into sines and cosines. \n\nThe given expression is:\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]\n\nFirst, let's rewrite \\(\\sec x\\) in terms of \\(\\cos x\\):\n\\[\\sec x = \\frac{1}{\\cos x}.\\]\n\nSo the first term becomes:\n\\[\\frac{\\sec x}{\\sin x} = \\frac{\\frac{1}{\\cos x}}{\\sin x} = \\frac{1}{\\cos x \\sin x} = \\frac{1}{\\sin x \\cos x}.\\]\n\nNow let's rewrite the entire expression:\n\\[\\frac{1}{\\sin x \\cos x} - \\frac{\\sin x}{\\cos x}.\\]\n\nTo combine these terms, we need a common denominator. The common denominator is \\(\\sin x \\cos x\\). Rewriting the second term with this common denominator, we have:\n\\[\\frac{\\sin x}{\\cos x} = \\frac{\\sin x \\sin x}{\\sin x \\cos x} = \\frac{\\sin^2 x}{\\sin x \\cos x}.\\]\n\nSo, the entire expression now looks like this:\n\\[\\frac{1}{\\sin x \\cos x} - \\frac{\\sin^2 x}{\\sin x \\cos x}.\\]\n\nCombining these fractions over the common denominator:\n\\[\\frac{1 - \\sin^2 x}{\\sin x \\cos x}.\\]\n\nRecall the Pythagorean identity:\n\\[\\sin^2 x + \\cos^2 x = 1.\\]\n\nRewriting \\(\\sin^2 x\\) in terms of \\(\\cos^2 x\\):\n\\[\\sin^2 x = 1 - \\cos^2 x.\\]\n\nSubstitute this into our expression:\n\\[\\frac{1 - (1 - \\cos^2 x)}{\\sin x \\cos x} = \\frac{1 - 1 + \\cos^2 x}{\\sin x \\cos x} = \\frac{\\cos^2 x}{\\sin x \\cos x}.\\]\n\nSimplify the numerator and denominator:\n\\[\\frac{\\cos^2 x}{\\sin x \\cos x} = \\frac{\\cos x}{\\sin x} = \\cot x.\\]\n\nThus, the simplified form of the given expression is:\n\\[\\boxed{\\cot x}.\\]",
+  "ground_truth": "\\cot x",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\cot x",
+    "\\cot x"
+  ],
+  "latency_seconds": 51.560354471206665
+}

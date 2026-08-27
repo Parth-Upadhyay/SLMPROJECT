@@ -1,0 +1,18 @@
+{
+  "sample_id": 18,
+  "question": "$\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. What is the number of degrees represented by $x$?\n\n[asy]\ndraw((0,0)--(10,0));\ndraw((0,3)--(10,3));\ndraw((2,3)--(8,0));\ndraw((2,3)--(4,0));\nlabel(\"$A$\",(2,3),N);\nlabel(\"$B$\",(4,0),S);\nlabel(\"$C$\",(8,0),S);\nlabel(\"$124^{\\circ}$\",(2,3),SW);\nlabel(\"$x^{\\circ}$\",(4.5,3),S);\n[/asy]",
+  "predicted_answer": "To solve for \\( x \\), we'll use the properties of parallel lines and angles.\n\nWe know the following:\n1. \\(\\overline{BC}\\) is parallel to the segment through \\(A\\).\n2. \\(AB = BC\\).\n3. \\(\\angle BAC = 124^\\circ\\).\n\nLet's label the points in the diagram:\n- \\( A \\) is at the intersection of the vertical line through \\( A \\) and a horizontal line through \\( B \\) and \\( C \\).\n- \\( B \\) is at the intersection of the horizontal line through \\( B \\) and the segment through \\( A \\).\n- \\( C \\) is at the intersection of the horizontal line through \\( C \\) and the segment through \\( A \\).\n\nSince \\(\\overline{BC}\\) is parallel to the segment through \\(A\\), \\(\\angle BAC = 124^\\circ\\) (this angle is an alternate interior angle with the angle at \\( C \\) on the parallel lines).\n\nSince \\( AB = BC \\), \\(\\triangle ABC\\) is an isosceles triangle. In an isosceles triangle, the base angles are congruent. Let the base angles be \\(\\angle ABC = \\angle ACB\\).\n\nSince the sum of the angles in a triangle is always \\(180^\\circ\\), we can set up the equation:\n\n\\[\n\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ\n\\]\n\nGiven \\(\\angle BAC = 124^\\circ\\), we need to find \\( x \\) which represents \\(\\angle ABC\\):\n\n\\[\n124^\\circ + x + x = 180^\\circ\n\\]\n\nSimplify and solve for \\( x \\):\n\n\\[\n124^\\circ + 2x = 180^\\circ\n\\]\n\nSubtract \\( 124^\\circ \\) from both sides:\n\n\\[\n2x = 56^\\circ\n\\]\n\nDivide both sides by 2:\n\n\\[\nx = 28^\\circ\n\\]\n\nThus, the number of degrees represented by \\( x \\) is \\(\\boxed{28}\\).",
+  "ground_truth": "28",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k": 6,
+  "boxed_answers": [
+    "36^\\circ",
+    "60",
+    "28",
+    "28",
+    "28",
+    "28^\\circ"
+  ],
+  "latency_seconds": 163.78250241279602
+}

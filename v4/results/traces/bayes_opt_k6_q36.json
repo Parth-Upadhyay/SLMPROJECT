@@ -1,0 +1,18 @@
+{
+  "sample_id": 36,
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "predicted_answer": "Let's solve the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\) step by step.\n\nFirst, let\u2019s simplify the equation. Notice that \\(2x - 10\\) can be rewritten as \\(2(x - 5)\\). So the equation becomes:\n\n\\((x - 3)^3 + (x - 7)^3 = [2(x - 5)]^3\\).\n\nSince \\([2(x - 5)]^3 = 8(x - 5)^3\\), we can rewrite the equation as:\n\n\\((x - 3)^3 + (x - 7)^3 = 8(x - 5)^3\\).\n\nLet\u2019s make a substitution: let \\(y = x - 5\\). Then, we have:\n\n\\((y + 2)^3 + (y - 2)^3 = 8y^3\\).\n\nNow expand both cubes on the left-hand side:\n\n\\((y + 2)^3 = y^3 + 3(y^2)(2) + 3(y)(2^2) + 2^3 = y^3 + 6y^2 + 12y + 8\\).\n\n\\((y - 2)^3 = y^3 - 3(y^2)(2) + 3(y)(2^2) - 2^3 = y^3 - 6y^2 + 12y - 8\\).\n\nSo, we have:\n\n\\((y + 2)^3 + (y - 2)^3 = (y^3 + 6y^2 + 12y + 8) + (y^3 - 6y^2 + 12y - 8) = 2y^3 + 24y\\).\n\nWe can now rewrite the equation as:\n\n\\(2y^3 + 24y = 8y^3\\).\n\nSubtract \\(2y^3\\) from both sides:\n\n\\(24y = 6y^3\\).\n\nDivide both sides by \\(6y\\) (assuming \\(y \\neq 0\\)):\n\n\\(4 = y^2\\).\n\nTaking the square root of both sides, we get:\n\n\\(y = \\pm 2\\).\n\nRecall the substitution \\(y = x - 5\\), so we have:\n\n\\(x - 5 = 2 \\implies x = 7\\).\n\n\\(x - 5 = -2 \\implies x = 3\\).\n\nThus, the roots of the equation are \\(x = 3\\) and \\(x = 7\\).\n\nThe final answer is:\n\\[\n\\boxed{3, 7}\n\\]",
+  "ground_truth": "3, 5, 7",
+  "correct": true,
+  "agreement_rate": 0.5,
+  "k": 6,
+  "boxed_answers": [
+    "5",
+    "(These roots are approximations and should be verified or solved numerically for exact solutions.)",
+    "3, 7",
+    "7",
+    "3, 5, 7",
+    "5"
+  ],
+  "latency_seconds": 255.97529554367065
+}

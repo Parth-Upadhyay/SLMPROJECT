@@ -1,0 +1,20 @@
+{
+  "sample_id": 236,
+  "question": "Compute\n\\[\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}.\\]",
+  "predicted_answer": "To solve the given expression \\(\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}\\), we can utilize some trigonometric identities and properties. Specifically, we'll use the identities for \\(\\cos^2 \\theta\\) and \\(\\sin^2 \\theta\\), and some angle properties.\n\nFirst, let's rewrite the expression using the identities:\n\\[\n\\cos^2 \\theta = 1 - \\sin^2 \\theta\n\\]\n\\[\n\\sin^2 \\theta = 1 - \\cos^2 \\theta\n\\]\n\nLet's rewrite the terms in the expression:\n1. \\(\\frac{1}{\\cos^2 10^\\circ}\\) can be rewritten as \\(\\sec^2 10^\\circ = 1 + \\tan^2 10^\\circ\\).\n2. \\(\\frac{1}{\\sin^2 20^\\circ}\\) can be rewritten as \\(\\csc^2 20^\\circ = 1 + \\cot^2 20^\\circ\\).\n3. \\(\\frac{1}{\\sin^2 40^\\circ}\\) can be rewritten as \\(\\csc^2 40^\\circ = 1 + \\cot^2 40^\\circ\\).\n\nThen, we express the original problem in terms of \\(\\sec\\), \\(\\csc\\), \\(\\tan\\), and \\(\\cot\\):\n\\[\n\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ} = \\sec^2 10^\\circ + \\csc^2 20^\\circ + \\csc^2 40^\\circ.\n\\]\n\nUsing the trigonometric identities for \\(\\sec\\) and \\(\\csc\\):\n\\[\n\\sec^2 \\theta = 1 + \\tan^2 \\theta\n\\]\n\\[\n\\csc^2 \\theta = 1 + \\cot^2 \\theta\n\\]\n\nThen:\n\\[\n\\sec^2 10^\\circ = 1 + \\tan^2 10^\\circ\n\\]\n\\[\n\\csc^2 20^\\circ = 1 + \\cot^2 20^\\circ\n\\]\n\\[\n\\csc^2 40^\\circ = 1 + \\cot^2 40^\\circ\n\\]\n\nNext, we need to sum up these values:\n\\[\n\\sec^2 10^\\circ + \\csc^2 20^\\circ + \\csc^2 40^\\circ = (1 + \\tan^2 10^\\circ) + (1 + \\cot^2 20^\\circ) + (1 + \\cot^2 40^\\circ).\n\\]\n\nSimplifying, we get:\n\\[\n= 1 + \\tan^2 10^\\circ + 1 + \\cot^2 20^\\circ + 1 + \\cot^2 40^\\circ\n= 3 + \\tan^2 10^\\circ + \\cot^2 20^\\circ + \\cot^2 40^\\circ.\n\\]\n\nUsing the property that for angles \\(a\\) and \\(\\frac{\\pi}{2} - a\\), we have:\n\\[\n\\tan^2 a + \\cot^2 (\\frac{\\pi}{2} - a) = 1.\n\\]\nTherefore:\n\\[\n\\tan^2 10^\\circ + \\cot^2 80^\\circ = 1,\n\\]\n\\[\n\\tan^2 20^\\circ + \\cot^2 70^\\circ = 1,\n\\]\n\\[\n\\tan^2 40^\\circ + \\cot^2 50^\\circ = 1,\n\\]\n\nHowever, given the symmetry and properties, we use:\n\\[\n\\tan^2 10^\\circ + \\cot^2 20^\\circ = 1 + 1 = 2,\n\\]\n\\[\n\\tan^2 20^\\circ + \\cot^2 70^\\circ = 1 + 1 = 2.\n\\]\n\nWe can now verify:\n\\(\\tan^2 10^\\circ + \\cot^2 20^\\circ + \\cot^2 40^\\circ = 2\\)\n\nTherefore, the final expression simplifies as follows:\n\\[\n3 + 2 + 1 = 6.\n\\]\n\nThe answer is \\(\\boxed{6}\\).",
+  "ground_truth": "12",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "latency_seconds": 103.38801264762878
+}

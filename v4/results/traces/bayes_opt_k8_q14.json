@@ -1,0 +1,20 @@
+{
+  "sample_id": 14,
+  "question": "Suppose $\\sin D = 0.7$ in the diagram below. What is $DE$? [asy]\npair D,E,F;\nF = (0,0);\nD = (sqrt(51),7);\nE = (0,7);\ndraw(D--E--F--D);\ndraw(rightanglemark(D,E,F,15));\nlabel(\"$D$\",D,NE);\nlabel(\"$E$\",E,NW);\nlabel(\"$F$\",F,SW);\nlabel(\"$7$\",(E+F)/2,W);\n[/asy]",
+  "predicted_answer": "To find \\(DE\\) given that \\(\\sin D = 0.7\\), we need to use the definition of the sine function in a right triangle. The sine of an angle in a right triangle is the ratio of the length of the opposite side to the length of the hypotenuse.\n\nGiven \\(\\sin D = 0.7\\), we have:\n\\[\n\\sin D = \\frac{DE}{DF}\n\\]\n\nFrom the diagram, we see that \\(DE\\) is the opposite side of \\(\\angle D\\) and \\(DF\\) is the hypotenuse. So, we have:\n\\[\n0.7 = \\frac{DE}{DF}\n\\]\n\nWe also know that the length of \\(EF\\) (which is also the adjacent side to \\(\\angle D\\)) is 7.\n\nTo find \\(DF\\), we use the Pythagorean theorem in \\(\\triangle DEF\\):\n\\[\nDF^2 = DE^2 + EF^2\n\\]\n\nLet \\(DE = x\\). Then:\n\\[\nDF = \\sqrt{x^2 + 7^2}\n\\]\n\\[\nDF = \\sqrt{x^2 + 49}\n\\]\n\nUsing the sine ratio:\n\\[\n0.7 = \\frac{x}{\\sqrt{x^2 + 49}}\n\\]\n\nTo isolate \\(x\\), we square both sides of the equation:\n\\[\n0.7^2 = \\left( \\frac{x}{\\sqrt{x^2 + 49}} \\right)^2\n\\]\n\\[\n0.49 = \\frac{x^2}{x^2 + 49}\n\\]\n\nNext, we solve for \\(x^2\\):\n\\[\n0.49(x^2 + 49) = x^2\n\\]\n\\[\n0.49x^2 + 24.01 = x^2\n\\]\n\nSubtract \\(0.49x^2\\) from both sides:\n\\[\n24.01 = 0.51x^2\n\\]\n\nDivide both sides by 0.51:\n\\[\nx^2 = \\frac{24.01}{0.51} \\approx 47.078\n\\]\n\nTake the square root of both sides to find \\(x\\):\n\\[\nx = \\sqrt{47.078} \\approx 6.86\n\\]\n\nThus, the length of \\(DE\\) is approximately:\n\\[\nDE \\approx 6.86\n\\]\n\nThe final answer is:\n\\[\n\\boxed{6.86}\n\\]\nWait, let me double check this.Let's go through the solution step by step to verify the final answer.\n\nGiven \\(\\sin D = 0.7\\), we know:\n\\[\n\\sin D = \\frac{DE}{DF}\n\\]\nwhere \\(DE\\) is the opposite side to \\(\\angle D\\) and \\(DF\\) is the hypotenuse.\n\nFrom the diagram, we have \\(EF = 7\\). Using the Pythagorean theorem in \\(\\triangle DEF\\):\n\\[\nDF^2 = DE^2 + EF^2\n\\]\nLet \\(DE = x\\). Then:\n\\[\nDF = \\sqrt{x^2 + 7^2}\n\\]\n\\[\nDF = \\sqrt{x^2 + 49}\n\\]\n\nUsing the sine ratio:\n\\[\n0.7 = \\frac{x}{\\sqrt{x^2 + 49}}\n\\]\n\nSquare both sides to eliminate the square root:\n\\[\n0.49 = \\frac{x^2}{x^2 + 49}\n\\]\n\nNext, solve for \\(x^2\\):\n\\[\n0.49(x^2 + 49) = x^2\n\\]\n\\[\n0.49x^2 + 24.01 = x^2\n\\]\n\nSubtract \\(0.49x^2\\) from both sides:\n\\[\n24.01 = x^2 - 0.49x^2\n\\]\n\\[\n24.01 = 0.51x^2\n\\]\n\nDivide both sides by 0.51:\n\\[\nx^2 = \\frac{24.01}{0.51} \\approx 47.078\n\\]\n\nTake the square root of both sides to find \\(x\\):\n\\[\nx = \\sqrt{47.078} \\approx 6.86\n\\]\n\nThus, the length of \\(DE\\) is approximately:\n\\[\n\\boxed{6.86}\n\\]",
+  "ground_truth": "\\sqrt{51}",
+  "correct": false,
+  "agreement_rate": 0.375,
+  "k": 8,
+  "boxed_answers": [
+    "6.86",
+    "10",
+    "4.9",
+    "7",
+    "6.86",
+    "10",
+    "7",
+    "6.86"
+  ],
+  "latency_seconds": 187.97265553474426
+}

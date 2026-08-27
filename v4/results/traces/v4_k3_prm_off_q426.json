@@ -1,0 +1,20 @@
+{
+  "sample_id": 426,
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "predicted_answer": "Given the problem:\n\nA square and an equilateral triangle have equal perimeters. The area of the triangle is \\(16\\sqrt{3}\\) square centimeters. We need to find the length of the diagonal of the square in simplest radical form.\n\n**Step-by-step solution:**\n\n**1. Calculate the side length of the equilateral triangle:**\n\nThe area \\(A\\) of an equilateral triangle with side length \\(s\\) is given by the formula:\n\\[\nA = \\frac{\\sqrt{3}}{4} s^2\n\\]\nWe know the area is \\(16\\sqrt{3}\\) square centimeters. So,\n\\[\n\\frac{\\sqrt{3}}{4} s^2 = 16\\sqrt{3}\n\\]\nMultiply both sides by 4 to eliminate the fraction:\n\\[\n\\sqrt{3} s^2 = 64\\sqrt{3}\n\\]\nDivide both sides by \\(\\sqrt{3}\\):\n\\[\ns^2 = 64\n\\]\nTake the square root of both sides:\n\\[\ns = 8\n\\]\nThe side length of the equilateral triangle is 8 cm.\n\n**2. Calculate the perimeter of the equilateral triangle:**\n\nSince the triangle is equilateral, all sides are equal. The perimeter \\(P\\) is:\n\\[\nP = 3s = 3 \\times 8 = 24 \\text{ cm}\n\\]\n\n**3. Determine the side length of the square:**\n\nThe square has the same perimeter as the equilateral triangle. Let the side length of the square be \\(a\\). The perimeter of the square is:\n\\[\n4a = 24\n\\]\nSolve for \\(a\\):\n\\[\na = \\frac{24}{4} = 6 \\text{ cm}\n\\]\n\n**4. Calculate the diagonal of the square:**\n\nThe diagonal \\(d\\) of a square with side length \\(a\\) can be found using the Pythagorean theorem in a 45-45-90 triangle formed by two sides and the diagonal:\n\\[\nd = a\\sqrt{2}\n\\]\nSubstitute \\(a = 6\\):\n\\[\nd = 6\\sqrt{2}\n\\]\n\nThe length of the diagonal of the square is \\(\\boxed{6\\sqrt{2}}\\) cm.",
+  "ground_truth": "6\\sqrt{2}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "6\\sqrt{2}",
+    "6\\sqrt{2}"
+  ],
+  "latency_seconds": 51.658367395401
+}

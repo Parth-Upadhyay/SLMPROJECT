@@ -1,0 +1,16 @@
+{
+  "sample_id": 4,
+  "question": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy]",
+  "predicted_answer": "Based on the graph provided, let's first calculate the speed for each student by dividing the distance they ran by the time it took them. Speed is calculated as:\n\n\\[\n\\text{Speed} = \\frac{\\text{distance}}{\\text{time}}\n\\]\n\nThe coordinates given in the graph represent (distance, time):\n\n- Evelyn: (1.25, 4.5)\n- Briana: (2.5, 2.2)\n- Carla: (4.25, 5.2)\n- Debra: (5.6, 2.8)\n- Angela: (6.8, 1.4)\n\nWe can now calculate the speed for each student.\n\n**Evelyn**:\n\\[\n\\text{Speed}_{\\text{Evelyn}} = \\frac{1.25}{4.5}\n\\]\n\\[\n= \\frac{1.25}{4.5} \\approx 0.2778 \\text{ (units per time)}\n\\]\n\n**Briana**:\n\\[\n\\text{Speed}_{\\text{Briana}} = \\frac{2.5}{2.2}\n\\]\n\\[\n= \\frac{2.5}{2.2} \\approx 1.1364 \\text{ (units per time)}\n\\]\n\n**Carla**:\n\\[\n\\text{Speed}_{\\text{Carla}} = \\frac{4.25}{5.2}\n\\]\n\\[\n= \\frac{4.25}{5.2} \\approx 0.8173 \\text{ (units per time)}\n\\]\n\n**Debra**:\n\\[\n\\text{Speed}_{\\text{Debra}} = \\frac{5.6}{2.8}\n\\]\n\\[\n= \\frac{5.6}{2.8} = 2 \\text{ (units per time)}\n\\]\n\n**Angela**:\n\\[\n\\text{Speed}_{\\text{Angela}} = \\frac{6.8}{1.4}\n\\]\n\\[\n= \\frac{6.8}{1.4} \\approx 4.8571 \\text{ (units per time)}\n\\]\n\nComparing these speeds, we see that Angela has the greatest average speed of approximately 4.8571 units per time.\n\nThe answer is \\boxed{4.8571}.",
+  "ground_truth": "\\text{Evelyn}",
+  "correct": false,
+  "agreement_rate": 0.75,
+  "k": 4,
+  "boxed_answers": [
+    "4.8571",
+    "4.8571",
+    "4.857",
+    "4.8571"
+  ],
+  "latency_seconds": 124.95742201805115
+}

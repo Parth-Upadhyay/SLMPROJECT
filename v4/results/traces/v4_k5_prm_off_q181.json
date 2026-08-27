@@ -1,0 +1,23 @@
+{
+  "sample_id": 181,
+  "question": "Simplify and write the result with a rational denominator: $$\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}$$",
+  "predicted_answer": "Let's go through this step by step:\n\nStep 1: Consider the innermost root, $$\\sqrt{\\frac{1}{729}}$$\n729 is 9^3, so $$\\sqrt{\\frac{1}{729}} = \\sqrt{\\frac{1}{9^3}} = \\frac{1}{9^{\\frac{3}{2}}} = \\frac{1}{9^{1.5}} = \\frac{1}{(9^{\\frac{3}{2}})} = \\frac{1}{27}$$\n\nStep 2: Now consider the next root, $$\\sqrt[3]{\\frac{1}{27}}$$\n27 is 3^3, so $$\\sqrt[3]{\\frac{1}{27}} = \\sqrt[3]{\\frac{1}{3^3}} = \\frac{1}{3^{\\frac{3}{3}}} = \\frac{1}{3}$$\n\nStep 3: Finally, consider the outermost root, $$\\sqrt{\\frac{1}{3}}$$\nTo rationalize the denominator, multiply numerator and denominator by the conjugate of the denominator:\n\n$$\\sqrt{\\frac{1}{3}} = \\frac{\\sqrt{1}}{\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$$\n\nSo the final simplified result with a rational denominator is $$\\boxed{\\frac{\\sqrt{3}}{3}}$$",
+  "ground_truth": "\\frac{\\sqrt{3}}{3}",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\sqrt{\\frac{1}{3}}",
+    "\\frac{\\sqrt{3}}{3}",
+    "\\frac{\\sqrt{3}}{3}",
+    "\\frac{1}{\\sqrt{3}}",
+    "\\frac{\\sqrt{3}}{3}"
+  ],
+  "latency_seconds": 86.16390585899353
+}

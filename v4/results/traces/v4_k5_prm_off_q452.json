@@ -1,0 +1,20 @@
+{
+  "sample_id": 452,
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "predicted_answer": "Let's denote the two digits of the original number as $a$ (tens place) and $b$ (ones place). So the original number can be represented as $10a + b$ and the number with its digits reversed as $10b + a$.\n\nWe have two conditions given:\n\n1. The sum of the digits of the original number is $13$: $a + b = 13$.\n2. The difference between the original number and the number with its digits reversed is $27$: $(10a + b) - (10b + a) = 27$.\n\nFrom the first condition, we can express $b$ in terms of $a$: $b = 13 - a$.\n\nSubstituting $b$ in the second condition gives us:\n\n$(10a + (13 - a)) - (10(13 - a) + a) = 27$.\n\nExpanding and simplifying this equation:\n\n$10a + 13 - a - 130 + 10a - a = 27$,\n$18a - 117 = 27$,\n$18a = 27 + 117$,\n$18a = 144$,\n$a = 144 / 18$,\n$a = 8$.\n\nNow we can find $b$ using the first condition:\n\n$b = 13 - a = 13 - 8 = 5$.\n\nSo the original number is $10a + b = 10*8 + 5 = 85$ and the number with its digits reversed is $10b + a = 10*5 + 8 = 58$.\n\nThe sum of the original number and the number with its digits reversed is $85 + 58 = 143$.\n\nThe answer is $\\boxed{143}$.",
+  "ground_truth": "143",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "143",
+    "143"
+  ],
+  "latency_seconds": 40.50144696235657
+}

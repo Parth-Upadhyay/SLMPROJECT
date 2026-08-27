@@ -1,0 +1,20 @@
+{
+  "sample_id": 271,
+  "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+  "predicted_answer": "To solve for the modular inverse of \\(997\\) modulo \\(1000\\), we need to find an integer \\(x\\) such that:\n\n\\[\n997x \\equiv 1 \\pmod{1000}\n\\]\n\nThis means we are looking for \\(x\\) such that \\(997x - 1\\) is divisible by \\(1000\\), or equivalently, finding \\(x\\) such that:\n\n\\[\n997x \\equiv 1 \\pmod{1000}\n\\]\n\nWe can solve this using the Extended Euclidean Algorithm, which finds integers \\(x\\) and \\(y\\) such that:\n\n\\[\na x + b y = \\gcd(a, b)\n\\]\n\nIn our case, \\(a = 997\\) and \\(b = 1000\\), and we want the equation:\n\n\\[\n997x + 1000y = 1\n\\]\n\nUsing the Euclidean Algorithm:\n\n1. Compute \\(\\gcd(997, 1000)\\):\n\n\\[\n1000 = 997 \\cdot 1 + 3\n\\]\n\\[\n997 = 3 \\cdot 332 + 1\n\\]\n\\[\n3 = 3 \\cdot 1 + 0\n\\]\n\nThe gcd is \\(1\\). Since the gcd is \\(1\\), the numbers are coprime, and an inverse exists.\n\n2. Trace back to express \\(1\\) as a combination of \\(997\\) and \\(1000\\):\n\nFrom \\(997 = 3 \\cdot 332 + 1\\), we can write:\n\n\\[\n1 = 997 - 3 \\cdot 332\n\\]\n\nFrom \\(1000 = 997 + 3\\), we have:\n\n\\[\n3 = 1000 - 997\n\\]\n\nSubstituting this into the previous equation:\n\n\\[\n1 = 997 - (1000 - 997) \\cdot 332\n\\]\n\\[\n1 = 997 - 332 \\cdot 1000 + 332 \\cdot 997\n\\]\n\\[\n1 = 997 \\cdot (332 + 1) - 332 \\cdot 1000\n\\]\n\\[\n1 = 997 \\cdot 333 - 332 \\cdot 1000\n\\]\n\nSo, \\(x = 333\\) and \\(y = -332\\). Thus:\n\n\\[\n997 \\cdot 333 \\equiv 1 \\pmod{1000}\n\\]\n\nTherefore, the modular inverse of \\(997\\) modulo \\(1000\\) is:\n\n\\[\n\\boxed{333}\n\\]",
+  "ground_truth": "333",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "333",
+    "333"
+  ],
+  "latency_seconds": 50.936973094940186
+}

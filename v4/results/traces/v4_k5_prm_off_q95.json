@@ -1,0 +1,20 @@
+{
+  "sample_id": 95,
+  "question": "The projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\\]Find $y.$",
+  "predicted_answer": "To find the value of $y$, we will use the formula for the projection of a vector $\\mathbf{v}$ onto a vector $\\mathbf{u}$, which is given by:\n\n\\[\\text{proj}_{\\mathbf{u}}(\\mathbf{v}) = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}\\]\n\nWhere $\\mathbf{v} \\cdot \\mathbf{u}$ denotes the dot product of vectors $\\mathbf{v}$ and $\\mathbf{u}$.\n\nGiven that the projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is $\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$, we have:\n\n\\[\\frac{\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}}{\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\]\n\nLet's calculate the dot products:\n\n1. $\\mathbf{v} \\cdot \\mathbf{u} = \\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = 2*1 + y*(-2) + (-5)*1 = 2 - 2y - 5 = -3 - 2y$\n2. $\\mathbf{u} \\cdot \\mathbf{u} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = 1*1 + (-2)*(-2) + 1*1 = 1 + 4 + 1 = 6$\n\nSubstituting these into the projection formula:\n\n\\[\\frac{-3 - 2y}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\]\n\nSince the vectors are proportional (the components are multiples of each other), we can equate the numerators to find $y$:\n\n\\[-3 - 2y = 5\\]\n\nSolving for $y$:\n\n\\[-2y = 5 + 3\\]\n\\[-2y = 8\\]\n\\[y = -4\\]\n\nTherefore, $y = -4$.\n\nThe final answer is $\\boxed{-4}$.",
+  "ground_truth": "-4",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-4",
+    "-4"
+  ],
+  "latency_seconds": 69.85205435752869
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 380,
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "predicted_answer": "To solve the inequality \\(\\frac{|x^2 - 81|}{x^2 - 36x} < 0\\), we need to break it down step by step.\n\nStep 1: Factor the expressions in the inequality.\n\\[ x^2 - 81 = (x - 9)(x + 9) \\]\n\\[ x^2 - 36x = x(x - 36) \\]\n\nStep 2: Rewrite the inequality with the factored forms.\n\\[ \\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0 \\]\n\nStep 3: Analyze the expression \\(\\frac{|(x - 9)(x + 9)|}{x(x - 36)}\\) to find where it is less than 0.\n\nThe absolute value function \\(|(x - 9)(x + 9)|\\) ensures that the numerator is always non-negative. Therefore, the inequality \\(\\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0\\) is dependent on the denominator \\(x(x - 36)\\) being negative.\n\nStep 4: Determine where the denominator is negative.\nTo find the intervals where \\(x(x - 36) < 0\\), we need to find the roots and test intervals:\n- Roots: \\(x = 0\\) and \\(x = 36\\)\n\nThe sign of the quadratic expression \\(x(x - 36)\\) in the intervals defined by these roots:\n- For \\(x < 0\\), both \\(x\\) and \\(x - 36\\) are negative, so the product \\(x(x - 36)\\) is positive.\n- For \\(0 < x < 36\\), \\(x\\) is positive and \\(x - 36\\) is negative, so the product \\(x(x - 36)\\) is negative.\n- For \\(x > 36\\), both \\(x\\) and \\(x - 36\\) are positive, so the product \\(x(x - 36)\\) is positive.\n\nThus, the inequality \\(\\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0\\) holds when \\(0 < x < 36\\).\n\nStep 5: Combine the interval with the points where the numerator is zero.\nThe numerator \\(|(x - 9)(x + 9)|\\) is zero at \\(x = -9\\) and \\(x = 9\\), but these points do not contribute to the inequality being less than 0 because they make the numerator zero.\n\nHence, the solution to the inequality is:\n\\[ 0 < x < 9 \\quad \\text{or} \\quad 9 < x < 36 \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{0 < x < 9 \\cup 9 < x < 36}\n\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0 < x < 9 \\cup 9 < x < 36",
+    "(0, 9) \\cup (9, 36)"
+  ],
+  "latency_seconds": 67.77982807159424
+}

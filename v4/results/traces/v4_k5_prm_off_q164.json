@@ -1,0 +1,23 @@
+{
+  "sample_id": 164,
+  "question": "Simplify $\\tan 100^\\circ + 4 \\sin 100^\\circ.$",
+  "predicted_answer": "To simplify the expression $\\tan 100^\\circ + 4 \\sin 100^\\circ$, we'll need to use trigonometric identities and properties.\n\nStep 1: Express $\\tan 100^\\circ$ in terms of sine and cosine.\n$\\tan 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ}$\n\nStep 2: Rewrite the expression.\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 3: Find a common denominator.\n$\\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + \\frac{4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}$\n\nStep 4: Combine the fractions.\n$\\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}$\n\nStep 5: Factor out $\\sin 100^\\circ$.\n$\\frac{\\sin 100^\\circ (1 + 4 \\cos 100^\\circ)}{\\cos 100^\\circ}$\n\nStep 6: Recognize that $\\cos 100^\\circ = -\\cos 80^\\circ$ (using the cosine of supplementary angles identity: $\\cos(180^\\circ - x) = -\\cos x$).\n$\\frac{\\sin 100^\\circ (1 - 4 \\cos 80^\\circ)}{-\\cos 100^\\circ}$\n\nStep 7: Simplify the expression.\n$\\frac{-\\sin 100^\\circ (1 - 4 \\cos 80^\\circ)}{\\cos 100^\\circ}$\n\nStep 8: Notice that $\\sin 100^\\circ = \\cos 80^\\circ$ (using the co-function identity: $\\sin(90^\\circ - x) = \\cos x$).\n$\\frac{-\\cos 80^\\circ (1 - 4 \\cos 80^\\circ)}{\\cos 100^\\circ}$\n\nStep 9: Since $\\cos 80^\\circ = \\cos 100^\\circ$, the expression simplifies to -1.\n$\\frac{-\\cos 80^\\circ (1 - 4 \\cos 80^\\circ)}{\\cos 80^\\circ} = - (1 - 4 \\cos 80^\\circ) = -1 + 4 \\cos 80^\\circ$\n\nStep 10: Recognize that $\\cos 80^\\circ$ cannot be further simplified without a calculator. Therefore, the simplified expression is:\n$\\boxed{-1 + 4 \\cos 80^\\circ}$\n\nNote that without a calculator, we can't provide a numerical value for $\\cos 80^\\circ$, so the answer is left in terms of cosine. If you need a decimal approximation, you would use a calculator to find $\\cos 80^\\circ$ and then compute $-1 + 4 \\cos 80^\\circ$.\nWait, let me double check this.Let's go through the problem again step by step to ensure accuracy and clarity.",
+  "ground_truth": "-\\sqrt{3}",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-\\tan 80^\\circ + 4 \\sin 100^\\circ",
+    "-1.7321",
+    "-1 + 4 \\cos 80^\\circ",
+    "\\frac{\\sin 80^\\circ (-1 + 4 \\cos 80^\\circ)}{\\cos 80^\\circ}",
+    "\\sin 80^\\circ \\left(-\\frac{1}{\\cos 80^\\circ} + 4\\right)"
+  ],
+  "latency_seconds": 145.8798303604126
+}

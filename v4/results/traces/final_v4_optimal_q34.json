@@ -1,0 +1,14 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5},$$ we will use the Binomial Theorem. The Binomial Theorem states that the expansion of $$ (a + b)^n $$ has terms of the form $$ C(n, k) * a^{n-k} * b^k $$, where \\( C(n, k) \\) is the binomial coefficient \\( \\binom{n}{k} \\).\n\nThe constant term will be the term where the powers of x cancel out. In our expansion, the term involving \\( x^3 \\) will have a power of \\( 3(n-k) \\) and the term involving \\( \\frac{1}{x^2} \\) will have a power of \\( 2k \\). We want these to sum up to 0, so we set up the equation:\n\n\\[ 3(n-k) - 2k = 0 \\]\n\nWe know that \\( n = 5 \\) (since the expression is raised to the power of 5), so we can plug that into our equation:\n\n\\[ 3(5-k) - 2k = 0 \\]\n\\[ 15 - 3k - 2k = 0 \\]\n\\[ 15 - 5k = 0 \\]\n\\[ 5k = 15 \\]\n\\[ k = 3 \\]\n\nNow we have the value of \\( k \\), which is 3. We will plug this back into the binomial expansion to find the constant term:\n\nThe binomial coefficient \\( \\binom{n}{k} \\) is given by:\n\n\\[ C(n, k) = \\binom{5}{3} = \\frac{5!}{3!(5-3)!} = \\frac{5*4*3!}{3!*2!} = \\frac{5*4}{2} = 10 \\]\n\nThe constant term is then:\n\n\\[ C(n, k) * (10x^3)^n-k * (-\\frac{1}{2x^2})^k \\]\n\\[ = 10 * (10x^3)^{5-3} * (-\\frac{1}{2x^2})^3 \\]\n\\[ = 10 * (10x^3)^2 * (-\\frac{1}{2x^2})^3 \\]\n\\[ = 10 * 100x^6 * (-\\frac{1}{8x^6}) \\]\n\\[ = 10 * 100 * (-\\frac{1}{8}) \\]\n\\[ = -\\frac{1000}{8} \\]\n\\[ = -125 \\]\n\nThe constant term is \\boxed{-125}.",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 2,
+  "boxed_answers": [
+    "-125",
+    "-125"
+  ],
+  "latency_seconds": 64.99304294586182
+}

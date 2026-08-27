@@ -1,0 +1,23 @@
+{
+  "sample_id": 448,
+  "question": "Compute $17^{-1}\\pmod{83}$. Express your answer as a residue from $0$ to $82$, inclusive.\n\n(You may find it helpful to consider the fact that $17\\cdot 5=85$.)",
+  "predicted_answer": "To find \\( 17^{-1} \\pmod{83} \\), we need to find the modular inverse of 17 modulo 83. This means finding an integer \\( x \\) such that:\n\n\\[ 17x \\equiv 1 \\pmod{83} \\]\n\nWe can use the Extended Euclidean Algorithm to find the modular inverse. First, we will find the greatest common divisor (gcd) of 17 and 83 using the Euclidean Algorithm.\n\nStep 1: Apply the Euclidean Algorithm:\n\\[\n83 = 4 \\cdot 17 + 15\n\\]\n\\[\n17 = 1 \\cdot 15 + 2\n\\]\n\\[\n15 = 7 \\cdot 2 + 1\n\\]\n\\[\n2 = 2 \\cdot 1 + 0\n\\]\n\nSince the gcd is 1, 17 and 83 are coprime, and an inverse exists. Now, let's work our way backward to express 1 as a linear combination of 17 and 83.\n\nStep 2: Work backward using the Extended Euclidean Algorithm:\n\\[\n1 = 15 - 7 \\cdot 2\n\\]\nSubstitute \\( 2 = 17 - 1 \\cdot 15 \\):\n\\[\n1 = 15 - 7(17 - 1 \\cdot 15) = 15 - 7 \\cdot 17 + 7 \\cdot 15 = 8 \\cdot 15 - 7 \\cdot 17\n\\]\nSubstitute \\( 15 = 83 - 4 \\cdot 17 \\):\n\\[\n1 = 8(83 - 4 \\cdot 17) - 7 \\cdot 17 = 8 \\cdot 83 - 32 \\cdot 17 - 7 \\cdot 17 = 8 \\cdot 83 - 39 \\cdot 17\n\\]\n\nThus, we have:\n\\[\n1 = -39 \\cdot 17 + 8 \\cdot 83\n\\]\n\nTherefore, \\( -39 \\) is the modular inverse of 17 modulo 83. Since we want a positive residue, we convert \\( -39 \\) to a positive residue by adding 83:\n\n\\[\n-39 + 83 = 44\n\\]\n\nThus, \\( 17^{-1} \\equiv 44 \\pmod{83} \\).\n\nThe answer is \\(\\boxed{44}\\).",
+  "ground_truth": "44",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "44",
+    "5",
+    "44",
+    "44",
+    "44"
+  ],
+  "latency_seconds": 137.3779456615448
+}

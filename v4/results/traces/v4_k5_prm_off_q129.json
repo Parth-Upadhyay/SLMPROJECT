@@ -1,0 +1,23 @@
+{
+  "sample_id": 129,
+  "question": "In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.",
+  "predicted_answer": "To find the area of triangle \\(ACD\\), we first need to find the altitude \\(CD\\) and then use it to find the area.\n\nGiven:\n- \\(AB = 17\\)\n- \\(AC = 8\\)\n- \\(BC = 15\\)\n\n1. **Calculate the semi-perimeter \\(s\\) of \\(\\triangle ABC\\):**\n   \\[\n   s = \\frac{AB + AC + BC}{2} = \\frac{17 + 8 + 15}{2} = 20\n   \\]\n\n2. **Use Heron's formula to find the area \\(K\\) of \\(\\triangle ABC\\):**\n   \\[\n   K = \\sqrt{s(s-a)(s-b)(s-c)}\n   \\]\n   where \\(a = 17\\), \\(b = 8\\), and \\(c = 15\\).\n\n   So,\n   \\[\n   K = \\sqrt{20(20-17)(20-8)(20-15)} = \\sqrt{20 \\cdot 3 \\cdot 12 \\cdot 5}\n   \\]\n\n   Simplify inside the square root:\n   \\[\n   K = \\sqrt{3600} = 60\n   \\]\n\n3. **Use the area \\(K\\) to find the altitude \\(h\\) from \\(C\\) to \\(AB\\):**\n   The area of \\(\\triangle ABC\\) can also be expressed as:\n   \\[\n   K = \\frac{1}{2} \\times AB \\times h\n   \\]\n   Thus,\n   \\[\n   60 = \\frac{1}{2} \\times 17 \\times h \\implies 60 = 8.5h \\implies h = \\frac{60}{8.5} = \\frac{120}{17}\n   \\]\n\n4. **Find the area of \\(\\triangle ACD\\):**\n   The area \\(K_{\\triangle ACD}\\) is given by:\n   \\[\n   K_{\\triangle ACD} = \\frac{1}{2} \\times AC \\times h\n   \\]\n\n   Substituting \\(AC = 8\\) and \\(h = \\frac{120}{17}\\):\n   \\[\n   K_{\\triangle ACD} = \\frac{1}{2} \\times 8 \\times \\frac{120}{17} = \\frac{4 \\times 120}{17} = \\frac{480}{17}\n   \\]\n\nTherefore, the area of \\(\\triangle ACD\\) is:\n\\[\n\\boxed{\\frac{480}{17}}\n\\]",
+  "ground_truth": "\\frac{3840}{289}",
+  "correct": false,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "Therefore, we can't find the area of triangle ACD as the given triangle ABC doesn't exist.",
+    "28.235",
+    "\\frac{480}{17}",
+    "\\frac{480}{17}",
+    "\\frac{480}{17}"
+  ],
+  "latency_seconds": 166.1564245223999
+}

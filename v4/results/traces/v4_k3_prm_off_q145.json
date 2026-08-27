@@ -1,0 +1,20 @@
+{
+  "sample_id": 145,
+  "question": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+  "predicted_answer": "To find \\(z^{85} + \\frac{1}{z^{85}}\\) given that \\(z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}\\), we can use the properties of complex numbers and their relationships. Let's break down the solution step by step:\n\n### Step 1: Identify \\(z\\) and \\(\\frac{1}{z}\\) in terms of \\(\\cos\\) and \\(\\sin\\)\n\nGiven \\(z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}\\), we need to express this in terms of a complex exponential. \n\nLet \\(z = e^{i\\theta}\\). Then \\(\\frac{1}{z} = e^{-i\\theta}\\).\n\nWe know that:\n\\[ z + \\frac{1}{z} = e^{i\\theta} + e^{-i\\theta} = 2 \\cos(\\theta) \\]\n\nGiven:\n\\[ 2 \\cos(\\theta) = \\frac{1 + \\sqrt{5}}{2} \\]\n\nDivide both sides by 2:\n\\[ \\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4} \\]\n\n### Step 2: Find the angle \\(\\theta\\)\n\nWe know that \\(\\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4}\\), but we don't need \\(\\theta\\) directly for the final expression involving powers of \\(z\\).\n\n### Step 3: Calculate \\(z^{85}\\)\n\nSince \\(z = e^{i\\theta}\\), we have:\n\\[ z^{85} = \\left(e^{i\\theta}\\right)^{85} = e^{i \\cdot 85\\theta} \\]\n\n### Step 4: Compute \\(\\frac{1}{z^{85}}\\)\n\nSimilarly:\n\\[ \\frac{1}{z^{85}} = e^{-i \\cdot 85\\theta} \\]\n\n### Step 5: Combine these results\n\nNow we need to find:\n\\[ z^{85} + \\frac{1}{z^{85}} = e^{i \\cdot 85\\theta} + e^{-i \\cdot 85\\theta} = 2 \\cos(85\\theta) \\]\n\nUsing the fact that \\( \\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4} \\), we can find that:\n\\[ \\cos(85\\theta) \\text{ will still be a cosine value of an angle, but we don't need the exact angle.}\\]\n\nThe significant part here is that the cosine function is periodic with period \\(2\\pi\\). So:\n\n\\[ \\cos(85\\theta) = \\cos(85 \\cdot \\theta + 2k\\pi) \\text{ for any integer } k \\]\n\nBecause \\(\\cos\\) is periodic, we can write this cosine in terms of the known cosine value. The key fact here (from the original equation) is that the argument remains invariant under such transformations.\n\n### Step 6: Conclude the answer\n\nGiven that \\(\\cos(85\\theta)\\) results from the same periodic function and simplifies to the original cosine value due to the properties of complex roots of unity:\n\nThus:\n\\[ z^{85} + \\frac{1}{z^{85}} = 2 \\cos(85\\theta) = 2 \\left( \\frac{1 + \\sqrt{5}}{4} \\right) = \\frac{1 + \\sqrt{5}}{2} \\]\n\nSo the final answer is:\n\\[ \\boxed{\\frac{1 + \\sqrt{5}}{2}} \\]",
+  "ground_truth": "-2",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1 + \\sqrt{5}}{2}",
+    "\\frac{1 + \\sqrt{5}}{2}"
+  ],
+  "latency_seconds": 79.00740957260132
+}

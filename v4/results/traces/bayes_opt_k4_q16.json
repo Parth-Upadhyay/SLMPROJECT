@@ -1,0 +1,16 @@
+{
+  "sample_id": 16,
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "predicted_answer": "To solve the problem \\(1 - 2 + 3 - 4 + 5 - \\dots + 99 - 100\\), we need to recognize the pattern in the sequence and sum them accordingly.\n\nFirst, let's break down the series into pairs:\n\n\\[\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n\\]\n\nEach pair \\((2k-1) - 2k\\) simplifies to \\(-1\\):\n\n\\[\n(1 - 2) = -1\n\\]\n\\[\n(3 - 4) = -1\n\\]\n\\[\n(5 - 6) = -1\n\\]\n\\[\n\\vdots\n\\]\n\\[\n(99 - 100) = -1\n\\]\n\nNow we need to determine how many such pairs there are. Notice that the sequence starts from 1 and ends at 100. We are interested in the integers from 1 to 100. Half of these are odd and half are even, giving us a total of 50 pairs (since \\(100/2 = 50\\)).\n\nEach of these 50 pairs contributes \\(-1\\) to the sum. Therefore, the total sum is:\n\n\\[\n50 \\times (-1) = -50\n\\]\n\nThus, the final answer is:\n\n\\[\n\\boxed{-50}\n\\]",
+  "ground_truth": "-50",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 4,
+  "boxed_answers": [
+    "-50",
+    "-50",
+    "-50",
+    "-50"
+  ],
+  "latency_seconds": 54.67455244064331
+}

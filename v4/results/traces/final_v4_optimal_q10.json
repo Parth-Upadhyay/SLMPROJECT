@@ -1,0 +1,15 @@
+{
+  "sample_id": 10,
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "predicted_answer": "To find the least positive integer multiple of 30 that can be written using only the digits 0 and 2, we need to ensure the number meets two conditions:\n1. It must be divisible by 30.\n2. It can only contain the digits 0 and 2.\n\nFor a number to be divisible by 30, it must be divisible by both 3 and 10.\n\n**Divisibility by 10:**\n- A number is divisible by 10 if its last digit is 0. So the last digit must be 0.\n\n**Divisibility by 3:**\n- A number is divisible by 3 if the sum of its digits is divisible by 3. Since the digits can only be 0 or 2, the sum of the digits must consist of multiples of 2 (as 0s do not contribute to the sum). Thus, the sum of the digits must be a multiple of 3.\n\nLet us consider the smallest combinations of 0s and 2s that satisfy these conditions:\n\n1. **Last digit is 0:**\n   - Form a number ending with 0.\n\n2. **Sum of the digits is a multiple of 3:**\n   - The digits sum up to multiples of 2. If 0 is used, it doesn't affect the sum.\n   - If we use two 2's (2 + 2 = 4, not divisible by 3), we need to add another 2 to get 4 + 2 = 6, which is divisible by 3.\n   - Alternatively, if we use three 2's (2 + 2 + 2 = 6, which is divisible by 3), this works too.\n\nSince we want the smallest such number, we should use the minimum digits to form it, starting with the smallest combinations:\n\n- Trying with 2 2's: 220 (last digit 0 and sum 4 + 2 = 6, not divisible by 3).\n- Trying with three 2's: 222 (last digit 0 and sum 2 + 2 + 2 = 6, divisible by 3).\n\nThus, the smallest number that can be formed using the digits 0 and 2, and is divisible by 30, is 222.\n\nThe answer is \\boxed{222}.\nWait, let me double check this.Let's re-evaluate the conditions for divisibility by 30 and using only the digits 0 and 2.\n\nFor a number to be divisible by 30:\n1. The number must end with 0.\n2. The sum of its digits must be divisible by 3.\n\nSince the digits can only be 0 and 2:\n- Ending with 0 ensures divisibility by 10.\n- The sum of the digits must be a multiple of 3.\n\nThe sum of the digits must consist of multiples of 2 (as 0s do not contribute to the sum). Therefore, the digits must be in combinations that result in a sum that is a multiple of 3.\n\nLet's start with the smallest combinations using 0 and 2:\n1. Try using one 2: 20 (sum = 2, not divisible by 3).\n2. Try using two 2's: 220 (sum = 2 + 2 = 4, not divisible by 3).\n3. Try using three 2's: 222 (sum = 2 + 2 + 2 = 6, divisible by 3).\n\n222 meets the criteria of ending with 0 and the sum being a multiple of 3. Therefore, 222 is the smallest positive integer multiple of 30 that can be written using only the digits 0 and 2.\n\nThe answer is \\boxed{222}.",
+  "ground_truth": "2220",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k": 3,
+  "boxed_answers": [
+    "222",
+    "202020",
+    "2220"
+  ],
+  "latency_seconds": 72.38721108436584
+}

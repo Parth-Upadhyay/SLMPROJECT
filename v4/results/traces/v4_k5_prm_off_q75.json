@@ -1,0 +1,23 @@
+{
+  "sample_id": 75,
+  "question": "Two fair, 6-sided dice are thrown.  What is the probability that the product of the two numbers is a multiple of 5?  Express your answer as a common fraction.",
+  "predicted_answer": "We need to find the probability that the product of the numbers rolled on the two dice is a multiple of 5.\n\nFirst, let's identify the possible outcomes when two fair, 6-sided dice are thrown. Each die has 6 faces numbered from 1 to 6, so there are \\(6 \\times 6 = 36\\) possible outcomes.\n\nNext, we'll determine the outcomes where the product of the two numbers is a multiple of 5. For the product to be a multiple of 5, at least one of the numbers must be a multiple of 5. The multiples of 5 in the range from 1 to 6 are just 5.\n\nWe can look at the possibilities:\n\n1. One die shows 5.\n    - The first die shows 5: the second die can show any of 1, 2, 3, 4, 5, or 6. This gives 6 outcomes.\n    - The second die shows 5: the first die can show any of 1, 2, 3, 4, 5, or 6. This also gives 6 outcomes.\n\nHowever, the outcome where both dice show 5 is counted twice in the above cases (once for each die showing 5). So we have to subtract one from the total count.\n\nThus, the total number of outcomes where the product is a multiple of 5 is \\(6 + 6 - 1 = 11\\).\n\nThe probability is then given by the number of favorable outcomes divided by the total number of possible outcomes:\n\n\\[\nP(\\text{product is a multiple of 5}) = \\frac{11}{36}\n\\]\n\nThe final answer is \\(\\boxed{\\frac{11}{36}}\\).",
+  "ground_truth": "\\frac{11}{36}",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{11}{36}",
+    "\\frac{1}{4}",
+    "\\frac{11}{36}",
+    "\\frac{11}{36}",
+    "\\frac{11}{36}"
+  ],
+  "latency_seconds": 89.22195601463318
+}

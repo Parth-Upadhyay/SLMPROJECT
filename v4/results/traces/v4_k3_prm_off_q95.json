@@ -1,0 +1,21 @@
+{
+  "sample_id": 95,
+  "question": "The projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\\]Find $y.$",
+  "predicted_answer": "To solve for \\( y \\), we start by using the formula for the projection of vector \\(\\mathbf{a}\\) onto vector \\(\\mathbf{b}\\):\n\n\\[\n\\text{proj}_{\\mathbf{b}} \\mathbf{a} = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\mathbf{b} \\cdot \\mathbf{b}} \\mathbf{b}\n\\]\n\nGiven vectors are:\n\\[\n\\mathbf{a} = \\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix} \\quad \\text{and} \\quad \\mathbf{b} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\n\\]\n\nWe need to find the dot products \\(\\mathbf{a} \\cdot \\mathbf{b}\\) and \\(\\mathbf{b} \\cdot \\mathbf{b}\\).\n\nFirst, calculate \\(\\mathbf{a} \\cdot \\mathbf{b}\\):\n\n\\[\n\\mathbf{a} \\cdot \\mathbf{b} = 2 \\cdot 1 + y \\cdot (-2) + (-5) \\cdot 1 = 2 - 2y - 5 = -2y - 3\n\\]\n\nNext, calculate \\(\\mathbf{b} \\cdot \\mathbf{b}\\):\n\n\\[\n\\mathbf{b} \\cdot \\mathbf{b} = 1^2 + (-2)^2 + 1^2 = 1 + 4 + 1 = 6\n\\]\n\nUsing the projection formula:\n\n\\[\n\\text{proj}_{\\mathbf{b}} \\mathbf{a} = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\mathbf{b} \\cdot \\mathbf{b}} \\mathbf{b} = \\frac{-2y - 3}{6} \\mathbf{b} = \\frac{-2y - 3}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\n\\]\n\nWe know that this projection is given by:\n\n\\[\n\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\n\\]\n\nEquating the two expressions for the projection, we get:\n\n\\[\n\\frac{-2y - 3}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\n\\]\n\nSince these vectors are equal, their coefficients must be equal:\n\n\\[\n\\frac{-2y - 3}{6} = \\frac{5}{6}\n\\]\n\nSolving for \\( y \\):\n\n\\[\n-2y - 3 = 5\n\\]\n\\[\n-2y = 8\n\\]\n\\[\ny = -4\n\\]\n\nThus, the value of \\( y \\) is \\(\\boxed{-4}\\).",
+  "ground_truth": "-4",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "-4",
+    "-4"
+  ],
+  "latency_seconds": 95.87993788719177
+}

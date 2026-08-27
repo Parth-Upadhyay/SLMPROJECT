@@ -1,0 +1,20 @@
+{
+  "sample_id": 339,
+  "question": "The parabola with equation $y=ax^2+bx+c$ and vertex $(h,k)$ is reflected about the line $y=k$. This results in the parabola with equation $y=dx^2+ex+f$.  Express $a+b+c+d+e+f$ in terms of $k.$",
+  "predicted_answer": "To solve this problem, we need to reflect the parabola about the line $y=k$ and express the new coefficients $d$, $e$, and $f$ in terms of the original coefficients $a$, $b$, $c$, and $k$.\n\nSince the vertex of the original parabola is $(h,k)$, and it is reflected about the line $y=k$, the vertex of the new parabola remains at $(h,k)$. The reflection does not change the $x$-coordinates of the points on the parabola, so the vertex form of the new parabola is still centered at $(h,k)$, but it opens in the opposite direction because it is reflected across a horizontal line.\n\nThe equation of the original parabola in vertex form is:\n\\[ y = a(x - h)^2 + k \\]\n\nWhen we reflect this parabola about the line $y=k$, the $k$ in the vertex form becomes $k-k=0$ because every point $(x, y)$ on the parabola is reflected to a point $(x, 2k-y)$. Thus, the equation of the reflected parabola is:\n\\[ y = a(x - h)^2 + (2k - y) \\]\n\\[ y = a(x - h)^2 - y + 2k \\]\n\\[ 2y = a(x - h)^2 + 2k \\]\n\\[ y = \\frac{a}{2}(x - h)^2 + k \\]\n\nComparing this with the standard form $y = dx^2 + ex + f$, we can see that:\n- $d = \\frac{a}{2}$\n- $e = -ah$ (since there is no $x$ term in $(x - h)^2$)\n- $f = k - ah^2$\n\nNow, we want to express $a + b + c + d + e + f$ in terms of $k$. We already have expressions for $d$, $e$, and $f$ in terms of $a$, $b$, $c$, and $k$. We also know that $b = -2ah$ and $c = ah^2 + k$ because the original parabola $y = ax^2 + bx + c$ can be rewritten in vertex form as $y = a(x - h)^2 + k$.\n\nSubstituting the expressions for $d$, $e$, and $f$ into $a + b + c + d + e + f$, we get:\n\\[ a + (-2ah) + (ah^2 + k) + \\frac{a}{2} + (-ah) + (k - ah^2) \\]\n\nSimplifying, we get:\n\\[ a + \\frac{a}{2} - 2ah - ah + ah^2 + k + k - ah^2 \\]\n\\[ \\frac{3a}{2} - 3ah + 2k \\]\n\nSince $h$ is the $x$-coordinate of the vertex and does not depend on $k$, we cannot simplify it further in terms of $k$. Therefore, the final expression for $a + b + c + d + e + f$ in terms of $k$ is:\n\\[ \\boxed{\\frac{3a}{2} - 3ah + 2k} \\]",
+  "ground_truth": "2k",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{3a}{2} - 3ah + 2k",
+    "4k - 2h^2"
+  ],
+  "latency_seconds": 62.56545877456665
+}

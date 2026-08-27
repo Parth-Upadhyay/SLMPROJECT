@@ -1,0 +1,15 @@
+{
+  "sample_id": 11,
+  "question": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$",
+  "predicted_answer": "We can write $p(n) = \\frac{n}{n^2 - 1}$ as $p(n) = \\frac{n}{(n - 1)(n + 1)}$. We notice that $p(n)$ is undefined when $n = 1$ and $n = -1$, but since $n = 2, 3, 4, \\dots, 7$, we can ignore these values. We can also rewrite $p(n)$ as $p(n) = \\frac{A}{n - 1} + \\frac{B}{n + 1}$ for some constants $A$ and $B$. Then, we have $n = A(n + 1) + B(n - 1) = (A + B)n + (A - B)$. Comparing coefficients, we get $A + B = 1$ and $A - B = 0$. Solving these equations, we find $A = B = \\frac{1}{2}$. Then $p(n) = \\frac{1}{2(n - 1)} + \\frac{1}{2(n + 1)}$. We can now find $p(8)$ by substituting $n = 8$ into this expression. We get $p(8) = \\frac{1}{2(8 - 1)} + \\frac{1}{2(8 + 1)} = \\frac{1}{14} + \\frac{1}{18} = \\frac{11}{126}$. So the answer is $\\boxed{\\frac{11}{126}}$.\nWait, let me double check this.Let's go through the solution step by step to ensure accuracy:\n\n1. First, we write \\( p(n) = \\frac{n}{(n-1)(n+1)} \\).\n\n2. We decompose \\( \\frac{n}{(n-1)(n+1)} \\) into partial fractions:\n   \\[ \\frac{n}{(n-1)(n+1)} = \\frac{A}{n-1} + \\frac{B}{n+1}. \\]\n\n3. We solve for \\( A \\) and \\( B \\) by clearing the denominators:\n   \\[ n = A(n+1) + B(n-1). \\]\n\n4. Expanding and equating coefficients:\n   \\[ n = An + A + Bn - B. \\]\n   \\[ n = (A + B)n + (A - B). \\]\n\n5. We get the system of equations:\n   \\[ A + B = 1, \\]\n   \\[ A - B = 0. \\]\n\n6. Solving this system, we find:\n   \\[ A = \\frac{1}{2}, \\]\n   \\[ B = \\frac{1}{2}. \\]\n\n7. Thus, we rewrite \\( p(n) \\) as:\n   \\[ p(n) = \\frac{1}{2(n-1)} + \\frac{1}{2(n+1)}. \\]\n\n8. We now calculate \\( p(8) \\):\n   \\[ p(8) = \\frac{1}{2(8-1)} + \\frac{1}{2(8+1)} = \\frac{1}{2 \\cdot 7} + \\frac{1}{2 \\cdot 9} = \\frac{1}{14} + \\frac{1}{18}. \\]\n\n9. To add these fractions, we find a common denominator:\n   \\[ \\frac{1}{14} + \\frac{1}{18} = \\frac{9}{126} + \\frac{7}{126} = \\frac{16}{126} = \\frac{8}{63}. \\]\n\nSo, the final answer is:\n\\[\n\\boxed{\\frac{8}{63}}\n\\]",
+  "ground_truth": "\\frac{3}{56}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k": 3,
+  "boxed_answers": [
+    "\\frac{11}{126}",
+    "\\frac{16}{9}",
+    "\\frac{8}{63}"
+  ],
+  "latency_seconds": 71.37582302093506
+}

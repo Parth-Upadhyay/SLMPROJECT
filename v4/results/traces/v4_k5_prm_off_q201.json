@@ -1,0 +1,20 @@
+{
+  "sample_id": 201,
+  "question": "A group of $N$ students, where $N < 50$, is on a field trip. If their teacher puts them in groups of 8, the last group has 5 students. If their teacher instead puts them in groups of 6, the last group has 3 students. What is the sum of all possible values of $N$?",
+  "predicted_answer": "To solve this problem, let's denote the number of students as \\( N \\).\n\n1. When the students are grouped in groups of 8, the last group has 5 students. This means:\n\\[\nN = 8k + 5 \\quad \\text{for some integer } k\n\\]\n\n2. When the students are grouped in groups of 6, the last group has 3 students. This means:\n\\[\nN = 6m + 3 \\quad \\text{for some integer } m\n\\]\n\nSince \\( N < 50 \\), we need to find all values of \\( N \\) satisfying both conditions.\n\nFirst, let's list the possible values for \\( N \\) given \\( N = 8k + 5 \\):\n\\[\nk = 0 \\rightarrow N = 5\n\\]\n\\[\nk = 1 \\rightarrow N = 13\n\\]\n\\[\nk = 2 \\rightarrow N = 21\n\\]\n\\[\nk = 3 \\rightarrow N = 29\n\\]\n\\[\nk = 4 \\rightarrow N = 37\n\\]\n\\[\nk = 5 \\rightarrow N = 45\n\\]\n\\[\nk = 6 \\rightarrow N = 53 \\quad \\text{(Not valid since } N \\geq 50\\text{)}\n\\]\n\nSo, the possible values for \\( N \\) from the first condition are \\( 5, 13, 21, 29, 37, \\) and \\( 45 \\).\n\nNext, let's list the possible values for \\( N \\) given \\( N = 6m + 3 \\):\n\\[\nm = 0 \\rightarrow N = 3\n\\]\n\\[\nm = 1 \\rightarrow N = 9\n\\]\n\\[\nm = 2 \\rightarrow N = 15\n\\]\n\\[\nm = 3 \\rightarrow N = 21\n\\]\n\\[\nm = 4 \\rightarrow N = 27\n\\]\n\\[\nm = 5 \\rightarrow N = 33\n\\]\n\\[\nm = 6 \\rightarrow N = 39\n\\]\n\\[\nm = 7 \\rightarrow N = 45\n\\]\n\\[\nm = 8 \\rightarrow N = 51 \\quad \\text{(Not valid since } N \\geq 50\\text{)}\n\\]\n\nSo, the possible values for \\( N \\) from the second condition are \\( 3, 9, 15, 21, 27, 33, 39, \\) and \\( 45 \\).\n\nThe common values of \\( N \\) satisfying both conditions are \\( 21 \\) and \\( 45 \\).\n\nThus, the sum of all possible values of \\( N \\) is:\n\\[\n21 + 45 = 66\n\\]\n\nThe answer is \\(\\boxed{66}\\).",
+  "ground_truth": "66",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "66",
+    "66"
+  ],
+  "latency_seconds": 75.08676171302795
+}

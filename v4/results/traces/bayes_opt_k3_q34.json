@@ -1,0 +1,15 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\), we need to consider the binomial expansion formula:\n\n\\[\n(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k\n\\]\n\nIn this case, \\(a = 10x^3\\), \\(b = -\\frac{1}{2x^2}\\), and \\(n = 5\\). We are looking for the constant term, which occurs when the powers of \\(x\\) cancel out.\n\nFirst, let's write out the general term in the expansion:\n\n\\[\nT_k = \\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k\n\\]\n\nSimplify the term:\n\n\\[\nT_k = \\binom{5}{k} (10^{5-k} x^{3(5-k)}) \\left(-\\frac{1}{2^k} x^{-2k}\\right)\n\\]\n\\[\nT_k = \\binom{5}{k} \\cdot 10^{5-k} \\cdot (-1)^k \\cdot \\frac{1}{2^k} \\cdot x^{3(5-k) - 2k}\n\\]\n\\[\nT_k = \\binom{5}{k} \\cdot 10^{5-k} \\cdot (-1)^k \\cdot \\frac{1}{2^k} \\cdot x^{15 - 5k - 2k}\n\\]\n\\[\nT_k = \\binom{5}{k} \\cdot 10^{5-k} \\cdot (-1)^k \\cdot \\frac{1}{2^k} \\cdot x^{15 - 7k}\n\\]\n\nWe need the exponent of \\(x\\) to be zero for it to be a constant term:\n\n\\[\n15 - 7k = 0\n\\]\n\nSolve for \\(k\\):\n\n\\[\n15 = 7k\n\\]\n\\[\nk = \\frac{15}{7}\n\\]\n\nSince \\(k\\) must be an integer (0 through 5), there is no integer value of \\(k\\) that satisfies this equation. Therefore, there is no constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\).\n\nThe final answer is:\n\n\\[\n\\boxed{0}\n\\]",
+  "ground_truth": "-125",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k": 3,
+  "boxed_answers": [
+    "-125",
+    "0",
+    "0"
+  ],
+  "latency_seconds": 97.22184944152832
+}

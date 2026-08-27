@@ -1,0 +1,21 @@
+{
+  "sample_id": 156,
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "predicted_answer": "To solve for the maximum angle \\(\\angle APB\\), let us analyze the positions of the runners and the observer.\n\nLet the speed of runner \\(A\\) be \\(v\\). Then runner \\(B\\) runs at a speed of \\(3v\\).\n\nAfter a time \\(t\\), runner \\(A\\) would have traveled a distance of \\(vt\\), and runner \\(B\\) would have traveled a distance of \\(3vt\\).\n\nIn the diagram, \\(\\overline{OP}\\) is perpendicular to the track, and \\(\\overline{OP}\\) is the height from the observer's point \\(P\\) to the track.\n\nTo maximize \\(\\angle APB\\), we need to look for when \\(\\overline{AB}\\) and \\(\\overline{OP}\\) form the largest angle. This occurs when \\(\\overline{AB}\\) makes the maximum angle with \\(\\overline{OP}\\). This happens when \\(\\overline{AB}\\) is tangent to the circle centered at \\(O\\) with radius \\(v t\\).\n\nFor runner \\(A\\) moving with speed \\(v\\) and runner \\(B\\) moving with speed \\(3v\\), we aim to find when the distance \\(AB\\) equals the distance \\(OP\\). When \\(A\\) and \\(B\\) are equidistant from \\(O\\) along the track, the angle \\(\\angle APB\\) will be maximized.\n\nAt this moment:\n- Distance \\(OA = vt\\)\n- Distance \\(OB = 3vt\\)\n\nFor the maximum angle, \\(\\overline{AB}\\) should make an angle such that \\(\\overline{AB}\\) forms a right angle with \\(\\overline{OP}\\). At this maximum angle, the distance \\(AB\\) equals the distance \\(OP\\), hence the angle is right.\n\nUsing the relationship:\n\\[\n\\cos \\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{OP}{AB}\n\\]\n\nGiven \\(OP = vt\\) and \\(AB = \\sqrt{ (vt)^2 + (3vt)^2 } = vt\\sqrt{1 + 9} = vt\\sqrt{10}\\), we have:\n\\[\n\\cos \\theta = \\frac{vt}{vt\\sqrt{10}} = \\frac{1}{\\sqrt{10}}\n\\]\n\nTo find \\(\\theta\\):\n\\[\n\\theta = \\cos^{-1}\\left(\\frac{1}{\\sqrt{10}}\\right)\n\\]\n\nConverting \\(\\theta\\) into degrees:\n\\[\n\\theta = \\cos^{-1}\\left(\\frac{1}{\\sqrt{10}}\\right) \\approx 71.57^\\circ\n\\]\n\nThus, the maximum angle \\(\\angle APB\\) is approximately \\(\\boxed{71.57^\\circ}\\).",
+  "ground_truth": "30^\\circ",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "71.57^\\circ",
+    "90",
+    "71.57^\\circ"
+  ],
+  "latency_seconds": 89.28355360031128
+}

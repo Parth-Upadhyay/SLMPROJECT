@@ -1,0 +1,16 @@
+{
+  "sample_id": 1,
+  "question": "Define\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2} \\quad \\text{and} \\quad q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]Find a way to write\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]in terms of $p$ and $q.$",
+  "predicted_answer": "We start by analyzing the given double series:\n\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}.\n\\]\n\nWe can rewrite this double sum as an iterated sum. Notice that the expression inside the sum depends on both \\( j \\) and \\( k \\):\n\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}.\n\\]\n\nWe change the order of summation by interchanging the summation indices, which is valid since the original series converges absolutely. Let \\( n = j + k \\). For fixed \\( n \\), \\( j \\) can range from 1 to \\( n-1 \\) when \\( j + k = n \\). Thus, we can rewrite the sum as:\n\n\\[\n\\sum_{n = 2}^\\infty \\sum_{j = 1}^{n-1} \\frac{1}{n^3}.\n\\]\n\nHere, for each \\( n \\), there are \\( n-1 \\) choices for \\( j \\) (ranging from 1 to \\( n-1 \\)). Therefore, the inner sum becomes:\n\n\\[\n(n-1) \\frac{1}{n^3}.\n\\]\n\nThus, the double sum simplifies to:\n\n\\[\n\\sum_{n = 2}^\\infty (n-1) \\frac{1}{n^3}.\n\\]\n\nWe can simplify the term \\((n-1)\\):\n\n\\[\n(n-1) \\frac{1}{n^3} = \\frac{n-1}{n^3} = \\frac{n}{n^3} - \\frac{1}{n^3} = \\frac{1}{n^2} - \\frac{1}{n^3}.\n\\]\n\nSo, our sum now looks like:\n\n\\[\n\\sum_{n = 2}^\\infty \\left( \\frac{1}{n^2} - \\frac{1}{n^3} \\right).\n\\]\n\nWe split this into two separate sums:\n\n\\[\n\\sum_{n = 2}^\\infty \\frac{1}{n^2} - \\sum_{n = 2}^\\infty \\frac{1}{n^3}.\n\\]\n\nThe first sum is:\n\n\\[\n\\sum_{n = 1}^\\infty \\frac{1}{n^2} - \\frac{1}{1^2} = p - 1.\n\\]\n\nThe second sum is:\n\n\\[\n\\sum_{n = 1}^\\infty \\frac{1}{n^3} - \\frac{1}{1^3} = q - 1.\n\\]\n\nTherefore, we have:\n\n\\[\np - 1 - (q - 1) = p - q.\n\\]\n\nThus, the double sum is expressed in terms of \\( p \\) and \\( q \\) as:\n\n\\[\n\\boxed{p - q}.\n\\]",
+  "ground_truth": "p - q",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 4,
+  "boxed_answers": [
+    "p - q",
+    "p - q",
+    "p - q",
+    "p - q"
+  ],
+  "latency_seconds": 173.87641263008118
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": 112,
+  "question": "Simplify $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$. Your solution can be converted to the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$, where $A$, $B$, $C$, and $D$ are positive integers. What is $A+B+C+D$?",
+  "predicted_answer": "To simplify the given expression $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$, we need to rationalize the denominator. We multiply both the numerator and the denominator by the conjugate of the denominator, which is $(2-\\sqrt{3})$.\n\n\\[\n\\frac{1+\\sqrt{2}}{2+\\sqrt{3}} \\times \\frac{2-\\sqrt{3}}{2-\\sqrt{3}} = \\frac{(1+\\sqrt{2})(2-\\sqrt{3})}{(2+\\sqrt{3})(2-\\sqrt{3})}\n\\]\n\nNow we expand the numerator and denominator:\n\nNumerator:\n\\[\n(1+\\sqrt{2})(2-\\sqrt{3}) = 2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{2}\\sqrt{3}\n\\]\n\nDenominator:\n\\[\n(2+\\sqrt{3})(2-\\sqrt{3}) = 4 - \\sqrt{3}^2 = 4 - 3 = 1\n\\]\n\nSo the expression simplifies to:\n\\[\n2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{2}\\sqrt{3}\n\\]\n\nNow we can see that $\\sqrt{2}\\sqrt{3} = \\sqrt{6}$, so we can rewrite the expression as:\n\\[\n2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}\n\\]\n\nWe can now see that this expression can be written in the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$ where $A=2$, $B=2$, $C=3$, and $D=6$.\n\nTherefore, $A+B+C+D = 2+2+3+6 = 13$.\n\nThe answer is $\\boxed{13}$.",
+  "ground_truth": "13",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "16",
+    "13",
+    "2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}",
+    "13"
+  ],
+  "latency_seconds": 138.60672616958618
+}

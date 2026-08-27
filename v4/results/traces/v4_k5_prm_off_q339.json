@@ -1,0 +1,20 @@
+{
+  "sample_id": 339,
+  "question": "The parabola with equation $y=ax^2+bx+c$ and vertex $(h,k)$ is reflected about the line $y=k$. This results in the parabola with equation $y=dx^2+ex+f$.  Express $a+b+c+d+e+f$ in terms of $k.$",
+  "predicted_answer": "Given the vertex form of a parabola, the equation can be written as:\n\n\\[ y = a(x - h)^2 + k \\]\n\nWhen this parabola is reflected about the line \\( y = k \\), we need to consider how the coordinates change. Reflecting a point \\((x, y)\\) about the line \\( y = k \\) results in a new point \\((x, 2k - y)\\). \n\nApplying this transformation to the entire parabola:\n\n1. For the vertex \\((h, k)\\), the reflection is still on the line \\( y = k \\), so the vertex remains \\((h, k)\\).\n2. For any point \\((x, y)\\) on the parabola, after reflection, the new coordinates are \\((x, 2k - (a(x - h)^2 + k))\\).\n\nThus, the reflected parabola's equation becomes:\n\n\\[ y = 2k - (a(x - h)^2 + k) \\]\n\\[ y = 2k - a(x - h)^2 - k \\]\n\\[ y = k - a(x - h)^2 \\]\n\nWe now convert this equation back to the standard quadratic form. Expand \\( (x - h)^2 \\):\n\n\\[ y = k - a(x^2 - 2hx + h^2) \\]\n\\[ y = k - ax^2 + 2ahx - ah^2 \\]\n\nRewriting it in standard form \\( y = dx^2 + ex + f \\):\n\n\\[ y = -ax^2 + 2ahx + (k - ah^2) \\]\n\nThus, comparing this with the standard quadratic form:\n\n1. \\( d = -a \\)\n2. \\( e = 2ah \\)\n3. \\( f = k - ah^2 \\)\n\nWe are asked to express \\( a + b + c + d + e + f \\) in terms of \\( k \\). Since the original parabola \\( y = ax^2 + bx + c \\) had \\( c \\) as its constant term, we need to express it similarly for the reflected parabola.\n\nRecall the standard form after reflection:\n\n\\[ y = -ax^2 + 2ahx + (k - ah^2) \\]\n\nHere,\n\n- \\( a' = -a \\)\n- \\( b' = 2ah \\)\n- \\( c' = k - ah^2 \\)\n\nThe sum is:\n\n\\[ a + b + c + d + e + f = a - a + 2ah + (k - ah^2) + (-a) + 2ah + (k - ah^2) \\]\n\nSimplify the expression:\n\n\\[ a - a + 2ah + (k - ah^2) - a + 2ah + (k - ah^2) = 2ah + (k - ah^2) + 2ah + (k - ah^2) \\]\n\\[ = 4ah + 2(k - ah^2) \\]\n\nThus, in terms of \\( k \\):\n\n\\[ a + b + c + d + e + f = 4ah + 2k - 2ah^2 \\]\n\nSo, the final answer in terms of \\( k \\) is:\n\n\\[ \\boxed{2k + 4ah - 2ah^2} \\]",
+  "ground_truth": "2k",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2k + 4ah - 2ah^2",
+    "3a + (b - 4ah) + 2c"
+  ],
+  "latency_seconds": 69.31262993812561
+}

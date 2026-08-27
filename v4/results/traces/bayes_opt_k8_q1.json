@@ -1,0 +1,20 @@
+{
+  "sample_id": 1,
+  "question": "Define\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2} \\quad \\text{and} \\quad q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]Find a way to write\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]in terms of $p$ and $q.$",
+  "predicted_answer": "We begin by examining the given double series:\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}.\n\\]\nWe can rewrite the summation by changing the order of summation. First, let\u2019s introduce a new variable \\( n = j + k \\). For a fixed \\( n \\), \\( j \\) can take values from 1 to \\( n-1 \\) (when \\( k = n - j \\)). Therefore, the double sum can be expressed as a single sum over \\( n \\):\n\n\\[\n\\sum_{n = 2}^\\infty \\sum_{j = 1}^{n-1} \\frac{1}{n^3}.\n\\]\nFor a fixed \\( n \\), the inner sum runs over \\( j \\) from 1 to \\( n-1 \\), giving \\( n-1 \\) terms. Hence, we have:\n\n\\[\n\\sum_{n = 2}^\\infty \\frac{n-1}{n^3} = \\sum_{n = 2}^\\infty \\frac{1}{n^2} - \\sum_{n = 2}^\\infty \\frac{1}{n^3}.\n\\]\nNotice that:\n\n\\[\n\\sum_{n = 2}^\\infty \\frac{1}{n^2} = \\sum_{n = 1}^\\infty \\frac{1}{n^2} - 1 = p - 1,\n\\]\nand\n\\[\n\\sum_{n = 2}^\\infty \\frac{1}{n^3} = \\sum_{n = 1}^\\infty \\frac{1}{n^3} - 1 = q - 1.\n\\]\nTherefore, substituting back into our expression, we have:\n\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3} = (p - 1) - (q - 1) = p - q.\n\\]\n\nThe final answer is:\n\\[\n\\boxed{p - q}.\n\\]",
+  "ground_truth": "p - q",
+  "correct": true,
+  "agreement_rate": 0.5,
+  "k": 8,
+  "boxed_answers": [
+    "q",
+    "p - q",
+    "p - q",
+    "p - q + 1",
+    "p - q",
+    "p - q - 1",
+    "p - q - \\frac{1}{8}",
+    "p - q"
+  ],
+  "latency_seconds": 334.702431678772
+}

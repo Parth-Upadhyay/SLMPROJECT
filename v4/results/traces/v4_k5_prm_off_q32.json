@@ -1,0 +1,23 @@
+{
+  "sample_id": 32,
+  "question": "In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?  (Two seatings are considered the same if one is a rotation of the other.)",
+  "predicted_answer": "To solve this problem, we'll treat Pierre, Rosa, and Thomas as a single \"block\" since they want to sit together. Thus, we will have 6 entities to arrange around the table (the block containing Pierre, Rosa, and Thomas plus the 5 other individuals).\n\n1. First, we calculate the number of ways to arrange these 6 entities around a round table.\n2. Since the table is circular, one arrangement can be rotated to match another. There are \\((n-1)!\\) ways to arrange \\(n\\) items around a round table.\n3. So for 6 entities, there are \\( (6-1)! = 5! \\) ways to arrange them.\n\n\\[\n5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120\n\\]\n\n4. Within the block containing Pierre, Rosa, and Thomas, there are \\(3!\\) ways to arrange the three individuals.\n\n\\[\n3! = 3 \\times 2 \\times 1 = 6\n\\]\n\n5. Therefore, the total number of ways to arrange 8 people around the table with Pierre, Rosa, and Thomas sitting together is the product of the ways to arrange the 6 entities and the ways to arrange Pierre, Rosa, and Thomas within their block.\n\n\\[\n120 \\times 6 = 720\n\\]\n\nThe answer is \\boxed{720}.",
+  "ground_truth": "720",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "144",
+    "720",
+    "720",
+    "720",
+    "720"
+  ],
+  "latency_seconds": 85.84802913665771
+}

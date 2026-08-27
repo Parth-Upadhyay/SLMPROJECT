@@ -1,0 +1,20 @@
+{
+  "sample_id": 10,
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "predicted_answer": "To find the least positive integer multiple of 30 that can be written using only the digits 0 and 2, we need to consider the properties of the number 30. A multiple of 30 must satisfy two conditions:\n\n1. It must be divisible by 3.\n2. It must be divisible by 10 (which means it must end in 0).\n\nWe will construct a number using only the digits 0 and 2 that meets these requirements.\n\nLet's start with the divisibility rule for 3. For a number to be divisible by 3, the sum of its digits must be divisible by 3. \n\nNext, because the number must end with 0 (to be divisible by 10), the last digit must be 0.\n\nNow let's try to find the smallest such number. We will incrementally build numbers using only the digits 0 and 2, ensuring that the last digit is 0 and the sum of the digits is divisible by 3.\n\nStarting with 0, the next smallest number is 20. The next one is 220. The sum of 2 + 2 + 0 = 4, which is not divisible by 3. Moving on, we get 2020. Sum = 2 + 0 + 2 + 0 = 4, still not divisible by 3. \n\nContinuing this way:\n- 2000: Sum = 2 + 0 + 0 + 0 = 2 (not divisible by 3)\n- 2020: Sum = 2 + 0 + 2 + 0 = 4 (not divisible by 3)\n- 2200: Sum = 2 + 2 + 0 + 0 = 4 (not divisible by 3)\n- 2220: Sum = 2 + 2 + 2 + 0 = 6 (divisible by 3)\n\nWe find that 2220 meets both conditions: it ends in 0 (hence divisible by 10), and the sum of its digits (2 + 2 + 2 + 0) is 6, which is divisible by 3.\n\nTherefore, the least positive integer multiple of 30 that can be written using only the digits 0 and 2 is \\( \\boxed{2220} \\).",
+  "ground_truth": "2220",
+  "correct": true,
+  "agreement_rate": 0.625,
+  "k": 8,
+  "boxed_answers": [
+    "- Twenty-seven-digit number ending in 0: \\(200200000000000000000000000\\). Sum of digits = 2 + 0 + 0 + 2 + 0 + 0 + 0 + 0 + 0 + 0 + 0 +",
+    "2220",
+    "222",
+    "2220",
+    "2220",
+    "222",
+    "2220",
+    "2220"
+  ],
+  "latency_seconds": 305.2151098251343
+}

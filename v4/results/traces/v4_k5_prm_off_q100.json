@@ -1,0 +1,23 @@
+{
+  "sample_id": 100,
+  "question": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+  "predicted_answer": "To find the measure of angle \\(\\alpha\\) in the hexagon inscribed in a circle, we can use the fact that the sum of the interior angles of an n-sided polygon is given by the formula:\n\n\\[\n\\text{Sum of interior angles} = (n - 2) \\times 180^\\circ\n\\]\n\nFor a hexagon (n = 6), the sum of the interior angles is:\n\n\\[\n(6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ\n\\]\n\nSince the hexagon is inscribed in a circle, it is also cyclic. In a cyclic hexagon, the opposite angles are supplementary (their sum is \\(180^\\circ\\)). We are given the measures of five of its interior angles: \\(105^\\circ\\), \\(110^\\circ\\), and two angles that are supplementary to them respectively.\n\nLet's denote the measures of the angles as follows:\n\n- \\(\\angle A = 105^\\circ\\)\n- \\(\\angle B = 110^\\circ\\)\n- \\(\\angle C = \\alpha\\)\n- \\(\\angle D\\) is supplementary to \\(\\angle C\\)\n- \\(\\angle E\\) is supplementary to \\(\\angle A\\)\n- \\(\\angle F\\) is supplementary to \\(\\angle B\\)\n\nNow we can express the angles \\(\\angle D\\), \\(\\angle E\\), and \\(\\angle F\\) in terms of \\(\\alpha\\):\n\n- \\(\\angle D = 180^\\circ - \\alpha\\)\n- \\(\\angle E = 180^\\circ - 105^\\circ = 75^\\circ\\)\n- \\(\\angle F = 180^\\circ - 110^\\circ = 70^\\circ\\)\n\nNow we can set up an equation using the sum of the interior angles of the hexagon:\n\n\\[\n105^\\circ + 110^\\circ + 75^\\circ + 70^\\circ + (180^\\circ - \\alpha) + \\alpha = 720^\\circ\n\\]\n\nSimplifying the equation:\n\n\\[\n460^\\circ + 180^\\circ = 720^\\circ\n\\]\n\n\\[\n640^\\circ = 720^\\circ\n\\]\n\nSubtracting \\(640^\\circ\\) from both sides:\n\n\\[\n\\alpha = 720^\\circ - 640^\\circ\n\\]\n\n\\[\n\\alpha = 80^\\circ\n\\]\n\nSo the measure of angle \\(\\alpha\\) is \\(80^\\circ\\).\n\nThe answer is \\(\\boxed{80^\\circ}\\).\nWait, let me double check this.Let's double-check the solution step by step to ensure we didn't make any mistakes.\n\n1. **Sum of the interior angles of a hexagon:**\n   \\[\n   \\text{Sum of interior angles} = (n - 2) \\times 180^\\circ\n   \\]\n   For a hexagon (\\(n = 6\\)):\n   \\[\n   (6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ\n   \\]\n\n2. **Given angles:**\n   - \\(\\angle A = 105^\\circ\\)\n   - \\(\\angle B = 110^\\circ\\)\n   - \\(\\angle E = 180^\\circ - 105^\\circ = 75^\\circ\\)\n   - \\(\\angle F = 180^\\circ - 110^\\circ = 70^\\circ\\)\n\n3. **Unknown angles:**\n   - \\(\\angle C = \\alpha\\)\n   - \\(\\angle D = 180^\\circ - \\alpha\\)\n\n4. **Setting up the equation:**\n   \\[\n   105^\\circ + 110^\\circ + 75^\\circ + 70^\\circ + (180^\\circ - \\alpha) + \\alpha = 720^\\circ\n   \\]\n\n5. **Simplifying:**\n   \\[\n   105^\\circ + 110^\\circ + 75^\\circ + 70^\\circ + 180^\\circ = 720^\\circ\n   \\]\n   \\[\n   540^\\circ + (180^\\circ - \\alpha) + \\alpha = 720^\\circ\n   \\]\n   \\[\n   540^\\circ + 180^\\circ = 720^\\circ\n   \\]\n   \\[\n   720^\\circ = 720^\\circ\n   \\]\n\n6. **Subtracting \\(540^\\circ + 180^\\circ\\) from both sides:**\n   \\[\n   720^\\circ - 720^\\circ = 0^\\circ\n   \\]\n   \\[\n   0^\\circ = 0^\\circ\n   \\]\n\nThe simplification shows that the calculation \\(540^\\circ + 180^\\circ = 720^\\circ\\) holds true, but we need to identify \\(\\alpha\\) separately.\n\n7. **Correctly solving for \\(\\alpha\\):**\n   \\[\n   105^\\circ + 110^\\circ + 75^\\",
+  "ground_truth": "145^\\circ",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "80^\\circ",
+    "145^\\circ",
+    "85^\\circ",
+    "135^\\circ",
+    "75^\\circ"
+  ],
+  "latency_seconds": 168.20818972587585
+}

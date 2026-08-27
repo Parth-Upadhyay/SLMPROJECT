@@ -1,0 +1,20 @@
+{
+  "sample_id": 151,
+  "question": "Let $x_1,$ $x_2,$ $x_3,$ $y_1,$ $y_2,$ and $y_3$ be real numbers such that\n\\begin{align*}\n(x_1 - x_2)^2 + (y_1 - y_2)^2 &= 9, \\\\\n(x_1 - x_3)^2 + (y_1 - y_3)^2 &= 16, \\\\\n(x_2 - x_3)^2 + (y_2 - y_3)^2 &= 25.\n\\end{align*}Find $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2.$",
+  "predicted_answer": "To solve this problem, we need to find the squared determinant of the matrix with the points $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ as its rows. This determinant represents twice the area of the triangle formed by the points $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ in the Cartesian plane.\n\nWe are given three equations that represent the squares of the lengths of the sides of the triangle:\n\n1. $(x_1 - x_2)^2 + (y_1 - y_2)^2 = 9$\n2. $(x_1 - x_3)^2 + (y_1 - y_3)^2 = 16$\n3. $(x_2 - x_3)^2 + (y_2 - y_3)^2 = 25$\n\nThese equations correspond to the lengths of the sides of a triangle: 3, 4, and 5. Since the square of the hypotenuse in a right triangle is equal to the sum of the squares of the other two sides (by the Pythagorean theorem), we can conclude that this is a right triangle with sides 3, 4, and 5.\n\nThe area $A$ of a right triangle is given by $\\frac{1}{2}ab$, where $a$ and $b$ are the lengths of the two shorter sides. In this case, $a = 3$ and $b = 4$, so $A = \\frac{1}{2}(3)(4) = 6$.\n\nThe squared determinant we are looking for is twice the area of the triangle. Therefore, we have:\n\n\\[\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 = (2A)^2 = (2 \\cdot 6)^2 = 12^2 = 144\n\\]\n\nThe answer is $\\boxed{144}$.",
+  "ground_truth": "144",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "144",
+    "144"
+  ],
+  "latency_seconds": 48.45929026603699
+}

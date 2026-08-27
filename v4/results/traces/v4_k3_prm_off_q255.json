@@ -1,0 +1,21 @@
+{
+  "sample_id": 255,
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "predicted_answer": "To solve for the type of curve given by the equation \\( r^2 \\cos 2\\theta = 4 \\), we first need to rewrite this equation in a more familiar form.\n\nRecall the double-angle identity for cosine:\n\\[ \\cos 2\\theta = \\cos^2 \\theta - \\sin^2 \\theta. \\]\n\nHowever, in polar coordinates, we also have the identity:\n\\[ \\cos 2\\theta = 1 - 2\\sin^2 \\theta \\text{ or } \\cos 2\\theta = 2\\cos^2 \\theta - 1. \\]\n\nFor simplicity, we use the rectangular form transformation. Let's start by converting the given polar equation to Cartesian coordinates.\n\n1. Recall the polar to Cartesian conversion formulas:\n   \\[\n   x = r \\cos \\theta, \\quad y = r \\sin \\theta.\n   \\]\n2. The given equation is:\n   \\[\n   r^2 \\cos 2\\theta = 4.\n   \\]\n\n   Using the double-angle identity for cosine:\n   \\[\n   \\cos 2\\theta = 2 \\cos^2 \\theta - 1.\n   \\]\n\n3. Substitute \\( \\cos 2\\theta \\):\n   \\[\n   r^2 (2 \\cos^2 \\theta - 1) = 4.\n   \\]\n\n4. Using \\( x = r \\cos \\theta \\), we have \\( \\cos \\theta = \\frac{x}{r} \\):\n   \\[\n   r^2 (2 \\left(\\frac{x}{r}\\right)^2 - 1) = 4.\n   \\]\n\n5. Simplify:\n   \\[\n   r^2 (2 \\frac{x^2}{r^2} - 1) = 4,\n   \\]\n   \\[\n   r^2 \\left(\\frac{2x^2}{r^2} - 1\\right) = 4,\n   \\]\n   \\[\n   r^2 \\cdot \\frac{2x^2 - r^2}{r^2} = 4,\n   \\]\n   \\[\n   2x^2 - r^2 = 4.\n   \\]\n\n6. Recall \\( r^2 = x^2 + y^2 \\):\n   \\[\n   2x^2 - (x^2 + y^2) = 4,\n   \\]\n   \\[\n   2x^2 - x^2 - y^2 = 4,\n   \\]\n   \\[\n   x^2 - y^2 = 4.\n   \\]\n\nThis equation \\( x^2 - y^2 = 4 \\) is a standard form of a hyperbola.\n\nTherefore, the correct option is:\n\n(E) Hyperbola\n\nThe answer is \\boxed{E}.",
+  "ground_truth": "\\text{(E)}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\text{(E) Hyperbola}",
+    "E",
+    "E"
+  ],
+  "latency_seconds": 85.26178669929504
+}

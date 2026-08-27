@@ -1,0 +1,20 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "Let's solve for the constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\) step by step.\n\nThe given expansion is \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^5\\), which we can denote as \\((a + b)^5\\) where \\(a = 10x^3\\) and \\(b = -\\frac{1}{2x^2}\\).\n\nUsing the binomial theorem, the expansion is given by:\n\\[\n(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k\n\\]\nFor this problem, \\(n = 5\\), \\(a = 10x^3\\), and \\(b = -\\frac{1}{2x^2}\\).\n\nThe general term in the expansion is:\n\\[\n\\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k\n\\]\n\nWe want to find the constant term. The powers of \\(x\\) must cancel out. Let's examine the power of \\(x\\) in the general term:\n\\[\n(10x^3)^{5-k} = 10^{5-k} x^{3(5-k)} = 10^{5-k} x^{15-3k}\n\\]\n\\[\n\\left(-\\frac{1}{2x^2}\\right)^k = (-1)^k \\left(\\frac{1}{2}\\right)^k x^{-2k}\n\\]\n\nCombining these, the general term becomes:\n\\[\n\\binom{5}{k} 10^{5-k} (-1)^k \\left(\\frac{1}{2}\\right)^k x^{15-3k - 2k} = \\binom{5}{k} 10^{5-k} (-1)^k \\left(\\frac{1}{2}\\right)^k x^{15-5k}\n\\]\n\nFor the term to be constant, the exponent of \\(x\\) must be zero:\n\\[\n15 - 5k = 0 \\implies 5k = 15 \\implies k = 3\n\\]\n\nSubstitute \\(k = 3\\) into the general term to find the constant term:\n\\[\n\\binom{5}{3} 10^{5-3} (-1)^3 \\left(\\frac{1}{2}\\right)^3 x^{15-5(3)}\n\\]\n\\[\n= \\binom{5}{3} 10^2 (-1)^3 \\left(\\frac{1}{2}\\right)^3 x^0\n\\]\n\\[\n= \\binom{5}{3} 100 (-1) \\frac{1}{8}\n\\]\n\\[\n= 10 \\cdot 100 \\cdot (-1) \\cdot \\frac{1}{8}\n\\]\n\\[\n= 10 \\cdot 100 \\cdot (-\\frac{1}{8})\n\\]\n\\[\n= 10 \\cdot 12.5 \\cdot (-1)\n\\]\n\\[\n= -125\n\\]\n\nThe constant term is \\(\\boxed{-125}\\).",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 0.875,
+  "k": 8,
+  "boxed_answers": [
+    "-125",
+    "-125",
+    "-125",
+    "-125",
+    "-125",
+    "-125",
+    "-\\frac{25}{2}",
+    "-125"
+  ],
+  "latency_seconds": 303.22162222862244
+}

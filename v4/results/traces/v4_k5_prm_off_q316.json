@@ -1,0 +1,20 @@
+{
+  "sample_id": 316,
+  "question": "The expression $10x^2-x-24$ can be written as $(Ax-8)(Bx+3),$ where $A$ and $B$ are integers. What is $AB + B$?",
+  "predicted_answer": "We start with the quadratic expression:\n\\[ 10x^2 - x - 24. \\]\n\nWe want to factor this expression as:\n\\[ (Ax - 8)(Bx + 3). \\]\n\nFirst, let's expand the factored form to compare coefficients with the original quadratic expression:\n\\[ (Ax - 8)(Bx + 3) = ABx^2 + 3Ax - 8Bx - 24. \\]\n\nGrouping the terms involving \\( x \\), we get:\n\\[ ABx^2 + (3A - 8B)x - 24. \\]\n\nWe compare this with the original quadratic expression:\n\\[ 10x^2 - x - 24. \\]\n\nFrom this comparison, we obtain the following system of equations by equating the coefficients:\n1. \\( AB = 10 \\)\n2. \\( 3A - 8B = -1 \\)\n3. \\(-24 = -24\\) (This equation is always true and doesn't provide any new information.)\n\nNow we solve this system of equations:\n\n1. Solve for \\( A \\) and \\( B \\) from \\( AB = 10 \\):\n\nSince \\( A \\) and \\( B \\) must be integers, we list the pairs \\((A, B)\\) such that their product is 10:\n- \\( (1, 10) \\)\n- \\( (10, 1) \\)\n- \\( (2, 5) \\)\n- \\( (5, 2) \\)\n- \\( (-1, -10) \\)\n- \\( (-10, -1) \\)\n- \\( (-2, -5) \\)\n- \\( (-5, -2) \\)\n\n2. Substitute these pairs into the second equation \\( 3A - 8B = -1 \\):\n\nLet's test each pair:\n\n- For \\( (1, 10) \\):\n  \\[ 3(1) - 8(10) = 3 - 80 = -77 \\neq -1 \\]\n- For \\( (10, 1) \\):\n  \\[ 3(10) - 8(1) = 30 - 8 = 22 \\neq -1 \\]\n- For \\( (2, 5) \\):\n  \\[ 3(2) - 8(5) = 6 - 40 = -34 \\neq -1 \\]\n- For \\( (5, 2) \\):\n  \\[ 3(5) - 8(2) = 15 - 16 = -1 \\]\n\nThe pair \\( (5, 2) \\) satisfies both equations.\n\nThus, \\( A = 5 \\) and \\( B = 2 \\).\n\nFinally, we find \\( AB + B \\):\n\\[\nAB + B = 5 \\times 2 + 2 = 10 + 2 = 12.\n\\]\n\nThe answer is \\( \\boxed{12} \\).",
+  "ground_truth": "12",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "latency_seconds": 65.8554015159607
+}

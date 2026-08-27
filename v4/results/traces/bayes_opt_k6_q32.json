@@ -1,0 +1,18 @@
+{
+  "sample_id": 32,
+  "question": "In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?  (Two seatings are considered the same if one is a rotation of the other.)",
+  "predicted_answer": "To solve this problem, we can treat Pierre, Rosa, and Thomas (PTR) as a single entity. This effectively reduces the problem to arranging 6 entities around a round table (the PTR group and the remaining 5 people).\n\nStep 1: The number of ways to arrange 6 entities around a round table is given by (6-1)! = 5! because rotations of the same arrangement are considered identical.\n\\[ 5! = 120 \\]\n\nStep 2: Within the PTR group, Pierre, Rosa, and Thomas can sit in any order. The number of ways to arrange 3 people in a linear order is given by 3! = 6.\n\\[ 3! = 6 \\]\n\nStep 3: Therefore, the total number of ways to arrange the 8 people with the condition that PTR sits together is the product of the two results from Steps 1 and 2.\n\\[ Total \\ ways = 5! \\times 3! = 120 \\times 6 = 720 \\]\n\nThe answer is \\boxed{720}.",
+  "ground_truth": "720",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 6,
+  "boxed_answers": [
+    "720",
+    "720",
+    "720",
+    "720",
+    "720",
+    "720"
+  ],
+  "latency_seconds": 90.11692929267883
+}

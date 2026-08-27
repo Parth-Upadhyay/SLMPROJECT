@@ -1,0 +1,21 @@
+{
+  "sample_id": 356,
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "predicted_answer": "To solve the inequality $-4 < x^{4} + 4x^{2} < 21$, we can split it into two separate inequalities and solve each one individually.\n\n**Inequality 1: $-4 < x^{4} + 4x^{2}$**\n\nSince $x^{4}$ and $4x^{2}$ are always non-negative for real values of $x$ (because they are even powers), the smallest value $x^{4} + 4x^{2}$ can take is $0$ (when $x=0$). Therefore, this inequality is always true for all real numbers $x$. We don't need to solve it further.\n\n**Inequality 2: $x^{4} + 4x^{2} < 21$**\n\nLet's set $y = x^{2}$, which simplifies our inequality to $y^{2} + 4y < 21$. Now we can solve this quadratic inequality:\n\n$y^{2} + 4y - 21 < 0$\n\nTo solve this, we find the roots of the corresponding quadratic equation $y^{2} + 4y - 21 = 0$:\n\n$(y + 7)(y - 3) = 0$\n\nThe roots are $y = -7$ and $y = 3$. Since $y = x^{2}$ and $x^{2}$ cannot be negative, we discard $y = -7$ and are left with $y = 3$.\n\nWe now test intervals around our root to find where the inequality holds:\n\n- For $y < 3$, plug in $y = 2$ into the inequality: $(2)^{2} + 4(2) - 21 = 4 + 8 - 21 = -9 < 0$, which is true.\n- For $y > 3$, plug in $y = 4$ into the inequality: $(4)^{2} + 4(4) - 21 = 16 + 16 - 21 = 11 > 0$, which is false.\n\nTherefore, the solution for $y$ is $0 < y < 3$, which translates back to $x^{2}$ as $0 < x^{2} < 3$. Taking the square root of all sides (and considering both positive and negative roots), we get:\n\n$-\\sqrt{3} < x < \\sqrt{3}$\n\nExpressed in interval notation, the final answer is $\\boxed{(-\\sqrt{3}, \\sqrt{3})}$.\n\nNote: The first inequality $-4 < x^{4} + 4x^{2}$ is always satisfied for all real numbers $x$, as explained earlier.",
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-\\infty, -\\sqrt{3}) \\cup (\\sqrt{3}, \\infty)",
+    "(-\\sqrt{3}, \\sqrt{3})",
+    "(-\\sqrt{3}, \\sqrt{3})"
+  ],
+  "latency_seconds": 71.21531128883362
+}

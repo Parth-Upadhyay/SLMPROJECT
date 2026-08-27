@@ -1,0 +1,20 @@
+{
+  "sample_id": 492,
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "predicted_answer": "To solve the given problem, we need to determine the set of vectors \\(\\mathbf{v}\\) for which the projection onto the vector \\(\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\) is equal to \\(\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\). \n\nThe projection of vector \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\end{pmatrix}\\) onto \\(\\mathbf{u}\\) is given by:\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}\n\\]\n\nFirst, we compute \\(\\mathbf{u} \\cdot \\mathbf{u}\\):\n\\[\n\\mathbf{u} \\cdot \\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 2^2 + 1^2 = 4 + 1 = 5\n\\]\n\nNext, we need to compute \\(\\mathbf{v} \\cdot \\mathbf{u}\\):\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = \\begin{pmatrix} v_1 \\\\ v_2 \\end{pmatrix} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 2v_1 + v_2\n\\]\n\nThe projection \\(\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v}\\) is:\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{2v_1 + v_2}{5} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\n\\]\n\nGiven that \\(\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\), we have:\n\\[\n\\frac{2v_1 + v_2}{5} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\n\\]\n\nThis implies:\n\\[\n\\frac{2v_1 + v_2}{5} = 0\n\\]\n\nSolving for \\(v_2\\):\n\\[\n2v_1 + v_2 = 0 \\implies v_2 = -2v_1\n\\]\n\nThus, any vector \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\end{pmatrix}\\) such that \\(v_2 = -2v_1\\) lies on the line. This equation can be written as:\n\\[\nv_2 = -2v_1\n\\]\n\nIn slope-intercept form (\\(y = mx + b\\)), let \\(v_1 = x\\) and \\(v_2 = y\\):\n\\[\ny = -2x\n\\]\n\nTherefore, the equation of the line is:\n\\[\n\\boxed{y = -2x}\n\\]",
+  "ground_truth": "y = -2x",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "y = -2x",
+    "y = -2x"
+  ],
+  "latency_seconds": 73.00258135795593
+}

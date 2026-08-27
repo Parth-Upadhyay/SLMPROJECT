@@ -1,0 +1,20 @@
+{
+  "sample_id": 335,
+  "question": "The Fibonacci sequence is the sequence 1, 1, 2, 3, 5, $\\ldots$ where each term is the sum of the previous two terms. What is the remainder when the $100^{\\mathrm{th}}$ term of the sequence is divided by 4?",
+  "predicted_answer": "To find the remainder when the 100th term of the Fibonacci sequence is divided by 4, we can first observe the pattern of the Fibonacci sequence modulo 4. We will list out the Fibonacci sequence modulo 4 to see the repeating pattern:\n\n\\[\n\\begin{align*}\nF(1) &\\equiv 1 \\pmod{4} \\\\\nF(2) &\\equiv 1 \\pmod{4} \\\\\nF(3) &\\equiv 2 \\pmod{4} \\\\\nF(4) &\\equiv 3 \\pmod{4} \\\\\nF(5) &\\equiv 1 \\pmod{4} \\\\\nF(6) &\\equiv 0 \\pmod{4} \\\\\nF(7) &\\equiv 1 \\pmod{4} \\\\\nF(8) &\\equiv 1 \\pmod{4} \\\\\nF(9) &\\equiv 2 \\pmod{4} \\\\\nF(10) &\\equiv 3 \\pmod{4} \\\\\nF(11) &\\equiv 1 \\pmod{4} \\\\\nF(12) &\\equiv 0 \\pmod{4} \\\\\nF(13) &\\equiv 1 \\pmod{4} \\\\\nF(14) &\\equiv 1 \\pmod{4} \\\\\nF(15) &\\equiv 2 \\pmod{4} \\\\\nF(16) &\\equiv 3 \\pmod{4} \\\\\nF(17) &\\equiv 1 \\pmod{4} \\\\\nF(18) &\\equiv 0 \\pmod{4} \\\\\nF(19) &\\equiv 1 \\pmod{4} \\\\\nF(20) &\\equiv 1 \\pmod{4} \\\\\n\\end{align*}\n\\]\n\nAs we can see, the Fibonacci sequence modulo 4 starts repeating every 12 terms. Therefore, to find \\( F(100) \\mod 4 \\), we only need to determine the position within the 12-term cycle:\n\n\\[\n100 \\mod 12 = 4\n\\]\n\nHence, \\( F(100) \\equiv F(4) \\pmod{4} \\).\n\nFrom the original sequence, we know:\n\n\\[\nF(4) = 3\n\\]\n\nThus, the remainder when the 100th term of the Fibonacci sequence is divided by 4 is:\n\n\\[\n\\boxed{3}\n\\]",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "latency_seconds": 75.53797960281372
+}

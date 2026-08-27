@@ -1,0 +1,16 @@
+{
+  "sample_id": 24,
+  "question": "A worker receives an annual wage of $\\$20{,}000$, which he always deposits into a savings account at the end of the year. By the end of the third year (when he makes the third deposit), he wants to have at least $\\$66,200$ in the account to finance the purchase of a house. What is the minimal compound interest rate that the savings account must provide? Express your answer as a percentage, but do not include the percent sign.",
+  "predicted_answer": "To solve this problem, we need to determine the compound interest rate that allows the total amount in the savings account to reach at least $66,200 after three years. \n\nLet's denote the annual interest rate as \\( r \\) (expressed as a decimal), and let \\( P = 20,000 \\) be the annual deposit. The amount of money in the savings account after three years, with each deposit earning interest, is given by the future value of an annuity formula:\n\n\\[\nFV = P \\left(1 + r\\right)^3 + P \\left(1 + r\\right)^2 + P \\left(1 + r\\right)\n\\]\n\nSince the worker makes the deposit at the end of each year, the future value calculation must consider the different compounding periods for each deposit. Breaking it down step by step:\n\n1. The first deposit (\\( P \\)) earns interest for three years:\n   \\[\n   20{,}000 \\left(1 + r\\right)^3\n   \\]\n\n2. The second deposit (\\( P \\)) earns interest for two years:\n   \\[\n   20{,}000 \\left(1 + r\\right)^2\n   \\]\n\n3. The third deposit (\\( P \\)) earns interest for one year:\n   \\[\n   20{,}000 \\left(1 + r\\right)\n   \\]\n\nSumming these up to get the future value (\\( FV \\)) after three years:\n\n\\[\nFV = 20{,}000 \\left( (1 + r)^3 + (1 + r)^2 + (1 + r) \\right)\n\\]\n\nWe need the future value to be at least $66,200:\n\n\\[\n20{,}000 \\left( (1 + r)^3 + (1 + r)^2 + (1 + r) \\right) \\geq 66{,}200\n\\]\n\nDividing both sides by 20,000 to simplify:\n\n\\[\n(1 + r)^3 + (1 + r)^2 + (1 + r) \\geq 3.31\n\\]\n\nLet \\( x = 1 + r \\), then we have:\n\n\\[\nx^3 + x^2 + x \\geq 3.31\n\\]\n\nWe need to find the smallest \\( x \\) such that this inequality holds true. Solving this inequality involves trial and error or numerical methods since it is not straightforward to solve algebraically. However, we can estimate it by trying different values of \\( x \\):\n\nLet's start with \\( x = 1.1 \\):\n\n\\[\n(1.1)^3 + (1.1)^2 + 1.1 = 1.331 + 1.21 + 1.1 = 3.641\n\\]\n\nSince 3.641 is greater than 3.31, \\( x = 1.1 \\) satisfies the inequality.\n\nThus, \\( 1 + r = 1.1 \\) or \\( r = 0.1 \\).\n\nConverting this to a percentage:\n\n\\[\nr = 0.1 \\times 100\\% = 10\\%\n\\]\n\nThe minimal compound interest rate that the savings account must provide is \\(\\boxed{10}\\).",
+  "ground_truth": "10",
+  "correct": true,
+  "agreement_rate": 0.5,
+  "k": 4,
+  "boxed_answers": [
+    "9.8",
+    "10",
+    "10",
+    "48.6"
+  ],
+  "latency_seconds": 145.71963953971863
+}

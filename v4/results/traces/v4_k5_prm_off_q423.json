@@ -1,0 +1,23 @@
+{
+  "sample_id": 423,
+  "question": "What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?",
+  "predicted_answer": "Let's denote the largest integer as $x$. We are given that:\n\n1. $x \\equiv 5 \\pmod{7}$\n2. $x \\equiv 10 \\pmod{11}$\n3. $x \\equiv 10 \\pmod{13}$\n\nFrom the first congruence, we can write $x = 7k + 5$ for some integer $k$. Since we are looking for the largest integer less than $2010$, we can start by finding the largest multiple of $7$ less than $2010$ and then add $5$ to get the largest $x$ that satisfies the first condition. \n\nThe largest multiple of $7$ less than $2010$ is $2010 - (2010 \\mod 7) = 2010 - (6) = 2004$. So the largest $x$ that satisfies the first condition is $2004 + 5 = 2009$.\n\nNow we need to check if $2009$ satisfies the second and third conditions. If it does not, we need to subtract multiples of $7$ until we find an $x$ that satisfies all three conditions.\n\nLet's check the second condition: $2009 \\mod 11$. If $2009$ is not congruent to $10$ modulo $11$, we subtract $7$ (the modulus of the first condition) and check again. We continue this process until we find an $x$ that satisfies both the second and third conditions.\n\nChecking $2009 \\mod 11$, we find that $2009 \\mod 11 = 10$. So $2009$ satisfies the second condition.\n\nNow we need to check the third condition: $2009 \\mod 13$. If $2009$ is not congruent to $10$ modulo $13$, we subtract $7$ again and check again. We continue this process until we find an $x$ that satisfies all three conditions.\n\nChecking $2009 \\mod 13$, we find that $2009 \\mod 13 = 12$. So $2009$ does not satisfy the third condition. We need to subtract multiples of $7$ (the modulus of the first condition) until we find an $x$ that satisfies the third condition as well.\n\nWe subtract $7$ from $2009$ to get $2002$, and check again. If $2002 \\mod 13$ still does not give us a remainder of $10$, we subtract another $7$ and continue this process.\n\nChecking $2002 \\mod 13$, we find that $2002 \\mod 13 = 11$. Subtracting another $7$ gives us $1995$, and checking $1995 \\mod 13$, we find that $1995 \\mod 13 = 10$. So $1995$ satisfies the third condition as well.\n\nTherefore, the largest integer less than $2010$ that satisfies all three conditions is $1995$.\n\nThe answer is \\boxed{1995}.\nWait, let me double check this.Sure, let's double-check the steps to ensure we get the correct answer.\n\nWe are looking for an integer \\( x \\) such that:\n1. \\( x \\equiv 5 \\pmod{7} \\)\n2. \\( x \\equiv 10 \\pmod{11} \\)\n3. \\( x \\equiv 10 \\pmod{13} \\)\n\nStarting with the first condition, we can write \\( x = 7k + 5 \\) for some integer \\( k \\). We want the largest \\( x \\) less than 2010.\n\nThe largest multiple of 7 less than 2010 is:\n\\[ 2010 - (2010 \\mod 7) = 2010 - 6 = 2004 \\]\nSo:\n\\[ x = 2004 + 5 = 2009 \\]\n\nNext, we check if 2009 satisfies the second condition:\n\\[ 2009 \\mod 11 = 10 \\]\nSo, 2009 satisfies \\( x \\equiv 10 \\pmod{11} \\).\n\nNow, we check the third condition:\n\\[ 2009 \\mod 13 = 12 \\]\nSo, 2009 does not satisfy \\( x \\equiv 10 \\pmod{13} \\).\n\nWe need to subtract multiples of 7 until we find a number that satisfies all three conditions. \n\nSubtracting 7 from 2009:\n\\[ 2009 - 7 = 2002 \\]\n\\[ 2002 \\mod 13 = 11 \\]\n\nSubtracting another 7:\n\\[ 2002 - 7 = 1995 \\]\n\\[ 1995 \\mod 13 = 10 \\]\n\nNow 1995 satisfies \\( x \\equiv 10 \\pmod{13} \\).\n\nTo check if 1995 satisfies the second condition:\n\\[ 1995 \\mod 11 = 10 \\]\nSo, 1995 also satisfies \\( x \\equiv 10 \\pmod{11} \\).\n\nTherefore, 1995 satisfies all three conditions. Hence, the largest integer less than 2010 that satisfies all the given conditions is \\( \\boxed{1995} \\).",
+  "ground_truth": "1440",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1995",
+    "1993",
+    "1076",
+    "X",
+    "439"
+  ],
+  "latency_seconds": 302.7110447883606
+}

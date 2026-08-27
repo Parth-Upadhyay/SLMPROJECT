@@ -1,0 +1,20 @@
+{
+  "sample_id": 112,
+  "question": "Simplify $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$. Your solution can be converted to the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$, where $A$, $B$, $C$, and $D$ are positive integers. What is $A+B+C+D$?",
+  "predicted_answer": "To simplify the expression \\(\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}\\), we will rationalize the denominator by multiplying the numerator and the denominator by the conjugate of the denominator.\n\n1. Multiply the numerator and the denominator by the conjugate of the denominator \\(2 - \\sqrt{3}\\):\n\n\\[\n\\frac{1+\\sqrt{2}}{2+\\sqrt{3}} \\cdot \\frac{2-\\sqrt{3}}{2-\\sqrt{3}} = \\frac{(1+\\sqrt{2})(2-\\sqrt{3})}{(2+\\sqrt{3})(2-\\sqrt{3})}\n\\]\n\n2. Calculate the denominator using the difference of squares formula \\((a+b)(a-b) = a^2 - b^2\\):\n\n\\[\n(2+\\sqrt{3})(2-\\sqrt{3}) = 2^2 - (\\sqrt{3})^2 = 4 - 3 = 1\n\\]\n\n3. Now calculate the numerator by distributing:\n\n\\[\n(1+\\sqrt{2})(2-\\sqrt{3}) = 1 \\cdot 2 + 1 \\cdot (-\\sqrt{3}) + \\sqrt{2} \\cdot 2 + \\sqrt{2} \\cdot (-\\sqrt{3})\n\\]\n\n\\[\n= 2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}\n\\]\n\n4. Combine the terms in the numerator:\n\n\\[\n2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}\n\\]\n\n5. The simplified expression becomes:\n\n\\[\n2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}\n\\]\n\nWe can write this as:\n\n\\[\n2(1 + \\sqrt{2}) - (\\sqrt{3} + \\sqrt{6})\n\\]\n\nComparing with \\(A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})\\):\n\n- \\(A = 2\\)\n- \\(B = 2\\)\n- \\(C = 3\\)\n- \\(D = 6\\)\n\nTherefore:\n\n\\[\nA+B+C+D = 2 + 2 + 3 + 6 = 13\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{13}\n\\]",
+  "ground_truth": "13",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "13"
+  ],
+  "latency_seconds": 45.77349638938904
+}

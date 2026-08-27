@@ -1,0 +1,20 @@
+{
+  "sample_id": 59,
+  "question": "In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?",
+  "predicted_answer": "To find how many students participate in both MATHCOUNTS and the science club, we can use the principle of inclusion and exclusion.\n\nLet:\n- \\( A \\) be the set of students participating in MATHCOUNTS.\n- \\( B \\) be the set of students participating in the science club.\n- \\( |A| \\) is the number of students in MATHCOUNTS.\n- \\( |B| \\) is the number of students in the science club.\n- \\( |A \\cup B| \\) is the number of students participating in either MATHCOUNTS or the science club or both.\n- \\( |A \\cap B| \\) is the number of students participating in both MATHCOUNTS and the science club.\n- \\( |N| \\) is the total number of students.\n- \\( |N - (A \\cup B)| \\) is the number of students participating in neither.\n\nGiven data:\n- \\( |A| = 28 \\)\n- \\( |B| = 21 \\)\n- Total number of students \\( |N| = 50 \\)\n- Number of students participating in neither = 6\n\nUsing the principle of inclusion and exclusion for the sets \\( A \\) and \\( B \\):\n\\[ |A \\cup B| = |A| + |B| - |A \\cap B| \\]\n\nWe also know:\n\\[ |N| = |A \\cup B| + |N - (A \\cup B)| \\]\n\\[ 50 = |A \\cup B| + 6 \\]\n\\[ |A \\cup B| = 50 - 6 = 44 \\]\n\nNow substitute into the inclusion-exclusion formula:\n\\[ 44 = 28 + 21 - |A \\cap B| \\]\n\\[ 44 = 49 - |A \\cap B| \\]\n\\[ |A \\cap B| = 49 - 44 \\]\n\\[ |A \\cap B| = 5 \\]\n\nThe number of students participating in both MATHCOUNTS and the science club is \\( \\boxed{5} \\).",
+  "ground_truth": "5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "latency_seconds": 40.55648970603943
+}

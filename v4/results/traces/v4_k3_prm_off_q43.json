@@ -1,0 +1,21 @@
+{
+  "sample_id": 43,
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "predicted_answer": "To find the minimum value of the given expression for \\(0 \\le x \\le 40\\) and \\(0 \\le y \\le 50\\), we first analyze the expression:\n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}\n\\]\n\nConsider the squared terms separately. Notice the term \\(x^2 + y^2 - 80x - 100y + 4100\\). This can be rewritten by completing the square.\n\n\\[\nx^2 + y^2 - 80x - 100y + 4100 = (x^2 - 80x + 1600) + (y^2 - 100y + 2500) - 1600 - 2500 + 4100\n\\]\n\n\\[\n= (x - 40)^2 + (y - 50)^2 + 0\n\\]\n\nSo,\n\n\\[\n\\sqrt{x^2 + y^2 - 80x - 100y + 4100} = \\sqrt{(x - 40)^2 + (y - 50)^2}\n\\]\n\nThe expression now becomes:\n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{(x - 40)^2 + (y - 50)^2}\n\\]\n\nTo find the minimum value, we observe that the minimum value of each term occurs at their respective minimizing points. Let's check these points:\n\n1. \\(\\sqrt{x^2 + 400}\\) is minimized when \\(x = 0\\), resulting in \\(\\sqrt{0 + 400} = 20\\).\n2. \\(\\sqrt{y^2 + 900}\\) is minimized when \\(y = 0\\), resulting in \\(\\sqrt{0 + 900} = 30\\).\n3. \\(\\sqrt{(x - 40)^2 + (y - 50)^2}\\) is minimized when \\(x = 40\\) and \\(y = 50\\), resulting in \\(\\sqrt{(40 - 40)^2 + (50 - 50)^2} = \\sqrt{0} = 0\\).\n\nSumming these minimal values:\n\n\\[\n20 + 30 + 0 = 50\n\\]\n\nThus, the minimum value of the given expression is \\(\\boxed{50}\\).\nWait, let me double check this.Let's carefully analyze and confirm the steps to ensure we correctly found the minimum value of the given expression:\n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}\n\\]\n\nWe already found that:\n\n\\[\nx^2 + y^2 - 80x - 100y + 4100 = (x - 40)^2 + (y - 50)^2\n\\]\n\nSo,\n\n\\[\n\\sqrt{x^2 + y^2 - 80x - 100y + 4100} = \\sqrt{(x - 40)^2 + (y - 50)^2}\n\\]\n\nThe expression simplifies to:\n\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{(x - 40)^2 + (y - 50)^2}\n\\]\n\nTo minimize this expression, we need to find the minimum values for each term separately:\n\n1. \\(\\sqrt{x^2 + 400}\\): This is minimized when \\(x = 0\\), giving \\(\\sqrt{0 + 400} = 20\\).\n2. \\(\\sqrt{y^2 + 900}\\): This is minimized when \\(y = 0\\), giving \\(\\sqrt{0 + 900} = 30\\).\n3. \\(\\sqrt{(x - 40)^2 + (y - 50)^2}\\): This is minimized when \\(x = 40\\) and \\(y = 50\\), giving \\(\\sqrt{(40 - 40)^2 + (50 - 50)^2} = \\sqrt{0} = 0\\).\n\nSumming these minimum values:\n\n\\[\n20 + 30 + 0 = 50\n\\]\n\nThus, the minimum value of the given expression is indeed \\(\\boxed{50}\\).",
+  "ground_truth": "70 \\sqrt{2}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "50",
+    "50 + 20\\sqrt{41}",
+    "30\\sqrt{41}"
+  ],
+  "latency_seconds": 119.43600678443909
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": 434,
+  "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+  "predicted_answer": "Given that the altitude to the hypotenuse of an isosceles right triangle has a length of \\( 4\\sqrt{2} \\), we aim to find the area of the triangle.\n\nFirst, denote the legs of the isosceles right triangle as \\( a \\). Since this is an isosceles right triangle, the hypotenuse \\( c \\) can be calculated using the Pythagorean theorem:\n\\[ c = a\\sqrt{2} \\]\n\nThe altitude to the hypotenuse splits the triangle into two smaller 45-45-90 triangles. This altitude \\( h \\) also represents the height from the vertex opposite the hypotenuse (which is also the midpoint of the hypotenuse), forming two right triangles with legs \\( a \\) and \\( a/2 \\) for each smaller triangle.\n\nWe know the altitude \\( h \\) from the vertex to the hypotenuse is given as \\( 4\\sqrt{2} \\). Using properties of 45-45-90 triangles, we know this height is also the perpendicular distance from the right angle vertex to the hypotenuse. In a 45-45-90 triangle, the altitude to the hypotenuse divides the hypotenuse into two segments of equal length, and the hypotenuse \\( c \\) is related to this altitude as follows:\n\\[ h = \\frac{a\\sqrt{2}}{2} \\]\n\nGiven \\( h = 4\\sqrt{2} \\), we equate and solve for \\( a \\):\n\\[ 4\\sqrt{2} = \\frac{a\\sqrt{2}}{2} \\]\n\\[ 8\\sqrt{2} = a\\sqrt{2} \\]\n\\[ 8 = a \\]\nSo, the lengths of the legs \\( a \\) of the original triangle are 8.\n\nNow, we can compute the area of the triangle using the formula for the area of a right triangle:\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{leg}_1 \\times \\text{leg}_2 \\]\nSince both legs are \\( a = 8 \\),\n\\[ \\text{Area} = \\frac{1}{2} \\times 8 \\times 8 = \\frac{1}{2} \\times 64 = 32 \\]\n\nThe area of the triangle is \\(\\boxed{32}\\).",
+  "ground_truth": "32",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "64",
+    "32",
+    "32",
+    "32",
+    "8"
+  ],
+  "latency_seconds": 112.33582878112793
+}

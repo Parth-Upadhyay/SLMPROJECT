@@ -1,0 +1,20 @@
+{
+  "sample_id": 29,
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "predicted_answer": "To determine how many different battalions consisting of 4 upper class soldiers and 8 lower class soldiers can be sent from the given Greek army soldiers, we need to calculate the combinations of selecting 4 upper class soldiers out of 5 and 8 lower class soldiers out of 10.\n\nWe will use the combination formula for this calculation, which is given by:\n\\[ C(n, k) = \\frac{n!}{k!(n-k)!} \\]\n\nStep 1: Calculate the number of ways to choose 4 upper class soldiers out of 5.\n\\[ C(5, 4) = \\frac{5!}{4!(5-4)!} = \\frac{5!}{4! \\cdot 1!} = \\frac{5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1}{(4 \\cdot 3 \\cdot 2 \\cdot 1) \\cdot 1} = \\frac{5}{1} = 5 \\]\n\nStep 2: Calculate the number of ways to choose 8 lower class soldiers out of 10.\n\\[ C(10, 8) = \\frac{10!}{8!(10-8)!} = \\frac{10!}{8! \\cdot 2!} \\]\n\nFirst, simplify \\( \\frac{10!}{8!} \\):\n\\[ \\frac{10!}{8!} = 10 \\cdot 9 \\]\n\nThen, multiply by the reciprocal of 2!:\n\\[ C(10, 8) = \\frac{10 \\cdot 9}{2 \\cdot 1} = \\frac{90}{2} = 45 \\]\n\nStep 3: Multiply the number of ways to choose the upper class soldiers by the number of ways to choose the lower class soldiers to find the total number of different battalions.\n\\[ \\text{Total different battalions} = C(5, 4) \\times C(10, 8) = 5 \\times 45 = 225 \\]\n\nThe answer is \\boxed{225}.",
+  "ground_truth": "225",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "225",
+    "225"
+  ],
+  "latency_seconds": 40.776901721954346
+}

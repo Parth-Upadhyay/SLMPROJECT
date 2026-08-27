@@ -1,0 +1,23 @@
+{
+  "sample_id": 62,
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "predicted_answer": "To solve this problem, we need to find the smallest positive real number \\( C \\) such that for all vectors \\( \\bold{v} \\) in \\(\\mathbb{R}^2\\),\n\\[\n\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|.\n\\]\nThis is equivalent to finding the largest singular value of the matrix \\( A = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\).\n\n1. **Calculate the Singular Values of \\( A \\):**\n\nThe singular values of a matrix \\( A \\) are the square roots of the eigenvalues of \\( A^TA \\).\n\n2. **Compute \\( A^T A \\):**\n\\[\nA^T = \\begin{pmatrix} 2 & 0 \\\\ 3 & -2 \\end{pmatrix}\n\\]\n\\[\nA^T A = \\begin{pmatrix} 2 & 0 \\\\ 3 & -2 \\end{pmatrix} \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} = \\begin{pmatrix} 4 & 6 \\\\ 6 & 13 \\end{pmatrix}\n\\]\n\n3. **Find the Eigenvalues of \\( A^T A \\):**\n\nThe eigenvalues \\( \\lambda \\) are found by solving the characteristic equation \\( \\det(A^T A - \\lambda I) = 0 \\):\n\\[\nA^T A - \\lambda I = \\begin{pmatrix} 4 - \\lambda & 6 \\\\ 6 & 13 - \\lambda \\end{pmatrix}\n\\]\n\\[\n\\det(A^T A - \\lambda I) = (4 - \\lambda)(13 - \\lambda) - (6)(6) = 0\n\\]\n\\[\n(4 - \\lambda)(13 - \\lambda) - 36 = 0\n\\]\n\\[\n52 - 17\\lambda + \\lambda^2 - 36 = 0\n\\]\n\\[\n\\lambda^2 - 17\\lambda + 16 = 0\n\\]\n\n4. **Solve the Quadratic Equation:**\n\\[\n\\lambda = \\frac{17 \\pm \\sqrt{289 - 64}}{2} = \\frac{17 \\pm \\sqrt{225}}{2}\n\\]\n\\[\n\\lambda = \\frac{17 \\pm 15}{2}\n\\]\n\\[\n\\lambda_1 = 16 \\quad \\text{and} \\quad \\lambda_2 = 1\n\\]\n\n5. **Calculate the Singular Values:**\nThe singular values are the square roots of the eigenvalues:\n\\[\n\\sigma_1 = \\sqrt{16} = 4, \\quad \\sigma_2 = \\sqrt{1} = 1\n\\]\n\n6. **Determine the Smallest Positive Real Number \\( C \\):**\nThe smallest positive real number \\( C \\) is the largest singular value:\n\\[\nC = 4\n\\]\n\nThe answer is \\(\\boxed{4}\\).",
+  "ground_truth": "4",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "4",
+    "\\sqrt{13}",
+    "4",
+    "\\sqrt{29}",
+    "4"
+  ],
+  "latency_seconds": 227.43160128593445
+}

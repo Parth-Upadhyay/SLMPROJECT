@@ -1,0 +1,23 @@
+{
+  "sample_id": 222,
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "predicted_answer": "Let's solve the problem step by step:\n\n1. Identify the given information:\n   - The area of \\(\\triangle ABC\\) is 6 square centimeters.\n   - \\(\\overline{AB} \\parallel \\overline{DE}\\).\n   - \\(BD = 4BC\\).\n\n2. Denote the length of \\(BC\\) as \\(x\\). Thus, \\(BD = 4x\\).\n\n3. Since \\(AB \\parallel DE\\), \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are similar by AA (Angle-Angle) similarity because they share \\(\\angle C\\) and both have a pair of corresponding right angles (\\(\\angle ABC\\) and \\(\\angle CDE\\)).\n\n4. The similarity ratio between \\(\\triangle ABC\\) and \\(\\triangle CDE\\) is the ratio of corresponding sides. Here, the ratio is:\n   \\[\n   \\frac{BC}{BD} = \\frac{x}{4x} = \\frac{1}{4}\n   \\]\n\n5. Given the similarity ratio \\(\\frac{1}{4}\\), the ratio of their areas is the square of the similarity ratio:\n   \\[\n   \\left(\\frac{1}{4}\\right)^2 = \\frac{1}{16}\n   \\]\n\n6. Let the area of \\(\\triangle CDE\\) be \\(A_{CDE}\\). The ratio of the area of \\(\\triangle ABC\\) to the area of \\(\\triangle CDE\\) is:\n   \\[\n   \\frac{A_{ABC}}{A_{CDE}} = \\frac{1}{16}\n   \\]\n\n7. Solving for \\(A_{CDE}\\):\n   \\[\n   A_{CDE} = A_{ABC} \\times 16 = 6 \\times 16 = 96\n   \\]\n\nThus, the area of \\(\\triangle CDE\\) is \\(\\boxed{96}\\) square centimeters.",
+  "ground_truth": "54",
+  "correct": false,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "48",
+    "96",
+    "96",
+    "96",
+    "54"
+  ],
+  "latency_seconds": 136.82770442962646
+}

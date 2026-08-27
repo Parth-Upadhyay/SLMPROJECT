@@ -1,0 +1,21 @@
+{
+  "sample_id": 272,
+  "question": "If $0.\\overline{1331}$ is written as a fraction $\\frac{a}{b}$ with $a$ and $b$ being positive integers with a greatest common divisor of 1, what is $a+b$?",
+  "predicted_answer": "To solve the given problem, we need to convert the repeating decimal \\(0.\\overline{1331}\\) into a fraction and then find \\(a + b\\) where the fraction is \\(\\frac{a}{b}\\) and \\(a\\) and \\(b\\) are coprime.\n\nFirst, let's denote the repeating decimal \\(0.\\overline{1331}\\) by \\(x\\).\n\n\\[ x = 0.\\overline{1331} \\]\n\nTo eliminate the repeating part, multiply \\(x\\) by \\(10,000\\) (since the repeating block has 4 digits):\n\n\\[ 10,000x = 1331.\\overline{1331} \\]\n\nNext, subtract the original \\(x = 0.\\overline{1331}\\) from this equation:\n\n\\[ 10,000x - x = 1331.\\overline{1331} - 0.\\overline{1331} \\]\n\n\\[ 9,999x = 1331 \\]\n\nSolving for \\(x\\):\n\n\\[ x = \\frac{1331}{9,999} \\]\n\nWe need to simplify this fraction. The greatest common divisor (GCD) of 1331 and 9999 needs to be determined. By performing the Euclidean algorithm:\n\n1. \\( 9999 \\div 1331 = 7 \\) remainder \\( 992 \\)\n2. \\( 1331 \\div 992 = 1 \\) remainder \\( 339 \\)\n3. \\( 992 \\div 339 = 2 \\) remainder \\( 314 \\)\n4. \\( 339 \\div 314 = 1 \\) remainder \\( 25 \\)\n5. \\( 314 \\div 25 = 12 \\) remainder \\( 14 \\)\n6. \\( 25 \\div 14 = 1 \\) remainder \\( 11 \\)\n7. \\( 14 \\div 11 = 1 \\) remainder \\( 3 \\)\n8. \\( 11 \\div 3 = 3 \\) remainder \\( 2 \\)\n9. \\( 3 \\div 2 = 1 \\) remainder \\( 1 \\)\n10. \\( 2 \\div 1 = 2 \\) remainder \\( 0 \\)\n\nThus, the GCD of 1331 and 9999 is 1.\n\nSince the GCD is 1, the fraction \\(\\frac{1331}{9999}\\) is already in its simplest form.\n\nFinally, we add the numerator and the denominator:\n\n\\[ a + b = 1331 + 9999 = 11330 \\]\n\nTherefore, the answer is:\n\n\\[ \\boxed{11330} \\]",
+  "ground_truth": "1030",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "11330",
+    "102",
+    "11330"
+  ],
+  "latency_seconds": 65.26192951202393
+}

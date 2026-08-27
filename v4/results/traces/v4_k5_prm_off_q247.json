@@ -1,0 +1,20 @@
+{
+  "sample_id": 247,
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "predicted_answer": "Given that \\( p(x) \\) is a quadratic polynomial with integer coefficients and has \\( 4 - \\sqrt{11} \\) as a root, the other root must be its conjugate, \\( 4 + \\sqrt{11} \\). Therefore, we can write the polynomial as:\n\\[\np(x) = (x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11}))\n\\]\n\nFirst, let's expand this product:\n\\[\np(x) = (x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11})\n\\]\n\nUsing the difference of squares formula \\( (a + b)(a - b) = a^2 - b^2 \\), we get:\n\\[\np(x) = \\left(x - 4\\right)^2 - (\\sqrt{11})^2\n\\]\n\nSimplifying further:\n\\[\np(x) = (x - 4)^2 - 11\n\\]\n\nExpanding \\( (x - 4)^2 \\):\n\\[\n(x - 4)^2 = x^2 - 8x + 16\n\\]\n\nThus, the polynomial becomes:\n\\[\np(x) = x^2 - 8x + 16 - 11 = x^2 - 8x + 5\n\\]\n\nNext, we need to compute \\( \\frac{p(3)}{p(4)} \\).\n\nFirst, evaluate \\( p(3) \\):\n\\[\np(3) = 3^2 - 8 \\cdot 3 + 5 = 9 - 24 + 5 = -10\n\\]\n\nNext, evaluate \\( p(4) \\):\n\\[\np(4) = 4^2 - 8 \\cdot 4 + 5 = 16 - 32 + 5 = -11\n\\]\n\nThus,\n\\[\n\\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11}\n\\]\n\nThe final answer is:\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+  "ground_truth": "\\frac{10}{11}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{10}{11}",
+    "\\frac{10}{11}"
+  ],
+  "latency_seconds": 49.362967014312744
+}

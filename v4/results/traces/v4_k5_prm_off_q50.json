@@ -1,0 +1,23 @@
+{
+  "sample_id": 50,
+  "question": "You have seven bags of gold coins. Each bag has the same number of gold coins. One day, you find a bag of 53 coins. You decide to redistribute the number of coins you have so that all eight bags you hold have the same number of coins. You successfully manage to redistribute all the coins, and you also note that you have more than 200 coins. What is the smallest number of coins you could have had before finding the bag of 53 coins?",
+  "predicted_answer": "To solve this problem, we will first let $x$ be the number of gold coins in each bag (before redistributing). Since there are seven bags, there are $7x$ coins before redistributing.\n\nAfter redistributing, each of the eight bags has $x + y$ coins, where $y$ is the additional coins that were added to make the distribution even. We know that there was an extra bag with 53 coins added to the total. So we have:\n\n$7x + 53 = 8(x + y)$\n\nSince we want to find the smallest possible value for the total number of coins we had initially, we want to minimize $x + y$. This is equivalent to minimizing $x$ and $y$ at the same time.\n\nExpanding and rearranging the equation, we get:\n\n$7x + 53 = 8x + 8y$\n$53 = x + 8y$\n\nWe also know that after redistributing, we have more than 200 coins. This means:\n\n$8(x + y) > 200$\n$x + y > 25$\n\nNow, since 53 is not divisible by 8, $x$ must be 1 less than a multiple of 8 (because we are trying to make $x + 8y$ as close to 53 as possible without exceeding it). The largest multiple of 8 less than 53 is 48, so we want $x + y = 49$ (one more than 48). \n\nLet's find the smallest $x$ that satisfies this condition:\n\n$49 = x + 8y$\n$x = 49 - 8y$\n\nSince $x$ must be one less than a multiple of 8, let's set $x = 48 - 1 = 47$ (to start with the largest possible value for $x$ that is less than 49 and is 1 less than a multiple of 8). Now we can solve for $y$:\n\n$47 = 49 - 8y$\n$8y = 49 - 47$\n$8y = 2$\n$y = 2 / 8$\n$y = 1/4$\n\nHowever, $y$ must be an integer since it represents a number of coins. Since $y = 1/4$ is not an integer, $x = 47$ is not the correct value. We need to find the largest multiple of 8 that is less than 53 and $x = 8k - 1$ for some integer $k$. This means we want $x + 8y = 48 + 1 = 49$ (to satisfy $x + 8y = 53$ after adding the 53 coins we found). \n\nThe value of $x$ that satisfies this condition is $x = 48 - 1 = 47$ (since 48 is the largest multiple of 8 less than 53 and $47$ is one less than a multiple of 8).\n\nNow, we can calculate the smallest number of coins we had initially:\n\n$7x = 7(47) = 329$\n\nThe answer is \\boxed{329}.\nWait, let me double check this.Let's carefully reassess the problem and the solution step-by-step.\n\nGiven:\n- We have seven bags of gold coins, each originally having the same number of coins \\( x \\).\n- One day, we find an extra bag with 53 coins, making it a total of 8 bags.\n- After redistributing all the coins evenly, we have more than 200 coins.\n\nWe need to find the smallest number of coins we initially had before finding the bag of 53 coins.\n\n1. Let \\( x \\) be the original number of coins in each of the 7 bags.\n2. The total number of coins initially is \\( 7x \\).\n\nAfter adding the 53 coins from the found bag:\n- Total coins = \\( 7x + 53 \\)\n\nRedistributing these equally among 8 bags:\n- Each bag will have \\( \\frac{7x + 53}{8} \\) coins.\n\nWe know that after redistribution, we have more than 200 coins:\n\\[ \\frac{7x + 53}{8} > 200 \\]\n\nMultiply both sides by 8:\n\\[ 7x + 53 > 1600 \\]\n\nSubtract 53 from both sides:\n\\[ 7x > 1547 \\]\n\nDivide by 7:\n\\[ x > \\frac{1547}{7} \\]\n\\[ x > 221 \\]\n\nSo \\( x \\) must be an integer greater than 221. The smallest integer greater than 221 is 222.\n\nNow we calculate the total number of coins initially with \\( x = 222 \\):\n\\[ 7x = 7 \\times 222 = 1554 \\]\n\nTherefore, the smallest number of coins we initially had before finding the bag of 53 coins is:\n\\[ \\boxed{1554} \\]",
+  "ground_truth": "203",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "329",
+    "161",
+    "208",
+    "171",
+    "1708"
+  ],
+  "latency_seconds": 173.37366271018982
+}

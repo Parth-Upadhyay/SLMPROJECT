@@ -1,0 +1,21 @@
+{
+  "sample_id": 201,
+  "question": "A group of $N$ students, where $N < 50$, is on a field trip. If their teacher puts them in groups of 8, the last group has 5 students. If their teacher instead puts them in groups of 6, the last group has 3 students. What is the sum of all possible values of $N$?",
+  "predicted_answer": "Let's denote the number of students as $N$.\n\nFrom the first condition, we know that $N$ leaves a remainder of 5 when divided by 8. We can express this as:\n\\[ N = 8k + 5 \\]\nwhere $k$ is a non-negative integer.\n\nFrom the second condition, we know that $N$ leaves a remainder of 3 when divided by 6. We can express this as:\n\\[ N = 6m + 3 \\]\nwhere $m$ is a non-negative integer.\n\nSince $N$ is the same in both cases, we can equate the two expressions:\n\\[ 8k + 5 = 6m + 3 \\]\n\nNow, we need to find all values of $N$ that satisfy both conditions and are less than 50. We can start by finding the smallest possible value of $k$ that makes $N$ divisible by 6 (since it must leave a remainder of 3 when divided by 6). The smallest $k$ that satisfies $8k + 5$ being divisible by 6 is when $k = 2$, giving us $N = 8(2) + 5 = 21$.\n\nNow we can find the subsequent values of $N$ by incrementing $k$ by multiples of 3 (since we are looking for numbers that leave a remainder of 5 when divided by 8 and also a remainder of 3 when divided by 6). The next value of $k$ would be $k = 2 + 3 = 5$, giving us $N = 8(5) + 5 = 45$.\n\nSince $N < 50$, we do not need to consider any larger values of $k$.\n\nThus, the possible values of $N$ are 21 and 45.\n\nThe sum of all possible values of $N$ is $21 + 45 = 66$.\n\nThe final answer is \\boxed{66}.",
+  "ground_truth": "66",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "66",
+    "145",
+    "66"
+  ],
+  "latency_seconds": 84.89126539230347
+}

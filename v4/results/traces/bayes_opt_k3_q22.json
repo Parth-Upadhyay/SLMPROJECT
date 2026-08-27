@@ -1,0 +1,15 @@
+{
+  "sample_id": 22,
+  "question": "Denali and Nate work for a dog walking business and are paid for each dog they walk. Denali is responsible for $16$ dogs and Nate is responsible for $12$ dogs. Under the company's new policy, they will be assigned or unassigned new dogs in groups of $x$ dogs. The ratio of Denali's pay to Nate's pay would be the same if Denali started walking $4x$ more dogs and Nate stayed at $12$ dogs or if $x$ of Nate's dogs were reassigned to Denali. Find $x$ if $x\\neq0$.",
+  "predicted_answer": "Let's denote Denali's pay per dog as \\( D \\) and Nate's pay per dog as \\( N \\). Denali is responsible for 16 dogs, and Nate is responsible for 12 dogs. \n\nUnder the new policy, Denali will walk an additional \\( 4x \\) dogs, and Nate's number of dogs will remain at 12. The total number of dogs Denali will walk is \\( 16 + 4x \\). \n\nThe ratio of Denali's pay to Nate's pay is the same in both scenarios:\n1. Denali walks \\( 16 + 4x \\) dogs while Nate walks 12 dogs.\n2. Denali walks 16 dogs and Nate's 12 dogs minus \\( x \\) dogs is reassigned to Denali, making Denali's total \\( 16 + x \\) and Nate's total \\( 12 - x \\).\n\nEquating the ratios of Denali's pay to Nate's pay for both scenarios:\n\\[\n\\frac{D(16 + 4x)}{DN(12)} = \\frac{D(16 + x)}{DN(12 - x)}\n\\]\n\nSince \\( D \\) and \\( N \\) are constants (the pay per dog), we can cancel them out, leaving us with:\n\\[\n\\frac{16 + 4x}{12} = \\frac{16 + x}{12 - x}\n\\]\n\nCross-multiplying to eliminate the fractions:\n\\[\n(16 + 4x)(12 - x) = 12(16 + x)\n\\]\n\nExpanding both sides:\n\\[\n(16 + 4x)(12 - x) = 192 - 16x + 48x - 4x^2 = 192 + 32x - 4x^2\n\\]\n\\[\n12(16 + x) = 192 + 12x\n\\]\n\nEquate the expanded expressions:\n\\[\n192 + 32x - 4x^2 = 192 + 12x\n\\]\n\nSubtract 192 from both sides to simplify:\n\\[\n32x - 4x^2 = 12x\n\\]\n\nMove all terms to one side of the equation:\n\\[\n32x - 12x - 4x^2 = 0\n\\]\n\\[\n20x - 4x^2 = 0\n\\]\n\nFactor out \\( 4x \\):\n\\[\n4x(5 - x) = 0\n\\]\n\nSetting each factor equal to zero gives:\n\\[\n4x = 0 \\quad \\text{or} \\quad 5 - x = 0\n\\]\n\nSince \\( x \\neq 0 \\), we have:\n\\[\nx = 5\n\\]\n\nTherefore, the value of \\( x \\) is \\(\\boxed{5}\\).",
+  "ground_truth": "5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k": 3,
+  "boxed_answers": [
+    "5",
+    "5",
+    "5"
+  ],
+  "latency_seconds": 96.49967956542969
+}

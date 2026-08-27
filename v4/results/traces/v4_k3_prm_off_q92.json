@@ -1,0 +1,21 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "To solve this problem, we need to use the binomial probability formula. The binomial probability formula is given by:\n\n\\[ P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k} \\]\n\nwhere:\n- \\( n \\) is the total number of trials (islands),\n- \\( k \\) is the number of successes (islands with treasure),\n- \\( p \\) is the probability of success on a single trial (chance of an island having treasure),\n- \\( \\binom{n}{k} \\) is the binomial coefficient, calculated as \\( \\frac{n!}{k!(n-k)!} \\).\n\nIn this problem:\n- \\( n = 7 \\) (the total number of islands),\n- \\( k = 4 \\) (the number of islands with treasure),\n- \\( p = \\frac{1}{5} \\) (the probability of an island having treasure).\n\nFirst, we calculate the binomial coefficient \\(\\binom{7}{4}\\):\n\n\\[ \\binom{7}{4} = \\frac{7!}{4!(7-4)!} = \\frac{7!}{4! \\cdot 3!} = \\frac{7 \\cdot 6 \\cdot 5 \\cdot 4!}{4! \\cdot 3 \\cdot 2 \\cdot 1} = \\frac{7 \\cdot 6 \\cdot 5}{3 \\cdot 2 \\cdot 1} = \\frac{210}{6} = 35 \\]\n\nNext, we calculate \\( p^k \\) and \\((1-p)^{n-k} \\):\n\n\\[ p^k = \\left(\\frac{1}{5}\\right)^4 = \\frac{1}{625} \\]\n\n\\[ (1-p)^{n-k} = \\left(1 - \\frac{1}{5}\\right)^{7-4} = \\left(\\frac{4}{5}\\right)^3 = \\left(\\frac{4}{5}\\right) \\cdot \\left(\\frac{4}{5}\\right) \\cdot \\left(\\frac{4}{5}\\right) = \\frac{64}{125} \\]\n\nNow, we combine these values to find the probability:\n\n\\[ P(X = 4) = \\binom{7}{4} p^4 (1-p)^{3} = 35 \\cdot \\frac{1}{625} \\cdot \\frac{64}{125} \\]\n\n\\[ P(X = 4) = 35 \\cdot \\frac{1 \\cdot 64}{625 \\cdot 125} = 35 \\cdot \\frac{64}{78125} = \\frac{35 \\cdot 64}{78125} = \\frac{2240}{78125} \\]\n\nTo simplify \\(\\frac{2240}{78125}\\), we divide both the numerator and the denominator by their greatest common divisor (GCD). The GCD of 2240 and 78125 is 5:\n\n\\[ \\frac{2240 \\div 5}{78125 \\div 5} = \\frac{448}{15625} \\]\n\nSo, the final probability is:\n\n\\[ \\boxed{\\frac{448}{15625}} \\]",
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0.0287",
+    "\\frac{448}{15625}",
+    "\\frac{2240}{78125}"
+  ],
+  "latency_seconds": 99.19758033752441
+}
