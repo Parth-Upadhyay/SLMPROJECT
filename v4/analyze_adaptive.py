@@ -29,7 +29,7 @@ def mcnemar_test(y_true, y_pred1, y_pred2):
     return result.pvalue, table
 
 def load_traces(test_name, max_q=500):
-    traces_dir = Path(f"c:/Users/P/Documents/slmdrift/v4/results/traces/{test_name}")
+    traces_dir = Path(__file__).parent / "results" / "traces" / test_name
     results = {}
     if not traces_dir.exists():
         return results

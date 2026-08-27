@@ -37,12 +37,12 @@ def run_overnight_benchmark(num_samples: int = 500, k_v4: int = 3, seed: int = 4
     solver = V4Solver(solver_name="phi4-mini:latest")
     
     # Separate directories for logs/traces per question
-    baseline_trace_dir = Path("results") / "traces" / "baseline_phi4_mini"
-    v4_trace_dir = Path("results") / "traces" / "v4_final_phi4_mini"
+    baseline_trace_dir = Path("results") / "traces" / "baseline_phi4_mini_parallel"
+    v4_trace_dir = Path("results") / "traces" / "v4_final_phi4_mini_parallel"
     baseline_trace_dir.mkdir(parents=True, exist_ok=True)
     v4_trace_dir.mkdir(parents=True, exist_ok=True)
     
-    summary_path = Path("results") / "benchmark_baseline_vs_v4_summary.json"
+    summary_path = Path("results") / "benchmark_baseline_vs_v4_summary_parallel.json"
     
     baseline_correct = 0
     v4_correct = 0

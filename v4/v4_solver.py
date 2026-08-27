@@ -30,6 +30,17 @@ if not hasattr(transformers.utils, "LossKwargs"):
 
 from transformers import AutoTokenizer, AutoModel, AutoModelForCausalLM, BitsAndBytesConfig, LogitsProcessor, LogitsProcessorList, StoppingCriteria, StoppingCriteriaList
 
+def _empty_cache():
+    import gc
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+    if hasattr(torch, "mps") and torch.backends.mps.is_available():
+        try:
+            torch.mps.empty_cache()
+        except Exception:
+            pass
+
 class PCSETelemetryProcessor(LogitsProcessor):
     """
     Passively monitors and extracts cognitive telemetry from the solver 
@@ -140,32 +151,59 @@ class V4Solver:
             self._sentence_embed_cache = []
             print(f"[V4Solver] [OK] Ollama solver initialized and connected.")
         else:
-            print(f"[V4Solver] Initializing {solver_name} (Persistent VRAM Mode for 4GB)...")
+            print(f"[V4Solver] Initializing {solver_name} (Persistent VRAM Mode)...")
             self.tokenizer = AutoTokenizer.from_pretrained(self.solver_name, trust_remote_code=True)
             if self.tokenizer.pad_token_id is None:
                 self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
                 
-            bnb_config = BitsAndBytesConfig(
-                load_in_4bit=True,
-                bnb_4bit_compute_dtype=torch.bfloat16,
-                bnb_4bit_quant_type="nf4",
-            )
+            is_mac = sys.platform == "darwin"
+            is_mps = torch.backends.mps.is_available()
             
-            self.model = AutoModelForCausalLM.from_pretrained(
-                self.solver_name,
-                device_map="auto",
-                quantization_config=bnb_config,
-                torch_dtype=torch.bfloat16,
-                trust_remote_code=True
-            ).eval()
+            if is_mac:
+                device = "mps" if is_mps else "cpu"
+                print(f"[V4Solver] Detected macOS (Apple Silicon). BitsAndBytes NF4 4-bit is not supported on macOS GPU.")
+                print(f"[V4Solver] Loading model {self.solver_name} in FP16 precision on {device}...")
+                self.model = AutoModelForCausalLM.from_pretrained(
+                    self.solver_name,
+                    torch_dtype=torch.float16 if is_mps else torch.float32,
+                    trust_remote_code=True
+                ).to(device).eval()
+            else:
+                bnb_config = BitsAndBytesConfig(
+                    load_in_4bit=True,
+                    bnb_4bit_compute_dtype=torch.bfloat16,
+                    bnb_4bit_quant_type="nf4",
+                )
+                
+                self.model = AutoModelForCausalLM.from_pretrained(
+                    self.solver_name,
+                    device_map="auto",
+                    quantization_config=bnb_config,
+                    torch_dtype=torch.bfloat16,
+                    trust_remote_code=True
+                ).eval()
             
             self._sentence_embed_cache = []
-            print(f"[V4Solver] [OK] Model {solver_name} loaded in 4-bit and locked in VRAM.")
+            print(f"[V4Solver] [OK] Model {solver_name} loaded and locked in memory.")
     
     def solve(self, question: str) -> Tuple[str, Dict]:
         """
-        Generate solution AND capture real-time telemetry natively via HF Generate.
+        Generate solution AND capture real-time telemetry.
         """
+        if self.is_ollama:
+            prompt = FEW_SHOT_PROMPT + f"Question: {question}"
+            start_time = time.time()
+            answer = self._ollama_generate(prompt, temperature=0.7, max_tokens=2048)
+            total_latency = time.time() - start_time
+            telemetry = {
+                "tokens": [],
+                "margin_history": [],
+                "entropy_history": [],
+                "step_times": [],
+                "latency": total_latency
+            }
+            return answer, telemetry
+
         prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         
@@ -205,8 +243,7 @@ class V4Solver:
         # Free up VRAM after generation
         del inputs
         del outputs
-        torch.cuda.empty_cache()
-        gc.collect()
+        _empty_cache()
         
         return answer, telemetry
     
@@ -258,8 +295,7 @@ class V4Solver:
         # Free up VRAM after generation
         del inputs
         del outputs
-        torch.cuda.empty_cache()
-        gc.collect()
+        _empty_cache()
         
         return prm_score
     
@@ -294,7 +330,12 @@ class V4Solver:
         if not hasattr(self, 'st_model'):
             try:
                 from sentence_transformers import SentenceTransformer
-                device = 'cuda' if torch.cuda.is_available() else 'cpu'
+                if torch.cuda.is_available():
+                    device = 'cuda'
+                elif torch.backends.mps.is_available():
+                    device = 'mps'
+                else:
+                    device = 'cpu'
                 print(f"\n[V4Solver] Loading all-MiniLM-L6-v2 on {device} for semantic repetition...")
                 self.st_model = SentenceTransformer('all-MiniLM-L6-v2', device=device)
             except ImportError:
@@ -479,7 +520,9 @@ class V4Solver:
                     print(f"[V4Solver] All Ollama retries exhausted for prompt.")
                     return ""
 
-    def solve_self_consistent(self, question: str, k_max: int = 3, prm_mode: str = "off") -> Dict:
+    def solve_self_consistent(self, question: str, k_max: int = 3, prm_mode: str = "off", k: int = None) -> Dict:
+        if k is not None:
+            k_max = k
         prompt = FEW_SHOT_PROMPT + f"Question: {question}"
         start = time.time()
         
@@ -542,11 +585,15 @@ class V4Solver:
         
         # Step 1: always generate exactly 2 samples first
         if self.is_ollama:
-            for idx in range(2):
-                print(f"\n       [Self-Consistency] Generating path {idx+1}/{k_max}...", end="", flush=True)
-                resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
-                print(" ✓ Done", end="", flush=True)
-                answers.append(resp_text)
+            from concurrent.futures import ThreadPoolExecutor
+            print(f"\n       [Self-Consistency] Generating 2 paths in parallel...", end="", flush=True)
+            with ThreadPoolExecutor(max_workers=2) as executor:
+                futures = [
+                    executor.submit(self._ollama_generate, prompt, 0.8, 2048)
+                    for _ in range(2)
+                ]
+                answers = [f.result() for f in futures]
+            print(" ✓ Done", end="", flush=True)
         else:
             inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
             with torch.no_grad():
@@ -563,7 +610,7 @@ class V4Solver:
                 gen = seq[inputs.input_ids.shape[1]:]
                 answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
             del outputs
-            torch.cuda.empty_cache()
+            _empty_cache()
             
         boxed = [extract_boxed_answer(a) for a in answers]
         
@@ -592,13 +639,16 @@ class V4Solver:
             remaining = k_max - 2
             if remaining > 0:
                 if self.is_ollama:
-                    for idx in range(remaining):
-                        curr_idx = idx + 3
-                        print(f"\n       [Self-Consistency] Generating path {curr_idx}/{k_max}...", end="", flush=True)
-                        resp_text = self._ollama_generate(prompt, temperature=0.8, max_tokens=2048)
-                        print(" ✓ Done", end="", flush=True)
-                        answers.append(resp_text)
-                    print()
+                    from concurrent.futures import ThreadPoolExecutor
+                    print(f"\n       [Self-Consistency] Generating remaining {remaining} paths in parallel...", end="", flush=True)
+                    with ThreadPoolExecutor(max_workers=remaining) as executor:
+                        futures = [
+                            executor.submit(self._ollama_generate, prompt, 0.8, 2048)
+                            for _ in range(remaining)
+                        ]
+                        for f in futures:
+                            answers.append(f.result())
+                    print(" ✓ Done")
                 else:
                     with torch.no_grad():
                         outputs = self.model.generate(
@@ -615,8 +665,7 @@ class V4Solver:
                         answers.append(self.tokenizer.decode(gen, skip_special_tokens=True))
                     del inputs
                     del outputs
-                    torch.cuda.empty_cache()
-                    gc.collect()
+                    _empty_cache()
             
             k_used = k_max
             boxed = [extract_boxed_answer(a) for a in answers]
@@ -714,6 +763,5 @@ class V4Solver:
             continued = self.tokenizer.decode(gen, skip_special_tokens=True)
             del inputs
             del outputs
-            torch.cuda.empty_cache()
-            gc.collect()
+            _empty_cache()
             return partial_answer + "\nWait, let me double check this." + continued

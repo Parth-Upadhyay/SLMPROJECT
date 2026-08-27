@@ -61,19 +61,19 @@ class BayesianKOptimizer:
         print(f"\n{'='*60}")
         print(f"BAYESIAN K OPTIMIZATION")
         print(f"{'='*60}")
-        print(f"Search space: [3, 4, 6, 8]")
-        print(f"Total iterations: 8")
+        print(f"Search space: [3, 4]")
+        print(f"Total iterations: 4")
         print(f"Samples per iteration: {self.validation_samples}")
         print(f"Strategy: Gaussian Process (intelligent search)")
         print(f"{'='*60}\n")
         
         result = gp_minimize(
             func=self.objective,
-            dimensions=[Categorical([3, 4, 6, 8], name='k')],
-            n_calls=8,  # 8 total function evaluations
+            dimensions=[Categorical([3, 4], name='k')],
+            n_calls=4,  # 4 total function evaluations
             random_state=42,
             verbose=1,
-            n_initial_points=3
+            n_initial_points=2
         )
         
         optimal_k = result.x[0]
@@ -136,7 +136,7 @@ class BayesianKOptimizer:
     def save_results(self, optimal_k: int):
         output = {
             "method": "Bayesian Optimization (Gaussian Process)",
-            "search_space": [3, 4, 6, 8],
+            "search_space": [3, 4],
             "optimal_k": optimal_k,
             "total_iterations": len(self.iterations),
             "validation_samples_per_iteration": self.validation_samples,

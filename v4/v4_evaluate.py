@@ -20,9 +20,12 @@ def evaluate_v4(
     k_max: int = 3,
     prm_mode: str = "off",
     seed: int = 42,
-    test_name: str = "test"
+    test_name: str = "test",
+    k: int = None
 ):
     """Evaluate V4 with self-consistency and agreement-based health"""
+    if k is not None:
+        k_max = k
     
     print(f"\n{'='*60}")
     print(f"EVALUATING V4 (SELF-CONSISTENCY)")
