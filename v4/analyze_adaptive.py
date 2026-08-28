@@ -29,16 +29,31 @@ def mcnemar_test(y_true, y_pred1, y_pred2):
     return result.pvalue, table
 
 def load_traces(test_name, max_q=500):
-    traces_dir = Path(f"c:/Users/P/Documents/slmdrift/v4/results/traces/{test_name}")
+    traces_dir = Path("c:/Users/P/Documents/slmdrift/v4/results/traces")
     results = {}
-    if not traces_dir.exists():
+    
+    # Check if it's the baseline which is stored in a subdirectory
+    sub_dir = traces_dir / test_name
+    if sub_dir.exists() and sub_dir.is_dir():
+        for file in sub_dir.glob("*.json"):
+            with open(file, "r") as f:
+                data = json.load(f)
+                # handle "q000.json" or "q0.json"
+                q_str = file.stem.replace("q", "")
+                if q_str.isdigit():
+                    q_num = int(q_str)
+                    results[q_num] = data
         return results
         
-    for file in traces_dir.glob("*.json"):
+    # Otherwise check flat structure in traces_dir
+    for file in traces_dir.glob(f"{test_name}_q*.json"):
         with open(file, "r") as f:
             data = json.load(f)
-            q_num = int(file.stem.replace("q", ""))
-            results[q_num] = data
+            stem = file.stem
+            q_str = stem.replace(f"{test_name}_q", "")
+            if q_str.isdigit():
+                q_num = int(q_str)
+                results[q_num] = data
     return results
 
 def analyze():
@@ -52,15 +67,15 @@ def analyze():
         data[run] = load_traces(run)
         print(f"Loaded {len(data[run])} traces for {run}")
 
-    if not data["v4_k3_prm_off"] or not data["v4_k5_prm_off"]:
-        print("Waiting for runs to complete before full analysis...")
-        return
-
     # Find common questions
-    common_qs = set(data["v4_k3_prm_off"].keys()).intersection(data["v4_k5_prm_off"].keys())
+    common_qs = set(data["v4_k3_prm_off"].keys())
+    if data["v4_k5_prm_off"]:
+        common_qs = common_qs.intersection(data["v4_k5_prm_off"].keys())
     
-    for run in ["v4_k3_prm_off", "v4_k5_prm_off"]:
-        traces = [data[run][q] for q in common_qs]
+    for run in ["v4_k3_prm_off", "v4_k5_prm_off", "v4_final_phi4_mini"]:
+        if not data.get(run):
+            continue
+        traces = list(data[run].values())
         correct = sum(1 for t in traces if t.get("correct", False))
         total = len(traces)
         acc = correct / total * 100 if total else 0

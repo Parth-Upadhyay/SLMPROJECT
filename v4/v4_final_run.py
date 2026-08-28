@@ -45,11 +45,11 @@ def main():
     print(f"[FinalRun] ✓ Optimal k: {optimal_k}\n")
     
     # Run final evaluation
-    print(f"[FinalRun] Starting evaluation on 250 samples...")
-    print(f"[FinalRun] This will take ~3-4 hours...\n")
+    print(f"[FinalRun] Starting evaluation on 200 samples...")
+    print(f"[FinalRun] This will take some time...\n")
     
     results = evaluate_v4(
-        num_samples=250,
+        num_samples=200,
         k=optimal_k,
         test_name="final_v4_optimal"
     )
@@ -57,7 +57,7 @@ def main():
     # Save results
     print(f"[FinalRun] Saving results...")
     
-    results_path = Path("results/results_250_samples.json")
+    results_path = Path("results/results_200_samples.json")
     with open(results_path, "w") as f:
         json.dump(results, f, indent=2)
     

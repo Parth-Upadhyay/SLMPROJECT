@@ -69,6 +69,25 @@ def evaluate_v4(
     
     from tqdm import tqdm
     for i, sample in tqdm(enumerate(samples), total=num_samples, desc="Evaluating"):
+        trace_folder = Path("results") / "traces"
+        trace_folder.mkdir(parents=True, exist_ok=True)
+        trace_file = trace_folder / f"{test_name}_q{i}.json"
+        
+        # Resume capability: skip if already evaluated
+        if trace_file.exists():
+            try:
+                with open(trace_file, "r", encoding="utf-8") as f:
+                    cached = json.load(f)
+                correct += 1 if cached.get("correct") else 0
+                all_components["agreement_rate"].append(cached.get("agreement_rate", 0))
+                all_latencies.append(cached.get("latency_seconds", 0))
+                total_latency += cached.get("latency_seconds", 0)
+                results["results"].append(cached)
+                print(f"[{i+1:3d}/{num_samples}] {sample['question'][:60]}... (SKIPPED - Already Evaluated)")
+                continue
+            except Exception:
+                pass # If file is corrupted, re-evaluate
+                
         print(f"[{i+1:3d}/{num_samples}] {sample['question'][:60]}...", flush=True)
         
         import gc; gc.collect(); torch.cuda.empty_cache()

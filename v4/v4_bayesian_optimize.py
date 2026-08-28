@@ -8,8 +8,8 @@ from v4_evaluate import evaluate_v4
 import sys
 import io
 try:
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
-    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
 except Exception:
     pass
 
@@ -23,7 +23,7 @@ class BayesianKOptimizer:
         self.iterations = []
     
     def objective(self, params_list):
-        k = params_list[0]
+        k = int(params_list[0])
         
         print(f"\n{'='*60}")
         print(f"[Bayes] Iteration {len(self.iterations) + 1}")
@@ -76,7 +76,7 @@ class BayesianKOptimizer:
             n_initial_points=3
         )
         
-        optimal_k = result.x[0]
+        optimal_k = int(result.x[0])
         best_accuracy = -result.fun
         
         print(f"\n{'='*60}")
