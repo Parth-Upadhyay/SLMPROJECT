@@ -1,10 +1,10 @@
 import json
 from pathlib import Path
 import sys
-sys.path.append('c:/Users/P/Documents/slmdrift/v4')
+sys.path.append(str(Path(__file__).resolve().parent))
 from v4_evaluate import check_correctness
 
-traces = list(Path('c:/Users/P/Documents/slmdrift/v4/results/traces').glob('v4_k3_prm_off_q*.json'))
+traces = list((Path(__file__).resolve().parent / 'results' / 'traces').glob('v4_k3_prm_off_q*.json'))
 c = 0
 for f in traces:
     data = json.loads(f.read_text())

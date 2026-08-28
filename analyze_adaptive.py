@@ -29,7 +29,9 @@ def mcnemar_test(y_true, y_pred1, y_pred2):
     return result.pvalue, table
 
 def load_traces(test_name, max_q=500):
-    traces_dir = Path("c:/Users/P/Documents/slmdrift/v4/results/traces")
+    traces_dir = Path(__file__).resolve().parent / "results" / "traces"
+    if not traces_dir.exists():
+        traces_dir = Path("results/traces")
     results = {}
     
     # Check if it's the baseline which is stored in a subdirectory
