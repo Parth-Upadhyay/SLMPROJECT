@@ -1,0 +1,29 @@
+{
+  "sample_id": 443,
+  "dataset": "math500",
+  "question": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?",
+  "ground_truth": "45",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Identify the terms in the sequence\nWe have an arithmetic sequence with three terms: $3^2, x, 3^4$. \n\nStep 2: Find the common difference\nIn an arithmetic sequence, the difference between consecutive terms is constant. So, we need to find the difference between the second and first term, and also between the third and second term.\n\nStep 3: Calculate the common difference using the first two terms\nLet's denote the common difference as d. Then, $x - 3^2 = d$.\n\nStep 4: Calculate the common difference using the last two terms\nSimilarly, $3^4 - x = d$.\n\nStep 5: Set the two equations equal to each other\nSince d is the same in both cases, we can set the two equations equal to each other: $x - 3^2 = 3^4 - x$.\n\nStep 6: Solve for x\nSimplifying the equation: $x - 9 = 81 - x$.\nCombine like terms: $x + x = 81 + 9$.\nSimplify: $2x = 90$.\nDivide by 2: $x = 45$.\n\nThe answer is \\boxed{45}.",
+  "boxed_answers": [
+    "45",
+    "---",
+    "45",
+    "---",
+    "45"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 33.38914656639099,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "45",
+    "predicted_normalized": "45",
+    "gt_normalized": "45"
+  },
+  "error": null
+}

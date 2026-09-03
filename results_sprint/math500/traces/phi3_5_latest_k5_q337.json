@@ -1,0 +1,26 @@
+{
+  "sample_id": 337,
+  "dataset": "math500",
+  "question": "The product of three consecutive integers is 120. That product divided by the mean of the three integers is 24. What is the largest of the three consecutive integers?",
+  "ground_truth": "6",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: Let's represent the three consecutive integers as n, n+1 and n+2.\n\nStep 1: Set up the equation for the product of these three integers: n * (n + 1) * (n + 2) = 120\n\nStep 2: Simplify the equation: n^3 + 3n^2 + 2n - 120 = 0\n\nWe need to solve for n here. We notice that the equation is a cubic equation, and finding an integer solution can be done by trying different factors of 120.\n\nWe find that n=4 is a solution, because 4^3 + 3*4^2 + 2*4 - 120 = 64 + 48 + 8 - 120 = 0.\n\nSo the three consecutive integers are 4, 5, and 6.\n\nStep 3: To check, we multiply these three integers: 4 * 5 * 6 = 120. So, the numbers are correct.\n\nThe mean of these three integers (4+5+6)/3 = 5.\n\nStep 4: Divide the product by the mean: 120/5 = 24.\n\nSince this matches the given condition, we can be sure that these are the three integers.\n\nThe largest of these three integers is 6.\n\nThe answer is \\boxed{6}.\n",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.367411851882935,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

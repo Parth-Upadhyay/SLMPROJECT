@@ -1,0 +1,29 @@
+{
+  "sample_id": 349,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "ground_truth": "10080",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: In how many ways can 8 people be seated around a square table with 2 people on a side?\n\nSolution: We can think of the problem as arranging 8 people in a circle with 2 people on adjacent sides. First, we can treat the two adjacent sides as a \"bloc\" or a \"block\", which reduces the number of \"objects\" to arrange from 8 to 7 (the 7 \"blocs\" consisting of the 2 people on each side, plus the remaining 5 people).\n\nStep 1: There are 7! ways to arrange the 7 \"blocs\" in a circle.\n\nHowever, two configurations are considered equivalent if one is a rotation of another. This means that we need to divide the total number of arrangements by 4 (since a rotation of 90 degrees is equivalent to a rotation of -90 degrees, and we have a total of 360 degrees).\n\nStep 2: 7! = 5040\nStep 3: Divide by 4: 5040 / 4 = 1260\n\nThe answer is \\boxed{1260}\nWait, let me double check this.Question: In how many ways can 8 people be seated around a square table with 2 people on a side?\n\nSolution: We can think of the problem as arranging 8 people in a circle with 2 people on adjacent sides. First, we can treat the two adjacent sides as a \"bloc\" or a \"block\", which reduces the number of \"objects\" to arrange from 8 to 7 (the 7 \"blocs\" consisting of the 2 people on each side, plus the remaining 5 people).\n\nStep 1: There are 7! ways to arrange the 7 \"blocs\" in a circle.\n\nHowever, two configurations are considered equivalent if one is a rotation of another. This means that we need to divide the total number of arrangements by 4 (since a rotation of 90 degrees is equivalent to a rotation of -90 degrees, and we have a total of 360 degrees).\n\nStep 2: 7! = 5040\nStep 3: Divide by 4: 5040 / 4 = 1260\n\nThe answer is \\boxed{1260}",
+  "boxed_answers": [
+    "2520",
+    "40320",
+    "180",
+    "1260",
+    "1260"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 53.242916107177734,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1260",
+    "predicted_normalized": "1260",
+    "gt_normalized": "10080"
+  },
+  "error": null
+}

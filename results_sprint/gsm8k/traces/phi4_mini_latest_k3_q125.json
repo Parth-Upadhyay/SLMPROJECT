@@ -1,0 +1,25 @@
+{
+  "sample_id": 125,
+  "dataset": "gsm8k",
+  "question": "Julia was preparing for a dinner party at her house, where she intended to serve stew.  She noticed that she was out of plastic spoons, so she bought a new package of spoons.  Later, her husband also bought a package of 5 new spoons and gave them to Julia.  While Julia was making the stew, she used three of the spoons to sample her stew.  Later, when she went to set the table, she had a total of 12 spoons.  How many spoons were in the package that Julia bought?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Julia initially bought a package of spoons.\n2. Her husband bought another package with 5 spoons and gave them to her.\n3. She used 3 spoons to sample her stew.\n4. After using 3 spoons, she had a total of 12 spoons left.\n\nWe need to determine the number of spoons Julia initially bought.\n\nLet \\( x \\) be the number of spoons in the package that Julia bought.\n\nFrom the problem, we can write the equation:\n\n\\[ x + 5 - 3 = 12 \\]\n\nThis simplifies to:\n\n\\[ x + 2 = 12 \\]\n\nTo isolate \\( x \\), subtract 2 from both sides:\n\n\\[ x = 12 - 2 \\]\n\n\\[ x = 10 \\]\n\nSo, Julia initially bought 10 spoons.\n\nThe answer is \\(\\boxed{10}\\).",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.76552653312683,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

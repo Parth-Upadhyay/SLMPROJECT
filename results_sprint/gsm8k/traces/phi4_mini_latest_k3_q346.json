@@ -1,0 +1,25 @@
+{
+  "sample_id": 346,
+  "dataset": "gsm8k",
+  "question": "Jenny buys 1 bag of cookies a week.  The bag has 36 cookies and she puts 4 cookies in her son's lunch box 5 days a week.  Her husband eats 1 cookie a day for 7 days.  Jenny eats the rest of the cookies.  How many cookies does Jenny eat?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Jenny buys 1 bag of cookies a week which contains 36 cookies.\n2. Jenny puts 4 cookies in her son's lunch box 5 days a week. So, the total number of cookies in her son's lunch box for 5 days is:\n   \\[\n   4 \\text{ cookies/day} \\times 5 \\text{ days} = 20 \\text{ cookies}\n   \\]\n3. Her husband eats 1 cookie a day for 7 days. So, the total number of cookies her husband eats in a week is:\n   \\[\n   1 \\text{ cookie/day} \\times 7 \\text{ days} = 7 \\text{ cookies}\n   \\]\n4. The total number of cookies consumed by her son and her husband is:\n   \\[\n   20 \\text{ cookies} + 7 \\text{ cookies} = 27 \\text{ cookies}\n   \\]\n5. The total number of cookies Jenny buys a week is 36. To find out how many cookies Jenny eats, we subtract the total number consumed by her son and husband from the total number of cookies:\n   \\[\n   36 \\text{ cookies} - 27 \\text{ cookies} = 9 \\text{ cookies}\n   \\]\n\nTherefore, Jenny eats \\(\\boxed{9}\\) cookies.",
+  "boxed_answers": [
+    "9",
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.739130973815918,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

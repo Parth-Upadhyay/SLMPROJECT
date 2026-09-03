@@ -1,0 +1,25 @@
+{
+  "sample_id": 330,
+  "dataset": "gsm8k",
+  "question": "A customer\u2019s loyalty card at a store gives them rewards of $1 off their next purchase for every $20 they spend. Their last shopping trip, they spent $80. This shopping trip, they spent $43, used their rewards, and applied a coupon that took twice the amount of rewards off the price. How many dollars did the customer pay on this shopping trip?",
+  "ground_truth": "31",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution: \n\nFirst, let's calculate the rewards earned from the first shopping trip. The customer spent $80, and they get $1 off for every $20 spent. \n\nStep 1: Calculate the total rewards earned.\nAmount spent = $80\nRewards earned = $80 / $20 = $4\n\nNow, let's calculate the total rewards to use for the second shopping trip.\n\nStep 2: Calculate the rewards to use.\nRewards earned from the first trip = $4\n\nNext, we determine how much discount to apply to the second shopping trip using these rewards.\n\nStep 3: Calculate the discount from the rewards.\nDiscount from rewards = $4\n\nIn addition to this discount, the customer used a coupon that took twice the amount of rewards off the price.\n\nStep 4: Calculate the coupon discount.\nCoupon discount = 2 * $4 = $8\n\nNow, let's calculate the total discount the customer received during the second shopping trip.\n\nStep 5: Calculate the total discount.\nTotal discount = Discount from rewards + Coupon discount\nTotal discount = $4 + $8 = $12\n\nFinally, let's calculate how much the customer paid after applying the total discount.\n\nStep 6: Calculate the final amount paid.\nOriginal price of the second shopping trip = $43\nTotal discount = $12\nFinal amount paid = Original price - Total discount\nFinal amount paid = $43 - $12 = $31\n\nThe customer paid \\boxed{31} dollars on this shopping trip.",
+  "boxed_answers": [
+    "31",
+    "31"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.466454029083252,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31",
+    "ground_truth_clean": "31"
+  },
+  "error": null
+}

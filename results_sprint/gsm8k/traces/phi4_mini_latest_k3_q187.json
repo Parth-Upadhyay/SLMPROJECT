@@ -1,0 +1,26 @@
+{
+  "sample_id": 187,
+  "dataset": "gsm8k",
+  "question": "Mandy owes Benedict $100. They agreed to have monthly interest of 2%. If Mandy was able to pay it after 3 months, how much should she give to Benedict?",
+  "ground_truth": "106",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much Mandy owes after 3 months with a 2% monthly interest, we'll calculate the total amount step-by-step using the formula for compound interest.\n\nThe formula for compound interest is:\n\\[ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} \\]\n\nHowever, since the interest is compounded monthly and we want to know the amount after a certain number of months, we can modify the formula as follows:\n\\[ A = P (1 + r)^t \\]\n\nWhere:\n- \\( P \\) is the principal amount (initial amount owed), which is $100.\n- \\( r \\) is the monthly interest rate (2% or 0.02).\n- \\( t \\) is the time in months, which is 3 months.\n\nStep 1: Identify the values.\n- \\( P = 100 \\)\n- \\( r = 0.02 \\)\n- \\( t = 3 \\)\n\nStep 2: Substitute the values into the formula.\n\\[ A = 100 (1 + 0.02)^3 \\]\n\nStep 3: Calculate the expression inside the parentheses.\n\\[ 1 + 0.02 = 1.02 \\]\n\nStep 4: Raise 1.02 to the power of 3.\n\\[ (1.02)^3 = 1.061208 \\]\n\nStep 5: Multiply the result by 100.\n\\[ A = 100 \\times 1.061208 = 106.1208 \\]\n\nSo, Mandy should give Benedict \\(\\boxed{106.12}\\) after 3 months.",
+  "boxed_answers": [
+    "106.1208",
+    "106.12",
+    "106.12"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 46.98660945892334,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "106.12",
+    "ground_truth_clean": "106"
+  },
+  "error": null
+}

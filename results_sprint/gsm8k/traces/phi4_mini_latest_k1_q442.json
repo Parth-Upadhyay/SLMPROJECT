@@ -1,0 +1,24 @@
+{
+  "sample_id": 442,
+  "dataset": "gsm8k",
+  "question": "When Marcus wakes up, his house is 40 degrees. He spends 3 hours baking, and every hour the oven is on it raises the house's temperature by 5 degrees. Then Marcus opens a window for 30 minutes, and the house cools down 2 degrees for every 10 minutes the window is open. What is the house's final temperature?",
+  "ground_truth": "49",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Marcus wakes up with the house at 40 degrees.\n2. He spends 3 hours baking, and every hour the oven raises the temperature by 5 degrees.\n\nFirst, calculate the total increase in temperature due to the oven:\n- Increase per hour = 5 degrees\n- Total increase for 3 hours = 3 hours * 5 degrees/hour = 15 degrees\n\nAdd this increase to the initial temperature:\n- Initial temperature = 40 degrees\n- Increase due to oven = 15 degrees\n- Temperature after baking = 40 degrees + 15 degrees = 55 degrees\n\n3. Marcus then opens a window for 30 minutes, and the house cools down 2 degrees for every 10 minutes the window is open.\n\nFirst, calculate the total decrease in temperature due to the window:\n- Cooling rate = 2 degrees per 10 minutes\n- Total cooling time = 30 minutes\n- Number of 10-minute intervals in 30 minutes = 30 minutes / 10 minutes = 3 intervals\n- Total decrease in temperature = 3 intervals * 2 degrees/interval = 6 degrees\n\nSubtract this decrease from the temperature after baking:\n- Temperature after baking = 55 degrees\n- Decrease due to window = 6 degrees\n- Final temperature = 55 degrees - 6 degrees = 49 degrees\n\nThe house's final temperature is \\boxed{49} degrees.",
+  "boxed_answers": [
+    "49"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.726006269454956,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "49",
+    "ground_truth_clean": "49"
+  },
+  "error": null
+}

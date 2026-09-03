@@ -1,0 +1,25 @@
+{
+  "sample_id": 460,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. Find the measure of $\\angle STR$ in degrees.\n\n[asy]\npair P,Q,R,SS,T;\nQ = (0,0);\nR = (1,0);\nP = (1.1,0.5);\nSS = 0.6*P;\nT = R + 0.6*(P-R);\ndraw(T--SS--P--R--Q--SS);\nlabel(\"$P$\",P,N);\nlabel(\"$S$\",SS,NW);\nlabel(\"$Q$\",Q,S);\nlabel(\"$R$\",R,S);\nlabel(\"$T$\",T,ENE);\n[/asy]",
+  "ground_truth": "75^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. We need to find the measure of $\\angle STR$ in degrees.\n\nStep 1: Since $\\overline{ST}\\parallel\\overline{QR}$, we know that corresponding angles are congruent. Therefore, $\\angle Q = \\angle S$.\n\nStep 2: We also know that the sum of the interior angles of a triangle is $180^\\circ$. Let's call the measure of $\\angle STR$ as $x$. Then, we can write the equation:\n\n$x + 40 + 35 = 180$\n\nStep 3: Simplify the equation:\n\n$x + 75 = 180$\n\nStep 4: Subtract 75 from both sides:\n\n$x = 105$\n\nTherefore, the measure of $\\angle STR$ is $105^\\circ$.\n\nThe answer is \\boxed{105}",
+  "boxed_answers": [
+    "105"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.961846590042114,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "105",
+    "predicted_normalized": "105",
+    "gt_normalized": "75"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 385,
+  "dataset": "math500",
+  "question": "Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.",
+  "ground_truth": "22",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution:\nStep 1: Kathy wants to withdraw half of her $300 in British pounds and half in euros. So, she withdraws $150 in each currency.\n\nStep 2: Convert dollars to pounds. Given 1 pound = 1.64 USD, $150 / 1.64 = 91.40 pounds (rounded to two decimal places).\n\nStep 3: Convert dollars to euros. Given 1 euro = 1.32 USD, $150 / 1.32 = 113.64 euros (rounded to two decimal places).\n\nStep 4: Find the difference between euros and pounds in Kathy's withdrawal. So, 113.64 euros - 91.40 pounds = 22.24 euros.\n\nStep 5: Round to the nearest whole number. Hence, the difference is approximately 22.\n\nThe answer is \\boxed{22}.\nWait, let me double check this.\nLet's reevaluate the calculation carefully:\n\nStep 1: Kathy withdraws $150 in British pounds and $150 in euros.\n\nStep 2: Convert dollars to pounds. Given 1 pound = 1.64 USD, $150 / 1.64 = 91.46 pounds (rounded to two decimal places).\n\nStep 3: Convert dollars to euros. Given 1 euro = 1.32 USD, $150 / 1.32 = 113.93 euros (rounded to two decimal places).\n\nStep 4: Now, find the difference between euros and pounds. So, 113.93 euros - 91.46 pounds = 22.47.\n\nStep 5: Since we are asked for the difference rounded to the nearest whole number, we round 22.47 to 22.\n\nThe correct answer is still \\boxed{22}, but now I have confirmed that the calculation is accurate. The initial answer provided was indeed correct.\n\nThe answer is: 22.",
+  "boxed_answers": [
+    "23",
+    "24",
+    "22",
+    "22",
+    "0"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 129.61206316947937,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

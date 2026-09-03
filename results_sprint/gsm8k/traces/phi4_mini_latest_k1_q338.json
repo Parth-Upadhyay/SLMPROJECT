@@ -1,0 +1,24 @@
+{
+  "sample_id": 338,
+  "dataset": "gsm8k",
+  "question": "A class of 200 students is split into 3 groups such that 2 of them are equal in number and the last one (which is the smallest) is 10 less than each of the other groups. How many students are in this (smallest) group?",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of students in each of the two equal groups as \\( x \\). According to the problem, the smallest group has \\( x - 10 \\) students.\n\nThe total number of students in the class is 200. Therefore, we can set up the following equation:\n\n\\[ x + x + (x - 10) = 200 \\]\n\nSimplify and solve for \\( x \\):\n\n\\[ 2x + (x - 10) = 200 \\]\n\\[ 2x + x - 10 = 200 \\]\n\\[ 3x - 10 = 200 \\]\n\\[ 3x = 210 \\]\n\\[ x = 70 \\]\n\nSo, each of the two equal groups has 70 students. The smallest group has:\n\n\\[ x - 10 = 70 - 10 = 60 \\]\n\nThe number of students in the smallest group is \\(\\boxed{60}\\).",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.311030149459839,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "60",
+    "ground_truth_clean": "60"
+  },
+  "error": null
+}

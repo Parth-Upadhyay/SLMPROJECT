@@ -1,0 +1,25 @@
+{
+  "sample_id": 409,
+  "dataset": "math500",
+  "question": "The asymptotes of a hyperbola are $y = 2x - 3$ and $y = 17 - 2x.$  Also, the hyperbola passes through the point $(4,7).$  Find the distance between the foci of the hyperbola.",
+  "ground_truth": "2 \\sqrt{5}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the equation of the hyperbola and then use it to find the distance between the foci.\n\nStep 1: Find the intersection of the asymptotes to find the center of the hyperbola.\n\nThe intersection of the asymptotes can be found by setting the two equations equal to each other:\n\n2x - 3 = 17 - 2x\n\nStep 2: Solve for x:\n\n4x = 20\n\nx = 5\n\nStep 3: Substitute x into one of the asymptote equations to find y:\n\ny = 2(5) - 3\ny = 7\n\nSo, the center of the hyperbola is (5, 7).\n\nStep 4: Find the standard form of the hyperbola equation.\n\nThe slopes of the asymptotes are 2 and -2, so the standard form of the hyperbola equation is:\n\n\\frac{(y-k)^2}{a^2} - \\frac{(x-h)^2}{b^2} = 1\n\nwhere (h, k) is the center of the hyperbola.\n\nStep 5: Find the values of a and b.\n\nThe slopes of the asymptotes are 2 and -2, so the ratio of a to b is 2:1. Let's say a = 2x and b = x. We can substitute the point (4, 7) into the equation to find the value of x:\n\n\\frac{(7-7)^2}{(2x)^2} - \\frac{(4-5)^2}{x^2} = 1\n\nStep 6: Simplify the equation:\n\n0 - \\frac{1}{x^2} = 1\n\nStep 7: Solve for x:\n\nx^2 = 1\n\nx = 1\n\nStep 8: Find the values of a and b:\n\na = 2x = 2(1) = 2\nb = x = 1\n\nStep 9: Find the value of c.\n\nc^2 = a^2 + b^2\nc^2 = 2^2 + 1^2\nc^2 = 5\nc = sqrt(5)\n\nStep 10: Find the distance between the foci.\n\nThe distance between the foci is 2c:\n\n2c = 2(sqrt(5))\n\nThe answer is \\boxed{2\\sqrt{5}}.",
+  "boxed_answers": [
+    "2\\sqrt{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.77319836616516,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2\\sqrt{5}",
+    "predicted_normalized": "2\\sqrt{5}",
+    "gt_normalized": "2 \\sqrt{5}"
+  },
+  "error": null
+}

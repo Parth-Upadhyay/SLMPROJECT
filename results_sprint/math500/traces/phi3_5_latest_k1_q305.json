@@ -1,0 +1,25 @@
+{
+  "sample_id": 305,
+  "dataset": "math500",
+  "question": "If $\\frac{\\sqrt{2x}}{\\sqrt{3x-1}}=\\frac32$, solve for $x$. Express your answer in simplest fractional form.",
+  "ground_truth": "\\frac9{19}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to solve for x.\nStep 1: Cross-multiply to get rid of the fraction: 2x = 3/2 * (sqrt(3x-1))\nStep 2: Multiply both sides by 2 to simplify: 4x = 3 * sqrt(3x-1)\nStep 3: Square both sides to remove the square root: (4x)^2 = (3 * sqrt(3x-1))^2\nStep 4: Simplify: 16x^2 = 9(3x-1)\nStep 5: Expand and simplify: 16x^2 = 27x - 9\nStep 6: Rearrange to form a quadratic equation: 16x^2 - 27x + 9 = 0\n\nNow, we solve this quadratic equation.\n\nStep 7: Factor the quadratic equation: (16x^2 - 16x) + (-x + 9) = 0\nStep 8: Factor by grouping: 16x(x - 1) - 1(x - 1) = 0\nStep 9: Factor out the common factor: (16x - 1)(x - 1) = 0\n\nSetting each factor equal to zero gives the solutions:\n\n16x - 1 = 0 => x = 1/16\nx - 1 = 0 => x = 1\n\nThe solutions are x = 1/16 and x = 1. However, we need to check these solutions in the original equation to ensure they are valid.\n\nChecking x = 1/16:\n\n$\\frac{\\sqrt{2*(1/16)}}{\\sqrt{3*(1/16)-1}} = \\frac{\\sqrt{1/8}}{\\sqrt{-5/8}}$\n\nSince the square root of a negative number is not a real number, x = 1/16 is not a valid solution.\n\nChecking x = 1:\n\n$\\frac{\\sqrt{2*1}}{\\sqrt{3*1-1}} = \\frac{\\sqrt{2}}{\\sqrt{2}} = 1$\n\nSo, x = 1 is a valid solution.\n\nThe answer is \\boxed{1}.",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.325233697891235,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "\\frac{9}{19}"
+  },
+  "error": null
+}

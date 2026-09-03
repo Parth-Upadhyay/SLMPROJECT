@@ -1,0 +1,25 @@
+{
+  "sample_id": 78,
+  "dataset": "gsm8k",
+  "question": "Vincent can buy flowers in packages of 3 for $2.50 or in packages of 2 for $1. How much money does he save by buying 18 flowers at the better price?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\nFirst, calculate the cost per flower for each package option:\n- The package of 3 flowers costs $2.50. Therefore, the cost per flower is \\( \\frac{2.50}{3} = \\frac{5}{6} \\approx 0.8333 \\) dollars per flower.\n- The package of 2 flowers costs $1.00. Therefore, the cost per flower is \\( \\frac{1.00}{2} = 0.50 \\) dollars per flower.\n\nNext, we need to determine the total cost for 18 flowers with each package option:\n- For 18 flowers with the package of 3 flowers at approximately 0.8333 dollars per flower: \\( 18 \\times 0.8333 = 15 \\) dollars.\n- For 18 flowers with the package of 2 flowers at 0.50 dollars per flower: \\( 18 \\times 0.50 = 9 \\) dollars.\n\nNow, calculate the savings by buying 18 flowers at the better price:\n- Savings = Total cost at the package of 3 flowers - Total cost at the package of 2 flowers = 15 dollars - 9 dollars = 6 dollars.\n\nThe answer is \\boxed{6} dollars.",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.441039562225342,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

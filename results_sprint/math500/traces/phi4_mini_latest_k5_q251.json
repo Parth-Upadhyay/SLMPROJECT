@@ -1,0 +1,23 @@
+{
+  "sample_id": 251,
+  "question": "Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nNote that if the first car turns left and the second goes straight, this is considered different from the first car going straight and the second car turning left. In other words, the cars are distinguishable, but pull up to the intersection in a fixed order.",
+  "predicted_answer": "To find the number of ways to arrange six cars into three distinct lanes (left-turn, straight-going, and right-turn) with each lane occupied by at least one car, we can use the principle of counting partitions of a set with restrictions.\n\nStep 1: Distribute the six cars into three lanes such that each lane has at least one car.\nWe can use the \"stars and bars\" method with a restriction to solve this problem.\n\nFirst, let\u2019s consider distributing 3 cars among 2 remaining lanes (after placing 1 car in each lane). This ensures that all three lanes are occupied. We'll use the principle of inclusion-exclusion for this:\n\n- Total ways to distribute 6 cars into 3 lanes without restriction is \\(3^6\\).\n- Subtract cases where at least one lane is empty. For one lane empty, 2 lanes are used: \\(2^6\\) ways per lane. There are 3 such lanes, so subtract \\(3 \\times 2^6\\).\n- Add back cases where at least 2 lanes are empty (only 1 lane is used): \\(1^6 = 1\\) way for each lane. There are 3 such lanes, so add back \\(3 \\times 1\\).\n\nSo, the number of valid distributions (where no lane is empty) is:\n\\[\n3^6 - 3 \\times 2^6 + 3 \\times 1^6 = 729 - 3 \\times 64 + 3 \\times 1 = 729 - 192 + 3 = 540.\n\\]\n\nStep 2: Calculate the number of permutations for each valid distribution.\nEach way of distributing the cars into lanes corresponds to a permutation of six distinct cars into three groups.\n\nWe can use multinomial coefficients to count the ways of distributing 6 cars into 3 groups of sizes \\(k_1, k_2, k_3\\) (where \\(k_1 + k_2 + k_3 = 6\\)). The number of ways to assign each car to a lane given a particular distribution is given by the multinomial coefficient:\n\n\\[\n\\frac{6!}{k_1! \\cdot k_2! \\cdot k_3!}\n\\]\n\nWe need to sum this over all valid partitions of 6 cars into 3 non-zero groups. The valid partitions (summing to 6 and each part greater than 0) are:\n\n1. (1, 1, 4)\n2. (1, 2, 3)\n\nNow calculate each case:\n\n- (1, 1, 4): The number of ways to assign cars is \\(\\frac{6!}{1! \\cdot 1! \\cdot 4!} = \\frac{720}{1 \\cdot 1 \\cdot 24} = 30\\)\n- (1, 2, 3): The number of ways to assign cars is \\(\\frac{6!}{1! \\cdot 2! \\cdot 3!} = \\frac{720}{1 \\cdot 2 \\cdot 6} = 60\\)\n\nSumming these counts:\n\\[\n30 + 60 = 90\n\\]\n\nThus, the total number of ways the cars can stack up with all three lanes occupied is:\n\n\\[\n\\boxed{540}\n\\]",
+  "ground_truth": "540",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "539",
+    "540",
+    "120",
+    "540",
+    "540"
+  ],
+  "latency_seconds": 135.77495956420898
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 183,
+  "dataset": "math500",
+  "question": "If we write $\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}}$ in the form $\\dfrac{a\\sqrt{2} + b\\sqrt{3}}{c}$ such that $a$, $b$, and $c$ are positive integers and $c$ is as small as possible, then what is $a+b+c$?",
+  "ground_truth": "23",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to simplify the given expression and rewrite it in the desired form.\n\nStep 1: Simplify the given expression\n$\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}}$\n\nWe can simplify each term separately:\n\n$\\sqrt{2}+\\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}^2 + 1}{\\sqrt{2}} = \\frac{2+1}{\\sqrt{2}} = \\frac{3}{\\sqrt{2}}$\n\n$\\sqrt{3} + \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}^2 + 1}{\\sqrt{3}} = \\frac{3+1}{\\sqrt{3}} = \\frac{4}{\\sqrt{3}}$\n\nNow, we can rewrite the expression as:\n\n$\\frac{3}{\\sqrt{2}} + \\frac{4}{\\sqrt{3}}$\n\nStep 2: Rationalize the denominators\n\nWe can rationalize the denominators by multiplying each term by the conjugate of its denominator:\n\n$\\frac{3}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{3\\sqrt{2}}{2}$\n\n$\\frac{4}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{4\\sqrt{3}}{3}$\n\nNow, we can rewrite the expression as:\n\n$\\frac{3\\sqrt{2}}{2} + \\frac{4\\sqrt{3}}{3}$\n\nStep 3: Find a common denominator\n\nWe can find a common denominator for the two terms:\n\n$2 \\cdot 3 = 6$\n\nNow, we can rewrite the expression as:\n\n$\\frac{3\\sqrt{2} \\cdot 3}{6} + \\frac{4\\sqrt{3} \\cdot 2}{6}$\n\n$= \\frac{9\\sqrt{2}}{6} + \\frac{8\\sqrt{3}}{6}$\n\n$= \\frac{9\\sqrt{2} + 8\\sqrt{3}}{6}$\n\nStep 4: Identify a, b, and c\n\nWe can identify a, b, and c as:\n\na = 9\n\nb = 8\n\nc = 6\n\nStep 5: Find a + b + c\n\nNow, we can find a + b + c:\n\na + b + c = 9 + 8 + 6\n\n$= 23$\n\nThe answer is $\\boxed{23}$.",
+  "boxed_answers": [
+    "15 + \\sqrt{6}",
+    "23",
+    "23",
+    "9+8+6=23",
+    "19"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 125.3744592666626,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "23",
+    "predicted_normalized": "23",
+    "gt_normalized": "23"
+  },
+  "error": null
+}

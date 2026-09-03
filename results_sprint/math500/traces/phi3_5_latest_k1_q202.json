@@ -1,0 +1,25 @@
+{
+  "sample_id": 202,
+  "dataset": "math500",
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "ground_truth": "\\frac{2}{3}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: This is a conditional probability problem. We can break it down into two scenarios:\n\nScenario 1: Alice wins on her first turn.\nStep 1: The probability of Alice getting heads on her first turn is 1/2.\n\nScenario 2: Alice doesn't win on her first turn, and Bob doesn't win on his turn.\nStep 1: The probability of Alice not getting heads on her first turn is 1/2.\nStep 2: The probability of Bob not getting tails on his turn is also 1/2.\nStep 3: The combined probability of both events happening is (1/2) * (1/2) = 1/4.\nStep 4: Since Alice's turn comes again after Bob's unsuccessful turn, we multiply this probability by 1/2 (the probability of Alice getting heads on her next turn), which gives (1/4) * (1/2) = 1/8.\n\nThe total probability of Alice winning is the sum of the probabilities of these two scenarios:\n\nP(Alice wins) = P(Alice wins on first turn) + P(Alice doesn't win on first turn and Bob doesn't win on his turn)\n= 1/2 + 1/8 = 5/8\n\nThe answer is \\boxed{\\frac{5}{8}}\n\n\n",
+  "boxed_answers": [
+    "\\frac{5}{8}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.09967064857483,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{5}{8}",
+    "predicted_normalized": "\\frac{5}{8}",
+    "gt_normalized": "\\frac{2}{3}"
+  },
+  "error": null
+}

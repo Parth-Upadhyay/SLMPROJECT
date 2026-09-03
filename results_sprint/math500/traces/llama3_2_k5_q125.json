@@ -1,0 +1,26 @@
+{
+  "sample_id": 125,
+  "dataset": "math500",
+  "question": "Evaluate $\\lceil (3.6)^2 \\rceil - ( \\lceil 3.6 \\rceil ) ^2$.",
+  "ground_truth": "-3",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Evaluate the square of 3.6\n(3.6)^2 = 12.96\n\nStep 2: Find the ceiling of 3.6\n\\lceil 3.6 \\rceil = 4\n\nStep 3: Find the ceiling of the square of 3.6\n\\lceil (3.6)^2 \\rceil = \\lceil 12.96 \\rceil = 13\n\nStep 4: Calculate the expression\n\\lceil (3.6)^2 \\rceil - ( \\lceil 3.6 \\rceil ) ^2 = 13 - 16 = -3\n\nThe answer is \\boxed{-3}",
+  "boxed_answers": [
+    "-3",
+    "-3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.210567474365234,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-3",
+    "predicted_normalized": "-3",
+    "gt_normalized": "-3"
+  },
+  "error": null
+}

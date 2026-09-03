@@ -1,0 +1,24 @@
+{
+  "sample_id": 41,
+  "dataset": "gsm8k",
+  "question": "The great dragon, Perg, sat high atop mount Farbo, breathing fire upon anything within a distance of 1000 feet.  Polly could throw the gold javelin, the only known weapon that could sleigh the dragon, for a distance of 400 feet, well within the reach of the dragon's flames.  But when Polly held the sapphire gemstone, she could throw the javelin three times farther than when not holding the gemstone. If holding the gemstone, how far outside of the reach of the dragon's flames could Polly stand and still hit the dragon with the gold javelin?",
+  "ground_truth": "200",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how far Polly can throw the gold javelin when holding the sapphire gemstone and then compare that distance to the dragon's reach.\n\n1. First, we know Polly can throw the gold javelin 400 feet without holding the gemstone.\n2. When holding the sapphire gemstone, Polly can throw the javelin three times farther than without holding the gemstone.\n\nLet's calculate the new distance Polly can throw the javelin when holding the gemstone:\n\\[ \\text{New distance} = 3 \\times 400 \\text{ feet} = 1200 \\text{ feet} \\]\n\n3. The dragon's reach is 1000 feet.\n\nNow, we need to find out how far outside of the dragon's reach Polly can stand and still hit the dragon with the gold javelin when holding the gemstone:\n\\[ \\text{Distance outside the dragon's reach} = 1200 \\text{ feet} - 1000 \\text{ feet} = 200 \\text{ feet} \\]\n\nTherefore, Polly can stand 200 feet outside of the reach of the dragon's flames and still hit the dragon with the gold javelin when holding the sapphire gemstone.\n\nThe final answer is \\boxed{200 \\text{ feet}}.",
+  "boxed_answers": [
+    "200 \\text{ feet}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.558566331863403,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "200",
+    "ground_truth_clean": "200"
+  },
+  "error": null
+}

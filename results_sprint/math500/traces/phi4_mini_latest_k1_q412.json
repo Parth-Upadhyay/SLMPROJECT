@@ -1,0 +1,25 @@
+{
+  "sample_id": 412,
+  "dataset": "math500",
+  "question": "Let $P(x)$ be a quadratic polynomial with real coefficients satisfying $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real  numbers $x$, and suppose $P(11) = 181$. Find $P(16)$.",
+  "ground_truth": "406",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find a quadratic polynomial \\( P(x) \\) that fits within the given bounds for all real numbers \\( x \\) and satisfies \\( P(11) = 181 \\). Let's denote \\( P(x) \\) as \\( P(x) = ax^2 + bx + c \\).\n\nGiven the inequalities:\n\\[ x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3 \\]\n\nWe know that \\( P(x) \\) must lie between these two quadratic functions for all \\( x \\). Therefore, the coefficients of \\( P(x) \\) must lie between the corresponding coefficients of the bounding quadratics.\n\nComparing the coefficients:\n- For \\( x^2 \\): \\( 1 \\le a \\le 2 \\)\n- For \\( x \\): \\( -2 \\le b \\le -4 \\)\n- For the constant term: \\( 2 \\le c \\le 3 \\)\n\nWe also know that \\( P(11) = 181 \\). Substituting \\( x = 11 \\) into \\( P(x) \\):\n\\[ P(11) = a(11)^2 + b(11) + c = 121a + 11b + c = 181 \\]\n\nWe need to find \\( a \\), \\( b \\), and \\( c \\) that satisfy this equation and the inequalities for the coefficients. Let's try to find suitable values for \\( a \\), \\( b \\), and \\( c \\).\n\nFirst, let's test \\( a = 1.5 \\) (a value between 1 and 2):\n\\[ 121(1.5) + 11b + c = 181 \\]\n\\[ 181.5 + 11b + c = 181 \\]\n\\[ 11b + c = -0.5 \\]\n\nNext, let's test \\( b = -3 \\) (a value between -2 and -4):\n\\[ 11(-3) + c = -0.5 \\]\n\\[ -33 + c = -0.5 \\]\n\\[ c = 32.5 \\]\n\nHowever, \\( c = 32.5 \\) is not within the range \\( 2 \\le c \\le 3 \\). Therefore, we need to adjust our values for \\( a \\), \\( b \\), and \\( c \\).\n\nLet's try \\( a = 1.75 \\):\n\\[ 121(1.75) + 11b + c = 181 \\]\n\\[ 211.75 + 11b + c = 181 \\]\n\\[ 11b + c = -30.75 \\]\n\nNext, let's test \\( b = -3.5 \\):\n\\[ 11(-3.5) + c = -30.75 \\]\n\\[ -38.5 + c = -30.75 \\]\n\\[ c = 7.75 \\]\n\nAgain, \\( c = 7.75 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.25 \\):\n\\[ 121(1.25) + 11b + c = 181 \\]\n\\[ 151.25 + 11b + c = 181 \\]\n\\[ 11b + c = 29.75 \\]\n\nNext, let's test \\( b = -2.5 \\):\n\\[ 11(-2.5) + c = 29.75 \\]\n\\[ -27.5 + c = 29.75 \\]\n\\[ c = 57.25 \\]\n\nAgain, \\( c = 57.25 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.25 \\) and \\( b = -2 \\):\n\\[ 121(1.25) + 11(-2) + c = 181 \\]\n\\[ 151.25 - 22 + c = 181 \\]\n\\[ 129.25 + c = 181 \\]\n\\[ c = 51.75 \\]\n\nAgain, \\( c = 51.75 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.5 \\) and \\( b = -3 \\):\n\\[ 121(1.5) + 11(-3) + c = 181 \\]\n\\[ 181.5 - 33 + c = 181 \\]\n\\[ 148.5 + c = 181 \\]\n\\[ c = 32.5 \\]\n\nAgain, \\( c = 32.5 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.75 \\) and \\( b = -3.5 \\):\n\\[ 121(1.75) + 11(-3.5) + c = 181 \\]\n\\[ 211.75 - 38.5 + c = 181 \\]\n\\[ 173.25 + c = 181 \\]\n\\[ c = 7.75 \\]\n\nAgain, \\( c = 7.75 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.25 \\) and \\( b = -2.5 \\):\n\\[ 121(1.25) + 11(-2.5) + c = 181 \\]\n\\[ 151.25 - 27.5 + c = 181 \\]\n\\[ 123.75 + c = 181 \\]\n\\[ c = 57.25 \\]\n\nAgain, \\( c = 57.25 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.5 \\) and \\( b = -2 \\):\n\\[ 121(1.5) + 11(-2) + c = 181 \\]\n\\[ 181.5 - 22 + c = 181 \\]\n\\[ 159.5 + c = 181 \\]\n\\[ c = 21.5 \\]\n\nAgain, \\( c = 21.5 \\) is not within the range \\( 2 \\le c \\le 3 \\). We need to find values that fit within the constraints.\n\nLet's try \\( a = 1.75 \\) and \\( b = -3 \\):\n\\[ 121(1.75) + 11(-3) + c = 181 \\]\n\\[ 211.75 - 33 + c = 181 \\]\n\\[ 178.75 + c = 181 \\]\n\\[ c = 2.25 \\]\n\nNow, we have \\( a = 1.75 \\), \\( b = -3 \\), and \\( c = 2.25 \\), which fit within the constraints. Therefore, the polynomial \\( P(x) = 1.75x^2 - 3x + 2.25 \\).\n\nFinally, we need to find \\( P(16) \\):\n\\[ P(16) = 1.75(16)^2 - 3(16) + 2.25 \\]\n\\[ P(16) = 1.75(256) - 48 + 2.25 \\]\n\\[ P(16) = 448 - 48 + 2.25 \\]\n\\[ P(16) = 402.25 \\]\n\nThe answer is \\boxed{402.25}.",
+  "boxed_answers": [
+    "402.25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 94.31480836868286,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "402.25",
+    "predicted_normalized": "402.25",
+    "gt_normalized": "406"
+  },
+  "error": null
+}

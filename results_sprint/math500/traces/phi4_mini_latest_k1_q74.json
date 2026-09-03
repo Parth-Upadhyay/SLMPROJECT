@@ -1,0 +1,15 @@
+{
+  "sample_id": 74,
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "predicted_answer": "To simplify the given expression, let's break it down step by step.\n\nStep 1: Rewrite the expression in terms of sine and cosine.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1/\\cos x}{\\sin x} - \\frac{\\sin x}{\\cos x}\\]\n\nStep 2: Simplify the fraction.\n\\[\\frac{1/\\cos x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1}{\\cos x \\sin x} - \\frac{\\sin x}{\\cos x}\\]\n\nStep 3: Find a common denominator.\nThe common denominator is $\\cos x \\sin x$.\n\\[\\frac{1}{\\cos x \\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1 - \\sin^2 x}{\\cos x \\sin x}\\]\n\nStep 4: Use the Pythagorean identity, $\\sin^2 x + \\cos^2 x = 1$, to rewrite $1 - \\sin^2 x$.\n\\[\\frac{1 - \\sin^2 x}{\\cos x \\sin x} = \\frac{\\cos^2 x}{\\cos x \\sin x}\\]\n\nStep 5: Simplify the expression.\n\\[\\frac{\\cos^2 x}{\\cos x \\sin x} = \\frac{\\cos x}{\\sin x}\\]\n\nStep 6: Rewrite the expression using cotangent, $\\cot x = \\frac{\\cos x}{\\sin x}$.\n\\[\\frac{\\cos x}{\\sin x} = \\cot x\\]\n\nSo, the simplified expression is $\\boxed{\\cot x}$.\n\nThe answer is: \\cot x",
+  "boxed_answer": "\\cot x",
+  "ground_truth": "\\cot x",
+  "correct": true,
+  "latency_seconds": 19.01041889190674,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

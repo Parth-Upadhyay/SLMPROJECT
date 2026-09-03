@@ -1,0 +1,27 @@
+{
+  "sample_id": 402,
+  "dataset": "math500",
+  "question": "A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?",
+  "ground_truth": "1 - 12i",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We can rotate a complex number $z$ by an angle $\\theta$ in the clockwise direction by multiplying it by $e^{-i\\theta}$. In this case, we want to rotate the complex number $3$ by $90^\\circ$ in the clockwise direction, so we need to multiply it by $e^{-i\\pi/2}$.\n\nFirst, we need to find the value of $e^{-i\\pi/2}$. We know that $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$, so we can write:\n\n$e^{-i\\pi/2} = \\cos(-\\pi/2) + i\\sin(-\\pi/2)$\n\nSince $\\cos(-\\theta) = \\cos(\\theta)$ and $\\sin(-\\theta) = -\\sin(\\theta)$, we have:\n\n$e^{-i\\pi/2} = \\cos(\\pi/2) - i\\sin(\\pi/2)$\n\nWe know that $\\cos(\\pi/2) = 0$ and $\\sin(\\pi/2) = 1$, so:\n\n$e^{-i\\pi/2} = 0 - i(1) = -i$\n\nNow, we can multiply $3$ by $e^{-i\\pi/2}$ to get the resulting complex number:\n\n$3 \\cdot e^{-i\\pi/2} = 3 \\cdot (-i) = -3i$\n\nThe answer is $\\boxed{-3i}$.\nWait, let me double check this.Question: A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?\n\nSolution: We can rotate a complex number $z$ by an angle $\\theta$ in the clockwise direction by multiplying it by $e^{-i\\theta}$. In this case, we want to rotate the complex number $3$ by $90^\\circ$ in the clockwise direction, so we need to multiply it by $e^{-i\\pi/2}$.\n\nFirst, we need to find the value of $e^{-i\\pi/2}$. We know that $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$, so we can write:\n\n$e^{-i\\pi/2} = \\cos(-\\pi/2) + i\\sin(-\\pi/2)$\n\nSince $\\cos(-\\theta) = \\cos(\\theta)$ and $\\sin(-\\theta) = -\\sin(\\theta)$, we have:\n\n$e^{-i\\pi/2} = \\cos(\\pi/2) - i\\sin(\\pi/2)$\n\nWe know that $\\cos(\\pi/2) = 0$ and $\\sin(\\pi/2) = 1$, so:\n\n$e^{-i\\pi/2} = 0 - i(1) = -i$\n\nNow, we can multiply $3$ by $e^{-i\\pi/2}$ to get the resulting complex number:\n\n$3 \\cdot e^{-i\\pi/2} = 3 \\cdot (-i) = -3i$\n\nHowever, we are rotating around $-4 - 5i$ and multiplying by $e^{-i\\pi/2}$. To get the correct result, we need to translate the complex number to the origin, perform the rotation, and then translate it back.\n\nThe translation to the origin is given by subtracting $-4 - 5i$ from $3$, which gives us:\n\n$3 - (-4 - 5i) = 3 + 4 + 5i = 7 + 5i$\n\nNow we can multiply by $e^{-i\\pi/2} = -i$:\n\n$(7 + 5i) \\cdot (-i) = -7i - 5i^2$\n\nSince $i^2 = -1$, we have",
+  "boxed_answers": [
+    "-3i",
+    "-1 + 7i",
+    "5 - 12i"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 47.143733739852905,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-3i",
+    "predicted_normalized": "-3i",
+    "gt_normalized": "1 - 12i"
+  },
+  "error": null
+}

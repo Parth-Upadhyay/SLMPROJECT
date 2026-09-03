@@ -1,0 +1,25 @@
+{
+  "sample_id": 196,
+  "dataset": "gsm8k",
+  "question": "200 pounds of carrots are to be distributed to 40 restaurants in a certain city. Each restaurant is to receive 2 pounds of carrots. How many pounds of carrots will not be used?",
+  "ground_truth": "120",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine how many pounds of carrots are distributed to the restaurants and then subtract that from the total amount of carrots available.\n\nFirst, let's find out how many pounds of carrots are distributed to all the restaurants.\n\nEach restaurant receives 2 pounds of carrots, and there are 40 restaurants.\n\nTotal pounds of carrots distributed = Number of restaurants * Pounds per restaurant\n= 40 restaurants * 2 pounds per restaurant\n= 80 pounds\n\nNext, we need to find out how many pounds of carrots will not be used.\n\nTotal pounds of carrots available = 200 pounds\nPounds of carrots distributed = 80 pounds\n\nPounds of carrots not used = Total pounds of carrots - Pounds of carrots distributed\n= 200 pounds - 80 pounds\n= 120 pounds\n\nThe answer is \\boxed{120}.",
+  "boxed_answers": [
+    "120",
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.222469329833984,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "120",
+    "ground_truth_clean": "120"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 62,
+  "dataset": "math500",
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "ground_truth": "4",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the smallest positive real number $C$ such that the inequality holds for all two-dimensional vectors $\\bold{v}$. We can start by analyzing the given matrix and its effect on a general two-dimensional vector $\\bold{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$.\n\nStep 1: Multiply the matrix by the vector:\n\n$\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix}$\n\nStep 2: Find the magnitude of the resulting vector:\n\n$\\|\\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix}\\| = \\sqrt{(2x + 3y)^2 + (-2y)^2} = \\sqrt{4x^2 + 12xy + 9y^2 + 4y^2} = \\sqrt{4x^2 + 12xy + 13y^2}$\n\nStep 3: Set up the inequality:\n\n$\\sqrt{4x^2 + 12xy + 13y^2} \\le C\\sqrt{x^2 + y^2}$\n\nStep 4: To find the smallest positive real number $C$, we need to find the maximum value of the ratio of the magnitudes:\n\n$\\frac{\\sqrt{4x^2 + 12xy + 13y^2}}{\\sqrt{x^2 + y^2}}$\n\nStep 5: To simplify the expression, we can divide both the numerator and denominator by $\\sqrt{x^2 + y^2}$:\n\n$\\frac{\\sqrt{(4x^2 + 12xy + 13y^2)/(x^2 + y^2)}}$\n\nStep 6: Notice that the expression inside the square root is a sum of squares:\n\n$\\sqrt{\\frac{4(x^2 + 3xy) + 13y^2}{x^2 + y^2}}$\n\nStep 7: To find the maximum value of the expression, we can use the Cauchy-Schwarz inequality:\n\n$(x^2 + 3xy + 13y^2)(1^2 + 0^2) \\ge (x + 3y)^2$\n\nStep 8: Simplify the inequality:\n\n$x^2 + 3xy + 13y^2 \\ge x^2 + 6xy + 9y^2$\n\nStep 9: Subt0001tract $x^2 + 6xy + 9y^2$ from both sides:\n\n7y^2 - 3xy \\ge 0\n\nStep 10: Factor out a y:\n\ny(7y - 3x) \\ge 0\n\nStep 11: The inequality holds when both factors are non-negative or non-positive. Since we are looking for the smallest positive real number $C$, we consider the case when both factors are non-negative:\n\n$y \\ge 0$ and $7y - 3x \\ge 0$\n\nStep 12: Solve for $y$ in terms of $x$:\n\n$y \\ge \\frac{3}{7}x$\n\nStep 13: Substitute this expression for $y$ back into the original ratio:\n\n$\\frac{\\sqrt{(4x^2 + 12x(\\frac{3}{7}x) + 13(\\frac{3}{7}x)^2)}}{\\sqrt{x^2 + (\\frac{3}{7}x)^2}}$\n\nStep 14: Simplify the expression:\n\n$\\frac{\\sqrt{(4x^2 + \\frac{36}{7}x^2 + \\frac{27}{49}x^2)}}{\\sqrt{(49/49)x^2 + (\\frac{9}{49}x^2)}} = \\frac{\\sqrt{\\frac{295}{49}x^2}}{\\sqrt{\\frac{58}{49}x^2}}$\n\nStep 15: Simplify further:\n\n$\\frac{\\sqrt{295}}{\\sqrt{58}} = \\sqrt{\\frac{295}{58}}$\n\nThe smallest positive real number $C$ for which the inequality holds for all two-dimensional vectors $\\bold{v}$ is $\\boxed{\\sqrt{\\frac{295}{58}}}$.\n\nNote: The final answer is given in its simplest radical form.",
+  "boxed_answers": [
+    "\\sqrt{\\frac{295}{58}}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 66.31707787513733,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{\\frac{295}{58}}",
+    "predicted_normalized": "\\sqrt{\\frac{295}{58}}",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

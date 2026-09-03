@@ -1,0 +1,24 @@
+{
+  "sample_id": 386,
+  "dataset": "gsm8k",
+  "question": "To have the car for the weekend, Wilson's report card needs to show that he received 80 or higher in his math class.  His math grade is calculated by the average of 5 test scores.  On those tests, he received: 65, 94, 81, 86 and 74.  What is his current math grade?",
+  "ground_truth": "80",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find Wilson's current math grade, we need to calculate the average of his 5 test scores. The formula for the average is:\n\n\\[\n\\text{Average} = \\frac{\\text{Sum of all scores}}{\\text{Number of scores}}\n\\]\n\nStep 1: Sum the scores.\n\\[\n65 + 94 + 81 + 86 + 74 = 400\n\\]\n\nStep 2: Divide the sum by the number of scores.\n\\[\n\\text{Average} = \\frac{400}{5} = 80\n\\]\n\nWilson's current math grade is \\boxed{80}.",
+  "boxed_answers": [
+    "80"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.14821982383728,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "80",
+    "ground_truth_clean": "80"
+  },
+  "error": null
+}

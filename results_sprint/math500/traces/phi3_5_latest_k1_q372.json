@@ -1,0 +1,25 @@
+{
+  "sample_id": 372,
+  "dataset": "math500",
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "ground_truth": "90^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the given information.\nWe have an isosceles right triangle, where $AD = BD = CD$ and $\\angle BCA = 40^\\circ$.\n\nStep 2: Understand the properties of an isosceles right triangle.\nIn an isosceles right triangle, the two legs are equal, and the angles opposite these legs are also equal.\n\nStep 3: Determine the measure of $\\angle BAC$.\nSince $\\angle BCA = 40^\\circ$, and $\\angle BCA$ and $\\angle BAC$ are opposite the equal legs, they must be equal.\n\nThe answer is \\boxed{40^\\circ}.\n\nNote: The given diagram and information suggest that $\\angle BAC$ and $\\angle BCA$ are not the angles we are interested in. Instead, we are interested in the angle at vertex A, which is opposite the hypotenuse BC. In an isosceles right triangle, the angles at the base are each $45^\\circ$, and the right angle is $90^\\circ$. Therefore, the measure of $\\angle BAC$ is $45^\\circ$.\n\nThe answer is \\boxed{45^\\circ}.\n\n\n",
+  "boxed_answers": [
+    "45^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.301120042800903,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "45^\\circ",
+    "predicted_normalized": "45",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

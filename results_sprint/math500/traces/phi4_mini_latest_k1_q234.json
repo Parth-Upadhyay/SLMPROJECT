@@ -1,0 +1,15 @@
+{
+  "sample_id": 234,
+  "question": "Let $f$ be the function defined by $f(x) = x^3 - 49x^2 + 623x - 2015,$ and let $g(x) = f(x + 5).$  Compute the sum of the roots of $g.$",
+  "predicted_answer": "First, let's find the roots of $f(x)$ by factoring it, if possible. Notice that $f(x)$ is a cubic polynomial, so it may have up to three real roots. Let's see if we can factor by grouping or by using the Rational Root Theorem.\n\nThe Rational Root Theorem tells us that any rational root of $f(x)$ must be a divisor of the constant term (2015) divided by a divisor of the leading coefficient (1). Since 2015 is not a product of small primes raised to powers (it's $5 \\times 13 \\times 31$), and assuming we don't have a calculator, we can't easily test all possible rational roots. However, we can check some small integers by trial and error.\n\nLet's try $x = 7$:\n$f(7) = 7^3 - 49 \\cdot 7^2 + 623 \\cdot 7 - 2015 = 343 - 2401 + 4311 - 2015 = 0$\nSo, $x = 7$ is a root of $f(x)$.\n\nNow, let's try to factor $f(x)$ by dividing it by $(x - 7)$:\n$f(x) = (x - 7)(x^2 - 42x + 289)$\n\nThe quadratic factor can be factored further:\n$x^2 - 42x + 289 = (x - 17)(x - 14)$\n\nSo, the roots of $f(x)$ are $x = 7, 14, 17$.\n\nNow, let's find the roots of $g(x)$ by using the transformation $x = y - 5$. If $x = a$ is a root of $f(x)$, then $y = a + 5$ is a root of $g(y)$.\n\nSo, the roots of $g(x)$ are $x = 7 + 5 = 12, 14 + 5 = 19, 17 + 5 = 22$.\n\nThe sum of the roots of $g(x)$ is $12 + 19 + 22 = 53$.\n\nTherefore, the sum of the roots of $g(x)$ is $\\boxed{53}$.",
+  "boxed_answer": "53",
+  "ground_truth": "34",
+  "correct": false,
+  "latency_seconds": 23.78114914894104,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

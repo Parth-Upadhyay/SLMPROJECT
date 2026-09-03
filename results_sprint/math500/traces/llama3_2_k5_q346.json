@@ -1,0 +1,29 @@
+{
+  "sample_id": 346,
+  "dataset": "math500",
+  "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+  "ground_truth": "66",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Cube both sides of the equation to eliminate the cube root\nCube both sides of the equation to eliminate the cube root: $(\\sqrt[3]{x^2 - 4x + 4})^3 = 16^3$\nStep 2: Simplify both sides of the equation\nSimplify both sides of the equation: $x^2 - 4x + 4 = 4096$\n\nStep 3: Subtract 4096 from both sides\nSubtract 4096 from both sides: $x^2 - 4x + 4 - 4096 = 4096 - 4096$\nStep 4: Simplify\nSimplify: $x^2 - 4x - 4092 = 0$\n\nStep 5: Use the quadratic formula to solve for $x$\nUse the quadratic formula to solve for $x$: $x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-4092)}}{2(1)}$\nStep 6: Simplify\nSimplify: $x = \\frac{4 \\pm \\sqrt{16 + 16368}}{2}$\nStep 7: Further simplify\nFurther simplify: $x = \\frac{4 \\pm \\sqrt{16384}}{2}$\nStep 8: Simplify\nSimplify: $x = \\frac{4 \\pm 128}{2}$\n\nStep 9: Solve for both values of x\nSolve for both values of x: $x = \\frac{4 + 128}{2} = 66$ or $x = \\frac{4 - 128}{2} = -62$\n\nSince we are looking for the positive value of $x$, the solution is $x = \\boxed{66}$",
+  "boxed_answers": [
+    "66",
+    "0",
+    "66",
+    "x = 66",
+    "No solution"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 54.727410078048706,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "66",
+    "predicted_normalized": "66",
+    "gt_normalized": "66"
+  },
+  "error": null
+}

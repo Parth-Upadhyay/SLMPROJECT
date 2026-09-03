@@ -1,0 +1,26 @@
+{
+  "sample_id": 2,
+  "dataset": "math500",
+  "question": "If $f(x) = \\frac{3x-2}{x-2}$, what is the value of $f(-2) +f(-1)+f(0)$? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we will substitute -2, -1, and 0 into the function and evaluate.\n\nFirst, we will evaluate f(-2):\n\nWe need to isolate f(x).\nStep 1: Substitute -2 for x in the original function: f(-2) = (3(-2) - 2) / (-2 - 2) = (-6 - 2) / -4 = -8 / -4 = 2\n\nNext, we will evaluate f(-1):\n\nStep 1: Substitute -1 for x in the original function: f(-1) = (3(-1) - 2) / (-1 - 2) = (-3 - 2) / -3 = -5 / -3 = 5/3\n\nFinally, we will evaluate f(0):\n\nStep 1: Substitute 0 for x in the original function: f(0) = (3(0) - 2) / (0 - 2) = (-2) / -2 = 1\n\nNow that we have the values of f(-2), f(-1), and f(0), we can find the sum:\n\nf(-2) + f(-1) + f(0) = 2 + 5/3 + 1 = 2 + 5/3 + 3/3\nCombine like terms: 2 + 8/3 = (2*3)/3 + 8/3 = 6/3 + 8/3 = 14/3\n\nThe answer is \\boxed{\\frac{14}{3}}",
+  "boxed_answers": [
+    "\\frac{14}{3}",
+    "\\frac{14}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.94407296180725,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{14}{3}",
+    "predicted_normalized": "\\frac{14}{3}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

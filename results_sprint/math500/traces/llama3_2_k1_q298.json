@@ -1,0 +1,25 @@
+{
+  "sample_id": 298,
+  "dataset": "math500",
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}),$ we can use the properties of the cross product.\n\nStep 1: Expand the cross product using the distributive property:\n$(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 \\mathbf{b} \\times 3 \\mathbf{c} + 2 \\mathbf{b} \\times \\mathbf{a} - \\mathbf{a} \\times 3 \\mathbf{c} - \\mathbf{a} \\times \\mathbf{a}$\n\nStep 2: Simplify the expression:\n$= 6 \\mathbf{b} \\times \\mathbf{c} + 2 \\mathbf{b} \\times \\mathbf{a} - 3 \\mathbf{a} \\times \\mathbf{c} - 0$ (since $\\mathbf{a} \\times \\mathbf{a} = 0$)\n\nStep 3: Substitute the given values for the cross products:\n$= 6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix} + 2 \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix} - 3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}$\n\nStep 4: Perform the scalar multiplication and addition:\n$= \\begin{pmatrix} 6 \\\\ -42 \\\\ 108 \\end{pmatrix} + \\begin{pmatrix} 12 \\\\ -14 \\\\ 6 \\end{pmatrix} - \\begin{pmatrix} 12 \\\\ 21 \\\\ 6 \\end{pmatrix}$\n\nStep 5: Perform the vector addition and subtraction:\n$= \\begin{pmatrix} 6 + 12 - 12 \\\\ -42 - 14 - 21 \\\\ 108 + 6 - 6 \\end{pmatrix}$\n\nStep 6: Simplify the expression:\n$= \\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}$\n\nThe answer is \\boxed{\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}}",
+  "boxed_answers": [
+    "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.426304578781128,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}"
+  },
+  "error": null
+}

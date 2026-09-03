@@ -1,0 +1,15 @@
+{
+  "sample_id": 307,
+  "question": "What is the range of the function $y=\\log_2 (\\sqrt{\\sin x})$ for $0^\\circ< x < 180^\\circ$?",
+  "predicted_answer": "To solve this, let us first consider the domain of $\\sin x$. For $0^\\circ< x < 180^\\circ$, $\\sin x$ takes values from 0 to 1 (both inclusive). However, since the square root is not defined for negative numbers, we ignore the interval where $\\sin x$ is negative (i.e., $90^\\circ < x < 180^\\circ$), leaving us with $0^\\circ \\le x \\le 90^\\circ$. Now, consider the function $\\sqrt{\\sin x}$. For $0^\\circ \\le x \\le 90^\\circ$, $\\sqrt{\\sin x}$ takes values from 0 to 1 (both inclusive).\n\nNext, we consider the range of $\\log_2 (\\sqrt{\\sin x})$. Since $\\sqrt{\\sin x}$ takes values from 0 to 1, the logarithm of such values will take on negative values (as the logarithm base 2 of any positive number less than 1 is negative). Thus, the range of $y=\\log_2 (\\sqrt{\\sin x})$ for $0^\\circ< x < 180^\\circ$ is $\\boxed{(-\\infty, 0]}$. Note that we exclude 0 because $\\log_2 (0)$ is undefined and $\\sqrt{\\sin x}$ is not equal to 0 for any $x$ in the interval $0^\\circ < x < 90^\\circ$.",
+  "boxed_answer": "(-\\infty, 0]",
+  "ground_truth": "(-\\infty, 0]",
+  "correct": true,
+  "latency_seconds": 15.419328689575195,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

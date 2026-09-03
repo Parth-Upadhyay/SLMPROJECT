@@ -1,0 +1,25 @@
+{
+  "sample_id": 456,
+  "dataset": "gsm8k",
+  "question": "In a set of magicians cards, there are 15 red cards, and 60% more green cards. Yellow cards are as many, as the sum of red and green cards. How many cards of all mentioned colors are there?",
+  "ground_truth": "78",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Determine the number of green cards.\n   - We know there are 15 red cards.\n   - Green cards are 60% more than the number of red cards.\n   - To find 60% of 15:\n     \\( 0.60 \\times 15 = 9 \\)\n   - Therefore, the number of green cards is:\n     \\( 15 + 9 = 24 \\)\n\n2. Find the number of yellow cards.\n   - Yellow cards are as many as the sum of red and green cards.\n   - Sum of red and green cards:\n     \\( 15 + 24 = 39 \\)\n   - So, there are 39 yellow cards.\n\n3. Calculate the total number of cards of all mentioned colors.\n   - Red cards: 15\n   - Green cards: 24\n   - Yellow cards: 39\n   - Total number of cards:\n     \\( 15 + 24 + 39 = 78 \\)\n\nThe final answer is \\boxed{78}.",
+  "boxed_answers": [
+    "78",
+    "78"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.103564500808716,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "78",
+    "ground_truth_clean": "78"
+  },
+  "error": null
+}

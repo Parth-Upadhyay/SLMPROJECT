@@ -1,0 +1,26 @@
+{
+  "sample_id": 319,
+  "dataset": "math500",
+  "question": "In the equation $|x-4| -10 = 2$, what is the product of all possible values of $x$?",
+  "ground_truth": "-128",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to isolate x.\nStep 1: Add 10 to both sides: $|x-4| = 2 + 10 = 12$\nStep 2: Split the equation into two cases:\nCase 1: $x - 4 = 12$\nCase 2: $x - 4 = -12$\nStep 3: Solve for x in each case:\nCase 1: x = 12 + 4 = 16\nCase 2: x = -12 + 4 = -8\nStep 4: Find the product of all possible values of x:\nProduct = 16 * (-8) = -128\n\nThe answer is \\boxed{-128}",
+  "boxed_answers": [
+    "-128",
+    "-128"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 13.550640106201172,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-128",
+    "predicted_normalized": "-128",
+    "gt_normalized": "-128"
+  },
+  "error": null
+}

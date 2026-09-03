@@ -1,0 +1,24 @@
+{
+  "sample_id": 491,
+  "dataset": "gsm8k",
+  "question": "Jaime places eggs on the tray. Each tray can hold 24 eggs. If he has 64 eggs and 2 trays, how many eggs won't he be able to place on the tray?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many eggs Jaime can place on the trays and then find out how many eggs won't fit.\n\nStep 1: Calculate the total capacity of the 2 trays.\nEach tray can hold 24 eggs, so 2 trays can hold:\n\\[ 24 \\text{ eggs/tray} \\times 2 \\text{ trays} = 48 \\text{ eggs} \\]\n\nStep 2: Determine how many eggs won't fit on the trays.\nJaime has 64 eggs, and the trays can hold 48 eggs. Therefore, the number of eggs that won't fit is:\n\\[ 64 \\text{ eggs} - 48 \\text{ eggs} = 16 \\text{ eggs} \\]\n\nThe answer is \\boxed{16}.",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.364879608154297,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

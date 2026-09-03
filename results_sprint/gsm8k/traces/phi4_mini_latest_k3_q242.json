@@ -1,0 +1,25 @@
+{
+  "sample_id": 242,
+  "dataset": "gsm8k",
+  "question": "Mike was a pen pal with 5 people.  He stopped being penpals with 2 of them.  They each send 2 letters a week that are 5 pages long.  He responds in kind.  He can write a page every 6 minutes.  How many hours does he spend writing a week?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Mike was originally a pen pal with 5 people and then stopped being penpals with 2 of them, leaving him with 3 pen pals.\n2. Each of these pen pals sends 2 letters a week, and each letter is 5 pages long. So, Mike receives 3 pen pals * 2 letters each = 6 letters a week. Each letter is 5 pages long, so he receives 6 letters * 5 pages per letter = 30 pages a week.\n3. Mike responds to each letter in kind, which means he also writes 30 pages a week for his responses.\n4. Mike writes a page every 6 minutes. To find out how long he spends writing a week, we first need to calculate the total number of minutes he spends writing in a week for 30 pages. Since he writes one page in 6 minutes, for 30 pages, he would spend 30 pages * 6 minutes per page = 180 minutes.\n5. There are 60 minutes in an hour, so to convert minutes to hours, we divide by 60. Therefore, Mike spends 180 minutes / 60 minutes per hour = 3 hours a week writing.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.84654927253723,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

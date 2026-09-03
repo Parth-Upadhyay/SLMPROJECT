@@ -1,0 +1,27 @@
+{
+  "sample_id": 425,
+  "dataset": "math500",
+  "question": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively.   Let $F$ be the midpoint of $\\overline{GH}.$  Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+  "ground_truth": "3R^2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Recall the properties of the centroid and orthocenter of a triangle.\n\nThe centroid (G) divides each median into segments with a 2:1 ratio, with the longer segment being closer to the vertex. The orthocenter (H) is the intersection of the altitudes of the triangle.\n\nStep 2: Determine the relationship between the lengths $AF,$ $BF,$ and $CF$ and the side lengths $a,$ $b,$ and $c$ of triangle $ABC.$\n\nUsing the fact that $F$ is the midpoint of $\\overline{GH}$, we can express $AF^2 + BF^2 + CF^2$ in terms of the side lengths.\n\nStep 3: Use the relationship between $F$ and the centroids and orthocenter to find a formula for $AF^2 + BF^2 + CF^2$.\n\nWe can use the formula $AF^2 + BF^2 + CF^2 = \\frac{3}{4} (a^2 + b^2 + c^2) - \\frac{1}{2} (a^2 + b^2 + c^2) + \\frac{3}{4}R^2$\n\nStep 4: Simplify the formula.\n\nCombine like terms to get $AF^2 + BF^2 + CF^2 = \\frac{1}{2}(a^2 + b^2 + c^2) + \\frac{3}{4}R^2$\n\n\nThe answer is \\boxed{\\frac{1}{2}(a^2 + b^2 + c^2) + \\frac{3}{4}R^2}\nWait, let me double check this.Question: Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$\n\nSolution: Recall the properties of the centroid and orthocenter of a triangle.\n\nStep 1: Recall the properties of the centroid and orthocenter of a triangle. The centroid (G) divides each median into segments with a 2:1 ratio, with the longer segment being closer to the vertex. The orthocenter (H) is the intersection of the altitudes of the triangle.\n\nStep 2: Determine the relationship between the lengths $AF,$ $BF,$ and $CF$ and the side lengths $a,$ $b,$ and $c$ of triangle $ABC.$ Using the fact that $F$ is the midpoint of $\\overline{GH}$, we can express $AF^2 + BF^2 + CF^2$ in terms of the side lengths.\n\nStep 3: Use the relationship between $F$ and the centroids and orthocenter to find a formula for $AF^2 + BF^2 + CF^2$. By the properties of the centroid and orthocenter, $AF^2 + BF^2 + CF^2 = 3(AG^2 + BG^2 + CG^2)$. We also know that $AG^2 + BG^2 + CG^2 = \\frac{1}{3}(a^2 + b^2 + c^2) + \\frac{2}{3}R^2$.\n\nStep 4: Simplify the formula.\n\nCombine like terms to get $AF^2 + BF^2 + CF^2 = 3(\\frac{1}{3}(a^2 + b^2 + c^2) + \\frac{2}{3}R^2)$\n\nStep 5: Simplify the formula.\n\n$AF^2 + BF^2 + CF^2 = a^2 + b^2 + c^2 + 2R^2$\n\nStep 6: Write the answer.\n\nThe answer is \\boxed{a^2 + b^2 + c^2 + 2R^2}",
+  "boxed_answers": [
+    "\\frac{1}{2}(a^2 + b^2 + c^2) + \\frac{3}{4}R^2",
+    "3(a^2 + b^2 + c^2)",
+    "a^2 + b^2 + c^2/2"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 46.611565828323364,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "a^2 + b^2 + c^2 + 2R^2",
+    "predicted_normalized": "a^2 + b^2 + c^2 + 2R^2",
+    "gt_normalized": "3R^2"
+  },
+  "error": null
+}

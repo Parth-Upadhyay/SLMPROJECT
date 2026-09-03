@@ -1,0 +1,15 @@
+{
+  "sample_id": 204,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be distinct complex numbers such that $|a| = |b| = |c| = |d| = 1$ and $a + b + c + d = 0.$  Find the maximum value of\n\\[|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|.\\]",
+  "predicted_answer": "We start by noting that since $|a| = |b| = |c| = |d| = 1$, $a, b, c, d$ lie on the unit circle in the complex plane. We can write $a = e^{i\\theta_1}$, $b = e^{i\\theta_2}$, $c = e^{i\\theta_3}$, and $d = e^{i\\theta_4}$ for some real numbers $\\theta_1, \\theta_2, \\theta_3, \\theta_4$. We also know that $a + b + c + d = 0$.\n\nFrom this, we can deduce that the sum of the vectors represented by $a, b, c, d$ in the complex plane is zero. In other words, the vectors sum to a closed polygon. This implies that the vectors $a, b, c, d$ can be seen as forming a quadrilateral in the complex plane whose vertices lie on the unit circle.\n\nSince the vectors sum to zero, we can pair them up such that the sum of each pair is also a complex number on the unit circle. For example, $(a + b)$, $(c + d)$, $(a + c)$, $(a + d)$, $(b + c)$, and $(b + d)$ are all complex numbers on the unit circle.\n\nWe want to find the maximum value of $|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|$. Notice that this expression is the product of six complex numbers on the unit circle. We can rewrite this product as a product of magnitudes and arguments:\n\n$$|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|$$\n\nSince each factor is on the unit circle, the magnitude of each factor is 1. Therefore, the magnitude of the product is simply the product of the magnitudes:\n\n$$|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = |(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)| = 1^6 = 1$$\n\nTherefore, the maximum value of $|(a + b)(a + c)(a + d)(b + c)(b + d)(c + d)|$ is $\\boxed{1}$.\n\nThe answer is: 1",
+  "boxed_answer": "1",
+  "ground_truth": "0",
+  "correct": false,
+  "latency_seconds": 31.318971157073975,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

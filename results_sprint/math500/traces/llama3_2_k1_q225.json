@@ -1,0 +1,25 @@
+{
+  "sample_id": 225,
+  "dataset": "math500",
+  "question": "What is the value of $$\n(3x-2)(4x+1)-(3x-2)4x+1\n$$ when $x=4$?",
+  "ground_truth": "11",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: Expand the left side of the equation using the distributive property:\n(3x-2)(4x+1) = 12x^2 + 3x - 8x - 2 = 12x^2 - 5x - 2\n\nStep 2: Rewrite the equation with the expanded left side:\n12x^2 - 5x - 2 - (3x-2)4x - 1\n\nStep 3: Distribute the -1 to the terms inside the parentheses:\n12x^2 - 5x - 2 - 12x^2 + 8x - 2 - 1\n\nStep 4: Combine like terms:\n12x^2 - 12x^2 - 5x + 8x - 2 - 2 - 1\n= 3x - 5\n\nStep 5: Substitute x = 4 into the simplified equation:\n3(4) - 5\n= 12 - 5\n= 7\n\nThe answer is \\boxed{7}.",
+  "boxed_answers": [
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.50631833076477,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

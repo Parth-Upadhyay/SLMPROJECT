@@ -1,0 +1,25 @@
+{
+  "sample_id": 102,
+  "dataset": "math500",
+  "question": "Factor the expression $ab+5b+2a+10$.",
+  "ground_truth": "(a+5)(b+2)",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo factor the expression $ab+5b+2a+10$, we can use the method of grouping.\n\nStep 1: Group the terms with common factors:\n$(ab + 2a) + (5b + 10)$\n\nStep 2: Factor out the common factors in each group:\n$a(b + 2) + 5(b + 2)$\n\nStep 3: Notice that the expression now has a common binomial factor $(b + 2)$. We can factor this out:\n$(a + 5)(b + 2)$\n\nThe factored expression is $(a + 5)(b + 2)$.\n\nThe answer is \\boxed{(a + 5)(b + 2)}.\n\nThe answer is: (a + 5)(b + 2)",
+  "boxed_answers": [
+    "(a + 5)(b + 2)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.253333806991577,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(a + 5)(b + 2)",
+    "predicted_normalized": "(a + 5)(b + 2)",
+    "gt_normalized": "(a+5)(b+2)"
+  },
+  "error": null
+}

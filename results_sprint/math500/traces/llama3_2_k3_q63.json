@@ -1,0 +1,26 @@
+{
+  "sample_id": 63,
+  "dataset": "math500",
+  "question": "Let\n\\[x^8 + 3x^4 - 4 = p_1(x) p_2(x) \\dotsm p_k(x),\\]where each non-constant polynomial $p_i(x)$ is monic with integer coefficients, and cannot be factored further over the integers.  Compute $p_1(1) + p_2(1) + \\dots + p_k(1).$",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given a polynomial expression that can be factored into irreducible polynomials over the integers. \n\nStep 1: \nThe given polynomial can be written as $x^8 + 3x^4 - 4 = (x^4 + ax^2 + 1)(x^4 + bx^2 + 1)$.\n\nStep 2: \nNow we need to determine the values of a and b such that the product of the two polynomials is equal to the original polynomial. Expanding the product, we get $x^8 + (a + b)x^6 + (a + b + ab)x^4 + (a + b + ab)x^2 + 1$.\n\nStep 3: \nEquating the coefficients of the product to the original polynomial, we have \n$a + b = 0$ and $a + b + ab = 3$.\n\nStep 4: \nSubstituting $b = -a$ into the second equation, we get $-a + a - a^2 = 3$, so $a^2 = 3$.\n\nStep 5: \nSince $a$ is an integer, this is a contradiction. Therefore, the given polynomial cannot be factored into two monic polynomials with integer coefficients.\n\nStep 6: \nThe given polynomial $x^8 + 3x^4 - 4$ can be factored as $(x^4 + 1)(x^4 + 3x^2 + 4)$.\n\nStep 7: \nNow, we evaluate each factor at $x = 1$:\n$(1)^4 + 1 = 2$ and $(1)^4 + 3(1)^2 + 4 = 8$.\n\nStep 8: \nThus, the sum $p_1(1) + p_2(1)$ is equal to $2 + 8$.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.767310857772827,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

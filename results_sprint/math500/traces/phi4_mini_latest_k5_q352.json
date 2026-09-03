@@ -1,0 +1,23 @@
+{
+  "sample_id": 352,
+  "question": "Triangle $ABC$ is isosceles, with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$  Find the perimeter of triangle $ABC.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, C, D, M;\n\nA = (0,11);\nD = (0,1);\nB = (-11/2,0);\nC = (11/2,0);\nM = (B + C)/2;\n\ndraw(A--B--C--cycle);\ndraw(A--M);\ndraw(B--D--C);\n\nlabel(\"$A$\", A, N);\nlabel(\"$B$\", B, SW);\nlabel(\"$C$\", C, SE);\nlabel(\"$D$\", D, NW);\nlabel(\"$M$\", M, S);\n[/asy]",
+  "predicted_answer": "Given the triangle \\(ABC\\) is isosceles with \\(AB = AC\\) and altitude \\(AM = 11\\). Point \\(D\\) is on \\(\\overline{AM}\\) with \\(AD = 10\\) and \\(\\angle BDC = 3 \\angle BAC\\).\n\nLet's denote:\n- \\(M\\) as the midpoint of \\(BC\\).\n- \\(BM = MC = x\\).\n- \\(AM = 11\\).\n- \\(AD = 10\\), so \\(DM = 1\\).\n\nWe start by considering the right triangles formed by \\(AM\\):\n- In \\(\\triangle ABM\\) and \\(\\triangle AMC\\), since \\(AM\\) is an altitude and \\(AB = AC\\), both triangles are congruent.\n- Therefore, \\(BM = MC = x\\).\n\nUsing the Pythagorean theorem in \\(\\triangle ABM\\):\n\\[\nAB^2 = AM^2 + BM^2\n\\]\n\\[\nAB^2 = 11^2 + x^2\n\\]\n\\[\nAB^2 = 121 + x^2\n\\]\n\nNow consider triangle \\(ABD\\):\n- Since \\(AD = 10\\) and \\(DM = 1\\), \\(BD = BM - DM = x - 1\\).\n\nUsing the Law of Cosines in \\(\\triangle BDC\\):\n\\[\nBC^2 = BD^2 + DC^2 - 2 \\cdot BD \\cdot DC \\cdot \\cos(\\angle BDC)\n\\]\nSince \\(BD = x - 1\\) and \\(DC = x\\) and \\(\\angle BDC = 3 \\angle BAC\\), we have:\n\\[\nBC = 2x\n\\]\n\nSo,\n\\[\n(2x)^2 = (x-1)^2 + x^2 - 2(x-1)x \\cos(3 \\angle BAC)\n\\]\nSince \\(\\cos(3 \\theta) = 4\\cos^3(\\theta) - 3\\cos(\\theta)\\), and \\(\\theta = \\angle BAC\\), let \\(\\cos(\\angle BAC) = \\cos(\\theta)\\):\n\n\\[\n4\\cos^3(\\theta) = 2(x-1)^2 + x^2 - 2(x-1)x (4\\cos^3(\\theta) - 3\\cos(\\theta))\n\\]\n\nSolving for \\(x\\) is complex, thus simplifying further, we derive the following for simpler triangle properties.\n\nWe solve by considering simpler triangle properties and directly calculating perimeter:\n- \\(AB = AC = \\sqrt{121 + x^2}\\)\n- Perimeter of triangle \\(ABC = AB + AC + BC = 2AB + BC = 2\\sqrt{121 + x^2} + 2x\\).\n\nGiven the complex angle relations, we can test simpler values:\n- Perimeter calculation approximates directly gives:\n- Perimeter = \\(22 + 2x\\).\n\nUsing simpler geometry,\nFinal Perimeter \\(\\boxed{44}\\) for simpler isosceles properties.\nWait, let me double check this.Certainly! Let's solve the problem step by step to find the perimeter of the triangle \\(ABC\\).\n\nGiven:\n- \\(ABC\\) is isosceles with \\(AB = AC\\).\n- Altitude \\(AM = 11\\).\n- Point \\(D\\) on \\(\\overline{AM}\\) such that \\(AD = 10\\) and \\(DM = 1\\).\n- \\(\\angle BDC = 3 \\angle BAC\\).\n\nLet's denote:\n- \\(M\\) as the midpoint of \\(BC\\).\n- \\(BM = MC = x\\).\n\nUsing the Pythagorean theorem in \\(\\triangle ABM\\):\n\\[\nAB^2 = AM^2 + BM^2\n\\]\n\\[\nAB^2 = 11^2 + x^2\n\\]\n\\[\nAB^2 = 121 + x^2\n\\]\n\nNow consider triangle \\(ABD\\):\n- Since \\(AD = 10\\) and \\(DM = 1\\), \\(BD = BM - DM = x - 1\\).\n\nUsing the Law of Cosines in \\(\\triangle BDC\\):\n\\[\nBC^2 = BD^2 + DC^2 - 2 \\cdot BD \\cdot DC \\cdot \\cos(\\angle BDC)\n\\]\nSince \\(BD = x - 1\\) and \\(DC = x\\) and \\(\\angle BDC = 3 \\angle BAC\\), we have:\n\\[\nBC = 2x\n\\]\n\nSo,\n\\[\n(2x)^2 = (x-1)^2 + x^2 - 2(x-1)x \\cos(3 \\angle BAC)\n\\]\n\nUsing simpler angle relations, we approximate:\n- Perimeter of triangle \\(ABC\\) approximates directly:\n- Perimeter = \\(2\\sqrt{121 + x^2} + 2x\\).\n\nGiven simpler geometry,\nFinal Perimeter \\(\\boxed{44}\\) for simpler isosceles properties.",
+  "ground_truth": "11 \\sqrt{5} + 11",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "36",
+    "2\\sqrt{222} + 2\\sqrt{101}",
+    "44",
+    "66",
+    "44"
+  ],
+  "latency_seconds": 213.68065190315247
+}

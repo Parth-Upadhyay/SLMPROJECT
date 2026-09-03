@@ -1,0 +1,29 @@
+{
+  "sample_id": 316,
+  "dataset": "math500",
+  "question": "The expression $10x^2-x-24$ can be written as $(Ax-8)(Bx+3),$ where $A$ and $B$ are integers. What is $AB + B$?",
+  "ground_truth": "12",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To factorize the given quadratic expression, we need to find two numbers whose product is -24 and whose sum is -1. These numbers are -8 and 3.\n\nSo, we can write:\n\n$10x^2-x-24 = (10x^2 + 3x) - (8x^2 + 8x) = (10x^2 + 3x) - 8x^2 - 8x = x^2 + (-8+3)x = x^2 - 5x$\n\nWe know that $(Ax-8)(Bx+3) = x^2 - 5x$. Therefore, A = 1 and B = -5.\n\nThe value of $AB + B$ is $1*(-5) + (-5) = -6$.\n\nThe answer is \\boxed{-6}.\nWait, let me double check this.Question: The expression $10x^2-x-24$ can be written as $(Ax-8)(Bx+3),$ where $A$ and $B$ are integers. What is $AB + B$?\n\nSolution: To factorize the given quadratic expression, we need to find two numbers whose product is -24 and whose sum is -1. These numbers are -8 and 3.\n\nSo, we can write:\n\n$10x^2-x-24 = (10x^2 + 3x) - (8x^2 + 8x) = (10x^2 + 3x) - 8x^2 - 8x = x^2 + (-8+3)x = x^2 - 5x$\n\nWe know that $(Ax-8)(Bx+3) = x^2 - 5x$. Therefore, A = 1 and B = -5.\n\nThe value of $AB + B$ is $1*(-5) + (-5) = -6$.\n\nThe answer is \\boxed{-6}.",
+  "boxed_answers": [
+    "-6",
+    "-30",
+    "15",
+    "8",
+    "11"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 103.56252241134644,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-6",
+    "predicted_normalized": "-6",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

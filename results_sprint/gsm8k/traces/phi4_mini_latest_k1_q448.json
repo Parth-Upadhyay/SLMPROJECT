@@ -1,0 +1,24 @@
+{
+  "sample_id": 448,
+  "dataset": "gsm8k",
+  "question": "A salesman bought a case of 48 sneakers for $576. He sold 17 of them for $20 at a flash sale on Monday, and the rest were sold to a department store for $25 each throughout the rest of the week. How much money, in dollars, was the salesman's profit?",
+  "ground_truth": "539",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the salesman's profit, we need to calculate the total revenue from selling the sneakers and then subtract the cost of purchasing them.\n\nFirst, let's calculate the total revenue from selling the sneakers.\n\n1. Revenue from the flash sale on Monday:\n   - Number of sneakers sold: 17\n   - Price per sneaker: $20\n   - Total revenue from Monday: \\( 17 \\times 20 = 340 \\) dollars\n\n2. Revenue from selling the remaining sneakers to the department store:\n   - Total number of sneakers: 48\n   - Number of sneakers sold on Monday: 17\n   - Number of sneakers sold to the department store: \\( 48 - 17 = 31 \\)\n   - Price per sneaker: $25\n   - Total revenue from the department store: \\( 31 \\times 25 = 775 \\) dollars\n\n3. Total revenue from selling all the sneakers:\n   - Total revenue = Revenue from Monday + Revenue from the department store\n   - Total revenue = \\( 340 + 775 = 1115 \\) dollars\n\nNext, let's calculate the profit by subtracting the cost of purchasing the sneakers from the total revenue.\n\n4. Cost of purchasing the sneakers:\n   - Total cost: $576\n\n5. Profit:\n   - Profit = Total revenue - Total cost\n   - Profit = \\( 1115 - 576 = 539 \\) dollars\n\nThe salesman's profit is \\(\\boxed{539}\\) dollars.",
+  "boxed_answers": [
+    "539"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.050917387008667,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "539",
+    "ground_truth_clean": "539"
+  },
+  "error": null
+}

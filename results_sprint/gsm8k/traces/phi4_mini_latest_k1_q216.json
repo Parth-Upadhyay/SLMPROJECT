@@ -1,0 +1,24 @@
+{
+  "sample_id": 216,
+  "dataset": "gsm8k",
+  "question": "Janeth borrowed $2000 and promised to return it with an additional 10% of the amount. If she is going to pay $165 a month for 12 months, how much will be Janeth's remaining balance by then?",
+  "ground_truth": "220",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total amount Janeth needs to return.\n2. Determine the total amount Janeth will pay over 12 months.\n3. Subtract the total amount paid from the total amount owed to find the remaining balance.\n\nStep 1: Calculate the total amount Janeth needs to return.\nJaneth borrowed $2000 and promised to return it with an additional 10% of the amount.\nAdditional amount = 10% of $2000 = 0.10 * $2000 = $200\nTotal amount to return = $2000 + $200 = $2200\n\nStep 2: Determine the total amount Janeth will pay over 12 months.\nJaneth is going to pay $165 a month for 12 months.\nTotal amount paid = $165 * 12 = $1980\n\nStep 3: Subtract the total amount paid from the total amount owed to find the remaining balance.\nRemaining balance = Total amount owed - Total amount paid\nRemaining balance = $2200 - $1980 = $220\n\nThe answer is \\boxed{220}",
+  "boxed_answers": [
+    "220"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.862201452255249,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "220",
+    "ground_truth_clean": "220"
+  },
+  "error": null
+}

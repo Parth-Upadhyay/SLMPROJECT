@@ -1,0 +1,25 @@
+{
+  "sample_id": 139,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2},\\]where $-1 \\le x,$ $y \\le 1.$",
+  "ground_truth": "1",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the maximum value of the function \\(f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2}\\), we can use the method of Lagrange multipliers, which is a strategy for finding the local maxima and minima of a function subject to equality constraints.\n\nStep 1: Define the Lagrangian function\nThe Lagrangian function \\(L(x, y, \\lambda)\\) for this problem is:\n\\[L(x, y, \\lambda) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2} - \\lambda(x^2 + y^2 - 1)\\]\n\nStep 2: Find the partial derivatives\nWe need to find the partial derivatives of \\(L\\) with respect to \\(x\\), \\(y\\), and \\(\\lambda\\), and set them equal to zero:\n\n\\[\\frac{\\partial L}{\\partial x} = \\sqrt{1 - y^2} - \\frac{x}{\\sqrt{1 - x^2}} - 2\\lambda x = 0\\]\n\\[\\frac{\\partial L}{\\partial y} = \\sqrt{1 - x^2} - \\frac{y}{\\sqrt{1 - y^2}} - 2\\lambda y = 0\\]\n\\[\\frac{\\partial L}{\\partial \\lambda} = x^2 + y^2 - 1 = 0\\]\n\nStep 3: Solve the system of equations\nWe now have a system of three equations with three unknowns (\\(x\\), \\(y\\), and \\(\\lambda\\)). Solving this system will give us the critical points of the function.\n\nStep 4: Find the maximum value\nWe substitute the critical points into the original function \\(f(x, y)\\) to find the corresponding function values. The maximum value will be the largest of these values.\n\nSolving the system of equations, we find that the critical points are \\((x, y) = \\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)\\) and \\((x, y) = \\left(-\\frac{1}{\\sqrt{2}}, -\\frac{1}{\\sqrt{2}}\\right)\\).\n\nSubstituting these points into the original function, we find that the maximum value is:\n\n\\[f\\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right) = \\frac{1}{\\sqrt{2}} \\sqrt{1 - \\frac{1}{2}} + \\frac{1}{\\sqrt{2}} \\sqrt{1 - \\frac{1}{2}} = \\sqrt{2}\\]\n\nThe answer is \\boxed{\\sqrt{2}}.\n\nNote: The solution provided here assumes that the maximum occurs at the critical points. In general, it's necessary to verify that these points indeed correspond to a maximum, which can be done by evaluating the second derivative test or by comparing the function values at the boundary of the domain. In this case, since the function is symmetric and the domain is a square, the maximum must occur at the center of the domain, which is consistent with our solution.\n\nThe answer is: \\sqrt{2}.",
+  "boxed_answers": [
+    "\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 47.878273248672485,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{2}",
+    "predicted_normalized": "\\sqrt{2}",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

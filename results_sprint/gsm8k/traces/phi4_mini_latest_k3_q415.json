@@ -1,0 +1,25 @@
+{
+  "sample_id": 415,
+  "dataset": "gsm8k",
+  "question": "While Joanne is gathering apples from her family\u2019s orchard, her sister comes outside to help her. Joanne gathers 30 apples from the tallest trees, half this amount from the shortest trees, and more apples from the average trees. Compared with Joanne, her sister gathers twice as many apples from the tallest trees and 3 times as many apples from the shortest trees. She doesn't take any from the average trees. If the sisters have gathered a combined total of 500 apples, how many apples did Joanne gather from the average trees?",
+  "ground_truth": "350",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of apples Joanne gathered from the average trees as A.\n\nFrom the problem statement, we have the following information:\n\nJoanne gathers:\n- 30 apples from the tallest trees\n- Half of this amount from the shortest trees, which is 30 / 2 = 15 apples\n- A apples from the average trees\n\nHer sister gathers:\n- Twice as many apples from the tallest trees as Joanne, which is 2 * 30 = 60 apples\n- Thrice as many apples from the shortest trees as Joanne, which is 3 * 15 = 45 apples\n- 0 apples from the average trees (since her sister doesn't take any from the average trees)\n\nThe combined total of apples gathered by both sisters is 500 apples.\n\nNow, let's set up the equation based on the total apples gathered:\n\nTotal apples from Joanne + Total apples from her sister = Combined total\n(30 + 15 + A) + (60 + 45 + 0) = 500\n\nNow, let's solve for A:\n\n45 + A + 105 = 500\nA + 150 = 500\nA = 500 - 150\nA = 350\n\nTherefore, Joanne gathered 350 apples from the average trees.\n\nThe final answer is \\boxed{350}.",
+  "boxed_answers": [
+    "350",
+    "350"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 37.02017164230347,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "350",
+    "ground_truth_clean": "350"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 111,
+  "dataset": "math500",
+  "question": "Mr. Brennan has 7 boys and 4 girls in his statistics class. In how many ways can he pick 3 boys and 2 girls to give a group presentation tomorrow? (The order in which the boys and girls are chosen does not matter.)",
+  "ground_truth": "210",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---Question: Mr. Brennan has 7 boys and 4 girls in his statistics class. In how many ways can he pick 3 boys and 2 girls to give a group presentation tomorrow? (The order in which the boys and girls are chosen does not matter.)\n\nSolution: This is a combination problem. We need to find the number of ways to choose 3 boys from 7 and 2 girls from 4.\nStep 1: For the boys, C(7, 3) = 7! / (3! * 4!)\nStep 2: = (7 * 6 * 5) / (3 * 2 * 1) = 210 / 6 = 35\nStep 3: For the girls, C(4, 2) = 4! / (2! * 2!)\nStep 4: = (4 * 3) / (2 * 1) = 12 / 2 = 6\nStep 5: Since the choices are independent, multiply the number of ways to choose boys and girls: 35 * 6 = 210\n\nThe answer is \\boxed{210}",
+  "boxed_answers": [
+    "210",
+    "210"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.057957887649536,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "210",
+    "predicted_normalized": "210",
+    "gt_normalized": "210"
+  },
+  "error": null
+}

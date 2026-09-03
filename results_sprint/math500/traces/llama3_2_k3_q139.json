@@ -1,0 +1,27 @@
+{
+  "sample_id": 139,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2},\\]where $-1 \\le x,$ $y \\le 1.$",
+  "ground_truth": "1",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the maximum value of the given function, we'll use the method of Lagrange multipliers, which is a strategy for finding the local maxima and minima of a function subject to equality constraints.\n\nFirst, let's write the Lagrangian function:\n\nL(x, y, \\lambda) = f(x, y) - \\lambda(g(x, y) - c)\n\nIn this case, the constraint is not explicitly given, but we know the function is defined for -1 \\le x, y \\le 1. However, we can reformulate the problem to find the critical points of the function, and then we can test those points to see if they correspond to a maximum.\n\nLet's start by finding the critical points of the function. We have:\n\n\\[\\frac{\\partial f}{\\partial x} = \\sqrt{1-y^2} - \\frac{xy^2}{\\sqrt{1-x^2}}\\]\n\\[\\frac{\\partial f}{\\partial y} = \\sqrt{1-x^2} - \\frac{xy}{\\sqrt{1-y^2}}\\]\n\nSetting these partial derivatives equal to zero, we get:\n\nStep 1: \\sqrt{1-y^2} - \\frac{xy^2}{\\sqrt{1-x^2}} = 0\n\nStep 2: \\sqrt{1-x^2} - \\frac{xy}{\\sqrt{1-y^2}} = 0\n\nStep 3: xy^2 = (1-y^2)\\sqrt{1-x^2}\n\nStep 4: xy = (1-x^2)\\sqrt{1-y^2}\n\nNow, we have two equations involving x and y. However, it's difficult to solve these equations analytically, so let's try to reason about the solution. \n\nNote that the function is symmetric in x and y. Therefore, the maximum value should occur at a point of symmetry.\n\nStep 5: Consider x = y.\n\nSubstituting x = y into the equations, we get:\n\nStep 6: \\sqrt{1-x^2} - \\frac{x^2}{\\sqrt{1-x^2}} = 0\n\nStep 7: \\sqrt{1-x^2} = \\sqrt{\\frac{1-x^2}{1-x^2}}\n\nStep 8: \\sqrt{1-x^2} = 1\n\nStep 9: x^2 = 0\n\nStep 10: x = 0\n\nSo, the critical point of symmetry is (0,0).\n\nStep 11: Evaluate f(x,y) at the point (0,0).\n\nf(0, 0) = 0 \\* sqrt(1 - 0^2) + 0 \\* sqrt(1 - 0^2) = 0\n\nStep 12: Check if this point corresponds to a maximum.\n\nWe can use the Second Derivative Test to determine if the point (0,0) corresponds to a maximum. However, this would involve computing the Hessian matrix and evaluating its eigenvalues. Fortunately, the function f(x,y) = x \\* sqrt(1-y^2) + y \\* sqrt(1-x^2) is a sum of two functions, each of which is symmetric in x and y. Therefore, the function is convex, which means it has a single maximum.\n\nThe maximum value of the function f(x,y) is 0, which occurs at (0,0).\n\nThe answer is \\boxed{0}.\nWait, let me double check this.--- ",
+  "boxed_answers": [
+    "0",
+    "1",
+    "\\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{3}}{2}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 110.26858973503113,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

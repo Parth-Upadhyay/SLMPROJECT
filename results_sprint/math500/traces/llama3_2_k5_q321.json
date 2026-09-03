@@ -1,0 +1,29 @@
+{
+  "sample_id": 321,
+  "dataset": "math500",
+  "question": "A robot moving forward at a constant speed takes 2.5 hours to travel 1 kilometer. Moving forward at this same constant speed, it takes the robot 90 seconds to travel the length of a particular hallway. How many meters long is the hallway?",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: A robot moving forward at a constant speed takes 2.5 hours to travel 1 kilometer. Moving forward at this same constant speed, it takes the robot 90 seconds to travel the length of a particular hallway. How many meters long is the hallway?\n\nSolution: \nStep 1: Convert 2.5 hours to seconds: 2.5 * 3600 = 9000 seconds\nStep 2: The robot travels 1 kilometer (1000 meters) in 9000 seconds. To find the speed of the robot, we divide the distance by the time: speed = 1000 / 9000 = 1/9 km/s\nStep 3: To find the length of the hallway, we can multiply the speed by the time it takes to travel the hallway: length = speed * time\nStep 4: Convert the speed to meters per second: speed = (1/9 km/s) * 1000 m/km = 1000/9 m/s\nStep 5: Multiply the speed by the time in seconds: length = (1000/9) * 90 s = 10000/9 m = 1111.11 m\n\nThe answer is \\boxed{1111.11}\nWait, let me double check this.Step 1: Convert 90 seconds to hours: 90 / 3600 = 0.025 hours\n\nStep 2: The robot travels 1 kilometer (1000 meters) in 2.5 hours. To find the speed of the robot, we divide the distance by the time: speed = 1000 / 2.5 = 400 meters/hour\n\nStep 3: Convert the speed to meters per second: speed = 400 m/h / 3600 s/h = 1/9 m/s\n\nStep 4: Multiply the speed by the time in seconds: length = speed * time = (1/9) * 0.025 = 1000/9 * 25/3600 m\n\nStep 5: Simplify the expression: length = (1000 * 25) / (9 * 3600) = 25000 / 32400 m\n\nStep 6: Reduce the fraction: length = 25000 / 32400 = 125/162 m\n\nStep 7: Multiply the numerator and denominator by 100 to convert to centimeters: length = (125 * 100) / (162 * 100) = 12500 / 16200 cm\n\nStep 8: Convert the fraction to a decimal: length = 12500 / 16200 = 0.7712 m\n\nThe answer is \\boxed{0.7712}",
+  "boxed_answers": [
+    "1111.11",
+    "10",
+    "---",
+    "600",
+    "0.1"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 49.00976824760437,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0.7712",
+    "predicted_normalized": "0.7712",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

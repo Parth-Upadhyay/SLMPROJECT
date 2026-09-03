@@ -1,0 +1,25 @@
+{
+  "sample_id": 168,
+  "dataset": "math500",
+  "question": "There is a total of 70 squares of three sizes whose vertices are points on this rectangular $3\\times n$ grid of points. What is the value of $n$?\n\n[asy]\n\nunitsize(0.4 inch);\n\ndot((0,0),linewidth(9bp));\ndot((1,0),linewidth(9bp));\ndot((2,0),linewidth(9bp));\ndot((0,1),linewidth(9bp));\ndot((0,2),linewidth(9bp));\ndot((1,1),linewidth(9bp));\ndot((2,1),linewidth(9bp));\ndot((1,2),linewidth(9bp));\ndot((2,2),linewidth(9bp));\n\nfilldraw((2.95,-0.05)--(3.05,-0.05)--(3.05,0.05)--(2.95,0.05)--cycle,black);\nfilldraw((2.45,-0.05)--(2.55,-0.05)--(2.55,0.05)--(2.45,0.05)--cycle,black);\nfilldraw((3.45,-0.05)--(3.55,-0.05)--(3.55,0.05)--(3.45,0.05)--cycle,black);\n\nfilldraw((2.95,0.95)--(3.05,0.95)--(3.05,1.05)--(2.95,1.05)--cycle,black);\nfilldraw((2.45,0.95)--(2.55,0.95)--(2.55,1.05)--(2.45,1.05)--cycle,black);\nfilldraw((3.45,0.95)--(3.55,0.95)--(3.55,1.05)--(3.45,1.05)--cycle,black);\n\nfilldraw((2.95,1.95)--(3.05,1.95)--(3.05,2.05)--(2.95,2.05)--cycle,black);\nfilldraw((2.45,1.95)--(2.55,1.95)--(2.55,2.05)--(2.45,2.05)--cycle,black);\nfilldraw((3.45,1.95)--(3.55,1.95)--(3.55,2.05)--(3.45,2.05)--cycle,black);\n\ndot((4,0),linewidth(9bp));\ndot((5,0),linewidth(9bp));\ndot((4,1),linewidth(9bp));\ndot((5,1),linewidth(9bp));\ndot((4,2),linewidth(9bp));\ndot((5,2),linewidth(9bp));\n\n[/asy]",
+  "ground_truth": "19",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand that the total number of squares in the grid is the sum of the squares of the number of squares of each size. In this case, we have three sizes: 1x1, 2x1, and 3x1.\n\nStep 1: Count the number of squares of each size.\n- There are (n-2) squares of size 1x1 because they are formed by the spaces between the grid lines.\n- There are (n-1) squares of size 2x1 because they are formed by the spaces between the first and second grid lines.\n- There is only 1 square of size 3x1.\n\nStep 2: Write the equation for the total number of squares.\nTotal squares = (n-2) + (n-1) + 1\n\nStep 3: Set the total number of squares equal to 70.\n70 = (n-2) + (n-1) + 1\n\nStep 4: Simplify the equation.\n70 = 2n - 2 - 1 + 1\n70 = 2n\n\nStep 5: Solve for n.\nn = 70 / 2\nn = 35\n\nThe value of n is 35.\n\nThe answer is \\boxed{35}.",
+  "boxed_answers": [
+    "35"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.98300528526306,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "35",
+    "predicted_normalized": "35",
+    "gt_normalized": "19"
+  },
+  "error": null
+}

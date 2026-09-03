@@ -1,0 +1,24 @@
+{
+  "sample_id": 444,
+  "dataset": "gsm8k",
+  "question": "Movie A was one-fourth the length of Movie B. Movie B was 5 minutes longer than Movie C. Movie C was 1.25 hours. How many minutes long was Movie A?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, convert the length of Movie C from hours to minutes.\n   - Movie C is 1.25 hours long.\n   - 1 hour = 60 minutes.\n   - Therefore, 1.25 hours = 1.25 * 60 = 75 minutes.\n\n2. Next, find the length of Movie B.\n   - Movie B is 5 minutes longer than Movie C.\n   - Length of Movie B = Length of Movie C + 5 minutes.\n   - Length of Movie B = 75 minutes + 5 minutes = 80 minutes.\n\n3. Now, find the length of Movie A.\n   - Movie A is one-fourth the length of Movie B.\n   - Length of Movie A = (1/4) * Length of Movie B.\n   - Length of Movie A = (1/4) * 80 minutes = 20 minutes.\n\nThe answer is \\boxed{20}.",
+  "boxed_answers": [
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.980204343795776,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

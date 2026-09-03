@@ -1,0 +1,25 @@
+{
+  "sample_id": 99,
+  "dataset": "gsm8k",
+  "question": "Mary is an avid gardener. Yesterday, she received 18 new potted plants from her favorite plant nursery. She already has 2 potted plants on each of the 40 window ledges of her large country home. Feeling generous, she has decided that she will give 1 potted plant from each ledge to friends and family tomorrow. How many potted plants will Mary remain with?",
+  "ground_truth": "58",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "First, let's find out how many potted plants Mary initially has on her window ledges:\n\nMary has 2 potted plants on each of the 40 window ledges.\n\nTotal initial potted plants = 2 plants/ledge * 40 ledges = 80 plants\n\nNext, we know Mary received 18 new potted plants yesterday.\n\nSo, the new total number of potted plants Mary has before giving any away is:\n\nTotal potted plants = Initial total + New plants received\nTotal potted plants = 80 + 18 = 98 plants\n\nMary decides to give 1 potted plant from each ledge to friends and family. Since there are 40 ledges and she will give 1 plant per ledge, she will give away:\n\nTotal potted plants given away = 1 plant/ledge * 40 ledges = 40 plants\n\nFinally, we subtract the plants she gives away from the total number of plants she has to find out how many she will remain with:\n\nTotal plants remaining = Total plants before giving - Total plants given away\nTotal plants remaining = 98 - 40 = 58 plants\n\nThe answer is \\boxed{58}. Mary will remain with 58 potted plants.",
+  "boxed_answers": [
+    "58",
+    "58"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.094802618026733,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "58",
+    "ground_truth_clean": "58"
+  },
+  "error": null
+}

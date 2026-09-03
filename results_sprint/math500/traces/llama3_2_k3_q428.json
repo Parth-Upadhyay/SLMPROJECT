@@ -1,0 +1,27 @@
+{
+  "sample_id": 428,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "ground_truth": "64",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We will apply the Cauchy-Schwarz Inequality to solve this problem.\n\nThe Cauchy-Schwarz Inequality states that for all vectors u and v in an inner product space, we have\n\n\\[\\langle u,v\\rangle^2 \\leq \\langle u,u\\rangle \\langle v,v\\rangle.\\]\n\nWe can use this inequality to obtain a lower bound for the expression\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]\n\nWe apply the Cauchy-Schwarz Inequality by setting $u = \\left(\\sqrt{a}, \\sqrt{b}, \\sqrt{c}, \\sqrt{d}\\right)$ and $v = \\left(\\frac{1}{\\sqrt{a}}, \\frac{1}{\\sqrt{b}}, \\frac{2}{\\sqrt{c}}, \\frac{4}{\\sqrt{d}}\\right)$. Then, we have\n\n\\[(a + b + c + d)\\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right) \\geq \\left(\\sqrt{a}\\cdot\\frac{1}{\\sqrt{a}} + \\sqrt{b}\\cdot\\frac{1}{\\sqrt{b}} + \\sqrt{c}\\cdot\\frac{2}{\\sqrt{c}} + \\sqrt{d}\\cdot\\frac{4}{\\sqrt{d}}\\right)^2.\\]\n\nStep 1: Simplify the right-hand side of the inequality:\n\n\\[\\left(\\sqrt{a}\\cdot\\frac{1}{\\sqrt{a}} + \\sqrt{b}\\cdot\\frac{1}{\\sqrt{b}} + \\sqrt{c}\\cdot\\frac{2}{\\sqrt{c}} + \\sqrt{d}\\cdot\\frac{4}{\\sqrt{d}}\\right)^2 = 1 + 1 + 2 + 4 = 8\\]\n\nStep 2: Simplify the left-hand side of the inequality, noting that $a + b + c + d = 1$:\n\n\\[1\\cdot \\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right) \\geq 8\\]\n\nStep 3: Divide both sides of the inequality by 1 to isolate the expression we are interested in:\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} \\geq 8\\]\n\nThe answer is \\boxed{8}.\nWait, let me double check this.The problem is actually to find the minimum value of $\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}$ given that $a + b + c + d = 1$ and $a,$ $b,$ $c,$ $d$ are positive real numbers.\n\nLet's go through the solution again.\n\nThe Cauchy-Schwarz Inequality states that for all vectors u and v in an inner product space, we have\n\n\\[\\langle u,v\\rangle^2 \\leq \\langle u,u\\rangle \\langle v,v\\rangle.\\]\n\nWe can use this inequality to obtain a lower bound for the expression\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]\n\nWe apply the Cauchy-Schwarz Inequality by setting $u = \\left(\\sqrt{a}, \\sqrt{b}, \\sqrt{c}, \\sqrt{d}\\right)$ and $v = \\left(\\frac{1}{\\sqrt{a}}, \\frac{1}{\\sqrt{b}}, \\frac{2}{\\sqrt{c}}, \\frac{4}{\\sqrt{d}}\\right)$. Then, we have\n\n\\[(a + b + c + d)\\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right) \\geq \\left(\\sqrt{a}\\cdot\\frac{1}{\\sqrt{a}} + \\sqrt{b}\\cdot\\frac{1}{\\sqrt{b}} + \\sqrt{c}\\cdot\\frac{2}{\\sqrt{c}} + \\sqrt{d}\\cdot\\frac{4}{\\sqrt{d}}\\right)^2.\\]\n\nStep 1: Simplify the right-hand side of the inequality:\n\n\\[\\left(\\sqrt{a}\\cdot\\frac{1}{\\sqrt{a}} + \\sqrt{b}\\cdot\\frac{1}{\\sqrt{b}} + \\sqrt{c}\\cdot\\frac{2}{\\sqrt{c}} + \\sqrt{d}\\cdot\\frac{4}{\\sqrt{d}}\\right)^2 = 1 + 1 + 2 + 4 = 8\\]\n\nStep 2: Simplify the left-hand",
+  "boxed_answers": [
+    "8",
+    "484",
+    "80"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 95.81620645523071,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

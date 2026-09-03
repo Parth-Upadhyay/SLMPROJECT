@@ -1,0 +1,24 @@
+{
+  "sample_id": 249,
+  "dataset": "gsm8k",
+  "question": "On Monday, Sue ate 4 times as many cookies as her sister. On Tuesday, she ate twice as many cookies as her sister. Her sister ate 5 cookies on Monday and 13 the next day. If 1 cookie has 200 calories, how many more calories did Sue consume than her sister?",
+  "ground_truth": "5,600",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to determine how many cookies Sue ate on Monday and Tuesday.\n\n1. On Monday:\n   - Sue's sister ate 5 cookies.\n   - Sue ate 4 times as many cookies as her sister.\n   - Therefore, Sue ate \\( 4 \\times 5 = 20 \\) cookies on Monday.\n\n2. On Tuesday:\n   - Sue's sister ate 13 cookies.\n   - Sue ate twice as many cookies as her sister.\n   - Therefore, Sue ate \\( 2 \\times 13 = 26 \\) cookies on Tuesday.\n\nNext, we calculate the total number of cookies Sue and her sister ate over the two days.\n\n- Total cookies Sue ate: \\( 20 + 26 = 46 \\)\n- Total cookies her sister ate: \\( 5 + 13 = 18 \\)\n\nNow, we calculate the total calories consumed by Sue and her sister.\n\n- Each cookie has 200 calories.\n- Total calories Sue consumed: \\( 46 \\times 200 = 9200 \\) calories.\n- Total calories her sister consumed: \\( 18 \\times 200 = 3600 \\) calories.\n\nFinally, we find out how many more calories Sue consumed than her sister.\n\n- Difference in calories: \\( 9200 - 3600 = 5600 \\) calories.\n\nThe answer is \\boxed{5600}.",
+  "boxed_answers": [
+    "5600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.535462141036987,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5600",
+    "ground_truth_clean": "5600"
+  },
+  "error": null
+}

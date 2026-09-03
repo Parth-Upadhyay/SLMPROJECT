@@ -1,0 +1,21 @@
+{
+  "sample_id": 16,
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "predicted_answer": "\nThis problem is a sequence of alternating positive and negative integers, which can be solved by grouping the positive and negative numbers separately.\n\nSolution:\nStep 1: Separate positive and negative numbers: (1 + 3 + 5 + ... + 99) - (2 + 4 + 6 + ... + 100)\n\nStep 2: The positive numbers form an arithmetic series with a common difference of 2. We can use the formula for the sum of an arithmetic series, S = n/2 * (a + l), where n is the number of terms, a is the first term, and l is the last term. Here, n = 50 (since we have 50 terms from 1 to 100), a = 1, and l = 99.\n\nSum of positive numbers: S_pos = 50/2 * (1 + 99) = 25 * 100 = 2500\n\nStep 3: The negative numbers also form an arithmetic series with a common difference of 2. Here, n = 50, a = 2, and l = 100.\n\nSum of negative numbers: S_neg = 50/2 * (2 + 100) = 25 * 102 = 2550\n\nStep 4: Subt0: Subtract the sum of negative numbers from the sum of positive numbers: 2500 - 2550 = -50\n\nThe answer is \\boxed{-50}\n",
+  "ground_truth": "-50",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-71",
+    "-50",
+    "-50"
+  ],
+  "latency_seconds": 63.19145202636719
+}

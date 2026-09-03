@@ -1,0 +1,23 @@
+{
+  "sample_id": 356,
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "predicted_answer": "To solve the inequality $-4<x^{4}+4x^{2}<21$, we will treat this as two separate inequalities and solve them individually.\n\n**Step 1: Solve $-4 < x^{4} + 4x^{2}$**\n\nFirst, let's deal with $x^{4} + 4x^{2} > -4$. Since $x^{4}$ and $x^{2}$ are always nonnegative (for real numbers), $x^{4} + 4x^{2}$ is always nonnegative. Thus, there are no solutions to this inequality because $x^{4} + 4x^{2}$ cannot be less than $-4$ for any real number $x$. So this part of the inequality contributes no solutions.\n\n**Step 2: Solve $x^{4} + 4x^{2} < 21$**\n\nNow, let's deal with $x^{4} + 4x^{2} < 21$. To find the intervals where this is true, we would typically look for the roots of the equation $x^{4} + 4x^{2} = 21$ and then test intervals around these roots. However, since we don't have an explicit function to solve for $x$, we can rearrange the inequality:\n\n$x^{4} + 4x^{2} - 21 < 0$\n\nThis is a quadratic equation in terms of $x^{2}$, which we can factor:\n\n$(x^{2} + 7)(x^{2} - 3) < 0$\n\nSetting each factor equal to zero gives us the roots:\n\n$x^{2} + 7 = 0 \\Rightarrow x^{2} = -7$ (which has no real solutions)\n\n$x^{2} - 3 = 0 \\Rightarrow x^{2} = 3 \\Rightarrow x = \\pm\\sqrt{3}$\n\nNow we have two intervals to test around our roots: $(-\\infty, -\\sqrt{3})$, $(-\\sqrt{3}, \\sqrt{3})$, and $(\\sqrt{3}, \\infty)$. We can test a value from each interval in the factored inequality to see where it holds true:\n\nFor $x = -2$ (from $(-\\infty, -\\sqrt{3})$): $(4 + 7)(4 - 3) = 11(1) > 0$\n\nFor $x = 0$ (from $(-\\sqrt{3}, \\sqrt{3})$): $(0 + 7)(0 - 3) = 7(-3) < 0$\n\nFor $x = 2$ (from $(\\sqrt{3}, \\infty)$): $(4 + 7)(4 - 3) = 11(1) > 0$\n\nThe inequality $x^{4} + 4x^{2} < 21$ holds true for values of $x$ in the interval $(-\\sqrt{3}, \\sqrt{3})$.\n\nCombining the results from both steps, the solution to the original inequality is the intersection of the solution sets of the two inequalities. Since the first inequality contributed no real solutions, the final solution is the interval from Step 2.\n\nThe answer in interval notation is $\\boxed{(-\\sqrt{3}, \\sqrt{3})}$.",
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-\\sqrt{3}, \\sqrt{3})",
+    "Since $",
+    "(-3, 3)",
+    "(-\\sqrt{3}, \\sqrt{3})",
+    "(-\\sqrt{3}, \\sqrt{3})"
+  ],
+  "latency_seconds": 241.6537628173828
+}

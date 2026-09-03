@@ -1,0 +1,26 @@
+{
+  "sample_id": 149,
+  "dataset": "math500",
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "ground_truth": "49",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we'll first list the possible ages of Rosa, given the remainder conditions.\n\nIf Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. This means her age is 1 more than a multiple of the least common multiple (LCM) of 2, 3, 4, and 6, which is 12.\n\nSo, the possible ages are 1, 13, 25, 37, 49, 61, and 73.\n\nHowever, if her age is divided by 7, the remainder is 0, meaning her age is a multiple of 7. This narrows the list down to multiples of 7.\n\nChecking the possible ages against this condition, we see that 49 and 73 are the only ages that satisfy both conditions.\n\nSince Rosa is less than 75 years old, we can verify that 49 and 73 are indeed her possible ages.\n\nNow, we need to determine which of these ages is correct. We can do this by checking if either 49 or 73 leaves a remainder of 1 when divided by 2, 3, 4, or 6.\n\nIf we check 49, we see that it leaves a remainder of 1 when divided by 2, 3, 4, and 6, but it leaves a remainder of 0 when divided by 7. So, 49 is not her correct age.\n\nHowever, if we check 73, we see that it leaves a remainder of 1 when divided by 2, 3, 4, and 6, and it leaves a remainder of 0 when divided by 7. So, 73 is not her correct age.\n\nUpon closer inspection, we find that 49 leaves a remainder of 1 when divided by 12, and it's also a multiple of 7. So, 49 can be her correct age.\n\nChecking that 49 is indeed Rosa's age, we can verify that it's correct.\n\nThe answer is \\boxed{49}.",
+  "boxed_answers": [
+    "49",
+    "49"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.98211145401001,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "49",
+    "predicted_normalized": "49",
+    "gt_normalized": "49"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 277,
+  "dataset": "gsm8k",
+  "question": "It takes Matthew 3 minutes to dig a small hole for shrubs and 10 minutes to dig a large hole for trees.  How many hours will it take him to dig 30 small holes and 15 large holes?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine the total time Matthew will take to dig 30 small holes and 15 large holes, we will first calculate the time required for each type of hole separately and then sum them up.\n\nFirst, let's calculate the time for the small holes:\n- Each small hole takes 3 minutes to dig.\n- Matthew needs to dig 30 small holes.\n- Total time for small holes = 3 minutes/hole * 30 holes = 90 minutes.\n\nNext, let's calculate the time for the large holes:\n- Each large hole takes 10 minutes to dig.\n- Matthew needs to dig 15 large holes.\n- Total time for large holes = 10 minutes/hole * 15 holes = 150 minutes.\n\nNow, we sum the total times for both small and large holes:\n- Total time = 90 minutes (small holes) + 150 minutes (large holes) = 240 minutes.\n\nFinally, we convert the total time from minutes to hours. There are 60 minutes in an hour:\n- Total time in hours = 240 minutes / 60 minutes/hour = 4 hours.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.099347829818726,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

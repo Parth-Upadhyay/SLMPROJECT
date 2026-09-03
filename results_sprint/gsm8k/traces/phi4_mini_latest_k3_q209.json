@@ -1,0 +1,25 @@
+{
+  "sample_id": 209,
+  "dataset": "gsm8k",
+  "question": "Twenty dozen cups cost $1200 less than the total cost of half a dozen plates sold at $6000 each. Calculate the total cost of buying each cup.",
+  "ground_truth": "145",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we need to break it down into smaller parts and follow the given conditions.\n\n**Given:**\n- 20 dozen cups cost $1200 less than the total cost of half a dozen plates.\n- Each plate costs $6000.\n\n**Step 1: Calculate the total cost of half a dozen plates.**\n- Half a dozen plates = 6 plates.\n- Total cost of 6 plates = 6 * $6000 = $36000.\n\n**Step 2: Set up the equation for the total cost of 20 dozen cups.**\n- 20 dozen cups = 240 cups (since 1 dozen = 12 cups).\n\nLet the cost per cup be \\( c \\).\n- Total cost of 240 cups = 240 * c.\n\nAccording to the problem, the total cost of 240 cups is $1200 less than $36000.\n\n**Step 3: Set up the equation using the given condition:**\n- Total cost of 240 cups = $36000 - $1200\n- 240 * c = $34800.\n\n**Step 4: Solve for the cost per cup \\( c \\).**\n- \\( c = \\frac{34800}{240} \\)\n- \\( c = 145 \\).\n\nThe total cost per cup is $145.\n\nThe final answer is \\(\\boxed{145}\\).",
+  "boxed_answers": [
+    "145",
+    "145"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.998924255371094,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "145",
+    "ground_truth_clean": "145"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68,
+  "dataset": "gsm8k",
+  "question": "There are twice as many boys as girls at Dr. Wertz's school. If there are 60 girls and 5 students to every teacher, how many teachers are there?",
+  "ground_truth": "36",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step and solve it.\n\nGiven:\n- There are twice as many boys as girls.\n- There are 60 girls.\n- For every teacher, there are 5 students.\n\nFirst, we need to find the number of boys at the school.\n\nSince there are twice as many boys as girls:\n- Number of boys = 2 * Number of girls\n- Number of boys = 2 * 60 = 120\n\nNow, we know the total number of students:\n- Total students = Number of boys + Number of girls\n- Total students = 120 + 60 = 180\n\nWe are also given that for every teacher, there are 5 students. We need to find the number of teachers.\n\nLet \\( T \\) represent the number of teachers. According to the given ratio, we have:\n- Total students = Number of teachers * 5\n- 180 = T * 5\n\nTo find the number of teachers, we solve for \\( T \\):\n- T = 180 / 5\n- T = 36\n\nTherefore, the number of teachers at Dr. Wertz's school is \\boxed{36}.",
+  "boxed_answers": [
+    "36",
+    "36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.418888807296753,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "36",
+    "ground_truth_clean": "36"
+  },
+  "error": null
+}

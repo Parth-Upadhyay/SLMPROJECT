@@ -1,0 +1,27 @@
+{
+  "sample_id": 94,
+  "dataset": "math500",
+  "question": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2);\ndraw( (0,0)--(2,4) -- (7,4) -- (7, -2)-- cycle);\nlabel(\"$A$\", A, SW);\nlabel(\"$B$\", B, NW);\nlabel(\"$C$\", C, NE);\nlabel(\"$D$\", D, SE);\npair E, F;\nE = (4.5-.2,1-.2); F = (5, 3);\ndraw(A--E--D); draw(A--F--D);\nlabel(\"$E$\", E, N); label(\"$F$\", F, NW);\ndot(A);dot(B);dot(C);dot(D);dot(E);dot(F);\nlabel(\"$x$\", (1, 1.5), S); label(\"$x$\", (2, 1), S+W); label(\"$x$\", (2, -1), N+N+N+W);\nlabel(\"$y$\", (5.5+.3, .5-.3), S); label(\"$y$\", (6.5+.3, 0)); label(\"$y$\", (5+.5, -1.5+.3));\nlabel(\"$110^{\\circ}$\",(2.5,3.5)); label(\"$100^{\\circ}$\",(6.5-.2,3.5));\n[/asy]",
+  "ground_truth": "80",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: We need to find the degree measure of angle $AFD$ in quadrilateral $ABCD$.\n\nStep 2: We can start by using the information given about the trisection of angles $BAD$ and $CDA$.\n\nStep 3: Since angle $BAD$ is trisected, we can determine the measure of angle $ABD$ by dividing the measure of angle $BAD$ by 3.\n\nStep 4: The measure of angle $ABD$ is $110^{\\circ}/3 \\approx 36.67^{\\circ}$.\n\nStep 5: Similarly, the measure of angle $DCD$ is $100^{\\circ}/3 \\approx 33.33^{\\circ}$.\n\nStep 6: We can find the measure of angle $AFD$ by subtracting the measures of angles $ABD$ and $DCD$ from the measure of angle $ACD$, which is $x + x + 100^{\\circ} = 2x + 100^{\\circ}$.\n\nStep 7: The sum of the measures of angles $AFD$, $ABD$, and $DCD$ is equal to the measure of angle $ACD$, so we can write the equation:\n\n$angle AFD + angle ABD + angle DCD = 2x + 100^{\\circ}$.\n\nStep 8: Substituting the values we found earlier, we get:\n\n$angle AFD + 36.67^{\\circ} + 33.33^{\\circ} = 2x + 100^{\\circ}$.\n\nStep 9: Simplifying the equation, we get:\n\n$angle AFD + 70^{\\circ} = 2x + 100^{\\circ}$.\n\nStep 10: Subtracting $70^{\\circ}$ from both sides, we get:\n\n$angle AFD = 2x + 30^{\\circ}$.\n\nStep 11: Since angles $ABD$ and $DCD$ are vertical angles, they are equal in measure, so we can simplify the equation further:\n\n$angle AFD = 2x + 30^{\\circ}$.\n\nStep 12: We know that angle $AFD$ is half the measure of angle $ACD$, so we can set up the equation:\n\n$angle AFD = (1/2)(2x + 100^{\\circ})$.\n\nStep 13: Simplifying the equation, we get:\n\n$angle AFD = x + 50^{\\circ}$.\n\nStep 14: Now we can substitute the value of $angle AFD$ into the original equation:\n\n$x + 50^{\\circ} + 36.67^{\\circ} + 33.33^{\\circ} = 2x + 100^{\\circ}$.\n\nStep 15: Combining like terms, we get:\n\n$x + 120^{\\circ} = 2x + 100^{\\circ}$.\n\nStep 16: Subtracting $x$ from both sides, we get:\n\n$120^{\\circ} = x + 100^{\\circ}$.\n\nStep 17: Subtracting $100^{\\circ}$ from both sides, we get:\n\n$20^{\\circ} = x$.\n\nStep 18: Finally, we can substitute the value of $x$ into the equation for $angle AFD$:\n\n$angle AFD = x + 50^{\\circ}$.\n\nStep 19: Substituting $x = 20^{\\circ}$, we get:\n\n$angle AFD = 20^{\\circ} + 50^{\\circ}$.\n\nStep 20: Evaluating the expression, we get:\n\n$angle AFD = 70^{\\circ}$.\n\nThe final answer is: $\\boxed{70}$\nWait, let me double check this.To find the degree measure of angle AFD in quadrilateral ABCD, we can start by using the information given about the trisection of angles BAD and CDA.\n\nStep 1: We need to find the degree measure of angle AFD in quadrilateral ABCD.\n\nStep 2: We can start by using the information given about the trisection of angles BAD and CDA.\n\nStep 3: Since angle BAD is trisected, we can determine the measure of angle ABD by dividing the measure of angle BAD by 3.\n\nStep 4: The measure of angle ABD is 110^{\\circ}/3 \\approx 36.67^{\\circ}.\n\nStep 5: Similarly, the measure of angle DCD is 100^{\\circ}/3 \\approx 33.33^{\\circ}.\n\nStep 6: We can find the measure of angle ACD by adding the measures of angles BAD and DCD.\n\nStep 7: The measure of angle ACD is 110^{\\circ} + 100^{\\circ} = 210^{\\circ}.\n\nStep 8: We can find the measure of angle AFD by using the fact that the sum of the measures of angles AFD, ABD, and DCD is equal to the measure of angle ACD.\n\nStep 9: The sum of the measures of angles AFD, ABD, and DCD is 210^{\\circ}.\n\nStep 10: Since angles ABD and DCD are vertical angles, they are equal in measure, so we can simplify the equation:\n\nangle AFD + 36.67^{\\circ} + 33.33^{\\circ} = 210^{\\circ}.\n\nStep 11: Combining like terms, we get:\n\nangle AFD + 70^{\\circ} = 210^{\\circ}.\n\nStep 12: Subtracting 70^{\\circ} from both sides, we get:\n\nangle AFD = 140^{\\circ}.\n\nThe final answer is: $\\boxed{140}$",
+  "boxed_answers": [
+    "70",
+    "Step 41: Angle $AFD$ is $",
+    "100"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 138.90162777900696,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "140",
+    "predicted_normalized": "140",
+    "gt_normalized": "80"
+  },
+  "error": null
+}

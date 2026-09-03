@@ -1,0 +1,15 @@
+{
+  "sample_id": 213,
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "predicted_answer": "Recall that the Fibonacci sequence is defined as follows:\n$$F_0 = 0, F_1 = 1, F_{n+2} = F_{n+1} + F_n \\text{ for all integers } n \\geq 0.$$We want to compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}.\\]We observe that\n\\[\\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{F_{n + 1}}{F_n (F_{n + 1} + F_n)} = \\frac{F_{n + 1}}{F_n F_{n + 1} + F_n^2}.\\]We can rewrite this as\n\\[\\frac{F_{n + 1}}{F_n F_{n + 1} + F_n^2} = \\frac{F_{n + 1}}{F_n F_{n + 1} + F_n^2} = \\frac{1}{F_{n + 1} + F_n}.\\]Therefore, the sum becomes\n\\[\\sum_{n = 1}^\\infty \\frac{1}{F_{n + 1} + F_n}.\\]We can rewrite this as\n\\[\\sum_{n = 1}^\\infty \\left( \\frac{1}{F_{n + 1}} - \\frac{1}{F_{n + 2}} \\right).\\]Notice that this is a telescoping series, meaning that most terms will cancel out. Expanding the first few terms, we get\n\\begin{align*}\n\\frac{1}{F_2} - \\frac{1}{F_3} + \\frac{1}{F_3} - \\frac{1}{F_4} + \\frac{1}{F_4} - \\frac{1}{F_5} + \\dotsb.\n\\end{align*}All terms cancel out except the first and last, which gives us\n\\[\\frac{1}{F_2} = \\frac{1}{1} = 1.\\]Therefore, the sum converges to $\\boxed{1}.$The answer is: 1",
+  "boxed_answer": "1",
+  "ground_truth": "2",
+  "correct": false,
+  "latency_seconds": 24.658681392669678,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

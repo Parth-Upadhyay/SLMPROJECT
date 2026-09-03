@@ -1,0 +1,27 @@
+{
+  "sample_id": 390,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$ can be expressed as $\\sqrt{a}/b$, where $a$ and $b$ are positive integers such that $a$ is not divisible by the square of any integer greater than one.  Find $a+b$.",
+  "ground_truth": "12",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$, we can start by finding the critical points of the function.\n\nStep 1: Find the derivative of the function:\n$\\frac{dy}{dx} = \\frac{1}{\\sqrt{2}}(2x) = \\frac{x}{\\sqrt{2}}$\n\nStep 2: Set the derivative equal to zero to find the critical points:\n$\\frac{x}{\\sqrt{2}} = 0$\n$x = 0$\n\nStep 3: Find the second derivative of the function:\n$\\frac{d^2y}{dx^2} = \\frac{1}{\\sqrt{2}}$\n\nStep 4: Evaluate the second derivative at the critical point $x = 0$ to determine the nature of the critical point:\n$\\frac{d^2y}{dx^2}(0) = \\frac{1}{\\sqrt{2}} > 0$\nThe critical point $x = 0$ is a local minimum.\n\nStep 5: Find the value of the function at the critical point $x = 0$:\n$y(0) = \\frac{1}{\\sqrt{2}}(0^2 - 3) = -\\frac{3}{\\sqrt{2}}$\n\nStep 6: Find the value of the function as $x$ approaches infinity:\n$y(x) = \\frac{1}{\\sqrt{2}}(x^2 - 3) \\rightarrow \\infty$ as $x \\rightarrow \\infty$\n\nStep 7: The graph of the function has a minimum point at $x = 0$ and rises without bound as $x$ approaches infinity. Therefore, the smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$ is the distance from the origin to the point $(0, -\\frac{3}{\\sqrt{2}})$.\n\nStep 8: Calculate the distance from the origin to the point $(0, -\\frac{3}{\\sqrt{2}})$:\n$d = \\sqrt{0^2 + (-\\frac{3}{\\sqrt{2}})^2} = \\sqrt{\\frac{9}{2}} = \\frac{3}{\\sqrt{2}}$\n\nStep 9: Rationalize the denominator:\n$d = \\frac{3}{\\sqrt{2}} \\times \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{3\\sqrt{2}}{2}$\n\nStep 10: Express the distance in the form $\\sqrt{a}/b$:\n$d = \\sqrt{\\frac{9}{2}} = \\sqrt{a}/b = \\frac{\\sqrt{9}}{\\sqrt{2}} = \\frac{3}{\\sqrt{2}}$\n\nStep 11: Find $a$ and $b$:\n$a = 9$, $b = 2$\n\nStep 12: Calculate $a + b$:\n$9 + 2 = 11$\n\n\\boxed{11}",
+  "boxed_answers": [
+    "5",
+    "11",
+    "11"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 59.596179246902466,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "11",
+    "predicted_normalized": "11",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

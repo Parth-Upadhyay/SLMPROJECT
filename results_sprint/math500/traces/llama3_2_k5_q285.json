@@ -1,0 +1,29 @@
+{
+  "sample_id": 285,
+  "dataset": "math500",
+  "question": "Steve says to Jon, \"I am thinking of a polynomial whose roots are all positive integers. The polynomial has the form $P(x) = 2x^3-2ax^2+(a^2-81)x-c$ for some positive integers $a$ and $c$. Can you tell me the values of $a$ and $c$?\"\n\nAfter some calculations, Jon says, \"There is more than one such polynomial.\"\n\nSteve says, \"You're right. Here is the value of $a$.\" He writes down a positive integer and asks, \"Can you tell me the value of $c$?\"\n\nJon says, \"There are still two possible values of $c$.\"\n\nFind the sum of the two possible values of $c$.",
+  "ground_truth": "440",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve for the values of a and c, we need to find the roots of the polynomial. Let's assume the roots are r1, r2, and r3.\n\nGiven that the polynomial has the form P(x) = 2x^3-2ax^2+(a^2-81)x-c and the roots are positive integers, we can write the polynomial as (x-r1)(x-r2)(x-r3) = 0.\n\nExpanding the product, we get:\n\nx^3 - (r1+r2+r3)x^2 + (r1r2+r2r3+r3r1)x - r1r2r3 = 0\n\nComparing coefficients, we get:\n\n-2a = -(r1+r2+r3)\na^2-81 = r1r2+r2r3+r3r1\n-c = -r1r2r3\n\nNow, we are given that a is a positive integer. We know that r1, r2, and r3 are also positive integers. \n\nLet's use the equation -2a = -(r1+r2+r3). Since a and r1+r2+r3 are positive integers, r1+r2+r3 must also be a positive integer. \n\nFrom this equation, we can see that r1+r2+r3 is a factor of 2a. \n\nSince r1, r2, and r3 are positive integers, we can try different values of r1, r2, and r3 that satisfy the equation -2a = -(r1+r2+r3). \n\nAfter trying different values, we can conclude that r1+r2+r3 must be equal to 2a or 2a-1.\n\nIf r1+r2+r3 is equal to 2a, then r1, r2, and r3 must be equal to a, a, and a-1. \n\nIn this case, a^2-81 is equal to 3a(a-1), which has three possible values for a: 9, 10, or 11. \n\nIf r1+r2+r3 is equal to 2a-1, then r1, r2, and r3 must be equal to a, a-1, and a-2. \n\nIn this case, a^2-81 is equal to 2a(a-2), which has two possible values for a: 9 or 10.\n\nNow, we have two possible values for a: 9 and 10.\n\nIf a is equal to 9, then r1, r2, and r3 are equal to 9, 8, and 1. \n\nIn this case, c = -r1r2r3 = -9*8*1 = -72.\n\nIf a is equal to 10, then r1, r2, and r3 are equal to 10, 9, and 1. \n\nIn this case, c = -r1r2r3 = -10*9*1 = -90.\n\nTherefore, the two possible values of c are -72 and -90.\n\nThe sum of the two possible values of c is -72 + (-90) = -162. \n\nThe answer is \\boxed{-162}.\nWait, let me double check this.Here is the solution to the problem:",
+  "boxed_answers": [
+    "-162",
+    "Step 59: We know that",
+    "76",
+    "---",
+    "486"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 159.97862792015076,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-162",
+    "predicted_normalized": "-162",
+    "gt_normalized": "440"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 187,
+  "dataset": "math500",
+  "question": "Hillary has eleven coins, all dimes and nickels. In total, the coins are worth 75 cents. How many nickels does she have?",
+  "ground_truth": "7",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Question: Hillary has eleven coins, all dimes and nickels. In total, the coins are worth 75 cents. How many nickels does she have?\n\nSolution: Let's denote the number of dimes as D and the number of nickels as N. We know that D + N = 11 (since there are 11 coins in total).\n\nWe also know that the total value of the coins is 75 cents. Since dimes are worth 10 cents and nickels are worth 5 cents, we can set up the following equation:\n\n10D + 5N = 75\n\nStep 1: Multiply both sides of the equation by 5 to eliminate the fraction:\n50D + 25N = 375\n\nStep 2: Since we know that D + N = 11, we can substitute N = 11 - D into the equation.\n\nStep 3: Replace N with 11 - D in the equation: 50D + 25(11 - D) = 375\n\nStep 4: Expand and simplify the equation: 50D + 275 - 25D = 375\nCombine like terms: 25D + 275 = 375\nSubtract 275 from both sides: 25D = 100\n\nStep 5: Divide both sides by 25: D = 4\n\nStep 6: Now that we know D = 4, we can find N by substituting D into the equation D + N = 11:\nN = 11 - D = 11 - 4 = 7\n\nThe answer is \\boxed{7}.",
+  "boxed_answers": [
+    "---",
+    "0",
+    "---",
+    "7",
+    "7"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 43.38341927528381,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

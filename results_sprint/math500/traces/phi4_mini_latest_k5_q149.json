@@ -1,0 +1,20 @@
+{
+  "sample_id": 149,
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "predicted_answer": "To find Rosa's age, we need to find a number less than 75 that gives a remainder of 1 when divided by 2, 3, 4, and 6, and a remainder of 0 when divided by 7.\n\nLet's denote Rosa's age by \\( x \\). We can summarize the conditions as:\n\n1. \\( x \\equiv 1 \\pmod{2} \\)\n2. \\( x \\equiv 1 \\pmod{3} \\)\n3. \\( x \\equiv 1 \\pmod{4} \\)\n4. \\( x \\equiv 1 \\pmod{6} \\)\n5. \\( x \\equiv 0 \\pmod{7} \\)\n\nFirstly, since the remainder is 1 when divided by 2, 3, 4, and 6, \\( x - 1 \\) must be a common multiple of 2, 3, 4, and 6.\n\n- The least common multiple (LCM) of 2, 3, 4, and 6 is calculated as follows:\n  - LCM(2, 3) = 6\n  - LCM(6, 4) = 12 (since 12 includes 2^2, 3, and 4)\n  - LCM(12, 6) = 12 (since 12 already includes 6)\n\nThus, \\( x - 1 \\) must be a multiple of 12. Let \\( x - 1 = 12k \\), where \\( k \\) is an integer. Therefore, \\( x = 12k + 1 \\).\n\nSecondly, since \\( x \\) gives a remainder of 0 when divided by 7, \\( x \\) must be a multiple of 7. Thus:\n\\[ 12k + 1 \\equiv 0 \\pmod{7} \\]\n\\[ 12k \\equiv -1 \\pmod{7} \\]\n\\[ 12 \\equiv 5 \\pmod{7} \\]\nThus, we can rewrite the equation as:\n\\[ 5k \\equiv -1 \\pmod{7} \\]\n\nNow we need to find the multiplicative inverse of 5 modulo 7. The multiplicative inverse of 5 modulo 7 is the number \\( m \\) such that:\n\\[ 5m \\equiv 1 \\pmod{7} \\]\n\nTesting values:\n- \\( 5 \\cdot 1 \\equiv 5 \\pmod{7} \\)\n- \\( 5 \\cdot 2 \\equiv 10 \\equiv 3 \\pmod{7} \\)\n- \\( 5 \\cdot 3 \\equiv 15 \\equiv 1 \\pmod{7} \\)\n\nThus, the multiplicative inverse of 5 modulo 7 is 3. Therefore, we can solve:\n\\[ k \\equiv -1 \\cdot 3 \\pmod{7} \\]\n\\[ k \\equiv -3 \\pmod{7} \\]\n\\[ k \\equiv 4 \\pmod{7} \\] (since \\(-3 + 7 = 4\\))\n\nThis means \\( k = 7m + 4 \\) for some integer \\( m \\).\n\nSubstituting back, we get:\n\\[ x = 12k + 1 = 12(7m + 4) + 1 = 84m + 48 + 1 = 84m + 49 \\]\n\nSince \\( x < 75 \\):\n\\[ 84m + 49 < 75 \\]\n\\[ 84m < 26 \\]\nSince 84 is larger than 26, \\( m = 0 \\).\n\nTherefore:\n\\[ x = 84 \\cdot 0 + 49 = 49 \\]\n\nThe answer is \\(\\boxed{49}\\).",
+  "ground_truth": "49",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "49",
+    "49"
+  ],
+  "latency_seconds": 90.41949558258057
+}

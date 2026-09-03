@@ -1,0 +1,25 @@
+{
+  "sample_id": 476,
+  "dataset": "math500",
+  "question": "Jim and Martha are standing together at the corner of a rectangular field. Jim walks diagonally across the field. Martha gets to the same location by walking along its length and width. The field is 300 feet wide and 400 feet long. How many feet less than Martha does Jim walk?",
+  "ground_truth": "200",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the distances Jim and Martha walk and then find the difference between them.\n\nFirst, let's calculate the distance Martha walks. She walks along the length and width of the rectangular field. The total distance Martha walks is the sum of the length and the width of the field.\n\nMartha's distance = Length + Width\nMartha's distance = 400 feet + 300 feet\nMartha's distance = 700 feet\n\nNext, let's calculate the distance Jim walks. Jim walks diagonally across the field, which forms a right triangle with the length and width of the field as the legs. We can use the Pythagorean theorem to find the hypotenuse (the diagonal distance Jim walks).\n\nJim's distance = Hypotenuse\nUsing the Pythagorean theorem: c^2 = a^2 + b^2\nwhere a = 400 feet (length) and b = 300 feet (width).\n\nJim's distance = sqrt(a^2 + b^2)\nJim's distance = sqrt(400^2 + 300^2)\nJim's distance = sqrt(160000 + 90000)\nJim's distance = sqrt(250000)\nJim's distance = 500 feet\n\nNow, we find the difference between the distance Martha walks and the distance Jim walks.\n\nDifference = Martha's distance - Jim's distance\nDifference = 700 feet - 500 feet\nDifference = 200 feet\n\nJim walks 200 feet less than Martha.\n\nThe answer is \\boxed{200}.",
+  "boxed_answers": [
+    "200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.81499195098877,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "200",
+    "predicted_normalized": "200",
+    "gt_normalized": "200"
+  },
+  "error": null
+}

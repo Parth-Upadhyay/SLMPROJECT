@@ -1,0 +1,28 @@
+{
+  "sample_id": 38,
+  "dataset": "gsm8k",
+  "question": "John runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day and half as much the other two days he runs.  How fast does he run?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this step by step:\n\n1. John runs 60 miles a week.\n2. He runs 3 days a week.\n3. He runs 3 hours on the first day.\n4. He runs half as much on the other two days as he does on the first day.\n\nLet's denote the distance John runs in the first day as \\( D_1 \\) and the distance for the other two days as \\( D_2 \\).\n\nStep 1: Calculate \\( D_1 \\):\nSince he runs 3 hours on the first day and half as much as the other two days he runs, let\u2019s denote the total distance run in a day as \\( d \\) (in miles per hour). So,\n\\[ D_1 = 3d \\]\n\nStep 2: Calculate \\( D_2 \\) for the other two days:\nHe runs half as much on the other two days as he does on the first day:\n\\[ D_2 = \\frac{D_1}{2} = \\frac{3d}{2} \\]\n\nJohn runs 3 days a week, so the total distance run in a week is:\n\\[ D_{\\text{total}} = D_1 + D_2 + D_2 = 3d + \\frac{3d}{2} + \\frac{3d}{2} \\]\n\nCombine the terms:\n\\[ D_{\\text{total}} = 3d + 3d = 6d \\]\n\nJohn runs a total of 60 miles a week:\n\\[ 6d = 60 \\]\n\nSolving for \\( d \\):\n\\[ d = \\frac{60}{6} = 10 \\]\n\nSo, John runs at a speed of 10 miles per hour (mph).\n\nThe final answer is:\n\\[\n\\boxed{10}\n\\]",
+  "boxed_answers": [
+    "10",
+    "11.43",
+    "10",
+    "10",
+    "11.11"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 96.75034689903259,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

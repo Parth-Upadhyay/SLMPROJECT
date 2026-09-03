@@ -1,0 +1,25 @@
+{
+  "sample_id": 204,
+  "dataset": "gsm8k",
+  "question": "Janet had 22 green pens and 10 yellow pens. Then she bought 6 bags of blue pens and 2 bags of red pens. There were 9 pens in each bag of blue and 6 pens in each bag of red. How many pens does Janet have now?",
+  "ground_truth": "98",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\nFirst, we find out how many blue pens Janet bought:\n- Janet bought 6 bags of blue pens.\n- There are 9 pens in each bag of blue pens.\n- Total blue pens = 6 bags * 9 pens/bag = 54 blue pens.\n\nNext, we find out how many red pens Janet bought:\n- Janet bought 2 bags of red pens.\n- There are 6 pens in each bag of red pens.\n- Total red pens = 2 bags * 6 pens/bag = 12 red pens.\n\nNow, let's calculate the total number of pens Janet has now:\n- Original green pens: 22\n- Original yellow pens: 10\n- Blue pens bought: 54\n- Red pens bought: 12\n\nTotal pens = 22 green + 10 yellow + 54 blue + 12 red\n              = 22 + 10 + 54 + 12\n              = 98\n\nThe answer is \\boxed{98}.",
+  "boxed_answers": [
+    "98",
+    "98"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.0847384929657,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "98",
+    "ground_truth_clean": "98"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to rewrite the given equation in terms of the components of $\\mathbf{v}$.\nStep 1: Let $\\mathbf{v} = (v_1,v_2)$. Then we can write\n\\begin{align*}\n\\frac{\\mathbf{v}\\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}{\\left\\|\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\right\\|^2} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} & = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\\\\n\\Rightarrow\\qquad \\frac{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\cdot \\mathbf{v}}{5} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} & = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\n\\end{align*}\nStep 2: Because $\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} \\ne \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$, we can multiply both sides of the equation by $5$ and then by $\\frac{1}{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}$ to get\n\n\\begin{align*}\n\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\cdot \\mathbf{v} &= \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix} \\cdot \\frac{1}{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\\\\n&= \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix} \\cdot \\frac{1}{5}\\\\\n&= 0.\n\\end{align*}\nStep 3: Now we can write\n\n\\begin{align*}\n2v_1 + v_2 &= 0\n\\end{align*}\n\nStep 4: Finally, we can solve for $v_2$ to get the equation of the line:\n\\begin{align*}\nv_2 = -2v_1\n\\end{align*}\n\nThe answer is \\boxed{y=-2x}",
+  "boxed_answers": [
+    "y=-2x",
+    "y = -x",
+    "y = -2x"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 53.820725440979004,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y=-2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

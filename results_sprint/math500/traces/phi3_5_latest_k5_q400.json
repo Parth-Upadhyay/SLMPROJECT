@@ -1,0 +1,29 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to understand the geometry of the situation. The circle with center $Q$ has a radius of 14 inches, and the radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles. Let's denote the radius of the smaller semicircle as $r$.\n\nStep 1: Draw a diagram to visualize the situation. We can see that the smaller semicircle is tangent to the larger semicircle and the line connecting points $A$ and $B$.\n\nStep 2: Observe that the line connecting points $A$ and $B$ bisects the right angle formed by radii $AQ$ and $BQ$. This means that the line connecting $A$ and $B$ is the hypotenuse of a right triangle, with $AQ$ and $BQ$ as legs.\n\nStep 3: Use the Pythagorean theorem to find the length of the hypotenuse (the line connecting $A$ and $B$). We have:\n\n$(14)^2 + (14)^2 = hypotenuse^2$\n$196 + 196 = hypotenuse^2$\n$392 = hypotenuse^2$\n$hypotenuse = \\sqrt{392} = 14\\sqrt{2}$\n\nStep 4: Notice that the hypotenuse also represents the diameter of the larger semicircle. The diameter is twice the radius, so the radius of the larger semicircle is:\n\n$radius_{large} = \\frac{hypotenuse}{2} = \\frac{14\\sqrt{2}}{2} = 7\\sqrt{2}$\n\nStep 5: Since the radii of the smaller and larger semicircles sum up to the radius of the circle (14 inches), we can find the radius of the smaller semicircle:\n\n$radius_{small} + radius_{large} = 14$\n$r + 7\\sqrt{2} = 14$\n$r = 14 - 7\\sqrt{2}$\n\nStep 6: Express the answer as a common fraction:\n\n$r = \\frac{14}{1} - \\frac{7\\sqrt{2}}{1}$\n$r = \\frac{14 - 7\\sqrt{2}}{1}$\n\nThe answer is \\boxed{\\frac{14 - 7\\sqrt{2}}{1}} or simply $\\boxed{14 - 7\\sqrt{2}}$.\n\nNote: The problem asks for the radius of the smaller semicircle, which is the same as the radius of a circle with the same center and a diameter equal to the line connecting $A$ and $B$. The radius is half the length of the diameter, and it is expressed as a common fraction involving the irrational number $\\sqrt{2}$.\n",
+  "boxed_answers": [
+    "14 - 7\\sqrt{2}",
+    "\\frac{14}{1}",
+    "7\\sqrt{2}",
+    "7",
+    "\\frac{7\\sqrt{2}}{2}"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 183.2833456993103,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14 - 7\\sqrt{2}",
+    "predicted_normalized": "14 - 7\\sqrt{2}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

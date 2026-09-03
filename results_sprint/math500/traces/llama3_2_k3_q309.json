@@ -1,0 +1,27 @@
+{
+  "sample_id": 309,
+  "dataset": "math500",
+  "question": "The product of a set of distinct positive integers is 84. What is the least possible sum of these integers?",
+  "ground_truth": "14",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the least possible sum of the distinct positive integers, we need to find the prime factorization of 84.\n\n84 = 2^2 * 3 * 7\n\nThe goal is to use these prime factors to form the smallest possible set of distinct integers. To do this, we should group the prime factors in a way that minimizes the sum.\n\nSince 2 appears twice, we can use 2 and 2^2. We should use the smallest prime factor, which is 2.\n\nFor 3, we can use 3 itself.\n\nFor 7, we can use 7 itself.\n\nThe set of distinct integers that multiplies to 84 is: 2, 2, 3, and 7.\n\nHowever, the problem states that the integers are distinct. Therefore, we can't use 2 twice.\n\nThe next option is to use 2^2 = 4 and 3 and 7, which forms the set: 4, 3, and 7.\n\nThe sum of the set is 4 + 3 + 7 = 14.\n\nThe final answer is \\boxed{14}.",
+  "boxed_answers": [
+    "14",
+    "16",
+    "14"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 27.57488226890564,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

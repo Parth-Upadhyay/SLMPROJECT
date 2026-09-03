@@ -1,0 +1,25 @@
+{
+  "sample_id": 330,
+  "dataset": "math500",
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "ground_truth": "1940",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: A Senate committee has 8 Republicans and 6 Democrats. In how many ways can we form a subcommittee of 5 members that has at least one member from each party?\n\nSolution: We need to find the number of ways to choose 5 members with at least one Republican and one Democrat.\n\nStep 1: First, let's find the total number of ways to choose 5 members from the entire committee. This is a combination problem: C(n, k) = n! / (k!(n-k)!)\nStep 2: Total number of ways to choose 5 members = C(14, 5) = 14! / (5! * 9!)\nStep 3: = (14 * 13 * 12 * 11 * 10) / (5 * 4 * 3 * 2 * 1) = 2002\n\nStep 4: Now, let's find the number of ways to choose 5 members with no Republicans (i.e., all Democrats) and the number of ways to choose 5 members with no Democrats (i.e., all Republicans).\n\nStep 5: Number of ways to choose 5 members with all Democrats = C(6, 5) = 6\n\nStep 6: Number of ways to choose 5 members with all Republicans = C(8, 5) = 56\n\nStep 7: Now, we can find the number of ways to choose 5 members with at least one member from each party by subtracting the number of ways with all Democrats and all Republicans from the total number of ways.\n\nStep 8: Number of ways to choose 5 members with at least one member from each party = Total number of ways - Number of ways with all Democrats - Number of ways with all Republicans\n= 2002 - 6 - 56\n= 1940\n\nThe answer is \\boxed{1940}",
+  "boxed_answers": [
+    "1940"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.497676610946655,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1940",
+    "predicted_normalized": "1940",
+    "gt_normalized": "1940"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 103,
+  "dataset": "gsm8k",
+  "question": "A fog bank rolls in from the ocean to cover a city. It takes 10 minutes to cover every 3 miles of the city. If the city is 42 miles across from the oceanfront to the opposite inland edge, how many minutes will it take for the fog bank to cover the whole city?",
+  "ground_truth": "140",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we need to determine how long it will take for the fog bank to cover the entire 42-mile distance of the city.\n\n1. We are given that it takes 10 minutes to cover every 3 miles of the city.\n2. To find the total time to cover 42 miles, we first calculate how many 3-mile segments are in 42 miles.\n\n\\[ \\text{Number of 3-mile segments} = \\frac{42 \\text{ miles}}{3 \\text{ miles/segment}} = 14 \\text{ segments} \\]\n\n3. Next, we multiply the number of segments by the time it takes to cover each segment (10 minutes per segment).\n\n\\[ \\text{Total time} = 14 \\text{ segments} \\times 10 \\text{ minutes/segment} = 140 \\text{ minutes} \\]\n\nThe final answer is \\(\\boxed{140}\\) minutes.",
+  "boxed_answers": [
+    "140",
+    "140"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.529118061065674,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "140",
+    "ground_truth_clean": "140"
+  },
+  "error": null
+}

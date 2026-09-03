@@ -1,0 +1,27 @@
+{
+  "sample_id": 343,
+  "dataset": "math500",
+  "question": "How many license plates can be formed if every license plate has 2 different letters (A through Z) followed by 2 different one digit (0-9) numbers?",
+  "ground_truth": "58,500",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: How many license plates can be formed if every license plate has 2 different letters (A through Z) followed by 2 different one digit (0-9) numbers?\n\nSolution: We need to choose 2 letters from 26, and 2 digits from 10.\nStep 1: Number of ways to choose 2 letters: C(26, 2) = 26! / (2! * 24!)\nStep 2: = (26 * 25) / (2 * 1) = 325\nStep 3: Number of ways to choose 2 digits: C(10, 2) = 10! / (2! * 8!)\nStep 4: = (10 * 9) / (2 * 1) = 45\n\nStep 5: Total number of license plates = (Number of ways to choose 2 letters) * (Number of ways to choose 2 digits)\n= 325 * 45\n= 14625\n\nThe answer is \\boxed{14625}",
+  "boxed_answers": [
+    "14625",
+    "Therefore, the total number of license plates that can be formed is 325 * 45 * 24 = 324,000.",
+    "14625"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 24.729029178619385,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14625",
+    "predicted_normalized": "14625",
+    "gt_normalized": "58,500"
+  },
+  "error": null
+}

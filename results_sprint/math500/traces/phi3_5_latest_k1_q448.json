@@ -1,0 +1,25 @@
+{
+  "sample_id": 448,
+  "dataset": "math500",
+  "question": "Compute $17^{-1}\\pmod{83}$. Express your answer as a residue from $0$ to $82$, inclusive.\n\n(You may find it helpful to consider the fact that $17\\cdot 5=85$.)",
+  "ground_truth": "44",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo compute $17^{-1}\\pmod{83}$, we need to find the modular multiplicative inverse of 17 modulo 83. This means we are looking for a number x such that:\n\n$17x \\equiv 1 \\pmod{83}$\n\nWe can use the Extended Euclidean Algorithm to find this inverse.\n\nStep 1: Set up the equation:\n\n$83 = 17 * 4 + 9$\n\nStep 2: Continue the division:\n\n$17 = 9 * 1 + 8$\n\nStep 3: Continue the division:\n\n$9 = 8 * 1 + 1$\n\nNow, we can express the last remainder (1) as a combination of the two numbers (17 and 83):\n\n$1 = 9 - 8$\n\nSubstitute the value of 8 from the previous step:\n\n$1 = 9 - (17 - 9)$\n$1 = 2 * 9 - 17$\n\nSubstitute the value of 9 from the previous step:\n\n$1 = 2 * (17 - 8) - 17$\n$1 = 2 * 17 - 3 * 8$\n\nSubstitute the value of 8 from the first step:\n\n$1 = 2 * 17 - 3 * (83 - 17 * 4)$\n$1 = 2 * 17 - 3 * 83 + 12 * 17$\n$1 = 14 * 17 - 3 * 83$\n\nNow, we can express the result as a residue modulo 83:\n\n$1 \\equiv 14 * 17 \\pmod{83}$\n\nSo, the modular multiplicative inverse of 17 modulo 83 is 14.\n\nThe answer is \\boxed{14}",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 30.18918466567993,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "44"
+  },
+  "error": null
+}

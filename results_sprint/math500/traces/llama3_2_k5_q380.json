@@ -1,0 +1,29 @@
+{
+  "sample_id": 380,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Factor the numerator and denominator\nThe numerator can be factored as |x^2 - 81| = |(x - 9)(x + 9)|. \nThe denominator can be factored as x^2 - 36x = x(x - 36).\n\nStep 2: Determine the critical points\nThe critical points occur where the numerator or denominator equals zero, which are x = -9, x = 9, and x = 36.\n\nStep 3: Test intervals\nWe need to test the intervals (-\u221e, -9), (-9, 9), (9, 36), and (36, \u221e).\n\nStep 4: Analyze the interval (-\u221e, -9)\nFor x < -9, (x - 9) < 0 and (x + 9) < 0 and x < 0, so the fraction is positive.\n\nStep 5: Analyze the interval (-9, 9)\nFor -9 < x < 9, (x - 9) < 0 and (x + 9) > 0 and x < 0, so the fraction is negative.\n\nStep 6: Analyze the interval (9, 36)\nFor 9 < x < 36, (x - 9) > 0 and (x + 9) > 0 and x > 0, so the fraction is positive.\n\nStep 7: Analyze the interval (36, \u221e)\nFor x > 36, (x - 9) > 0 and (x + 9) > 0 and x > 0, so the fraction is positive.\n\nStep 8: Determine the solution set\nThe fraction is less than 0 on the interval (-9, 9), excluding x = 0 and x = 36 (since it makes the denominator zero).\n\nThe solution set is (-9, 0) \u222a (9, 36)\n\nThe answer is \\boxed{(-9, 0) \u222a (9, 36)}\nWait, let me double check this.Question: Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]\n\nSolution: Step 1: Factor the numerator and denominator\nThe numerator can be factored as |x^2 - 81| = |(x - 9)(x + 9)|. \nThe denominator can be factored as x^2 - 36x = x(x - 36).\n\nStep 2: Determine the critical points\nThe critical points occur where the numerator or denominator equals zero, which are x = -9, x = 9, and x = 36.\n\nStep 3: Test intervals\nWe need to test the intervals (-\u221e, -9), (-9, 9), (9, 36), and (36, \u221e).\n\nStep 4: Analyze the interval (-\u221e, -9)\nFor x < -9, (x - 9) < 0 and (x + 9) < 0 and x < 0, so the fraction is positive.\n\nStep 5: Analyze the interval (-9, 9)\nFor -9 < x < 9, (x - 9) < 0 and (x + 9) > 0 and x < 0, so the fraction is negative.\n\nStep 6: Analyze the interval (9, 36)\nFor 9 < x < 36, (x - 9) > 0 and (x + 9) > 0 and x > 0, so the fraction is positive.\n\nStep 7: Analyze the interval (36, \u221e)\nFor x > 36, (x - 9) > 0 and (x + 9) > 0 and x > 0, so the fraction is positive.\n\nStep 8: Determine the solution set\nThe fraction is less than 0 on the interval (-9, 9), excluding x = 0 and x = 36 (since it makes the denominator zero).\n\nThe solution set is (-9, 0) \u222a (9, 36)\n\nTo include x = 0 in the solution set, we must check that the inequality is satisfied for all x in (-9, 0) \u222a {0} \u222a (9, 36). However, x = 0 makes the denominator zero, so the original inequality is undefined at x = 0.\n\nThe answer is \\boxed",
+  "boxed_answers": [
+    "(-9, 0) \\cup (36, \\infty)",
+    "(-9, 0) \u222a (9, 36)",
+    "(-\u221e, -9) \u222a [0, 9)",
+    "(-\u221e, -9) \u222a (0, 9) \u222a (36, \u221e)",
+    "(-9, 0) \\cup (0, 9) \\cup (9, 36)"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 99.08879280090332,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(-9, 0) \u222a (9, 36)",
+    "predicted_normalized": "(-9, 0) \u222a (9, 36)",
+    "gt_normalized": "(0,9) \\cup (9,36)"
+  },
+  "error": null
+}

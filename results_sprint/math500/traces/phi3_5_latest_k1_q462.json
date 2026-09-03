@@ -1,0 +1,25 @@
+{
+  "sample_id": 462,
+  "dataset": "math500",
+  "question": "Linda, Sherry, June, and Connie walked around their neighborhoods selling girl scout cookies. Linda earned $\\$27.47$, Sherry earned $\\$35.23$, June earned $\\$37.37$, and Connie earned $\\$26.52$. After the sale, they pooled their money together and went to the bank to convert the coins into dollars. How much money, in cents, was left after they converted as many of the coins into bills as they could?",
+  "ground_truth": "59",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Convert each person's earnings into cents:\n- Linda: $27.47 = 2747$ cents\n- Sherry: $35.23 = 3523$ cents\n- June: $37.37 = 3737$ cents\n- Connie: $26.52 = 2652$ cents\n\nStep 2: Add up all the cents:\nTotal cents = 2747 + 3523 + 3737 + 2652 = 12659 cents\n\nStep 3: Convert the total cents into bills. Each bill is worth 100 cents:\nNumber of bills = 12659 / 100 = 126 bills with a remainder of 59 cents\n\nThe answer is \\boxed{59} cents left after they converted as many of the coins into bills as they could.\n\nNote: The answer is in cents because the question asked for the amount left in cents after converting to bills. The remaining 59 cents could not be converted into a bill.\n\n\n",
+  "boxed_answers": [
+    "59"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.572070837020874,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "59",
+    "predicted_normalized": "59",
+    "gt_normalized": "59"
+  },
+  "error": null
+}

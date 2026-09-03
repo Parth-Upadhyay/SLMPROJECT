@@ -1,0 +1,26 @@
+{
+  "sample_id": 362,
+  "dataset": "math500",
+  "question": "Two candidates, Dan and Donald, run for class president. Two other candidates, Freddie and Bernie, run for vice president. Each candidate has a 50$\\%$ chance of winning. What is the probability that both Dan and Freddie win? (Express your answer as a fraction.)",
+  "ground_truth": "\\frac14",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: Here, we are looking for the probability that Dan wins and Freddie wins. Since each candidate has a 50% chance of winning, these events are independent. The probability of two independent events both occurring is the product of their individual probabilities.\n\nStep 1: Calculate the probability of Dan winning: P(Dan) = 0.5\nStep 2: Calculate the probability of Freddie winning: P(Freddie) = 0.5\nStep 3: Multiply the individual probabilities: P(Dan and Freddie) = P(Dan) * P(Freddie) = 0.5 * 0.5 = 0.25\n\nThe answer is \\boxed{\\frac{1}{4}}",
+  "boxed_answers": [
+    "\\frac{1}{4}",
+    "\\frac{1}{4}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.497063159942627,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{1}{4}",
+    "predicted_normalized": "\\frac{1}{4}",
+    "gt_normalized": "\\frac{1}{4}"
+  },
+  "error": null
+}

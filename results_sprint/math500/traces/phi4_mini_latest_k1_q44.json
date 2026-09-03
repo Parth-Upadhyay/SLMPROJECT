@@ -1,0 +1,15 @@
+{
+  "sample_id": 44,
+  "question": "Bill walks $\\frac{1}{2}$ mile south, then $\\frac{3}{4}$ mile east, and finally $\\frac{1}{2}$ mile south. How many miles is he, in a direct line, from his starting point?  Express your answer as a decimal to the nearest hundredth.",
+  "predicted_answer": "Bill starts at the origin \\((0, 0)\\) on a coordinate plane. He moves in the following steps:\n\n1. He walks \\(\\frac{1}{2}\\) mile south. This means he moves from \\((0, 0)\\) to \\((0, -\\frac{1}{2})\\).\n\n2. He then walks \\(\\frac{3}{4}\\) mile east. Moving east from \\((0, -\\frac{1}{2})\\) takes him to \\((\\frac{3}{4}, -\\frac{1}{2})\\).\n\n3. Finally, he walks \\(\\frac{1}{2}\\) mile south again. Moving south from \\((\\frac{3}{4}, -\\frac{1}{2})\\) takes him to \\((\\frac{3}{4}, -1)\\).\n\nNow we need to determine the straight-line distance from his starting point \\((0, 0)\\) to his final position \\((\\frac{3}{4}, -1)\\).\n\nWe use the distance formula for two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), which is given by:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nSubstituting in our points \\((x_1, y_1) = (0, 0)\\) and \\((x_2, y_2) = (\\frac{3}{4}, -1)\\):\n\n\\[\nd = \\sqrt{\\left(\\frac{3}{4} - 0\\right)^2 + (-1 - 0)^2}\n\\]\n\nSimplify inside the square root:\n\n\\[\nd = \\sqrt{\\left(\\frac{3}{4}\\right)^2 + (-1)^2}\n\\]\n\nCalculate each term:\n\n\\[\n\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16}\n\\]\n\\[\n(-1)^2 = 1\n\\]\n\nAdd these two results:\n\n\\[\nd = \\sqrt{\\frac{9}{16} + 1}\n\\]\n\nConvert 1 to a fraction with a denominator of 16:\n\n\\[\n1 = \\frac{16}{16}\n\\]\n\nAdd the fractions:\n\n\\[\nd = \\sqrt{\\frac{9}{16} + \\frac{16}{16}} = \\sqrt{\\frac{25}{16}}\n\\]\n\nSimplify the square root:\n\n\\[\nd = \\frac{\\sqrt{25}}{\\sqrt{16}} = \\frac{5}{4} = 1.25\n\\]\n\nTherefore, Bill is \\(1.25\\) miles away from his starting point.\n\nThe final answer is \\(\\boxed{1.25}\\).",
+  "boxed_answer": "1.25",
+  "ground_truth": "1.25",
+  "correct": true,
+  "latency_seconds": 30.106153964996338,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

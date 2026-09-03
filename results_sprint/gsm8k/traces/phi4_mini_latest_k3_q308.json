@@ -1,0 +1,25 @@
+{
+  "sample_id": 308,
+  "dataset": "gsm8k",
+  "question": "A tub of ice cream costing $13 is now sold at $11. A packet of milk was sold at a discount of $0.5. How much will you save if you buy 2 tubs of ice cream and 4 packets of milk?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total savings, let's break down the savings for each item and then sum them up.\n\n1. Savings on one tub of ice cream:\nOriginal price = $13\nDiscounted price = $11\nSavings per tub = $13 - $11 = $2\n\nSince we are buying 2 tubs of ice cream:\nTotal savings for ice cream = 2 tubs * $2/tub = $4\n\n2. Savings on one packet of milk:\nOriginal price = (let's assume) $x\nDiscounted price = $x - $0.5\nSavings per packet = $0.5\n\nSince we are buying 4 packets of milk:\nTotal savings for milk = 4 packets * $0.5/packet = $2\n\nNow, let's add up the savings for both the ice cream and the milk:\nTotal savings = Savings on ice cream + Savings on milk\nTotal savings = $4 + $2 = $6\n\nThe total amount you will save if you buy 2 tubs of ice cream and 4 packets of milk is \\boxed{$6}.",
+  "boxed_answers": [
+    "$6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.320423364639282,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

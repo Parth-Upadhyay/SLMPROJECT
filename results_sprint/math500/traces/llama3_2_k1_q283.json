@@ -1,0 +1,25 @@
+{
+  "sample_id": 283,
+  "dataset": "math500",
+  "question": "What is $\\left(4\\dfrac{5}{8}\\right)^{55} \\cdot \\left(\\dfrac{8}{37}\\right)^{55}$?",
+  "ground_truth": "1",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: Convert the mixed number to an improper fraction\n$\\left(4\\dfrac{5}{8}\\right)^{55} \\cdot \\left(\\dfrac{8}{37}\\right)^{55} = \\left(\\dfrac{33}{8}\\right)^{55} \\cdot \\left(\\dfrac{8}{37}\\right)^{55}$\n\nStep 2: Use the property of exponents to simplify the expression\n$\\left(\\dfrac{33}{8}\\right)^{55} \\cdot \\left(\\dfrac{8}{37}\\right)^{55} = \\dfrac{33^{55}}{8^{55}} \\cdot \\dfrac{8^{55}}{37^{55}}$\n\nStep 3: Cancel out the common terms\n$\\dfrac{33^{55}}{8^{55}} \\cdot \\dfrac{8^{55}}{37^{55}} = \\dfrac{33^{55}}{37^{55}}$\n\nStep 4: Simplify the expression\n$\\dfrac{33^{55}}{37^{55}} = \\left(\\dfrac{33}{37}\\right)^{55}$\n\nStep 5: Evaluate the expression\n$\\left(\\dfrac{33}{37}\\right)^{55} = \\boxed{\\dfrac{243199}{12090629}}$",
+  "boxed_answers": [
+    "\\dfrac{243199}{12090629}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.340673208236694,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\dfrac{243199}{12090629}",
+    "predicted_normalized": "\\dfrac{243199}{12090629}",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

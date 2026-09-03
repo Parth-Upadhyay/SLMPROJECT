@@ -1,0 +1,25 @@
+{
+  "sample_id": 381,
+  "dataset": "math500",
+  "question": "Two numbers, $x$ and $y$ are selected at random from the interval $(0,3)$.  What is the probability that a triangle with sides of length 1, $x$, and $y$ exists?",
+  "ground_truth": "\\frac{1}{2}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the conditions under which a triangle with sides of length 1, x, and y can exist.\n\nThe triangle inequality states that for a triangle with sides of length a, b, and c, the following conditions must be true:\n\na + b > c\na + c > b\nb + c > a\n\nIn this case, we have a = 1, b = x, and c = y. So, we need to find the conditions under which the following inequalities are true:\n\n1 + x > y\n1 + y > x\nx + y > 1\n\nSimplifying these inequalities, we get:\n\nx > y - 1\nx > 1 - y\ny > 1 - x\n\nNow, we need to find the probability that a triangle with sides of length 1, x, and y can exist. This means we need to find the region in the xy-plane where all three inequalities are true.\n\nThe region where x > y - 1 is a line with slope 1 and y-intercept 1. The region where x > 1 - y is a line with slope -1 and y-intercept 1. The region where y > 1 - x is a line with slope -1 and y-intercept 1.\n\nTo find the region where all three inequalities are true, we need to find the intersection of the three lines. This can be done by solving the system of equations:\n\nx = y - 1\nx = 1 - y\ny = 1 - x\n\nSolving this system, we get:\n\nx = 1/2\ny = 1/2\n\nSo, the region where all three inequalities are true is a square with vertices (0,0), (1/2,0), (1/2,1), and (0,1).\n\nThe area of this square is 1/4.\n\nThe total area of the xy-plane is 3^2 = 9.\n\nSo, the probability that a triangle with sides of length 1, x, and y can exist is:\n\n1/4 / 9 = 1/36\n\nThe answer is \\boxed{1/36}.",
+  "boxed_answers": [
+    "1/36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.096322536468506,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1/36",
+    "predicted_normalized": "1/36",
+    "gt_normalized": "\\frac{1}{2}"
+  },
+  "error": null
+}

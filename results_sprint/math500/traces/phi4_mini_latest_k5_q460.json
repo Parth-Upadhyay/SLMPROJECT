@@ -1,0 +1,23 @@
+{
+  "sample_id": 460,
+  "question": "In the diagram below, we have $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. Find the measure of $\\angle STR$ in degrees.\n\n[asy]\npair P,Q,R,SS,T;\nQ = (0,0);\nR = (1,0);\nP = (1.1,0.5);\nSS = 0.6*P;\nT = R + 0.6*(P-R);\ndraw(T--SS--P--R--Q--SS);\nlabel(\"$P$\",P,N);\nlabel(\"$S$\",SS,NW);\nlabel(\"$Q$\",Q,S);\nlabel(\"$R$\",R,S);\nlabel(\"$T$\",T,ENE);\n[/asy]",
+  "predicted_answer": "To solve the given problem, we need to use properties of parallel lines and the angles formed by them.\n\nWe are given:\n- \\(\\overline{ST} \\parallel \\overline{QR}\\)\n- \\(\\angle P = 40^\\circ\\)\n- \\(\\angle Q = 35^\\circ\\)\n\nWe need to find the measure of \\(\\angle STR\\).\n\nSince \\(\\overline{ST} \\parallel \\overline{QR}\\), the corresponding angles and alternate interior angles formed by a transversal are equal.\n\n1. Notice that \\(\\angle P\\) and \\(\\angle STR\\) are alternate interior angles. Therefore, \\(\\angle STR = \\angle P\\).\n\n   Thus, \\(\\angle STR = 40^\\circ\\).\n\n2. To confirm, we can also consider the angle sum property in the triangle \\( \\Delta STR \\). In triangle \\( \\Delta STR \\):\n   \\[\n   \\angle STR + \\angle SRT + \\angle RST = 180^\\circ\n   \\]\n   We already know \\(\\angle P = 40^\\circ\\) and \\(\\angle Q = 35^\\circ\\). Since \\(\\angle SRT = \\angle Q = 35^\\circ\\), we have:\n   \\[\n   \\angle STR = 40^\\circ\n   \\]\n\nThus, the measure of \\(\\angle STR\\) is \\(\\boxed{40^\\circ}\\).\nWait, let me double check this.Sure, let's carefully re-evaluate the problem step-by-step.\n\nGiven:\n- \\(\\overline{ST} \\parallel \\overline{QR}\\)\n- \\(\\angle P = 40^\\circ\\)\n- \\(\\angle Q = 35^\\circ\\)\n\nWe need to find the measure of \\(\\angle STR\\).\n\n1. Since \\(\\overline{ST} \\parallel \\overline{QR}\\) and \\(\\overline{PQ}\\) is a transversal, the alternate interior angles are equal. Therefore, \\(\\angle P = \\angle STR\\).\n\n2. Given \\(\\angle P = 40^\\circ\\), we have:\n   \\[\n   \\angle STR = 40^\\circ\n   \\]\n\nThus, the measure of \\(\\angle STR\\) is \\(\\boxed{40^\\circ}\\).\n\nUpon reviewing, the initial answer was correct. The measure of \\(\\angle STR\\) is indeed \\(\\boxed{40^\\circ}\\). The mistake was in verifying it incorrectly; the correct alternate interior angle relationship confirmed the measure directly.",
+  "ground_truth": "75^\\circ",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "145^\\circ",
+    "35^\\circ",
+    "105^\\circ",
+    "40^\\circ",
+    "40^\\circ"
+  ],
+  "latency_seconds": 106.08211135864258
+}

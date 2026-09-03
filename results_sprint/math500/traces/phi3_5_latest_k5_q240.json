@@ -1,0 +1,29 @@
+{
+  "sample_id": 240,
+  "dataset": "math500",
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "ground_truth": "116",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Identify corresponding angles. Since $PT$ is parallel to $QR$, angle $PQR$ corresponds to angle $TRQ$. \n\nStep 2: Set up the equation using the property of parallel lines. The measure of angle $PQR$ and angle $TRQ$ are equal. Hence, $x^{\\circ} = 2x^{\\circ}$.\n\nStep 3: Simplify the equation. The only way for this equation to hold true is if $x = 0^{\\circ}$.\n\nStep 4: Use the given angle measure to find the measure of angle $PQR$. We know that angle $PQR$ and angle $TRQ$ form a linear pair, so they must add up to $180^{\\circ}$. Therefore, if $x^{\\circ} = 0^{\\circ}$, then $2x^{\\circ} = 0^{\\circ}$ as well, and $128^{\\circ} + 0^{\\circ} = 128^{\\circ}$.\n\nThe measure of angle $PQR$ is $\\boxed{128^{\\circ}}$.\n\nNote: The answer provided here is based on the assumption that the angles are linear pairs. If the angles form a triangle, please check the diagram again.",
+  "boxed_answers": [
+    "128^{\\circ}",
+    "116^{\\circ}",
+    "60^{\\circ}",
+    "128^{\\circ}",
+    "128"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 121.39115858078003,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "128^{\\circ}",
+    "predicted_normalized": "128^{\\circ}",
+    "gt_normalized": "116"
+  },
+  "error": null
+}

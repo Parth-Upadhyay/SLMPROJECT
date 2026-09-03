@@ -1,0 +1,20 @@
+{
+  "sample_id": 175,
+  "question": "If $m$ and $n$ are integers such that $3m + 4n = 100$, what is the smallest possible value of $\\left| m - n \\right|$ ?",
+  "predicted_answer": "To find the smallest possible value of \\(\\left| m - n \\right|\\), we first rewrite the equation \\(3m + 4n = 100\\) in terms of one variable and then analyze possible values.\n\nRewriting for \\(m\\):\n\\[ m = \\frac{100 - 4n}{3} \\]\n\nSince \\(m\\) must be an integer, \\(100 - 4n\\) must be divisible by 3. Therefore, we need to find values of \\(n\\) such that:\n\\[ 100 - 4n \\equiv 0 \\pmod{3} \\]\n\nSimplifying the congruence:\n\\[ 100 \\equiv 1 \\pmod{3} \\]\n\\[ -4n \\equiv -1 \\pmod{3} \\implies 4n \\equiv 1 \\pmod{3} \\]\n\nSince \\(4 \\equiv 1 \\pmod{3}\\), this reduces to:\n\\[ n \\equiv 1 \\pmod{3} \\]\n\nPossible values of \\(n\\) satisfying \\(n \\equiv 1 \\pmod{3}\\) are \\(n = 1, 4, 7, 10, \\ldots\\).\n\nLet's test these values:\n1. If \\(n = 1\\):\n   \\[ m = \\frac{100 - 4(1)}{3} = \\frac{96}{3} = 32 \\]\n   \\[ |m - n| = |32 - 1| = 31 \\]\n\n2. If \\(n = 4\\):\n   \\[ m = \\frac{100 - 4(4)}{3} = \\frac{84}{3} = 28 \\]\n   \\[ |m - n| = |28 - 4| = 24 \\]\n\n3. If \\(n = 7\\):\n   \\[ m = \\frac{100 - 4(7)}{3} = \\frac{72}{3} = 24 \\]\n   \\[ |m - n| = |24 - 7| = 17 \\]\n\n4. If \\(n = 10\\):\n   \\[ m = \\frac{100 - 4(10)}{3} = \\frac{60}{3} = 20 \\]\n   \\[ |m - n| = |20 - 10| = 10 \\]\n\nContinuing this process, we realize the smallest \\(|m - n|\\) found so far is 10 for \\(n = 10\\). Let's check if there might be a smaller possible value:\n\n5. If \\(n = 13\\):\n   \\[ m = \\frac{100 - 4(13)}{3} = \\frac{48}{3} = 16 \\]\n   \\[ |m - n| = |16 - 13| = 3 \\]\n\nSince we are testing values that meet our congruence conditions and ensuring the results are positive integers, we see:\n\nThe smallest possible value of \\(\\left| m - n \\right|\\) is \\(\\boxed{3}\\).",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "latency_seconds": 97.14252996444702
+}

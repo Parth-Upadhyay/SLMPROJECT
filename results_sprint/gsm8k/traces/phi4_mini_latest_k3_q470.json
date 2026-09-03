@@ -1,0 +1,25 @@
+{
+  "sample_id": 470,
+  "dataset": "gsm8k",
+  "question": "Theo bought a pen for $2 and a piece of paper that cost $1 less than three times the price of the pen. She gave the cashier $10. What is the amount of change Theo received?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step:\n\n1. The price of the pen is $2.\n2. The price of the piece of paper is $1 less than three times the price of the pen. First, calculate three times the price of the pen:\n   \\[\n   3 \\times 2 = 6\n   \\]\n   Now, subtract $1 from this amount:\n   \\[\n   6 - 1 = 5\n   \\]\n   So, the piece of paper costs $5.\n3. Theo spent $2 on the pen and $5 on the piece of paper. The total amount she spent is:\n   \\[\n   2 + 5 = 7\n   \\]\n4. Theo gave the cashier $10. To find the amount of change she received, subtract the total amount spent from the amount given:\n   \\[\n   10 - 7 = 3\n   \\]\n\nThe amount of change Theo received is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.097103357315063,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

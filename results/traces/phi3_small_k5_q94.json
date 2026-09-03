@@ -1,0 +1,23 @@
+{
+  "sample_id": 94,
+  "question": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2);\ndraw( (0,0)--(2,4) -- (7,4) -- (7, -2)-- cycle);\nlabel(\"$A$\", A, SW);\nlabel(\"$B$\", B, NW);\nlabel(\"$C$\", C, NE);\nlabel(\"$D$\", D, SE);\npair E, F;\nE = (4.5-.2,1-.2); F = (5, 3);\ndraw(A--E--D); draw(A--F--D);\nlabel(\"$E$\", E, N); label(\"$F$\", F, NW);\ndot(A);dot(B);dot(C);dot(D);dot(E);dot(F);\nlabel(\"$x$\", (1, 1.5), S); label(\"$x$\", (2, 1), S+W); label(\"$x$\", (2, -1), N+N+N+W);\nlabel(\"$y$\", (5.5+.3, .5-.3), S); label(\"$y$\", (6.5+.3, 0)); label(\"$y$\", (5+.5, -1.5+.3));\nlabel(\"$110^{\\circ}$\",(2.5,3.5)); label(\"$100^{\\circ}$\",(6.5-.2,3.5));\n[/asy]",
+  "predicted_answer": "\nWe are given a quadrilateral $ABCD$ where angle $BAD$ and angle $CDA$ are trisected. This means that:\n\nAngle $BAD = 110^{\\circ}$ is trisected into three equal angles.\nAngle $CDA = 100^{\\circ}$ is trisected into three equal angles.\n\nStep 1: Calculate the individual angles:\nAngle $B = \\frac{110}{3} = 36.67^{\\circ}$\nAngle $C = \\frac{100}{3} = 33.33^{\\circ}$\n\nStep 2: Calculate the remaining angle in quadrilateral $ABCD$. The sum of angles in a quadrilateral is $360^{\\circ}$, so:\nRemaining angle = $360 - (36.67 + 36.67 + 33.33) = 153.33^{\\circ}$\n\nStep 3: Since angles $AFD$ and the remaining angle are vertically opposite, they are equal.\nSo, Angle $AFD = 153.33^{\\circ}$\n\nThe answer is \\boxed{153.33^{\\circ}}.\n\nNote: The decimal values are not exact due to the fact that $110/3$ and $100/3$ are not exact fractions. The final answer can also be represented as a fraction, which is $\\boxed{\\frac{460}{3}}$. However, the decimal form is often easier to understand in practical terms.\n\n\nWait, let me double check this.\nUpon reviewing your solution, it seems there might have been a misunderstanding regarding the trisection of angles and the properties of a quadrilateral. Here is the corrected step-by-step solution:\n\nGiven:\n\n- Quadrilateral $ABCD$\n- Angle $BAD$ is trisected\n- Angle $CDA$ is trisected\n\nStep 1: Understand that trisecting an angle means dividing it into three equal smaller angles.\n\nStep 2: Calculate the measures of the three equal angles for $BAD$ and $CDA$:\n\nAngle $BAD$ trisected into three equal angles would each be:\n$\\frac{110^{\\circ}}{3}$\n\nAngle $CDA$ trisected into three equal angles would each be:\n$\\frac{100^{\\circ}}{3}$\n\nStep 3: Determine the sum of the measures of the two angles from Step 2:\n\nSum of the angles from $BAD$ and $CDA$:\n$\\frac{110^{\\circ}}{3} + \\frac{100^{\\circ}}{3} = \\frac{210^{\\circ}}{3} = 70^{\\circ}$\n\nStep 4: Recognize that the sum of interior angles of any quadrilateral is $360^{\\circ}$.\n\nStep 5: Calculate the sum of the remaining two angles in the quadrilateral:\n\nSum of the remaining two angles:\n$360^{\\circ} - 70^{\\circ} = 290^{\\circ}$\n\nStep 6: Since the problem states that angles $AFD$ and the remaining angle are vertically opposite angles, they must be equal.\n\nStep 7: Divide the sum of the remaining two angles by 2 to find the measure of angle $AFD$:\n\nMeasure of angle $AFD$:\n$\\frac{290^{\\circ}}{2} = 145^{\\circ}$\n\nThe final answer, considering vertically opposite angles, is:\n\nThe answer is \\boxed{145^{\\circ}}.\n\nPlease note that the previous explanation did not account for the vertical angles properly, as it assumed the sum of the two trisected angles would be the sum",
+  "ground_truth": "80",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{460}{3}",
+    "70",
+    "40",
+    "185",
+    "110"
+  ],
+  "latency_seconds": 166.346262216568
+}

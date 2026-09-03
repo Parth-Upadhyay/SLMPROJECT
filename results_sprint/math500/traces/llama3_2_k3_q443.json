@@ -1,0 +1,26 @@
+{
+  "sample_id": 443,
+  "dataset": "math500",
+  "question": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?",
+  "ground_truth": "45",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nQuestion: What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?\n\nSolution: In an arithmetic sequence, the difference between consecutive terms is constant.\nStep 1: The difference between the first and third term is: $3^4 - 3^2 = 81 - 9 = 72$\nStep 2: The difference between the first and second term is: $x - 3^2 = x - 9$\nStep 3: Since the difference between consecutive terms is constant, we can set up the equation: $x - 9 = 72/2 = 36$\nStep 4: Solve for x: $x = 9 + 36 = 45$\n\nThe answer is \\boxed{45}",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.169546842575073,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "45",
+    "predicted_normalized": "45",
+    "gt_normalized": "45"
+  },
+  "error": null
+}

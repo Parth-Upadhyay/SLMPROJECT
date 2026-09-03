@@ -1,0 +1,25 @@
+{
+  "sample_id": 440,
+  "dataset": "math500",
+  "question": "Simplify $(u+4)(u-1) - (u-3)(u+6)$.",
+  "ground_truth": "14",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To simplify the given expression, we will first expand each product and then combine like terms.\n\nStep 1: Expand the first product:\n$(u+4)(u-1) = u^2 - u + 4u - 4 = u^2 + 3u - 4$\n\nStep 2: Expand the second product:\n$(u-3)(u+6) = u^2 + 6u - 3u - 18 = u^2 + 3u - 18$\n\nStep 3: Subtract the second product from the first product:\n$(u^2 + 3u - 4) - (u^2 + 3u - 18) = u^2 + 3u - 4 - u^2 - 3u + 18$\n\nStep 4: Combine like terms:\n$u^2 - u^2 + 3u - 3u - 4 + 18 = 14$\n\nThe answer is \\boxed{14}",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.1186044216156,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

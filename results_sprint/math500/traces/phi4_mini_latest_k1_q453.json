@@ -1,0 +1,25 @@
+{
+  "sample_id": 453,
+  "dataset": "math500",
+  "question": "The 7th and 8th grades have enrollments of 520 and 650 respectively. The two grades have a total of 18 representatives on the Student Council. How many representatives should the 8th grade have if there is to be a fair representation of the two grades?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine the fair representation of the 8th grade representatives based on the student enrollments, we need to follow these steps:\n\n1. Calculate the total number of students in both grades.\n2. Determine the proportion of students in each grade.\n3. Apply these proportions to the total number of representatives.\n\nStep 1: Calculate the total number of students.\nTotal students = 520 (7th grade) + 650 (8th grade) = 1170 students\n\nStep 2: Determine the proportion of students in each grade.\nProportion of 7th grade students = 520 / 1170\nProportion of 8th grade students = 650 / 1170\n\nStep 3: Apply these proportions to the total number of representatives (18).\nNumber of representatives for 7th grade = (520 / 1170) * 18\nNumber of representatives for 8th grade = (650 / 1170) * 18\n\nLet's calculate these values:\n\nNumber of representatives for 7th grade:\n(520 / 1170) * 18 \u2248 8.105\n\nNumber of representatives for 8th grade:\n(650 / 1170) * 18 \u2248 9.895\n\nSince the number of representatives must be whole numbers, we round these values to the nearest whole number.\n\nNumber of representatives for 7th grade \u2248 8\nNumber of representatives for 8th grade \u2248 10\n\nTherefore, the 8th grade should have approximately 10 representatives to ensure fair representation based on student enrollment.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.66376042366028,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

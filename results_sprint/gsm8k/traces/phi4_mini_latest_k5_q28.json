@@ -1,0 +1,25 @@
+{
+  "sample_id": 28,
+  "dataset": "gsm8k",
+  "question": "Henry made two stops during his 60-mile bike trip. He first stopped after 20 miles. His second stop was 15 miles before the end of the trip. How many miles did he travel between his first and second stops?",
+  "ground_truth": "25",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Henry's total trip distance is 60 miles.\n2. He first stops after 20 miles.\n3. His second stop is 15 miles before the end of the trip.\n\nWe need to find the distance between his first and second stops.\n\nStep 1: Determine the distance from the beginning to his second stop.\n- The second stop is 15 miles before the end of the trip.\n- Therefore, the distance from the beginning to his second stop is 60 - 15 = 45 miles.\n\nStep 2: Calculate the distance between his first stop and his second stop.\n- His first stop is after 20 miles.\n- His second stop is 45 miles from the beginning.\n- The distance between his first and second stops is 45 - 20 = 25 miles.\n\nSo, Henry traveled \\boxed{25} miles between his first and second stops.",
+  "boxed_answers": [
+    "25",
+    "25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.838611602783203,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "25",
+    "ground_truth_clean": "25"
+  },
+  "error": null
+}

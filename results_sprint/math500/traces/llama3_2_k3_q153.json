@@ -1,0 +1,26 @@
+{
+  "sample_id": 153,
+  "dataset": "math500",
+  "question": "A set of three points is chosen randomly from the grid shown. Each three-point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?\n\n[asy]\nsize(50);\nfor (int i=0; i<3; ++i) {\nfor (int j=0; j<3; ++j) {\ndot((i,j));};}\n[/asy]",
+  "ground_truth": "\\frac{2}{21}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to count the number of ways the points can lie on the same straight line and divide it by the total number of ways to choose 3 points from the grid.\n\nThere are 8 possible straight lines: 3 vertical, 3 horizontal, and 2 diagonal. \n\nFor each straight line, there are 3 points that can be chosen in C(3, 3) = 1 way.\n\nSo, the total number of ways the points can lie on the same straight line is 8 * 1 = 8.\n\nThe total number of ways to choose 3 points from the grid is C(9, 3) = 84.\n\nNow we can calculate the probability that the points lie on the same straight line:\n\nProbability = (Number of ways the points lie on the same straight line) / (Total number of ways to choose 3 points)\n= 8 / 84\n= 2 / 21\n= \\boxed{\\frac{2}{21}}",
+  "boxed_answers": [
+    "\\frac{2}{21}",
+    "2/21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.785994052886963,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{2}{21}",
+    "predicted_normalized": "\\frac{2}{21}",
+    "gt_normalized": "\\frac{2}{21}"
+  },
+  "error": null
+}

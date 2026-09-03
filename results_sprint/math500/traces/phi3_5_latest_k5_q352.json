@@ -1,0 +1,26 @@
+{
+  "sample_id": 352,
+  "dataset": "math500",
+  "question": "Triangle $ABC$ is isosceles, with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$  Find the perimeter of triangle $ABC.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, C, D, M;\n\nA = (0,11);\nD = (0,1);\nB = (-11/2,0);\nC = (11/2,0);\nM = (B + C)/2;\n\ndraw(A--B--C--cycle);\ndraw(A--M);\ndraw(B--D--C);\n\nlabel(\"$A$\", A, N);\nlabel(\"$B$\", B, SW);\nlabel(\"$C$\", C, SE);\nlabel(\"$D$\", D, NW);\nlabel(\"$M$\", M, S);\n[/asy]",
+  "ground_truth": "11 \\sqrt{5} + 11",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nStep 1: Understand the given information.\nWe have isosceles triangle $ABC$ with $AB = AC$, and altitude $AM = 11$. Point $D$ lies on $AM$, so $AD = 10$.\n\nStep 2: Determine $\\angle BAC$.\nSince $AD < AM$, and $D$ divides $AM$ into two segments, $AD$ and $DM$, we know that $\\angle BDC = 3\\angle BAC$. The angle $\\angle BDC$ can be found by using the fact that $D$ lies on the altitude of triangle $ABC$, so $\\angle BDC$ is a right angle (90 degrees).\n\nStep 3: Use the relationship between the angles.\nIf $\\angle BDC$ is 90 degrees, then $3\\angle BAC = 90$ degrees. This means $\\angle BAC = 90/3 = 30$ degrees.\n\nStep 4: Find the length of $BC$.\nSince $ABC$ is an isosceles triangle, $AB = AC$. We have a right triangle $ABD$, where $AD = 10$ and $AB = 11$. We can find $BD$ (the hypotenuse) using the Pythagorean theorem:\n$BD = \\sqrt{AB^2 - AD^2} = \\sqrt{11^2 - 10^2} = \\sqrt{121 - 100} = \\sqrt{21}$\n\nStep 5: Calculate the perimeter of triangle $ABC$.\nThe perimeter of triangle $ABC$ is the sum of its sides, which are $AB$, $AC$, and $BC$. As $AB = AC = 11$, and $BD = \\sqrt{21}$, we have:\nPerimeter = $AB + AC + BC = 11 + 11 + \\sqrt{21} = 22 + \\sqrt{21}$\n\nThe answer is \\boxed{22 + \\sqrt{21}}.\n\nNote: Since we are dealing with lengths, the value for the perimeter must be positive. Furthermore, the perimeter is a real number, not an algebraic expression, so we do not need to simplify $\\sqrt{21}$ as it is already in its simplest form.",
+  "boxed_answers": [
+    "22 + \\sqrt{21}",
+    "22 + \\frac{2\\sqrt{3}}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 99.99706292152405,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "22 + \\sqrt{21}",
+    "predicted_normalized": "22 + \\sqrt{21}",
+    "gt_normalized": "11 \\sqrt{5} + 11"
+  },
+  "error": null
+}

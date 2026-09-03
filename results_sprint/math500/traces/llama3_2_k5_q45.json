@@ -1,0 +1,26 @@
+{
+  "sample_id": 45,
+  "dataset": "math500",
+  "question": "In right triangle $ABC$ with $\\angle B = 90^\\circ$, we have $\\sin A = 2\\cos A$.  What is $\\tan A$?",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to start by using the given trigonometric relationship and the properties of right triangles.\n\nStep 1: We are given that $\\sin A = 2\\cos A$. Recall that $\\tan A = \\frac{\\sin A}{\\cos A}$.\n\nStep 2: Using the Pythagorean identity, we can express $\\sin^2 A + \\cos^2 A = 1$ as $\\sin^2 A = 1 - \\cos^2 A$. Rearranging this gives $\\sin A = \\sqrt{1 - \\cos^2 A}$. Since $\\sin A = 2\\cos A$, we can substitute to get $\\sqrt{1 - \\cos^2 A} = 2\\cos A$.\n\nStep 3: Squaring both sides of the equation gives $1 - \\cos^2 A = 4\\cos^2 A$.\n\nStep 4: Simplifying the equation gives $5\\cos^2 A = 1$, which means $\\cos^2 A = \\frac{1}{5}$. Therefore, $\\cos A = \\pm\\frac{1}{\\sqrt{5}}$.\n\nStep 5: Since $\\sin A = 2\\cos A$, we have $\\sin A = \\pm\\frac{2}{\\sqrt{5}}$. We can also use the Pythagorean identity to find $\\sin A = \\sqrt{1 - \\cos^2 A} = \\sqrt{1 - \\frac{1}{5}} = \\sqrt{\\frac{4}{5}} = \\frac{2}{\\sqrt{5}}$.\n\nStep 6: Finally, we can calculate $\\tan A$ as $\\tan A = \\frac{\\sin A}{\\cos A} = \\frac{\\frac{2}{\\sqrt{5}}}{\\pm\\frac{1}{\\sqrt{5}}}$. Simplifying gives $\\tan A = \\pm2$.\n\nSince $A$ is an angle in a right triangle, we know that $0 < A < 90^\\circ$. Therefore, $\\tan A$ must be positive, so the answer is $\\boxed{2}.$",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.514458894729614,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

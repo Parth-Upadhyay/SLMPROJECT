@@ -1,0 +1,29 @@
+{
+  "sample_id": 445,
+  "dataset": "math500",
+  "question": "The circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$ have two common tangents, forming four points of tangency.  Find the area of the quadrilateral formed by the four points of tangency.\n\n[asy]\nunitsize(0.8 cm);\n\nreal upperparab (real x) {\n  return (sqrt(8*x));\n}\n\nreal lowerparab (real x) {\n  return (-sqrt(8*x));\n}\n\npair A, B, C, D;\n\nA = (-1,1);\nB = (2,4);\nC = (-1,-1);\nD = (2,-4);\n\ndraw(graph(upperparab,0,3));\ndraw(graph(lowerparab,0,3));\ndraw(Circle((0,0),sqrt(2)));\ndraw(interp(A,B,-0.2)--interp(A,B,1.2));\ndraw(interp(C,D,-0.2)--interp(C,D,1.2));\ndraw(A--C);\ndraw(B--D);\n\ndot(A);\ndot(B);\ndot(C);\ndot(D);\n[/asy]",
+  "ground_truth": "15",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---\n\nWait, let me double check this.---\n",
+  "boxed_answers": [
+    "---",
+    "64(sqrt(2) - 3)",
+    "---",
+    "8 + 4\\sqrt{2}",
+    "8\\sqrt{2}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 89.08993887901306,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Wait, let me double check this.---",
+    "predicted_normalized": "Wait, let me double check this.---",
+    "gt_normalized": "15"
+  },
+  "error": null
+}

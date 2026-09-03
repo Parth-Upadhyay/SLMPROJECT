@@ -15,6 +15,7 @@ def run_experiments():
     num_samples = 500 
     
     runs = [
+        {"test_name": "v4_k1_prm_off", "k_max": 1, "prm_mode": "off"},
         {"test_name": "v4_k3_prm_off", "k_max": 3, "prm_mode": "off"},
         {"test_name": "v4_k5_prm_off", "k_max": 5, "prm_mode": "off"},
     ]

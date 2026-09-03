@@ -1,0 +1,21 @@
+{
+  "sample_id": 264,
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "predicted_answer": "To find the length of \\( BH \\), we first need to understand the geometry of the given shapes.\n\n1. Quadrilateral \\( CDEG \\) is a square, so all sides are equal, and all angles are right angles.\n2. Quadrilateral \\( BEFH \\) is a rectangle. Hence, opposite sides of the rectangle are equal, and all angles are right angles.\n\nWe are given:\n- \\( CD = 3 \\) units (side of square \\( CDEG \\))\n- \\( BE = 5 \\) units (length of rectangle \\( BEFH \\))\n\nWe need to find \\( BH \\).\n\nFirst, note the following:\n- Since \\( CDEG \\) is a square, the distance from \\( D \\) to \\( E \\) (which is \\( CD \\)) is 3 units.\n- Point \\( D \\) is directly above point \\( C \\) (3 units to the right in a straight line).\n- Point \\( E \\) is directly above point \\( D \\) (3 units above point \\( D \\)).\n\nConsidering these points, let's place them in a coordinate system for clarity:\n- Place \\( C \\) at the origin \\((0, 0)\\).\n- Place \\( D \\) at \\((3, 0)\\).\n- Place \\( E \\) at \\((3, 3)\\) because \\( CD = 3 \\).\n\nNow, let's place point \\( B \\):\n- \\( B \\) is 5 units directly to the left of point \\( E \\) (since \\( BE = 5 \\)).\n- So, point \\( B \\) will be at \\((3 - 5, 3) = (-2, 3)\\).\n\nNext, let's determine the coordinates of point \\( H \\):\n- \\( H \\) is directly above \\( B \\) by the same vertical distance as \\( E \\) to \\( D \\) which is 3 units.\n- So, point \\( H \\) will be at \\((-2, 3 + 3) = (-2, 6)\\).\n\nNow, we calculate the distance \\( BH \\):\n- Using the distance formula between points \\( B(-2, 3) \\) and \\( H(-2, 6) \\):\n\n\\[\nBH = \\sqrt{((-2) - (-2))^2 + (6 - 3)^2}\n\\]\n\\[\n= \\sqrt{0 + 3^2}\n\\]\n\\[\n= \\sqrt{9}\n\\]\n\\[\n= 3\n\\]\n\nTherefore, the distance \\( BH \\) is \\( 3 \\) units.\n\nThe answer is \\(\\boxed{3}\\).\nWait, let me double check this.Let's carefully check the steps again to ensure we haven't missed anything.\n\n1. We know that quadrilateral \\( CDEG \\) is a square with side length \\( CD = 3 \\).\n2. Quadrilateral \\( BEFH \\) is a rectangle.\n3. We are given \\( BE = 5 \\) units.\n\nPlacing points in a coordinate system:\n- \\( C \\) at (0, 0)\n- \\( D \\) at (3, 0)\n- \\( E \\) at (3, 3)\n\nPlacing point \\( B \\):\n- \\( B \\) is 5 units directly to the left of \\( E \\). Therefore, \\( B \\) is at (-2, 3).\n\nDetermining point \\( H \\):\n- \\( H \\) is directly above \\( B \\) by 3 units (the same vertical distance as \\( D \\) to \\( E \\)). Therefore, \\( H \\) is at (-2, 6).\n\nNow, calculating the distance \\( BH \\):\n- Using the distance formula for points \\( B(-2, 3) \\) and \\( H(-2, 6) \\):\n\n\\[\nBH = \\sqrt{((-2) - (-2))^2 + (6 - 3)^2}\n\\]\n\\[\n= \\sqrt{0 + 3^2}\n\\]\n\\[\n= \\sqrt{9}\n\\]\n\\[\n= 3\n\\]\n\nThus, we confirm that the distance \\( BH \\) is indeed 3 units.\n\nThe answer is \\(\\boxed{3}\\).",
+  "ground_truth": "1\\frac{4}{5}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "\\sqrt{34}",
+    "5"
+  ],
+  "latency_seconds": 107.14131712913513
+}

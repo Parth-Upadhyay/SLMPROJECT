@@ -1,0 +1,25 @@
+{
+  "sample_id": 66,
+  "dataset": "gsm8k",
+  "question": "There are four schools competing at a basketball tournament. Each school has sent a girls\u2019 basketball team and a boys\u2019 basketball team and each team has 5 players each. Each school has also sent a coach for each team. In total, how many people have all of the schools sent?",
+  "ground_truth": "48",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, let's break down the information given:\n\n1. There are four schools.\n2. Each school has sent both a girls' team and a boys' team.\n3. Each team has 5 players.\n4. Each team also has a coach.\n\nFirst, let's calculate the total number of people sent by one school:\n\n- One girls' team: 5 players + 1 coach = 6 people\n- One boys' team: 5 players + 1 coach = 6 people\n\nSo, each school has sent a total of:\n6 people (girls' team) + 6 people (boys' team) = 12 people per school\n\nSince there are four schools, we multiply by the number of schools:\n12 people/school * 4 schools = 48 people\n\nTherefore, the total number of people sent by all four schools is \\boxed{48}.",
+  "boxed_answers": [
+    "48",
+    "48"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.317554473876953,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "48",
+    "ground_truth_clean": "48"
+  },
+  "error": null
+}

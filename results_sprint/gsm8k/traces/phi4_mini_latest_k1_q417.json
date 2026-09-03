@@ -1,0 +1,24 @@
+{
+  "sample_id": 417,
+  "dataset": "gsm8k",
+  "question": "Tom went on a two-week-long trip through Europe. In the first 4 days, he traveled 200 kilometers every day, and over the next two days, he totaled only 30% of the distance traveled over the first four days. On the next day, he wasn't traveling at all. During the second week, he made 300 kilometers every day. How many kilometers in total did Tom make during his two-week-long trip?",
+  "ground_truth": "3140",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down Tom's trip step by step and calculate the total distance he traveled.\n\n**First Week:**\n\n1. **First 4 days:**\n   - Distance traveled each day: 200 kilometers\n   - Total distance for 4 days: \\( 4 \\times 200 = 800 \\) kilometers\n\n2. **Next 2 days:**\n   - Total distance traveled over the first 4 days: 800 kilometers\n   - Distance traveled over the next 2 days: 30% of 800 kilometers\n   - \\( 0.30 \\times 800 = 240 \\) kilometers\n\n3. **Next day (5th day):**\n   - Distance traveled: 0 kilometers\n\n**Second Week:**\n\n4. **Next 6 days:**\n   - Distance traveled each day: 300 kilometers\n   - Total distance for 6 days: \\( 6 \\times 300 = 1800 \\) kilometers\n\n**Total Distance Traveled:**\n\n- Sum of distances from the first week: \\( 800 + 240 + 0 = 1040 \\) kilometers\n- Sum of distances from the second week: 1800 kilometers\n\n- Total distance traveled during the two-week-long trip: \\( 1040 + 1800 = 2840 \\) kilometers\n\nThe total distance Tom traveled during his two-week-long trip is \\(\\boxed{2840}\\) kilometers.",
+  "boxed_answers": [
+    "2840"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.48937463760376,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2840",
+    "ground_truth_clean": "3140"
+  },
+  "error": null
+}

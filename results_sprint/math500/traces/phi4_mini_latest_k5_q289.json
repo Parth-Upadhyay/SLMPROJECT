@@ -1,0 +1,20 @@
+{
+  "sample_id": 289,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "predicted_answer": "The given expression is a sum of products of variables and their reciprocals. To find the minimum value of this expression, we can use the Cauchy-Schwarz Inequality.\n\nThe Cauchy-Schwarz Inequality states that for any real numbers $x_1, x_2, ..., x_n$ and $y_1, y_2, ..., y_n$, we have\n\\[(x_1^2 + x_2^2 + ... + x_n^2)(y_1^2 + y_2^2 + ... + y_n^2) \\geq (x_1y_1 + x_2y_2 + ... + x_ny_n)^2.\\]\n\nWe can apply this inequality to our expression by letting $x_1 = \\sqrt{a}, x_2 = \\sqrt{b}, x_3 = \\sqrt{c}, x_4 = \\sqrt{d}$ and $y_1 = \\frac{1}{\\sqrt{a}}, y_2 = \\frac{1}{\\sqrt{b}}, y_3 = \\frac{1}{\\sqrt{c}}, y_4 = \\frac{1}{\\sqrt{d}}$.\n\nThen we have\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) = (x_1^2 + x_2^2 + x_3^2 + x_4^2)(y_1^2 + y_2^2 + y_3^2 + y_4^2) \\geq (x_1y_1 + x_2y_2 + x_3y_3 + x_4y_4)^2 = (1 + 1 + 1 + 1)^2 = 16.\\]\n\nTherefore, the minimum value of the given expression is 16. So the final answer is $\\boxed{16}$.",
+  "ground_truth": "16",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "16",
+    "16"
+  ],
+  "latency_seconds": 53.68896508216858
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 289,
+  "dataset": "gsm8k",
+  "question": "A car in the fast lane is traveling at 60 miles/hour. A car in the slow lane is traveling at half that speed. If the car in the fast lane traveled for a total of 480 miles, calculate the time the car in the slow lane took to cover the same distance?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the speed of the car in the slow lane.\n2. Calculate the time it took for the car in the fast lane to travel 480 miles.\n3. Use the speed of the car in the slow lane to find the time it took to travel the same distance.\n\nStep 1: Determine the speed of the car in the slow lane.\n- The car in the fast lane is traveling at 60 miles/hour.\n- The car in the slow lane is traveling at half that speed: \\( \\frac{60}{2} = 30 \\) miles/hour.\n\nStep 2: Calculate the time it took for the car in the fast lane to travel 480 miles.\n- Speed = Distance / Time\n- Rearranging for time: Time = Distance / Speed\n- Time for the car in the fast lane = \\( \\frac{480 \\text{ miles}}{60 \\text{ miles/hour}} = 8 \\text{ hours} \\)\n\nStep 3: Use the speed of the car in the slow lane to find the time it took to travel the same distance.\n- Speed of the car in the slow lane = 30 miles/hour\n- Time = Distance / Speed\n- Time for the car in the slow lane = \\( \\frac{480 \\text{ miles}}{30 \\text{ miles/hour}} = 16 \\text{ hours} \\)\n\nThe answer is \\boxed{16 \\text{ hours}}.",
+  "boxed_answers": [
+    "16 \\text{ hours}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.668052911758423,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 385,
+  "dataset": "math500",
+  "question": "Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.",
+  "ground_truth": "22",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine how much money Kathy will withdraw in pounds and euros.\n2. Convert the amounts to their respective currencies.\n3. Compare the amounts to find how many more euros than pounds Kathy will have.\n\nLet's start with step 1:\n\nKathy has 300 US dollars in the bank. She wants to withdraw half of it in pounds and half in euros.\n\nAmount to withdraw in pounds = 300 USD / 2 = 150 USD\nAmount to withdraw in euros = 300 USD / 2 = 150 USD\n\nNext, we need to convert these amounts to pounds and euros using the given exchange rates.\n\nStep 2: Convert USD to pounds and euros.\n\n1 pound = 1.64 USD\n1 euro = 1.32 USD\n\nAmount in pounds = 150 USD / 1.64 USD/pound\nAmount in pounds \u2248 91.46 pounds (rounded to two decimal places)\n\nAmount in euros = 150 USD / 1.32 USD/euro\nAmount in euros \u2248 113.64 euros (rounded to two decimal places)\n\nFinally, we compare the amounts to find how many more euros than pounds Kathy will have.\n\nDifference = Amount in euros - Amount in pounds\nDifference \u2248 113.64 euros - 91.46 pounds\nDifference \u2248 22.18 euros (rounded to two decimal places)\n\nSince we need to round to the nearest whole number:\n\nDifference \u2248 22 euros\n\nThe answer is \\boxed{22}. Kathy will have approximately 22 more euros than pounds.",
+  "boxed_answers": [
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.14048409461975,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

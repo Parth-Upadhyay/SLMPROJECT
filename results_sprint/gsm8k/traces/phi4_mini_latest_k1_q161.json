@@ -1,0 +1,24 @@
+{
+  "sample_id": 161,
+  "dataset": "gsm8k",
+  "question": "Anakin and Locsin went to the beach today. Anakin caught 10 starfish, 6 sea horses, and 3 clownfish. While Locsin caught 5 fewer starfish than Anakin, 3 fewer sea horses than Anakin, and 2 more clownfish than Anakin. How many fish were they able to catch?",
+  "ground_truth": "32",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to determine how many of each type of fish Locsin caught.\n\nAnakin caught:\n- 10 starfish\n- 6 sea horses\n- 3 clownfish\n\nLocsin caught:\n- 5 fewer starfish than Anakin: \\(10 - 5 = 5\\) starfish\n- 3 fewer sea horses than Anakin: \\(6 - 3 = 3\\) sea horses\n- 2 more clownfish than Anakin: \\(3 + 2 = 5\\) clownfish\n\nNow, let's calculate the total number of each type of fish caught by both Anakin and Locsin.\n\nTotal starfish caught:\n- Anakin: 10\n- Locsin: 5\n- Total: \\(10 + 5 = 15\\) starfish\n\nTotal sea horses caught:\n- Anakin: 6\n- Locsin: 3\n- Total: \\(6 + 3 = 9\\) sea horses\n\nTotal clownfish caught:\n- Anakin: 3\n- Locsin: 5\n- Total: \\(3 + 5 = 8\\) clownfish\n\nFinally, let's sum up the total number of fish caught by both Anakin and Locsin.\n\nTotal fish caught:\n- Starfish: 15\n- Sea horses: 9\n- Clownfish: 8\n- Total: \\(15 + 9 + 8 = 32\\) fish\n\nThe answer is \\boxed{32}.",
+  "boxed_answers": [
+    "32"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.582388639450073,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "32",
+    "ground_truth_clean": "32"
+  },
+  "error": null
+}

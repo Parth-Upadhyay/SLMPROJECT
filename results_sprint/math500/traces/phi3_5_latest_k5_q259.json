@@ -1,0 +1,26 @@
+{
+  "sample_id": 259,
+  "dataset": "math500",
+  "question": "Compute the product of the number $5+\\sqrt{3}$ and its radical conjugate.",
+  "ground_truth": "22",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "This problem is about finding the product of a number and its radical conjugate. The radical conjugate of a binomial in the form (a + b\u221ac) is (a - b\u221ac).\n\nGiven the number is $5+\\sqrt{3}$, its radical conjugate is $5-\\sqrt{3}$.\n\nWe need to find the product of these two numbers:\n\nSolution: The product of two binomials follows the formula (a + b)(a - b) = a^2 - b^2\n\nStep 1: Square the first term: (5)^2 = 25\nStep 2: Square the second term: (\u221a3)^2 = 3\nStep 3: Subtract the square of the second term from the square of the first term: 25 - 3 = 22\n\nThe answer is \\boxed{22}.\n",
+  "boxed_answers": [
+    "22",
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.016866445541382,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

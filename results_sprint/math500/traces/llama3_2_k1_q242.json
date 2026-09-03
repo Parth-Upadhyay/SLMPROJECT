@@ -1,0 +1,25 @@
+{
+  "sample_id": 242,
+  "dataset": "math500",
+  "question": "An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nExpress your answer to the nearest whole number.",
+  "ground_truth": "\\$32,\\!348",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the future value of the investment.\n\nStep 1: Convert the annual interest rate to a bi-monthly interest rate: 1%/2 = 0.5%/month = 0.005\n\nStep 2: Calculate the number of periods: 5 years * 2 periods/year = 10 periods\n\nStep 3: Calculate the future value using the formula for compound interest: FV = PV * (1 + r)^n\nwhere PV is the present value ($24,000), r is the interest rate (0.005), and n is the number of periods (10)\n\nFV = 24,000 * (1 + 0.005)^10\nFV \u2248 24,000 * 1.061678\nFV \u2248 25,449.12\n\nThe answer is \\boxed{25449}",
+  "boxed_answers": [
+    "25449"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.320079803466797,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "25449",
+    "predicted_normalized": "25449",
+    "gt_normalized": "\\$32,\\!348"
+  },
+  "error": null
+}

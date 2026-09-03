@@ -1,0 +1,27 @@
+{
+  "sample_id": 102,
+  "dataset": "math500",
+  "question": "Factor the expression $ab+5b+2a+10$.",
+  "ground_truth": "(a+5)(b+2)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To factor the given expression $ab+5b+2a+10$, we need to find the greatest common factor (GCF) of the terms and factor it out.\n\nStep 1: Find the GCF of the terms\nThe GCF of $ab$, $5b$, $2a$, and $10$ is $1$, but we can factor out a $b$ from the first two terms and a $2$ from the last two terms.\n\nStep 2: Factor out the GCF from the first two terms and the last two terms\n$ab+5b = b(ab+5)$\n$2a+10 = 2(a+5)$\n\nStep 3: Factor out the common term from the entire expression\n$ab+5b+2a+10 = b(ab+5) + 2(a+5)$\nWe can see that $ab+5$ and $2(a+5)$ have a common term of $a+5$. So, let's factor it out:\n$ab+5b+2a+10 = (a+5)(b+2)$\n\nThe answer is \\boxed{(a+5)(b+2)}",
+  "boxed_answers": [
+    "---",
+    "(a+5)(b+2)",
+    "(a + 5)(b + 2)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 17.111387968063354,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(a+5)(b+2)",
+    "predicted_normalized": "(a+5)(b+2)",
+    "gt_normalized": "(a+5)(b+2)"
+  },
+  "error": null
+}

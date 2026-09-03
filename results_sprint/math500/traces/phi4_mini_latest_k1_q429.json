@@ -1,0 +1,25 @@
+{
+  "sample_id": 429,
+  "dataset": "math500",
+  "question": "Let $a$ and $b$ be positive real numbers such that $ab^2 = 5.$  Find the minimum value of $a^4 + b^8.$",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We can rewrite $a^4 + b^8$ as $(a^2)^2 + (b^4)^2.$  By AM-GM,\n\\begin{align*}\n(a^2)^2 + (b^4)^2 &\\ge 2 \\sqrt{(a^2)^2 (b^4)^2} \\\\\n&= 2ab^2 \\\\\n&= 2 \\cdot 5 \\\\\n&= 10.\n\\end{align*}Equality occurs when $a^2 = b^4,$ or $a = b^2.$  Substituting into $ab^2 = 5,$ we get $b^4 = 5,$ so $b = \\sqrt[4]{5}.$  Then $a = (\\sqrt[4]{5})^2 = \\sqrt{5},$ so the minimum value is $\\boxed{10}.$\n\nNote that we can also solve this problem using calculus.  Let $f(x) = x^4 + (5/x^2)^4.$  Then $f'(x) = 4x^3 - 4(5/x^3) = 4x^6 - 20.$  Setting $f'(x) = 0,$ we get $x^6 = 5,$ so $x = \\sqrt[6]{5}.$  Then $f(\\sqrt[6]{5}) = (\\sqrt[6]{5})^4 + (5/(\\sqrt[6]{5})^2)^4 = 5^{2/3} + 5^{4/3} = 5^{2/3}(1 + 5^{2/3}) = 10.$  Thus, the minimum value is $\\boxed{10}.$\n\nNote that this problem can also be solved using the AM-GM inequality.  We have $a^4 + b^8 \\ge 2 \\sqrt{a^4 b^8} = 2 \\sqrt{(ab^2)^4} = 2 \\sqrt{5^4} = 10.$  Thus, the minimum value is $\\boxed{10}.$\n\nNote that this problem can also be solved using the Cauchy-Schwarz inequality.  We have $(a^2 + b^4)(1 + 1) \\ge (a + b^2)^2,$ so $a^4 + 2a^2b^4 + b^8 \\ge (a + b^2)^2.$  Since $ab^2 = 5,$ we have $a^4 + 2a^2b^4 + b^8 \\ge (a + b^2)^2 = a^2 + 2ab^2 + b^4 = a^2 + 2 \\cdot 5 + b^4 = a^2 + b^4 + 10.$  Thus, the minimum value is $\\boxed{10}.$\n\nNote that this problem can also be solved using the method of Lagrange multipliers.  Let $f(x, y) = x^4 + y^8$ and $g(x, y) = xy^2 - 5.$  Then $\\nabla f = (4x^3, 8y^7)$ and $\\nabla g = (y^2, 2xy).$  Setting $\\nabla f = \\lambda \\nabla g,$ we get $4x^3 = \\lambda y^2,$ $8y^7 = 2\\lambda xy,$ and $xy^2 = 5.$  Solving this system of equations, we get $x = \\sqrt[6]{5}$ and $y = \\sqrt[4]{5}.$  Then $f(\\sqrt[6]{5}, \\sqrt[4]{5}) = (\\sqrt[6]{5})^4 + (\\sqrt[4]{5})^8 = 5^{2/3} + 5^{4/3} = 5^{2/3}(1 + 5^{2/3}) = 10.$  Thus, the minimum value is $\\boxed{10}.$",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 48.508914947509766,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "50"
+  },
+  "error": null
+}

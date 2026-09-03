@@ -1,0 +1,25 @@
+{
+  "sample_id": 330,
+  "dataset": "math500",
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "ground_truth": "1940",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to consider the different ways to form a subcommittee of 5 members with at least one member from each party. We can break this down into three cases:\n\nCase 1: 4 Republicans and 1 Democrat\nStep 1: Choose 4 Republicans from 8: C(8, 4) = 70\nStep 2: Choose 1 Democrat from 6: C(6, 1) = 6\nStep 3: Multiply the results: 70 * 6 = 420\n\nCase 2: 3 Republicans and 2 Democrats\nStep 1: Choose 3 Republicans from 8: C(8, 3) = 56\nStep 2: Choose 2 Democrats from 6: C(6, 2) = 15\nStep 3: Multiply the results: 56 * 15 = 840\n\nCase 3: 2 Republicans and 3 Democrats\nStep 1: Choose 2 Republicans from 8: C(8, 2) = 28\nStep 2: Choose 3 Democrats from 6: C(6, 3) = 20\nStep 3: Multiply the results: 28 * 20 = 560\n\nStep 4: Add the results from all three cases: 420 + 840 + 560 = 1820\n\nThe answer is \\boxed{1820}.\n\nNote: The total number of ways to form a subcommittee of 5 members without any restrictions is C(14, 5) = 2002. However, since we need at least one member from each party, we subtract the cases where all members are from the same party (8 ways for Republicans and 6 ways for Democrats), resulting in 1820 ways.\n\nThe answer is: 1820.",
+  "boxed_answers": [
+    "1820"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 30.33354687690735,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1820",
+    "predicted_normalized": "1820",
+    "gt_normalized": "1940"
+  },
+  "error": null
+}

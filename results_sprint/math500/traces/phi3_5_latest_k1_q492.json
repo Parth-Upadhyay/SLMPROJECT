@@ -1,0 +1,25 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: The given equation represents the projection of vector $\\mathbf{v}$ onto the vector $\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$. If this projection is the zero vector, it means that vector $\\mathbf{v}$ is orthogonal (perpendicular) to $\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$.\n\nStep 1: Find the slope (m) of the vector $\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$. The slope is the ratio of the y-component to the x-component, which is 1/2.\n\nStep 2: Since vector $\\mathbf{v}$ is perpendicular to $\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$, its slope will be the negative reciprocal of 1/2, which is -2.\n\nStep 3: The line that vector $\\mathbf{v}$ lies on will have the slope -2. Since the line passes through the origin (0,0), the y-intercept (b) is 0.\n\nThe equation of the line is therefore:\n\n\\[y = -2x + 0\\]\n\nor simply\n\n\\[y = -2x\\]\n\nThe answer is \\boxed{y = -2x}.\n\n\n",
+  "boxed_answers": [
+    "y = -2x"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.79114055633545,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

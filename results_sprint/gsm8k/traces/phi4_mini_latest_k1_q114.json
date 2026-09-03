@@ -1,0 +1,24 @@
+{
+  "sample_id": 114,
+  "dataset": "gsm8k",
+  "question": "Jamal's phone can hold 6 times more photographs than can Brittany's phone.  The maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph of the ducks at the zoo.  If Jamal's phone can hold 1800 photographs, how many ducks can be seen in Jamal's photograph of ducks at the zoo?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Jamal's phone can hold 1800 photographs.\n2. Jamal's phone can hold 6 times more photographs than Brittany's phone.\n3. Brittany's phone can hold 50 times more photographs than the number of birds in Jamal's photograph of the ducks at the zoo.\n\nFirst, we need to find out how many photographs Brittany's phone can hold. Since Jamal's phone can hold 6 times more photographs than Brittany's phone, we divide Jamal's phone capacity by 6:\n\nBrittany's phone capacity = Jamal's phone capacity / 6\nBrittany's phone capacity = 1800 / 6\nBrittany's phone capacity = 300 photographs\n\nNow we know that Brittany's phone can hold 300 photographs, which is 50 times more than the number of birds in Jamal's photograph of the ducks at the zoo. To find out how many birds can be seen in Jamal's photograph, we divide Brittany's phone capacity by 50:\n\nNumber of birds in Jamal's photograph = Brittany's phone capacity / 50\nNumber of birds in Jamal's photograph = 300 / 50\nNumber of birds in Jamal's photograph = 6\n\nTherefore, Jamal's photograph of the ducks at the zoo can show 6 ducks.\n\nThe answer is \\boxed{6}.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.886373043060303,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 256,
+  "dataset": "gsm8k",
+  "question": "Brady is counting the money in his piggy bank. He has 100 pennies, 40 nickels, 20 dimes, and 40 pieces of dollar bills. How much does Brady have in his piggy bank in dollars?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's calculate the total amount of money Brady has in his piggy bank step by step.\n\n1. Calculate the total value of the pennies:\n   - Brady has 100 pennies.\n   - Each penny is worth $0.01.\n   - Total value of pennies = 100 * $0.01 = $1.00\n\n2. Calculate the total value of the nickels:\n   - Brady has 40 nickels.\n   - Each nickel is worth $0.05.\n   - Total value of nickels = 40 * $0.05 = $2.00\n\n3. Calculate the total value of the dimes:\n   - Brady has 20 dimes.\n   - Each dime is worth $0.10.\n   - Total value of dimes = 20 * $0.10 = $2.00\n\n4. Calculate the total value of the dollar bills:\n   - Brady has 40 dollar bills.\n   - Each dollar bill is worth $1.00.\n   - Total value of dollar bills = 40 * $1.00 = $40.00\n\n5. Add up all the values to find the total amount of money:\n   - Total amount = $1.00 (pennies) + $2.00 (nickels) + $2.00 (dimes) + $40.00 (dollar bills) = $45.00\n\nThe total amount Brady has in his piggy bank is \\boxed{45} dollars.",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.93013834953308,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

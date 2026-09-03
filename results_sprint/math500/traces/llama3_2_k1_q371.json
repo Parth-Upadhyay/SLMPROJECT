@@ -1,0 +1,25 @@
+{
+  "sample_id": 371,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c$ be real numbers such that\n\\[|ax^2 + bx + c| \\le 1\\]for all $0 \\le x \\le 1.$  Find the largest possible value of $|a| + |b| + |c|.$",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that |ax^2 + bx + c| \u2264 1 for all 0 \u2264 x \u2264 1.\n\nStep 1: We can write the inequality as -1 \u2264 ax^2 + bx + c \u2264 1.\n\nStep 2: Since this inequality holds for all 0 \u2264 x \u2264 1, we can plug in x = 0 and x = 1 to get -1 \u2264 c \u2264 1 and -1 \u2264 a + b + c \u2264 1.\n\nStep 3: We can rewrite the second inequality as -1 - c \u2264 a + b \u2264 1 - c.\n\nStep 4: Since a, b, and c are real numbers, we can use the Triangle Inequality to get |a + b| \u2264 |a| + |b|.\n\nStep 5: Combining steps 3 and 4, we get |a + b| \u2264 |a| + |b| \u2264 1 - c + c = 1.\n\nStep 6: Since |a + b| \u2264 1, we can use the Triangle Inequality again to get |a| + |b| \u2264 |a + b| \u2264 1.\n\nStep 7: Combining steps 5 and 6, we get |a| + |b| \u2264 1.\n\nStep 8: Since -1 \u2264 c \u2264 1, we can get |c| \u2264 1.\n\nStep 9: Combining steps 7 and 8, we get |a| + |b| + |c| \u2264 1 + 1 = 2.\n\nStep 10: Therefore, the largest possible value of |a| + |b| + |c| is 2.\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.519935369491577,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

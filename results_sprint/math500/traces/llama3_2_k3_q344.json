@@ -1,0 +1,27 @@
+{
+  "sample_id": 344,
+  "dataset": "math500",
+  "question": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous.",
+  "ground_truth": "5",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the value of $a$ such that the graph of $y=f(n)$ is continuous, we need to ensure that the two pieces of the function agree at the boundary point $n=a$.\n\nThe function $f(n)$ has two definitions:\n\n1. $f(n) = 4n + 3$ if $n < a$\n2. $f(n) = 7n - 12$ if $n \\geq a$\n\nFor the graph to be continuous, we need to find the value of $a$ such that the two expressions agree at $n = a$. In other words, we need to find $a$ such that:\n\n$$4a + 3 = 7a - 12$$\n\nStep 1: Subtract $4a$ from both sides: \n$$3 = 3a - 12$$\n\nStep 2: Add $12$ to both sides:\n$$15 = 3a$$\n\nStep 3: Divide both sides by $3$:\n$$a = 15/3 = 5$$\n\nThe answer is \\boxed{5}",
+  "boxed_answers": [
+    "1",
+    "5",
+    "5"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 24.832131147384644,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

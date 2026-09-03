@@ -1,0 +1,20 @@
+{
+  "sample_id": 139,
+  "question": "Find the maximum value of\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2},\\]where $-1 \\le x,$ $y \\le 1.$",
+  "predicted_answer": "To find the maximum value of the function \\( f(x, y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2} \\) for \\(-1 \\le x, y \\le 1\\), we can use the method of Lagrange multipliers or directly use some calculus to maximize the function.\n\nGiven the symmetry of the problem and the bounds \\( -1 \\le x, y \\le 1 \\), let us consider the partial derivatives to find the critical points.\n\n1. Compute the partial derivatives of \\( f(x, y) \\) with respect to \\( x \\) and \\( y \\):\n\n\\[\n\\frac{\\partial f}{\\partial x} = \\sqrt{1 - y^2} + x \\frac{\\partial}{\\partial x} (\\sqrt{1 - y^2}) + y \\frac{\\partial}{\\partial x} (\\sqrt{1 - x^2})\n\\]\nSince \\(\\sqrt{1 - y^2}\\) does not depend on \\(x\\), its partial derivative with respect to \\(x\\) is 0:\n\\[\n\\frac{\\partial f}{\\partial x} = \\sqrt{1 - y^2} - \\frac{x y}{\\sqrt{1 - x^2}}\n\\]\n\nSimilarly,\n\\[\n\\frac{\\partial f}{\\partial y} = x \\frac{\\partial}{\\partial y} (\\sqrt{1 - y^2}) + \\sqrt{1 - x^2}\n\\]\nSince \\(\\sqrt{1 - x^2}\\) does not depend on \\(y\\), its partial derivative with respect to \\(y\\) is 0:\n\\[\n\\frac{\\partial f}{\\partial y} = -\\frac{xy}{\\sqrt{1 - y^2}} + \\sqrt{1 - x^2}\n\\]\n\n2. Set the partial derivatives equal to zero to find critical points:\n\n\\[\n\\sqrt{1 - y^2} - \\frac{xy}{\\sqrt{1 - x^2}} = 0\n\\]\n\\[\n-\\frac{xy}{\\sqrt{1 - y^2}} + \\sqrt{1 - x^2} = 0\n\\]\n\nHowever, solving these equations directly can get complicated. Instead, we can evaluate the function at the boundaries of the domain and possible simpler critical points:\n\nConsider the points where \\(x = 0\\) or \\(y = 0\\) or \\(x = 1\\) or \\(y = 1\\).\n\n3. Evaluate \\(f(x, y)\\) at the corners of the square \\([-1, 1] \\times [-1, 1]\\):\n\n\\[\nf(1, 0) = 1 \\cdot \\sqrt{1 - 0^2} + 0 \\cdot \\sqrt{1 - 1^2} = 1\n\\]\n\n\\[\nf(-1, 0) = -1 \\cdot \\sqrt{1 - 0^2} + 0 \\cdot \\sqrt{1 - (-1)^2} = -1\n\\]\n\n\\[\nf(0, 1) = 0 \\cdot \\sqrt{1 - 1^2} + 1 \\cdot \\sqrt{1 - 0^2} = 1\n\\]\n\n\\[\nf(0, -1) = 0 \\cdot \\sqrt{1 - (-1)^2} + (-1) \\cdot \\sqrt{1 - 0^2} = -1\n\\]\n\n\\[\nf(1, 1) = 1 \\cdot \\sqrt{1 - 1^2} + 1 \\cdot \\sqrt{1 - 1^2} = 0\n\\]\n\n\\[\nf(-1, -1) = -1 \\cdot \\sqrt{1 - (-1)^2} + (-1) \\cdot \\sqrt{1 - (-1)^2} = 0\n\\]\n\nBased on these evaluations, we see the maximum value of \\(f(x, y)\\) is 1, occurring at the points \\((1, 0)\\) and \\((0, 1)\\).\n\nThus, the maximum value of \\(f(x, y)\\) is \\(\\boxed{1}\\).",
+  "ground_truth": "1",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "latency_seconds": 93.60821270942688
+}

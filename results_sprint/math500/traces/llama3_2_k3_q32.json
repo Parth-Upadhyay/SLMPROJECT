@@ -1,0 +1,27 @@
+{
+  "sample_id": 32,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?  (Two seatings are considered the same if one is a rotation of the other.)",
+  "ground_truth": "720",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?\n\nSolution: We first treat the three friends as a single entity, so there are now effectively 6 entities to arrange (the 3 friends and the remaining 5 people). \n\nStep 1: Number of ways to arrange these 6 entities: 5! = 120\n\nNow, since the 3 friends can be arranged in 3! = 6 ways within their \"single entity\" we need to multiply by that value as well.\n\nStep 2: The answer is 120 * 6 = 720\nWait, let me double check this.Question: In how many ways can 8 people sit around a round table if 3 of the people -- Pierre, Rosa, and Thomas -- all want to sit together?\n\nSolution: We first treat the three friends as a single entity, so there are now effectively 6 entities to arrange (the 3 friends and the remaining 5 people). \n\nStep 1: Number of ways to arrange these 6 entities: 5! = 120\n\nNow, since the 3 friends can be arranged in 3! = 6 ways within their \"single entity\" we need to multiply by that value as well.\n\nStep 2: The answer is 120 * 6 = 720\n\nThe answer is \\boxed{720}",
+  "boxed_answers": [
+    "Step 2: The answer is 120 * 6 = 720",
+    "90",
+    "Here's the solution to the problem:"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 22.599366426467896,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "720",
+    "predicted_normalized": "720",
+    "gt_normalized": "720"
+  },
+  "error": null
+}

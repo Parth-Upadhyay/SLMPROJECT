@@ -1,0 +1,24 @@
+{
+  "sample_id": 157,
+  "dataset": "gsm8k",
+  "question": "Blake and Kelly are having a contest to see who can run the most in 15 minutes. They decide to do it on a football field that is 100 yards long. Blake runs back and forth 15 times. Kelly runs back and forth once, and then decides that she doesn't want to run next to Blake, so she starts to run to the 40-yard line and back. She does this 34 times. How much farther does the winner run than the loser?",
+  "ground_truth": "80",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total distance run by Blake and Kelly and then find the difference between their distances.\n\nFirst, let's calculate Blake's total distance:\n- Blake runs back and forth 15 times on a 100-yard field.\n- Each back-and-forth trip is 100 yards there and 100 yards back, totaling 200 yards per trip.\n- Therefore, Blake's total distance is \\( 15 \\times 200 = 3000 \\) yards.\n\nNext, let's calculate Kelly's total distance:\n- Kelly runs back and forth once to the 40-yard line and back.\n- Each trip to the 40-yard line and back is \\( 40 + 40 = 80 \\) yards.\n- Kelly does this 34 times.\n- Therefore, Kelly's total distance is \\( 34 \\times 80 = 2720 \\) yards.\n\nNow, we find the difference between Blake's and Kelly's distances:\n- Blake's distance: 3000 yards\n- Kelly's distance: 2720 yards\n- Difference: \\( 3000 - 2720 = 280 \\) yards\n\nThe winner runs 280 yards farther than the loser.\n\nThe answer is \\boxed{280}.",
+  "boxed_answers": [
+    "280"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.974199056625366,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "280",
+    "ground_truth_clean": "80"
+  },
+  "error": null
+}

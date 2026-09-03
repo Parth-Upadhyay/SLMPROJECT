@@ -1,0 +1,24 @@
+{
+  "sample_id": 393,
+  "dataset": "gsm8k",
+  "question": "Carol spends 4 hours writing a song, half that much time recording it, and 90 minutes editing it. What percentage of her total work time did she spend editing?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the total work time Carol spent on all activities and then determine what percentage of that total time was spent editing.\n\nStep 1: Convert all times to the same unit (minutes).\n- Writing: 4 hours = 4 * 60 = 240 minutes\n- Recording: Half the time spent writing = 240 / 2 = 120 minutes\n- Editing: 90 minutes (already in minutes)\n\nStep 2: Calculate the total work time.\nTotal work time = Writing time + Recording time + Editing time\nTotal work time = 240 minutes + 120 minutes + 90 minutes = 450 minutes\n\nStep 3: Calculate the percentage of time spent editing.\nPercentage spent editing = (Editing time / Total work time) * 100\nPercentage spent editing = (90 / 450) * 100 = 0.2 * 100 = 20%\n\nThe answer is \\boxed{20\\%}",
+  "boxed_answers": [
+    "20\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.318007707595825,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

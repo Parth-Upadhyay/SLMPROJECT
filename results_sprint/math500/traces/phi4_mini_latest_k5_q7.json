@@ -1,0 +1,20 @@
+{
+  "sample_id": 7,
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "predicted_answer": "Given the equations for the two lines:\n\n1. \\(2x = 3y = -z\\)\n2. \\(6x = -y = -4z\\)\n\nWe can rewrite these equations to extract the direction vectors for the lines. Let's start with the first equation:\n\nFor \\(2x = 3y = -z\\), let \\(k = 2x = 3y = -z\\). Then:\n\\[\nx = \\frac{k}{2}, \\quad y = \\frac{k}{3}, \\quad z = -k\n\\]\nSo, the direction vector for the first line can be written as:\n\\[\n\\vec{v_1} = \\left(\\frac{k}{2}, \\frac{k}{3}, -k\\right)\n\\]\n\nSimilarly, for the second equation:\n\nFor \\(6x = -y = -4z\\), let \\(m = 6x = -y = -4z\\). Then:\n\\[\nx = \\frac{m}{6}, \\quad y = -m, \\quad z = -\\frac{m}{4}\n\\]\nSo, the direction vector for the second line can be written as:\n\\[\n\\vec{v_2} = \\left(\\frac{m}{6}, -m, -\\frac{m}{4}\\right)\n\\]\n\nTo find the angle between these two lines, we use the dot product formula:\n\\[\n\\cos \\theta = \\frac{\\vec{v_1} \\cdot \\vec{v_2}}{|\\vec{v_1}| |\\vec{v_2}|}\n\\]\n\nFirst, compute the dot product \\(\\vec{v_1} \\cdot \\vec{v_2}\\):\n\\[\n\\vec{v_1} \\cdot \\vec{v_2} = \\left(\\frac{k}{2}\\right) \\left(\\frac{m}{6}\\right) + \\left(\\frac{k}{3}\\right) (-m) + (-k) \\left(-\\frac{m}{4}\\right)\n\\]\nSimplify each term separately:\n\\[\n\\left(\\frac{k}{2} \\cdot \\frac{m}{6}\\right) = \\frac{km}{12}\n\\]\n\\[\n\\left(\\frac{k}{3} \\cdot -m\\right) = -\\frac{km}{3}\n\\]\n\\[\n(-k) \\left(-\\frac{m}{4}\\right) = \\frac{km}{4}\n\\]\n\nCombining these results:\n\\[\n\\vec{v_1} \\cdot \\vec{v_2} = \\frac{km}{12} - \\frac{km}{3} + \\frac{km}{4}\n\\]\nFind a common denominator (12) to add/subtract fractions:\n\\[\n\\vec{v_1} \\cdot \\vec{v_2} = \\frac{km}{12} - \\frac{4km}{12} + \\frac{3km}{12} = \\frac{km - 4km + 3km}{12} = \\frac{0}{12} = 0\n\\]\n\nSince the dot product is zero, the lines are perpendicular. Thus, the angle between the lines is \\(90^\\circ\\).\n\nThe final answer is:\n\\[\n\\boxed{90}\n\\]",
+  "ground_truth": "90^\\circ",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "90",
+    "90"
+  ],
+  "latency_seconds": 92.61598801612854
+}

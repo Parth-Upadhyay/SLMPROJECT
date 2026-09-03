@@ -1,0 +1,25 @@
+{
+  "sample_id": 401,
+  "dataset": "math500",
+  "question": "Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]",
+  "ground_truth": "\\frac{13}{4}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the maximum value of the expression, we can use the properties of complex numbers and their magnitudes.\n\nGiven that $|z| = 1$, we know that $z$ lies on the unit circle in the complex plane. Let $z = e^{i\\theta}$, where $\\theta$ is the argument of $z$.\n\nNow, we can rewrite the expression in terms of $\\theta$:\n\n\\[|1 + z| + |1 - z + z^2| = |1 + e^{i\\theta}| + |1 - e^{i\\theta} + e^{2i\\theta}|\\]\n\nUsing the property $|w|^2 = w\\overline{w}$, where $\\overline{w}$ is the complex conjugate of $w$, we can rewrite the expression as:\n\n\\[ \\sqrt{(1 + e^{i\\theta})(1 + e^{-i\\theta})} + \\sqrt{(1 - e^{i\\theta} + e^{2i\\theta})(1 - e^{-i\\theta} + e^{-2i\\theta})} \\]\n\nExpanding the products inside the square roots, we get:\n\n\\[ \\sqrt{1 + 2\\cos\\theta + 1} + \\sqrt{1 - 2\\cos\\theta + 2 + 2\\cos2\\theta} \\]\n\nSimplifying further:\n\n\\[ \\sqrt{2(2 + \\cos\\theta)} + \\sqrt{3 - 2(1 - \\cos^2\\theta)} \\]\n\nUsing the double angle formula for cosine, $\\cos2\\theta = 2\\cos^2\\theta - 1$, we can rewrite the expression as:\n\n\\[ \\sqrt{2(2 + \\cos\\theta)} + \\sqrt{5 - 2(1 - 2\\cos^2\\theta)} \\]\n\n\\s\\[ \\sqrt{2(2 + \\cos\\theta)} + \\sqrt{2(2\\cos^2\\theta + 3)} \\]\n\nNow, we want to find the maximum value of this expression. Notice that both terms inside the square roots are non-negative, and the square root function is increasing for non-negative inputs. Therefore, the maximum value will occur when the argument of the cosine function is at its maximum, which is $\\pi/2$.\n\nSubstituting $\\theta = \\pi/2$, we get:\n\n\\[ \\sqrt{2(2 + \\cos(\\pi/2))} + \\sqrt{2(2\\cos^2(\\pi/2) + 3)} \\]\n\nSince $\\cos(\\pi/2) = 0$, the expression simplifies to:\n\n\\[ \\sqrt{2(2 + 0)} + \\sqrt{2(0 + 3)} \\]\n\n\\[ \\sqrt{4} + \\sqrt{6} \\]\n\n\\[ 2 + \\sqrt{6} \\]\n\nThe maximum value of the expression is $\\boxed{2 + \\sqrt{6}}$.\n\nThe answer is: 2 + \\sqrt{6}",
+  "boxed_answers": [
+    "2 + \\sqrt{6}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 41.950007915496826,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2 + \\sqrt{6}",
+    "predicted_normalized": "2 + \\sqrt{6}",
+    "gt_normalized": "\\frac{13}{4}"
+  },
+  "error": null
+}

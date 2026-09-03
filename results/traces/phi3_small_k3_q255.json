@@ -1,0 +1,21 @@
+{
+  "sample_id": 255,
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "predicted_answer": "\nTo solve this, we need to recognize the form of the given equation and relate it to the standard forms of conic sections.\n\nThe equation is given by:\n\\[ r^2 \\cos(2\\theta) = 4 \\]\n\nThe standard form of a conic section in polar coordinates (r, \u03b8) is:\n- Circle if it is of the form \\( r^2 = k^2 \\) (where k is a constant).\n- Ellipse if it is of the form \\( r^2 = \\frac{k^2}{\\cos^2 \\theta} + \\frac{b^2}{\\sin^2 \\theta} \\) (where k and b are constants).\n- Parabola if it is of the form \\( r = \\frac{k}{\\sin \\theta} \\) or \\( r = k - \\frac{k}{\\cos \\theta} \\) (where k is a constant).\n- Hyperbola if it is of the form \\( r^2 = \\frac{k^2}{\\cos^2 \\theta} - \\frac{b^2}{\\sin^2 \\theta} \\) (where k and b are constants).\n\nThe given equation has only one term, \\( r^2 \\cos(2\\theta) \\), which is similar to the standard form of a hyperbola. However, to be more specific, we rewrite \\( \\cos(2\\theta) \\) as \\( \\cos^2 \\theta - \\sin^2 \\theta \\):\n\n\\[ r^2 (\\cos^2 \\theta - \\sin^2 \\theta) = 4 \\]\n\nNow, we can recognize this as the standard form of a hyperbola in polar coordinates.\n\nThe answer is \\boxed{E} Hyperbola.\n\nWait, let me double check this.\nUpon reevaluation, I realize that I made an error in my initial analysis. The equation \\( r^2 \\cos(2\\theta) = 4 \\) does not fit the standard form of a hyperbola. Instead, it resembles the standard form of a circle when considering the double angle identity for cosine, which is \\( \\cos(2\\theta) = 2\\cos^2\\theta - 1 \\).\n\nLet's substitute this identity into the equation:\n\n\\[ r^2 (2\\cos^2\\theta - 1) = 4 \\]\n\nNow, we can simplify and rearrange the equation:\n\n\\[ 2r^2 \\cos^2\\theta - r^2 = 4 \\]\n\nDivide the entire equation by \\( r^2 \\) (assuming \\( r \\neq 0 \\)):\n\n\\[ 2\\cos^2\\theta - 1 = \\frac{4}{r^2} \\]\n\nThis equation still does not match the standard form of a circle, which is \\( r^2 = k^2 \\). However, it does suggest a relationship between \\( r \\) and \\( \\theta \\) that is symmetric about the polar axis (\u03b8 = 0 and \u03b8 = \u03c0), which is characteristic of a circle.\n\nTo further clarify, let's isolate \\( \\cos^2\\theta \\):\n\n\\[ \\cos^2\\theta = \\frac{1}{2} + \\frac{2}{r^2} \\]\n\nSince \\( \\cos^2\\theta \\) must be non-negative and less than or equal to 1, and given that \\( \\frac{2}{r^2} \\) is a positive term, the minimum value of \\( \\cos^2\\theta \\) occurs when \\( \\frac{2}{r^2} \\) is at its maximum, which happens when \\( r \\) is at its minimum. Since there's no lower limit given for \\( r \\) other than 0, we can consider that the term \\( \\frac{2}{r^2} \\) will always contribute something positive to the expression for \\( \\cos^2\\theta \\), keeping it above 0.5, which corresponds to \\( \\cos^2\\theta = 1 \\) when \\( r \\) is at its minimum.\n\nThus, the equation represents a circle with",
+  "ground_truth": "\\text{(E)}",
+  "correct": true,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "E",
+    "B) Circle",
+    "B"
+  ],
+  "latency_seconds": 112.10766983032227
+}

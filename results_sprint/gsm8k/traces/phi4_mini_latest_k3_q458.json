@@ -1,0 +1,25 @@
+{
+  "sample_id": 458,
+  "dataset": "gsm8k",
+  "question": "Jennifer's dog has 8 puppies, 3 of which have spots. Brandon's dog has 12 puppies, 4 of which have spots. What percentage of all the puppies have spots?",
+  "ground_truth": "35",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's go through this step-by-step:\n\n1. First, we need to find the total number of puppies.\n   - Jennifer's dog: 8 puppies\n   - Brandon's dog: 12 puppies\n   - Total puppies = 8 + 12 = 20 puppies\n\n2. Next, we need to find the total number of puppies with spots.\n   - Jennifer's puppies with spots: 3\n   - Brandon's puppies with spots: 4\n   - Total puppies with spots = 3 + 4 = 7 puppies\n\n3. To find the percentage of puppies with spots, we divide the number of puppies with spots by the total number of puppies and then multiply by 100.\n   - Percentage = (Total puppies with spots / Total puppies) * 100\n   - Percentage = (7 / 20) * 100\n\n4. Calculating the percentage:\n   - Percentage = 0.35 * 100 = 35%\n\nThe answer is \\boxed{35\\%}",
+  "boxed_answers": [
+    "35\\%",
+    "35\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.684938430786133,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "35",
+    "ground_truth_clean": "35"
+  },
+  "error": null
+}

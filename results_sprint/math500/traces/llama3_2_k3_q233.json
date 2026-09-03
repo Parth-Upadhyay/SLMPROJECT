@@ -1,0 +1,26 @@
+{
+  "sample_id": 233,
+  "dataset": "math500",
+  "question": "If $\\mathbf{a}$ and $\\mathbf{b}$ are vectors such that $\\|\\mathbf{a}\\| = 2,$ $\\|\\mathbf{b}\\| = 7,$ and\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix},\\]then find the smallest possible angle between $\\mathbf{a}$ and $\\mathbf{b},$ in degrees.",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we will use the formula for the cross product of two vectors:\n\n$$\\mathbf{a} \\times \\mathbf{b} = \\|\\mathbf{a}\\|\\|\\mathbf{b}\\|\\sin \\theta \\mathbf{n},$$\n\nwhere $\\theta$ is the angle between the two vectors, and $\\mathbf{n}$ is a unit vector perpendicular to both $\\mathbf{a}$ and $\\mathbf{b}$. We will also use the fact that the magnitude of the cross product is equal to the area of the parallelogram formed by the two vectors.\n\nStep 1: Find the magnitude of the cross product:\n\n$$\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7.$$\n\nStep 2: Use the formula for the cross product to find $\\sin \\theta$:\n\n$$7 = 2 \\cdot 7 \\cdot \\sin \\theta.$$\n\nStep 3: Solve for $\\sin \\theta$:\n\n$$\\sin \\theta = \\frac{7}{2 \\cdot 7} = \\frac{1}{2}.$$\n\nStep 4: Find the smallest possible angle $\\theta$ in degrees:\n\nSince $\\sin \\theta = \\frac{1}{2}$, we know that $\\theta = 30^{\\circ}$.\n\nTherefore, the smallest possible angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $\\boxed{30}$ degrees.",
+  "boxed_answers": [
+    "30",
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.269079208374023,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "30",
+    "predicted_normalized": "30",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

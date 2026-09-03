@@ -1,0 +1,25 @@
+{
+  "sample_id": 26,
+  "dataset": "math500",
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "ground_truth": "144",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to consider the restrictions and the nature of circular permutations.\n\nFirst, let's place Pierre, Rosa, and Thomas. Since they cannot sit next to each other, we can think of placing them with gaps between them. We can start by placing Pierre, and then we have 6 remaining seats to place Rosa and Thomas such that they are not next to Pierre. We can place Rosa in any of the 6 seats, and then Thomas can be placed in any of the remaining 4 seats that are not adjacent to Rosa. This gives us 6 * 4 = 24 ways to place Pierre, Rosa, and Thomas.\n\nNow, we have 4 remaining people to place in the remaining 4 seats. Since the table is round, we can fix one person's position to break the circular symmetry and then arrange the remaining 3 people. This can be done in 3! = 6 ways.\n\nTherefore, the total number of ways to seat the 7 people around the table with the given restrictions is 24 * 6 = 144.\n\nThe answer is \\boxed{144}.",
+  "boxed_answers": [
+    "144"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.05326795578003,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "144",
+    "predicted_normalized": "144",
+    "gt_normalized": "144"
+  },
+  "error": null
+}

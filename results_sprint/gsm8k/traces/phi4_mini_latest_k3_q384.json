@@ -1,0 +1,25 @@
+{
+  "sample_id": 384,
+  "dataset": "gsm8k",
+  "question": "Mr. Ruther sold 3/5 of his land and had 12.8 hectares left. How much land did he have at first?",
+  "ground_truth": "32",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much land Mr. Ruther had initially, we need to understand that 12.8 hectares represents the remaining 2/5 of his land after he sold 3/5 of it.\n\nLet \\( x \\) be the total amount of land Mr. Ruther had initially.\n\nAccording to the problem:\n\n\\[\n\\frac{2}{5}x = 12.8 \\text{ hectares}\n\\]\n\nWe need to solve for \\( x \\). First, isolate \\( x \\) by multiplying both sides of the equation by the reciprocal of \\(\\frac{2}{5}\\), which is \\(\\frac{5}{2}\\):\n\n\\[\nx = 12.8 \\times \\frac{5}{2}\n\\]\n\nCalculate the right-hand side:\n\n\\[\nx = 12.8 \\times 2.5 = 32\n\\]\n\nTherefore, Mr. Ruther initially had \\(\\boxed{32}\\) hectares of land.",
+  "boxed_answers": [
+    "32",
+    "32"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.299843311309814,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "32",
+    "ground_truth_clean": "32"
+  },
+  "error": null
+}

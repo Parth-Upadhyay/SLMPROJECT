@@ -1,0 +1,21 @@
+{
+  "sample_id": 156,
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "predicted_answer": "\nTo find the maximum of $\\angle APB$, we can use the properties of similar triangles and trigonometry.\n\nStep 1: Draw a perpendicular line from point $P$ to the track, meeting the track at point $Q$. This divides $\\overline{OP}$ into two segments: $\\overline{OQ}$ and $\\overline{QP}$.\n\nStep 2: Notice that $\\triangle AOP$ and $\\triangle BOP$ are similar triangles, as they are both right triangles and share angle $\\angle OPB$.\n\nStep 3: Let the speed of runner $A$ be $v$, and the speed of runner $B$ be $3v$. Since $B$ runs three times faster than $A$, the time it takes for $B$ to run from $O$ to $P$ is one-third of the time it takes for $A$ to run the same distance.\n\nStep 4: Let $t$ be the time it takes for $A$ to run from $O$ to $P$. Then, the time it takes for $B$ to run from $O$ to $P$ is $t/3$.\n\nStep 5: The distance $AP$ trave0led by runner $A$ is $v \\cdot t$. Similarly, the distance $BP$ traveled by runner $B$ is $3v \\cdot (t/3) = v \\cdot t$.\n\nStep 6: Since $AP = BP$, triangle $\\triangle AOP$ is an isosceles right triangle. Therefore, $\\angle AOP = \\angle AOP = 45^\\circ$.\n\nStep 7: Now we need to find $\\angle APB$. Since $\\angle AOP = 45^\\circ$, we have $\\angle APB = 90^\\circ - \\angle AOP = 90^\\circ - 45^\\circ = 45^\\circ$.\n\nThe maximum value of $\\angle APB$ is $\\boxed{45^\\circ}$.The answer is: 45^\\circ",
+  "ground_truth": "30^\\circ",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "71.57",
+    "45^\\circ",
+    "45"
+  ],
+  "latency_seconds": 107.09365725517273
+}

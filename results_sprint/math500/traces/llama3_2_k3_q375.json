@@ -1,0 +1,27 @@
+{
+  "sample_id": 375,
+  "dataset": "math500",
+  "question": "If $A$ is the sum of the positive divisors of $500$, what is the sum of the distinct prime divisors of $A$?",
+  "ground_truth": "25",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Find the prime factorization of 500.\n500 = 2^2 * 5^3\n\nStep 2: Find the sum of the divisors of 500 using the formula for the sum of divisors based on prime factorization.\nThe sum of divisors of 500 = (1 + 2 + 2^2)(1 + 5 + 5^2 + 5^3)\n= (1 + 2 + 4)(1 + 5 + 25 + 125)\n= 7 * 156\n= 1092\n\nStep 3: Find the distinct prime divisors of 1092.\nThe prime factorization of 1092 is 2^2 * 3 * 7^2. So, the distinct prime divisors of 1092 are 2, 3, and 7.\n\nStep 4: Find the sum of the distinct prime divisors of 1092.\nThe sum of the distinct prime divisors of 1092 = 2 + 3 + 7\n= 12\n\nThe answer is \\boxed{12}.",
+  "boxed_answers": [
+    "12",
+    "---",
+    "12"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 20.95120406150818,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "25"
+  },
+  "error": null
+}

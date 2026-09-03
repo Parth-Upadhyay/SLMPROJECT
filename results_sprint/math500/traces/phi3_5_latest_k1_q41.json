@@ -1,0 +1,25 @@
+{
+  "sample_id": 41,
+  "dataset": "math500",
+  "question": "The coordinates of a parallelogram are (5, 3), (6, 8), (7, 4) and $(x, y)$ and $x > 7$. What is the value of $x + y$?",
+  "ground_truth": "17",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: In a parallelogram, opposite sides are equal and parallel. So, the slopes of the opposite sides should be equal.\n\nStep 1: Calculate the slope of the line segment joining (5,3) and (6,8). The slope m = (8-3)/(6-5) = 5.\n\nStep 2: Calculate the slope of the line segment joining (7,4) and (x,y). The slope m = (y-4)/(x-7).\n\nSince the slopes should be equal, we have:\n\n5 = (y-4)/(x-7)\n\nStep 3: Solve the above equation for y:\n\ny = 5*(x-7) + 4\n\nStep 4: Since x > 7, we can choose a value for x. Let's choose x = 8 for simplicity.\n\nSubstitute x = 8 into the equation:\n\ny = 5*(8-7) + 4 = 5 + 4 = 9\n\nSo, the coordinates of the fourth vertex are (8,9).\n\nFinally, calculate x + y = 8 + 9 = 17\n\nThe answer is \\boxed{17}\n",
+  "boxed_answers": [
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.367981910705566,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "17",
+    "predicted_normalized": "17",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

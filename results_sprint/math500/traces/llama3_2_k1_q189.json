@@ -1,0 +1,25 @@
+{
+  "sample_id": 189,
+  "dataset": "math500",
+  "question": "Five points $A$, $B$, $C$, $D$, and $O$ lie on a flat field.  $A$ is directly north of $O$, $B$ is directly west of $O$, $C$ is directly south of $O$, and $D$ is directly east of $O$. The  distance between $C$ and $D$ is 140 m.  A hot-air balloon is positioned in the air at $H$ directly above $O$. The balloon is held in place by four ropes $HA$, $HB$, $HC$, and $HD$.  Rope $HC$ has length 150 m and rope $HD$ has length 130 m. [asy]\nsize(250);\npair A, B, C, D, O, H, W, X, Y, Z;\nO=(0,0);\nA=(1,1);\nD=(1.5,-.3);\nB=(-1.5,.3);\nC=(-1,-1);\nH=(0,2.5);\nW=(5/3)*(A+D);\nX=(5/3)*(A+B);\nY=(-1)*(W);\nZ=(-1)*(X);\ndraw(W--X--Y--Z--W);\ndraw(A--C);\ndraw(B--D);\ndraw(O--H, linewidth(1));\ndraw(A--H, dashed);\ndraw(B--H, dashed);\ndraw(C--H, dashed);\ndraw(D--H, dashed);\ndot(A);\ndot(B);\ndot(C);\ndot(D);\ndot(O);\ndot(H);\nlabel(\"A\", A, NE);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\nlabel(\"D\", D, NE);\nlabel(\"O\", O, SE);\nlabel(\"H\", H, NW);\n[/asy]\n\nTo reduce the total length of rope used, rope $HC$ and rope $HD$ are to be replaced by a single rope $HP$ where $P$ is a point on the straight line between $C$ and $D$. (The balloon remains at the same position $H$ above $O$ as described above.)  Determine the greatest length of rope that can be saved.",
+  "ground_truth": "160",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the greatest length of rope that can be saved by replacing ropes $HC$ and $HD$ with a single rope $HP$.\n\nStep 1: Let $x$ be the distance from $O$ to $P$.  Then the distance from $O$ to $C$ is $140 - x$, and the distance from $O$ to $D$ is $x$.\n\nStep 2: By the Pythagorean theorem, we have $HP^2 = H_0P^2 + HP_0^2$, where $H_0P$ is the distance from $H$ to $O$, and $HP_0$ is the distance from $H$ to $P$.\n\nStep 3: We know that $H_0P = 150$ and $HP_0 = 130$, so we have $HP^2 = 150^2 + 130^2$.\n\nStep 4: We also know that $HP^2 = (140 - x)^2 + x^2$.\n\nStep 5: Equating the two expressions for $HP^2$, we have $150^2 + 130^2 = (140 - x)^2 + x^2$.\n\nStep 6: Expanding the equation, we have $22500 + 16900 = 19600 - 280x + x^2 + x^2$.\n\nStep 7: Simplifying the equation, we have $39400 = 19600 - 280x + 2x^2$.\n\nStep 8: Rearranging the equation, we have $2x^2 - 280x + 19800 = 0$.\n\nStep 9: Dividing the equation by 2, we have $x^2 - 140x + 9900 = 0$.\n\nStep 10: Factoring the equation, we have $(x - 60)(x - 165) = 0$.\n\nStep 11: Solving for $x$, we have $x = 60$ or $x = 165$.\n\nStep 12: Since $x$ is the distance from $O$ to $P$, we know that $0 \\le x \\le 140$.\n\nStep 13: Therefore, the only valid solution is $x = 60$.\n\nStep 14: The length of rope saved is $150 + 130 - \\sqrt{150^2 + 130^2} = 280 - \\sqrt{22500 + 16900} = 280 - \\sqrt{39400} = 280 - 198.98 = \\boxed{81.02}$.\n\nThe final answer is: $\\boxed{81.02}$",
+  "boxed_answers": [
+    "81.02"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.338712692260742,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "81.02",
+    "predicted_normalized": "81.02",
+    "gt_normalized": "160"
+  },
+  "error": null
+}

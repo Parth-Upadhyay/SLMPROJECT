@@ -1,0 +1,24 @@
+{
+  "sample_id": 292,
+  "dataset": "gsm8k",
+  "question": "Susan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, how much money does she earn for the online task?",
+  "ground_truth": "75",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the total time Susan works.\n2. Calculate the total number of 10-minute intervals she works.\n3. Calculate her earnings based on the number of 10-minute intervals.\n\nStep 1: Determine the total time Susan works.\nSusan works between 8 a.m. and 11 a.m., which is a total of 3 hours. However, she pauses for half an hour. So, the total working time is:\n3 hours - 0.5 hours = 2.5 hours\n\nStep 2: Convert the working time into minutes.\n2.5 hours = 2.5 * 60 minutes = 150 minutes\n\nStep 3: Calculate the total number of 10-minute intervals.\nNumber of 10-minute intervals = Total working time in minutes / 10\nNumber of 10-minute intervals = 150 minutes / 10 = 15 intervals\n\nStep 4: Calculate her earnings.\nSusan earns $5 for every 10-minute interval. Therefore, her total earnings are:\nTotal earnings = Number of 10-minute intervals * Earnings per interval\nTotal earnings = 15 intervals * $5 per interval = $75\n\nThe answer is \\boxed{75}.",
+  "boxed_answers": [
+    "75"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.11294436454773,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "75",
+    "ground_truth_clean": "75"
+  },
+  "error": null
+}

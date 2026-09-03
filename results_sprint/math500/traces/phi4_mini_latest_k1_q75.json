@@ -1,0 +1,15 @@
+{
+  "sample_id": 75,
+  "question": "Two fair, 6-sided dice are thrown.  What is the probability that the product of the two numbers is a multiple of 5?  Express your answer as a common fraction.",
+  "predicted_answer": "To determine the probability that the product of the two numbers rolled on two fair 6-sided dice is a multiple of 5, we'll follow these steps:\n\n1. **Identify the possible outcomes for a single die:** Each die has 6 faces numbered from 1 to 6.\n\n2. **Identify the multiples of 5 among these numbers:** The only multiple of 5 in the set {1, 2, 3, 4, 5, 6} is 5.\n\n3. **Determine the conditions for the product to be a multiple of 5:** The product of two numbers is a multiple of 5 if at least one of those numbers is 5.\n\n4. **Count the successful outcomes:** \n    - One die shows 5 and the other shows any of the numbers {1, 2, 3, 4, 5, 6}. This yields \\(6\\) outcomes.\n    - The other die shows 5 and the first die shows any of the numbers {1, 2, 3, 4, 5, 6}. This also yields \\(6\\) outcomes.\n    - We must note that when both dice show 5 (i.e., 5 * 5), this outcome has been counted twice in the above two cases. Thus, we subtract this double-counted outcome.\n\n    Hence, the total number of successful outcomes is:\n    \\[\n    6 + 6 - 1 = 11\n    \\]\n\n5. **Determine the total number of possible outcomes:** Each die has 6 faces, thus there are:\n    \\[\n    6 \\times 6 = 36 \\text{ total possible outcomes}\n    \\]\n\n6. **Calculate the probability:** The probability of the product being a multiple of 5 is the number of successful outcomes divided by the total number of possible outcomes:\n    \\[\n    \\text{Probability} = \\frac{11}{36}\n    \\]\n\nThus, the probability that the product of the two numbers rolled is a multiple of 5 is:\n\\[\n\\boxed{\\frac{11}{36}}\n\\]",
+  "boxed_answer": "\\frac{11}{36}",
+  "ground_truth": "\\frac{11}{36}",
+  "correct": true,
+  "latency_seconds": 21.742677211761475,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

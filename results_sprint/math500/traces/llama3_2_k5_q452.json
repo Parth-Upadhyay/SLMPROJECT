@@ -1,0 +1,29 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Let's break down the problem step by step.\n\nWe are given a two-digit number $ab$, where $a$ is the tens digit and $b$ is the units digit.\n\nStep 1: The sum of the digits of the two-digit number is $13$. This can be represented as:\n$a + b = 13$\n\nStep 2: The difference between the number and the number with its digits reversed is $27$. If we reverse the number, we get the number $ba$. So, we can represent this as:\n$(10a + b) - (10b + a) = 27$\n\nStep 3: Simplify the equation obtained in Step 2:\n$9a - 9b = 27$\n\nStep 4: Divide both sides of the equation by $9$:\n$a - b = 3$\n\nStep 5: Solve the system of equations formed by Steps 1 and 4. We can solve for $a$ and $b$ by adding the two equations:\n$2a = 16$\n$a = 8$\n\nSubstitute $a = 8$ into one of the original equations:\n$8 + b = 13$\n$b = 5$\n\nStep 6: Now that we have found $a$ and $b$, we can find the sum of the original number and the number with its digits reversed:\nOriginal number: $85$\nReversed number: $58$\nSum: $85 + 58 = 143$\n\nThe answer is \\boxed{143}",
+  "boxed_answers": [
+    "80",
+    "143",
+    "143",
+    "---",
+    "143"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 47.796305656433105,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

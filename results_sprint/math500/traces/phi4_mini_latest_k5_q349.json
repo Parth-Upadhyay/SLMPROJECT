@@ -1,0 +1,23 @@
+{
+  "sample_id": 349,
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "predicted_answer": "To solve this problem, we need to consider the unique arrangements given that 2 people sit on each side of the square table and that rotations are equivalent.\n\nFirst, let's fix one person in one seat. Without loss of generality, we can fix Person A in one seat. This reduces the problem to arranging the remaining 7 people around the table.\n\nThere are 2 people left to place on the adjacent side, and we have 2 options (Person B and Person C) to sit next to Person A. This gives us 2 ways to arrange Person B and Person C around Person A.\n\nWith Person A fixed and Person B and Person C placed, we have 5 people left to arrange around the remaining 3 sides. Each side needs to have 2 people, with Person D placed next to Person B (one side), and Person E placed next to Person C (another side).\n\nWe can place Person D and Person E in \\( (5-2)! = 3! = 6 \\) ways since we are arranging 3 people (the remaining 5 minus the fixed ones).\n\nThus, we have 2 ways to arrange B and C around Person A and 6 ways to arrange D and E around the remaining seats. The remaining 2 people (Person F and Person G) can be placed in the remaining seats in \\( (2-1)! = 1! = 1 \\) way (since Person F goes on one side and Person G on the adjacent side).\n\nTherefore, the total number of ways to arrange 8 people around the square table is:\n\n\\[ 2 \\times 6 \\times 1 = 12 \\]\n\nHence, the answer is \\(\\boxed{12}\\).\nWait, let me double check this.Let's double-check the problem step by step to ensure we didn't miss anything.\n\nWe are asked to arrange 8 people around a square table with 2 people per side, considering rotations as equivalent.\n\nFirst, let's fix one person (let's say Person A) in one seat. This reduces the problem to arranging the remaining 7 people around the table.\n\nThere are 2 people left to place on the adjacent side of Person A. These 2 people (let's say Person B and Person C) can be arranged in 2! = 2 ways around Person A.\n\nAfter placing Persons B and C, we have 5 people left to place around the remaining 3 sides of the table. Each side must have 2 people. We already have Person D and Person E placed next to Persons B and C respectively.\n\nThe remaining 2 people (Person F and Person G) need to be placed in the remaining seats. There are 3 sides to choose from, but since rotations are equivalent, we consider one distinct arrangement.\n\nSo, we need to arrange 2 people (Person F and Person G) among 3 sides which are distinguishable due to the fixed persons. We can place Person F and Person G in 2! = 2 ways.\n\nTherefore, the total number of ways to arrange 8 people around the square table is:\n\n\\[ 2 \\times 2 = 4 \\]\n\nHence, the answer is \\(\\boxed{4}\\).",
+  "ground_truth": "10080",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "12",
+    "10080",
+    "161280",
+    "630",
+    "96"
+  ],
+  "latency_seconds": 113.14446544647217
+}

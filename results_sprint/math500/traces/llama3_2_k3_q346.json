@@ -1,0 +1,27 @@
+{
+  "sample_id": 346,
+  "dataset": "math500",
+  "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+  "ground_truth": "66",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Cube both sides of the equation to get rid of the cube root. This will give us:\n\nx^2 - 4x + 4 = 16^3\n\nStep 2: Simplify the right-hand side of the equation:\n\nx^2 - 4x + 4 = 4096\n\nStep 3: Subtract 4096 from both sides of the equation:\n\nx^2 - 4x - 4092 = 0\n\nStep 4: Solve the quadratic equation. We can use the quadratic formula, which is:\n\nx = (-b \u00b1 \u221a(b^2 - 4ac)) / 2a\n\nIn this case, a = 1, b = -4, and c = -4092. Plugging these values into the formula, we get:\n\nx = (4 \u00b1 \u221a((-4)^2 - 4(1)(-4092))) / 2(1)\n\nStep 5: Simplify the expression under the square root:\n\nx = (4 \u00b1 \u221a(16 + 16368)) / 2\n\nx = (4 \u00b1 \u221a16384) / 2\n\nStep 6: Take the square root of 16384:\n\nx = (4 \u00b1 128) / 2\n\nStep 7: Solve for x. We have two possible solutions:\n\nx = (4 + 128) / 2 = 132 / 2 = 66\n\nx = (4 - 128) / 2 = -124 / 2 = -62\n\nSince we are asked to find the positive value of x, we can ignore the negative solution.\n\nThe answer is \\boxed{66}",
+  "boxed_answers": [
+    "66",
+    "---",
+    "66"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 25.412434339523315,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "66",
+    "predicted_normalized": "66",
+    "gt_normalized": "66"
+  },
+  "error": null
+}

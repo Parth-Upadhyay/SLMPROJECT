@@ -1,0 +1,27 @@
+{
+  "sample_id": 301,
+  "dataset": "math500",
+  "question": "$\\textbf{Juan's Old Stamping Grounds}$\n\nJuan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, $6$ cents each, Peru $4$ cents each, and Spain $5$ cents each. (Brazil and Peru are South American countries and France and Spain are in Europe.) [asy]\n/* AMC8 2002 #8, 9, 10 Problem */\nsize(3inch, 1.5inch);\nfor ( int y = 0; y <= 5; ++y )\n{\n\ndraw((0,y)--(18,y));\n}\ndraw((0,0)--(0,5));\ndraw((6,0)--(6,5));\ndraw((9,0)--(9,5));\ndraw((12,0)--(12,5));\ndraw((15,0)--(15,5));\ndraw((18,0)--(18,5));\n\nlabel(scale(0.8)*\"50s\", (7.5,4.5));\nlabel(scale(0.8)*\"4\", (7.5,3.5));\nlabel(scale(0.8)*\"8\", (7.5,2.5));\nlabel(scale(0.8)*\"6\", (7.5,1.5));\nlabel(scale(0.8)*\"3\", (7.5,0.5));\n\nlabel(scale(0.8)*\"60s\", (10.5,4.5));\nlabel(scale(0.8)*\"7\", (10.5,3.5));\nlabel(scale(0.8)*\"4\", (10.5,2.5));\nlabel(scale(0.8)*\"4\", (10.5,1.5));\nlabel(scale(0.8)*\"9\", (10.5,0.5));\n\nlabel(scale(0.8)*\"70s\", (13.5,4.5));\nlabel(scale(0.8)*\"12\", (13.5,3.5));\nlabel(scale(0.8)*\"12\", (13.5,2.5));\nlabel(scale(0.8)*\"6\", (13.5,1.5));\nlabel(scale(0.8)*\"13\", (13.5,0.5));\n\nlabel(scale(0.8)*\"80s\", (16.5,4.5));\nlabel(scale(0.8)*\"8\", (16.5,3.5));\nlabel(scale(0.8)*\"15\", (16.5,2.5));\nlabel(scale(0.8)*\"10\", (16.5,1.5));\nlabel(scale(0.8)*\"9\", (16.5,0.5));\n\nlabel(scale(0.8)*\"Country\", (3,4.5));\nlabel(scale(0.8)*\"Brazil\", (3,3.5));\nlabel(scale(0.8)*\"France\", (3,2.5));\nlabel(scale(0.8)*\"Peru\", (3,1.5));\nlabel(scale(0.8)*\"Spain\", (3,0.5));\n\nlabel(scale(0.9)*\"Juan's Stamp Collection\", (9,0), S);\nlabel(scale(0.9)*\"Number of Stamps by Decade\", (9,5), N);\n[/asy] What was the average price, in cents, of his $70\\text{'s}$ stamps? Round your answer to the nearest tenth of a cent.",
+  "ground_truth": "5.4 \\text{ cents}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The 1970s stamps are from Brazil, France, Peru, and Spain. There were 12 stamps from Brazil, 6 stamps from France, 12 stamps from Peru, and 13 stamps from Spain. The total number of stamps from the 1970s is $12 + 6 + 12 + 13 = 43$. The total amount of money spent on 1970s stamps is $12 \\cdot 6 + 6 \\cdot 4 + 12 \\cdot 5 + 13 \\cdot 5 = 72 + 24 + 60 + 65 = 221$. The average price, in cents, of the stamps from the 1970s is then $\\frac{221}{43} \\approx \\boxed{5.1}.$\nWait, let me double check this.We need to calculate the total cost of the stamps and divide it by the total number of stamps.\n\nStep 1: Calculate the total cost of the stamps\nStep 2: The cost of the stamps from Brazil is 12 * 6 = 72 cents.\nThe cost of the stamps from France is 6 * 4 = 24 cents.\nThe cost of the stamps from Peru is 12 * 5 = 60 cents.\nThe cost of the stamps from Spain is 13 * 5 = 65 cents.\nTotal cost = 72 + 24 + 60 + 65 = 221 cents.\n\nStep 3: Calculate the average cost of the stamps\nAverage cost = Total cost / Total number of stamps\nAverage cost = 221 / 43\nAverage cost \u2248 5.1 cents\n\nThe answer is \\boxed{5.1}.",
+  "boxed_answers": [
+    "5.1",
+    "5.4",
+    "2.9"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 32.02061486244202,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5.1",
+    "predicted_normalized": "5.1",
+    "gt_normalized": "5.4 cents"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 254,
+  "dataset": "gsm8k",
+  "question": "Shelly's 3 kids spent all day at the water park.  Mitchel went down the water slide 30 times.  Anne went down the slide 30% less than Mitchel and Robert went down 4 times as much as Anne.  How many times did Robert go down the water slide?",
+  "ground_truth": "84",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Mitchel went down the water slide 30 times.\n   \\[\n   \\text{Mitchel's slides} = 30\n   \\]\n\n2. Anne went down the slide 30% less than Mitchel.\n   \\[\n   \\text{Anne's slides} = 30 - (0.30 \\times 30)\n   \\]\n   Calculate 30% of 30:\n   \\[\n   0.30 \\times 30 = 9\n   \\]\n   Subtract this from 30:\n   \\[\n   \\text{Anne's slides} = 30 - 9 = 21\n   \\]\n\n3. Robert went down the slide 4 times as much as Anne.\n   \\[\n   \\text{Robert's slides} = 4 \\times \\text{Anne's slides}\n   \\]\n   Substitute Anne's slides:\n   \\[\n   \\text{Robert's slides} = 4 \\times 21 = 84\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{84}\n\\]",
+  "boxed_answers": [
+    "84"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.82892107963562,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "84",
+    "ground_truth_clean": "84"
+  },
+  "error": null
+}

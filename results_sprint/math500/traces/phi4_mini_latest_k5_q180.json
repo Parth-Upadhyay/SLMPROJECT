@@ -1,0 +1,23 @@
+{
+  "sample_id": 180,
+  "question": "How many positive two-digit integers are factors of both 100 and 150?",
+  "predicted_answer": "To solve this problem, we need to find the common factors of 100 and 150 that are two-digit integers.\n\nFirst, we'll find the prime factorization of both numbers:\n\n100 = 2^2 * 5^2\n150 = 2 * 3 * 5^2\n\nNow we look for common factors. The common prime factors are 2 and 5^2.\n\nThe common factors are the combinations of these prime factors: 2^0 * 5^0 (which is 1, not a two-digit number), 2^1 * 5^0 (which is 2, not a two-digit number), and 2^0 * 5^2 (which is 25), and 2^1 * 5^2 (which is 50).\n\nWe don't consider 2^2 * 5^0 (which is 4) or 2^0 * 5^2 (which is 25) since 25 is not a factor of 150, and 4 is not a two-digit number.\n\nSo there are only two positive two-digit integers that are factors of both 100 and 150: 25 and 50.\n\nThe answer is \\boxed{2}.\nWait, let me double check this.Your solution is mostly correct, but let's go through it step by step to ensure accuracy.\n\nFirst, let's find the prime factorization of both numbers:\n\n100 = 2^2 * 5^2\n150 = 2 * 3 * 5^2\n\nThe common prime factors are 2 and 5^2. \n\nNow we look for common factors. The possible combinations of these prime factors are:\n\n1. \\(2^0 \\times 5^0 = 1\\) (not a two-digit number)\n2. \\(2^1 \\times 5^0 = 2\\) (not a two-digit number)\n3. \\(2^0 \\times 5^2 = 25\\) (a two-digit number)\n4. \\(2^1 \\times 5^2 = 50\\) (a two-digit number)\n\nWe also need to check for any combinations involving the factor 3 from the factorization of 150. However, since 3 is not a factor of 100, it doesn't contribute to any two-digit numbers that are factors of both 100 and 150.\n\nSo, the only two-digit common factors of both 100 and 150 are indeed 25 and 50.\n\nThe answer is \\boxed{2}.",
+  "ground_truth": "3",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "4",
+    "1",
+    "3",
+    "2"
+  ],
+  "latency_seconds": 76.8852653503418
+}

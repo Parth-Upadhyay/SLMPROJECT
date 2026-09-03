@@ -1,0 +1,25 @@
+{
+  "sample_id": 306,
+  "dataset": "math500",
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the number of quadratic equations of the form $x^2 + ax + b = 0$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.\n\nLet's start by assuming that $c$ is a root of the equation. Then, we know that $c^2 - 2$ is also a root of the equation. This means that the quadratic equation can be factored as:\n\n$x^2 + ax + b = (x - c)(x - (c^2 - 2))$\n\nExpanding the right-hand side, we get:\n\n$x^2 + ax + b = x^2 - (c^2 - 2)x + c(c^2 - 2)$\n\nComparing coefficients, we get:\n\n$a = -(c^2 - 2)$\n$b = c(c^2 - 2)$\n\nNow, we need to find the number of possible values of $c$ that satisfy these equations.\n\nStep 1: Rearrange the first equation to get $c^2 = -a + 2$.\n\nStep 2: Substitute this expression for $c^2$ into the second equation to get:\n\n$b = c(-a + 2)$\n\nStep 3: Since $b$ is a constant, we know that $c$ must be a constant as well. Therefore, we can set $c = k$ for some constant $k$.\n\nStep 4: Substitute $c = k$ into the first equation to get:\n\n$k^2 = -a + 2$\n\nStep 5: Substitute $a = -k^2 + 2$ into the second equation to get:\n\n$b = k(-k^2 + 2)$\n\nStep 6: Since $b$ is a constant, we know that $k$ must be a constant as well. Therefore, we can set $k = \\pm 1$.\n\nStep 7: For $k = 1$, we get $a = 0$ and $b = 0$. This corresponds to the quadratic equation $x^2 = 0$, which has two roots: $x = 0$.\n\nStep 8: For $k = -1$, we get $a = 3$ and $b = -2$. This corresponds to the quadratic equation $x^2 + 3x - 2 = 0$, which has two roots: $x = -2$ and $x = 1$.\n\nTherefore, there are two possible quadratic equations that satisfy the given condition.\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.860371351242065,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

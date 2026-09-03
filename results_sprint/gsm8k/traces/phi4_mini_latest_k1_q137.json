@@ -1,0 +1,24 @@
+{
+  "sample_id": 137,
+  "dataset": "gsm8k",
+  "question": "Rory orders 2 subs for $7.50 each, 2 bags of chips for $1.50 each and 2 cookies for $1.00 each for delivery.  There\u2019s a 20% delivery fee added at check out and she wants to add a $5.00 tip.  What will her delivery order cost?",
+  "ground_truth": "29",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the total cost step by step.\n\n1. Calculate the cost of the subs:\n   \\[\n   2 \\text{ subs} \\times \\$7.50 \\text{ each} = 2 \\times 7.50 = \\$15.00\n   \\]\n\n2. Calculate the cost of the bags of chips:\n   \\[\n   2 \\text{ bags of chips} \\times \\$1.50 \\text{ each} = 2 \\times 1.50 = \\$3.00\n   \\]\n\n3. Calculate the cost of the cookies:\n   \\[\n   2 \\text{ cookies} \\times \\$1.00 \\text{ each} = 2 \\times 1.00 = \\$2.00\n   \\]\n\n4. Add up the costs of all items:\n   \\[\n   \\$15.00 + \\$3.00 + \\$2.00 = \\$20.00\n   \\]\n\n5. Calculate the 20% delivery fee:\n   \\[\n   20\\% \\text{ of } \\$20.00 = 0.20 \\times 20.00 = \\$4.00\n   \\]\n\n6. Add the delivery fee to the total cost:\n   \\[\n   \\$20.00 + \\$4.00 = \\$24.00\n   \\]\n\n7. Add the $5.00 tip to the total cost:\n   \\[\n   \\$24.00 + \\$5.00 = \\$29.00\n   \\]\n\nThe total cost of Rory's delivery order is \\boxed{\\$29.00}.",
+  "boxed_answers": [
+    "\\$29.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.561142921447754,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "29.00",
+    "ground_truth_clean": "29"
+  },
+  "error": null
+}

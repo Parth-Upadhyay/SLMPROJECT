@@ -1,0 +1,25 @@
+{
+  "sample_id": 306,
+  "dataset": "math500",
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "ground_truth": "6",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the relationship between the roots of the quadratic equation and its coefficients.\n\nGiven that $c$ is a root of the equation, and $c^2 - 2$ is also a root, we can write the quadratic equation as:\n\n$(x - c)(x - (c^2 - 2)) = 0$\n\nExpanding this, we get:\n\n$x^2 - (c^2 - 2)x + 2c - c^2 = 0$\n\nSimplifying, we get:\n\n$x^2 - (2c - c^2)x + 2c - c^2 = 0$\n\nComparing this with the standard form of a quadratic equation $x^2 + ax + b = 0$, we can see that:\n\n$a = -(2c - c^2)$\n$b = 2c - c^2$\n\nNow, we need to find the number of distinct values of $c$ that satisfy these equations.\n\nNotice that $a$ and $b$ are both functions of $c$. Since $c$ is a root of the quadratic equation, it must satisfy the quadratic formula:\n\n$c = \\frac{-a \\pm \\sqrt{a^2 - 4b}}{2}$\n\nSubstituting $a$ and $b$ from above, we get:\n\n$c = \\frac{2c - c^2 \\pm \\sqrt{((2c - c^2)^2 - 4(2c - c^2)(2c - c^2))}{2}$\n\nSimplifying, we get:\n\n$c = c - c^2 \\pm \\sqrt{c^4 - 4c^3 + 4c^2 - 8c^2 + 8c^3 - 4c^4}{2}$\n\n$c = c - c^2 \\pm \\sqrt{-3c^4 + 12c^3 - 4c^2}{2}$\n\nNotice that the expression under the square root is a quadratic in $c^2$. Let's denote $c^2$ as $y$:\n\n$c = c - y \\pm \\sqrt{-3y^2 + 12y - 4}$\n\nThis equation will have real solutions for $c$ (since $c$ is a root of the quadratic equation) if and only if the expression under the square root is non-negative.\n\nSo, we need to solve the inequality:\n\n$-3y^2 + 12y - 4 \\geq 0$\n\nThis is a quadratic inequality. We can solve it by finding the roots of the corresponding quadratic equation:\n\n$-3y^2 + 12y - 4 = 0$\n\nUsing the quadratic formula, we get:\n\n$y = \\frac{-12 \\pm \\sqrt{(12)^2 - 4(-3)(-4)}}{2(-3)}$\n\n$y = \\frac{-12 \\pm \\sqrt{144 - 48}}{-6}$\n\n$y = \\frac{-12 \\pm \\sqrt{96}}{-6}$\n\n$y = 2 \\pm \\sqrt{6}$\n\nSo, the roots of the quadratic inequality are $2 - \\sqrt{6}$ and $2 + \\sqrt{6}$. The inequality $-3y^2 + 12y - 4 \\geq 0$ is satisfied for $y$ in the intervals $(-\\infty, 2 - \\sqrt{6})$ and $(2 + \\sqrt{6}, \\infty)$.\n\nHowever, since $y = c^2$, we only consider non-negative values of $y$. Therefore, the possible values of $c$ are $0$ and the positive square roots of $2 \\pm \\sqrt{6}$.\n\nSo, there are three distinct values of $c$: $0$, $\\sqrt{2 + \\sqrt{6}}$, and $\\sqrt{2 - \\sqrt{6}}$.\n\nThe number of quadratic equations of the form $x^2 + ax + b = 0$ that satisfy the given condition is equal to the number of distinct values of $c$, which is 3.\n\nThe answer is \\boxed{3}.\n\nThe answer is: 3.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 65.5596661567688,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

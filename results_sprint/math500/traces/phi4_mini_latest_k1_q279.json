@@ -1,0 +1,15 @@
+{
+  "sample_id": 279,
+  "question": "In the diagram, the three concentric circles have radii of $4,$ $6,$ and $7.$ Three regions are labeled $X,$ $Y,$ or $Z$ below. Of these three regions, what is the difference between the area of the region with the greatest area and the area of the region with the smallest area? Express your answer in exact form.\n\n[asy]\nimport graph;\nfilldraw(circle((0,0),7), lightgray, black+linewidth(1));\nfilldraw(circle((0,0),6), gray, black+linewidth(1));\nfilldraw(circle((0,0),4), white, black+linewidth(1));\ndot((0,0));\nlabel(\"$X$\",(2,0));\nlabel(\"$Y$\",(5,0));\nlabel(\"$Z$\",(6.5,0));\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to find the areas of the regions labeled \\( X \\), \\( Y \\), and \\( Z \\), which are the areas of the rings between the circles with radii 4, 6, and 7, respectively. \n\nLet's calculate the area of each region step by step.\n\n1. **Calculate the area of region \\( X \\):**\n   - Region \\( X \\) is the area between the circle with radius 4 and the circle with radius 6.\n   - The area of a circle with radius 6 is \\( \\pi \\times 6^2 = 36\\pi \\).\n   - The area of a circle with radius 4 is \\( \\pi \\times 4^2 = 16\\pi \\).\n   - Therefore, the area of region \\( X \\) is \\( 36\\pi - 16\\pi = 20\\pi \\).\n\n2. **Calculate the area of region \\( Y \\):**\n   - Region \\( Y \\) is the area between the circle with radius 6 and the circle with radius 7.\n   - The area of a circle with radius 7 is \\( \\pi \\times 7^2 = 49\\pi \\).\n   - The area of a circle with radius 6 is \\( \\pi \\times 6^2 = 36\\pi \\).\n   - Therefore, the area of region \\( Y \\) is \\( 49\\pi - 36\\pi = 13\\pi \\).\n\n3. **Calculate the area of region \\( Z \\):**\n   - Region \\( Z \\) is the area of the circle with radius 4.\n   - The area of a circle with radius 4 is \\( \\pi \\times 4^2 = 16\\pi \\).\n\n4. **Determine the greatest and smallest areas:**\n   - The greatest area is \\( 20\\pi \\) (region \\( X \\)).\n   - The smallest area is \\( 13\\pi \\) (region \\( Y \\)).\n\n5. **Calculate the difference between the greatest area and the smallest area:**\n   - The difference is \\( 20\\pi - 13\\pi = 7\\pi \\).\n\nThus, the difference between the area of the region with the greatest area and the area of the region with the smallest area is:\n\\[\n\\boxed{7\\pi}\n\\]",
+  "boxed_answer": "7\\pi",
+  "ground_truth": "7\\pi",
+  "correct": true,
+  "latency_seconds": 24.838059425354004,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

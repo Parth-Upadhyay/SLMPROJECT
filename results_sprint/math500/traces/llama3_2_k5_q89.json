@@ -1,0 +1,26 @@
+{
+  "sample_id": 89,
+  "dataset": "math500",
+  "question": "Find the greatest common divisor of $3339$, $2961$, and $1491$.",
+  "ground_truth": "21",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---\nQuestion: Find the greatest common divisor of $3339$, $2961$, and $1491$.\n\nSolution: We can use the Euclidean algorithm to find the greatest common divisor of the three numbers.\n\nStep 1: Find the GCD of $3339$ and $2961$:\n$3339 = 1 \\times 2961 + 378$\n$2961 = 7 \\times 378 + 297$\n$378 = 1 \\times 297 + 81$\n$297 = 3 \\times 81 + 36$\n$81 = 2 \\times 36 + 9$\n$36 = 4 \\times 9 + 0$\n\nBy the Euclidean algorithm, the GCD of $3339$ and $2961$ is $9$.\n\nStep 2: Find the GCD of $9$ and $1491$:\n$1491 = 165 \\times 9 + 6$\n$9 = 1 \\times 6 + 3$\n$6 = 2 \\times 3 + 0$\n\nBy the Euclidean algorithm, the GCD of $9$ and $1491$ is $3$.\n\nTherefore, the greatest common divisor of $3339$, $2961$, and $1491$ is $\\boxed{3}$.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.211838483810425,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "21"
+  },
+  "error": null
+}

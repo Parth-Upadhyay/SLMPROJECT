@@ -1,0 +1,25 @@
+{
+  "sample_id": 251,
+  "dataset": "math500",
+  "question": "Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nNote that if the first car turns left and the second goes straight, this is considered different from the first car going straight and the second car turning left. In other words, the cars are distinguishable, but pull up to the intersection in a fixed order.",
+  "ground_truth": "540",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "This problem can be solved using the concept of permutations with restrictions.\n\nWe have 6 cars and 3 lanes, and we want to find the number of ways to stack them up so that all three lanes are occupied. Since the cars are distinguishable, we can treat this as a permutation problem.\n\nLet's consider the number of ways to arrange the cars in the three lanes. For the first lane, we have 6 choices (any of the 6 cars). For the second lane, we have 5 remaining choices (any of the 5 remaining cars). For the third lane, we have 4 remaining choices (any of the 4 remaining cars).\n\nHowever, we need to account for the fact that the cars are distinguishable, but pull up to the intersection in a fixed order. This means that the order of the cars in each lane matters. Therefore, we need to multiply the number of choices for each lane by the number of ways to arrange the cars in that lane.\n\nFor the first lane, we have 6 choices, and we can arrange the cars in that lane in 6! ways (since there are 6 cars to arrange). For the second lane, we have 5 remaining choices, and we can arrange the cars in that lane in 5! ways. For the third lane, we have 4 remaining choices, and we can arrange the cars in that lane in 4! ways.\n\nHowever, we need to divide by the number of ways to arrange the cars in the three lanes, since the order of the cars in each lane is fixed. Therefore, we need to divide by 3! (since there are 3 lanes).\n\nThe total number of ways to stack the cars up so that all three lanes are occupied is:\n\n6! * 5! * 4! / 3!\n\nStep 1: Calculate the factorials\n6! = 6 * 5 * 4 * 3 * 2 * 1 = 720\n5! = 5 * 4 * 3 * 2 * 1 = 120\n4! = 4 * 3 * 2 * 1 = 24\n3! = 3 * 2 * 1 = 6\n\nStep 2: Calculate the total number of ways\n6! * 5! * 4! / 3! = 720 * 120 * 24 / 6 = 720 * 120 * 4 = 1036800\n\nThe answer is \\boxed{1036800}",
+  "boxed_answers": [
+    "1036800"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.43908953666687,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1036800",
+    "predicted_normalized": "1036800",
+    "gt_normalized": "540"
+  },
+  "error": null
+}

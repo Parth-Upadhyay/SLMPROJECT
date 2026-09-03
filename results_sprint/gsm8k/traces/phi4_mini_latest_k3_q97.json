@@ -1,0 +1,25 @@
+{
+  "sample_id": 97,
+  "dataset": "gsm8k",
+  "question": "When Freda cooks canned tomatoes into sauce, they lose half their volume. Each 16 ounce can of tomatoes that she uses contains three tomatoes. Freda\u2019s last batch of tomato sauce made 32 ounces of sauce. How many tomatoes did Freda use?",
+  "ground_truth": "12",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step:\n\n1. Freda loses half the volume of the canned tomatoes when cooking them into sauce.\n2. Each 16-ounce can of tomatoes contains 3 tomatoes.\n\nWe are given that Freda\u2019s last batch of tomato sauce made 32 ounces of sauce. Since she loses half the volume in the cooking process, the original volume of canned tomatoes before cooking must have been 64 ounces (32 ounces sauce + 32 ounces original volume).\n\nNext, we need to figure out how many 16-ounce cans of tomatoes would be needed to produce 64 ounces of original tomato volume:\n\n64 ounces (original tomato volume) \u00f7 16 ounces (per can) = 4 cans\n\nSince each can contains 3 tomatoes, we need to multiply the number of cans by the number of tomatoes per can:\n\n4 cans \u00d7 3 tomatoes per can = 12 tomatoes\n\nTherefore, Freda used \\(\\boxed{12}\\) tomatoes to make 32 ounces of tomato sauce.",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.164249181747437,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "12"
+  },
+  "error": null
+}

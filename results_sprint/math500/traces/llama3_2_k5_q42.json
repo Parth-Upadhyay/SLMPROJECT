@@ -1,0 +1,26 @@
+{
+  "sample_id": 42,
+  "dataset": "math500",
+  "question": "The solution to $-4 < 2(x - 1) < 8$ is expressed in the form $a < x < b$. Find the value of $a + b$.",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Solve the inequality -4 < 2(x - 1) < 8\n\nSolution: \n\nStep 1: Distribute the 2 to the terms inside the parentheses: -4 < 2x - 2 < 8\nStep 2: Add 2 to all parts of the inequality to isolate the term with the variable: -4 + 2 < 2x - 2 + 2 < 8 + 2\nStep 3: Simplify: -2 < 2x < 10\n\nStep 4: Divide all parts of the inequality by 2: -2/2 < 2x/2 < 10/2\nStep 5: Simplify: -1 < x < 5\n\nStep 6: Express the solution in the form a < x < b: a = -1, b = 5\n\nStep 7: Find the value of a + b: a + b = -1 + 5 = 4\n\nThe answer is \\boxed{4}",
+  "boxed_answers": [
+    "4",
+    "-1 + 5 = 4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.178343296051025,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

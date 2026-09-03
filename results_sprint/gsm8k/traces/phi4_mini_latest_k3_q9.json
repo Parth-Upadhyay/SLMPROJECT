@@ -1,0 +1,25 @@
+{
+  "sample_id": 9,
+  "dataset": "gsm8k",
+  "question": "Eliza's rate per hour for the first 40 hours she works each week is $10. She also receives an overtime pay of 1.2 times her regular hourly rate. If Eliza worked for 45 hours this week, how much are her earnings for this week?",
+  "ground_truth": "460",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find Eliza's total earnings for the week, we'll need to calculate her earnings for the first 40 hours at her regular rate and then her earnings for the remaining 5 hours at her overtime rate.\n\nStep 1: Calculate her regular earnings for 40 hours.\nRegular hourly rate = $10\nRegular earnings for 40 hours = 40 * $10 = $400\n\nStep 2: Calculate her overtime rate.\nOvertime rate = 1.2 * Regular hourly rate\nOvertime rate = 1.2 * $10 = $12\n\nStep 3: Calculate her earnings for the overtime hours.\nOvertime hours = Total hours worked - Regular hours worked = 45 - 40 = 5\nOvertime earnings for 5 hours = 5 * $12 = $60\n\nStep 4: Add her regular earnings and overtime earnings.\nTotal earnings = Regular earnings + Overtime earnings = $400 + $60 = $460\n\nThe answer is \\boxed{460}.",
+  "boxed_answers": [
+    "460",
+    "460"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.668633460998535,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "460",
+    "ground_truth_clean": "460"
+  },
+  "error": null
+}

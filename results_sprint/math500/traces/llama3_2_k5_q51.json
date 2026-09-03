@@ -1,0 +1,26 @@
+{
+  "sample_id": 51,
+  "dataset": "math500",
+  "question": "Find the quotient when $x^6 - 3$ is divided by $x + 1.$",
+  "ground_truth": "x^5 - x^4 + x^3 - x^2 + x - 1",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can solve this problem using long division.\n\n Step 1: Divide the first term in the dividend ($x^6$) by the first term in the divisor ($x$):\n$x^6 \\div x = x^5$\n\nStep 2: Multiply the entire divisor by $x^5$:\n$(x + 1)(x^5) = x^6 + x^5$\n\n Step 3: Subtract the product from the dividend:\n$x^6 - 3 - (x^6 + x^5) = -x^5 - 3$\n\n Step 4: Bring down the next term:\n$-x^5 - 3$\n\nStep 5: Divide the first term in the new dividend ($-x^5$) by the first term in the divisor ($x$):\n$-x^5 \\div x = -x^4$\n\nStep 6: Multiply the entire divisor by $-x^4$:\n$(-x + 1)(-x^4) = -x^5 + x^4$\n\nStep 7: Subtract the product from the new dividend:\n$-x^5 - 3 - (-x^5 + x^4) = -x^4 - 3$\n\nStep 8: Divide the first term in the new dividend ($-x^4$) by the first term in the divisor ($x$):\n$-x^4 \\div x = -x^3$\n\nStep 9: Multiply the entire divisor by $-x^3$:\n$(-x + 1)(-x^3) = -x^4 + x^3$\n\nStep 10: Subtract the product from the new dividend:\n$-x^4 - 3 - (-x^4 + x^3) = -x^3 - 3$\n\nStep 11: Divide the first term in the new dividend ($-x^3$) by the first term in the divisor ($x$):\n$-x^3 \\div x = -x^2$\n\nStep 12: Multiply the entire divisor by $-x^2$:\n$(-x + 1)(-x^2) = -x^3 + x^2$\n\nStep 13: Subtract the product from the new dividend:\n$-x^3 - 3 - (-x^3 + x^2) = -x^2 - 3$\n\nStep 14: Divide the first term in the new dividend ($-x^2$) by the first term in the divisor ($x$):\n$-x^2 \\div x = -x$\n\nStep 15: Multiply the entire divisor by $-x$:\n$(-x + 1)(-x) = -x^2 + x$\n\nStep 16: Subtract the product from the new dividend:\n$-x^2 - 3 - (-x^2 + x) = -x - 3$\n\nStep 17: Divide the first term in the new dividend ($-x$) by the first term in the divisor ($x$):\n$-x \\div x = -1$\n\nStep 18: Multiply the entire divisor by $-1$:\n$(-x + 1)(-1) = -x + 1$\n\nStep 19: Subtract the product from the new dividend:\n$-x - 3 - (-x + 1) = -4$\n\nSince the degree of the remainder is less than the degree of the divisor, we stop here.\n\nThe quotient is:\n$x^5 - x^4 - x^3 - x^2 - x - 1$\n\nThe answer is $\\boxed{x^5 - x^4 - x^3 - x^2 - x - 1}$",
+  "boxed_answers": [
+    "x^5 - x^4 - x^3 - x^2 - x - 1",
+    "x^5 - x^4 + x^3 - x^2 + x - 1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.6102340221405,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "x^5 - x^4 - x^3 - x^2 - x - 1",
+    "predicted_normalized": "x^5 - x^4 - x^3 - x^2 - x - 1",
+    "gt_normalized": "x^5 - x^4 + x^3 - x^2 + x - 1"
+  },
+  "error": null
+}

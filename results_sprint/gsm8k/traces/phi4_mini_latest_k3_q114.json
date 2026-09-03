@@ -1,0 +1,25 @@
+{
+  "sample_id": 114,
+  "dataset": "gsm8k",
+  "question": "Jamal's phone can hold 6 times more photographs than can Brittany's phone.  The maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph of the ducks at the zoo.  If Jamal's phone can hold 1800 photographs, how many ducks can be seen in Jamal's photograph of ducks at the zoo?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we'll need to work backward from the information given about Jamal's phone.\n\nLet's start with Jamal's phone:\n1. Jamal's phone can hold 1800 photographs.\n2. Jamal's phone can hold 6 times more photographs than Brittany's phone.\n3. So, Brittany's phone can hold 1800 / 6 = 300 photographs.\n\nNow let's look at Brittany's phone:\n4. Brittany's phone can hold 50 times more photographs than the number of birds in Jamal's photograph of the ducks at the zoo.\n5. So, the number of birds in Jamal's photograph of the ducks at the zoo is 300 / 50 = 6 birds.\n\nTherefore, Jamal's photograph of the ducks at the zoo can show \\boxed{6} ducks.",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.192620038986206,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

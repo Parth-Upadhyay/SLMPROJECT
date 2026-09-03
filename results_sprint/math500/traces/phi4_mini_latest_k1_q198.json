@@ -1,0 +1,15 @@
+{
+  "sample_id": 198,
+  "question": "In how many ways can 6 girls and 2 boys sit in a row if the 2 boys insist on sitting next to each other?",
+  "predicted_answer": "Step 1: Group the 2 boys together.\nSince the 2 boys want to sit next to each other, we can treat them as a single entity for now. So, instead of 6 girls + 2 boys, we now have 6 girls + 1 entity (the boys).\n\nStep 2: Calculate the total number of entities.\nNow, we have a total of 7 entities (6 girls + 1 boys entity).\n\nStep 3: Calculate the number of ways to arrange the entities.\nThe 7 entities can be arranged in 7! (7 factorial) ways. So, 7! = 7 \u00d7 6 \u00d7 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1 = 5040 ways.\n\nStep 4: Calculate the number of ways to arrange the boys within their entity.\nThe 2 boys can be arranged among themselves in 2! (2 factorial) ways. So, 2! = 2 \u00d7 1 = 2 ways.\n\nStep 5: Calculate the total number of ways to arrange the girls and boys together.\nTo get the total number of ways to arrange the 6 girls and 2 boys together, we multiply the number of ways to arrange the entities by the number of ways to arrange the boys within their entity.\nTotal ways = 7! \u00d7 2! = 5040 \u00d7 2 = 10080 ways.\n\nFinal answer: In how many ways can 6 girls and 2 boys sit in a row if the 2 boys insist on sitting next to each other?\n\\boxed{10080} ways.",
+  "boxed_answer": "10080",
+  "ground_truth": "10,\\!080",
+  "correct": true,
+  "latency_seconds": 17.046674728393555,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

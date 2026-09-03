@@ -1,0 +1,23 @@
+{
+  "sample_id": 177,
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "predicted_answer": "Let's break down this problem step by step.\n\nGiven:\n- Four circles with radius 1.\n- Centers at $P$, $Q$, $R$, and $S$.\n- Circles are tangent to each other and to the sides of $\\triangle ABC$.\n\nWe are asked to find the degree measure of the smallest angle in $\\triangle PQS$.\n\n**Step 1: Understand the configuration**\n\nSince the circles are tangent to each other and to the sides of $\\triangle ABC$, the distance between adjacent circle centers is 2 (the sum of their radii). Hence, $PQ = QR = RS = SP = 2$.\n\n**Step 2: Analyze triangle $PQS$**\n\nSince all sides of $\\triangle PQS$ are equal (PQ = QS = PS = 2), $\\triangle PQS$ is an equilateral triangle. \n\n**Step 3: Calculate the angles**\n\nIn an equilateral triangle, all interior angles are equal and measure 60 degrees.\n\n**Conclusion**\n\nThe smallest angle in $\\triangle PQS$ is \\(\\boxed{60^\\circ}\\).",
+  "ground_truth": "30^\\circ",
+  "correct": false,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "60^\\circ",
+    "90^\\circ",
+    "60",
+    "60^\\circ",
+    "60^\\circ"
+  ],
+  "latency_seconds": 76.00851058959961
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 279,
+  "dataset": "math500",
+  "question": "In the diagram, the three concentric circles have radii of $4,$ $6,$ and $7.$ Three regions are labeled $X,$ $Y,$ or $Z$ below. Of these three regions, what is the difference between the area of the region with the greatest area and the area of the region with the smallest area? Express your answer in exact form.\n\n[asy]\nimport graph;\nfilldraw(circle((0,0),7), lightgray, black+linewidth(1));\nfilldraw(circle((0,0),6), gray, black+linewidth(1));\nfilldraw(circle((0,0),4), white, black+linewidth(1));\ndot((0,0));\nlabel(\"$X$\",(2,0));\nlabel(\"$Y$\",(5,0));\nlabel(\"$Z$\",(6.5,0));\n[/asy]",
+  "ground_truth": "7\\pi",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can start by finding the areas of the three concentric circles.\n\nThe area of a circle is given by the formula $A = \\pi r^2.$\n\nFor the smallest circle, $r = 4.$\nSo the area is $A_{\\text{small}} = \\pi \\cdot 4^2 = 16 \\pi.$\n\nFor the middle circle, $r = 6.$\nSo the area is $A_{\\text{middle}} = \\pi \\cdot 6^2 = 36 \\pi.$\n\nFor the largest circle, $r = 7.$\nSo the area is $A_{\\text{large}} = \\pi \\cdot 7^2 = 49 \\pi.$\n\nThe region $X$ is the area of the middle circle minus the area of the smallest circle:\n$A_{X} = A_{\\text{middle}} - A_{\\text{small}} = 36 \\pi - 16 \\pi = 20 \\pi.$\n\nThe region $Y$ is the area of the largest circle minus the area of the middle circle:\n$A_{Y} = A_{\\text{large}} - A_{\\text{middle}} = 49 \\pi - 36 \\pi = 13 \\pi.$\n\nThe region $Z$ is the area of the smallest circle:\n$A_{Z} = A_{\\text{small}} = 16 \\pi.$\n\nNow, we can find the difference between the area of the region with the greatest area and the area of the region with the smallest area:\n$A_{Y} - A_{Z} = 13 \\pi - 16 \\pi = -3 \\pi$\n\nAlternatively, we can find the difference between the areas of the largest and smallest regions:\n$A_{\\text{large}} - A_{\\text{small}} = 49 \\pi - 16 \\pi = 33 \\pi.$\n\nThe answer is $\\boxed{33 \\pi}$.\nWait, let me double check this.--- ",
+  "boxed_answers": [
+    "33 \\pi",
+    "---",
+    "33\\pi",
+    "7\\pi",
+    "15"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 52.24304461479187,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "33 \\pi",
+    "predicted_normalized": "33 \\pi",
+    "gt_normalized": "7\\pi"
+  },
+  "error": null
+}

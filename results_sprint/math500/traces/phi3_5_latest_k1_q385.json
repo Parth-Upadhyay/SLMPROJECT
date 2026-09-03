@@ -1,0 +1,25 @@
+{
+  "sample_id": 385,
+  "dataset": "math500",
+  "question": "Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.",
+  "ground_truth": "22",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\nStep 1: Kathy wants to withdraw half of her 300 USD in British pounds and half in euros. So, she wants to withdraw 300/2 = 150 USD in each currency.\n\nStep 2: Convert the USD amounts to each currency.\n\nFor pounds:\n150 USD / 1.64 USD/pound = 91.4 pounds\n\nFor euros:\n150 USD / 1.32 USD/euro = 113.64 euros\n\nStep 3: Calculate the difference between the euros and pounds.\n\n113.64 euros - 91.4 pounds = 22.24\n\nStep 4: Round to the nearest whole number.\n\n22.24 rounds to 22\n\nThe answer is \\boxed{22}\n\n",
+  "boxed_answers": [
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.364297866821289,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

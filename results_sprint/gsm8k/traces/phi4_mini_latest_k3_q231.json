@@ -1,0 +1,25 @@
+{
+  "sample_id": 231,
+  "dataset": "gsm8k",
+  "question": "Kylie and Robert enjoy going to the beach to collect shells. On Monday, Kylie collects 5 more shells than Robert, who collects 20 shells. On Tuesday, Kylie collects 2 times more shells than she did on Monday. How many shells does Kylie collect on Tuesday?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of shells Robert collects on Monday by \\( R \\).\n\nFrom the problem, we know:\n\\[ R = 20 \\]\n\nKylie collects 5 more shells than Robert on Monday, so the number of shells Kylie collects on Monday is:\n\\[ K_{\\text{Monday}} = R + 5 \\]\n\\[ K_{\\text{Monday}} = 20 + 5 = 25 \\]\n\nOn Tuesday, Kylie collects 2 times more shells than she did on Monday, so the number of shells Kylie collects on Tuesday is:\n\\[ K_{\\text{Tuesday}} = 2 \\times K_{\\text{Monday}} \\]\n\\[ K_{\\text{Tuesday}} = 2 \\times 25 = 50 \\]\n\nThe answer is \\boxed{50}.",
+  "boxed_answers": [
+    "50",
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.399928092956543,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

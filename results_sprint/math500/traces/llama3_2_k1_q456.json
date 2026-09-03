@@ -1,0 +1,25 @@
+{
+  "sample_id": 456,
+  "dataset": "math500",
+  "question": "Find all the integer roots of\n\\[x^4 + 5x^3 + 9x^2 - x - 14 = 0.\\]Enter all the integer roots, separated by commas.",
+  "ground_truth": "-2,1",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the integer roots of the given equation, we can start by trying to factor the polynomial.\n\nStep 1: We can try to find the rational roots using the Rational Root Theorem, which states that if a rational number p/q is a root of the polynomial, then p must be a factor of the constant term (-14) and q must be a factor of the leading coefficient (1).\n\nStep 2: The factors of -14 are \u00b11, \u00b12, \u00b17, and \u00b114. Since the leading coefficient is 1, the possible rational roots are \u00b11, \u00b12, \u00b17, and \u00b114.\n\nStep 3: We can try each of these possible roots by plugging them into the polynomial and checking if the result is equal to 0.\n\nStep 4: Let's try x = 1: (1)^4 + 5(1)^3 + 9(1)^2 - 1 - 14 = 1 + 5 + 9 - 1 - 14 = 0.\n\nStep 5: Since x = 1 is a root, we can factor the polynomial as (x - 1)(x^3 + 6x^2 + 11x + 14) = 0.\n\nStep 6: Now we need to find the roots of the cubic polynomial x^3 + 6x^2 + 11x + 14 = 0.\n\nStep 7: We can try to factor the cubic polynomial, but it does not factor easily. Instead, we can try to find the roots using numerical methods or the Rational Root Theorem again.\n\nStep 8: After trying different values, we find that x = -2 is a root of the cubic polynomial.\n\nStep 9: Since x = -2 is a root, we can factor the cubic polynomial as (x + 2)(x^2 + 4x + 7) = 0.\n\nStep 10: Now we need to find the roots of the quadratic polynomial x^2 + 4x + 7 = 0.\n\nStep 11: We can use the quadratic formula to find the roots: x = (-b \u00b1 \u221a(b^2 - 4ac)) / 2a.\n\nStep 12: Plugging in the values a = 1, b = 4, and c = 7, we get x = (-4 \u00b1 \u221a(16 - 28)) / 2 = (-4 \u00b1 \u221a(-12)) / 2.\n\nStep 13: Since the discriminant is negative, the quadratic polynomial has no real roots.\n\nStep 14: Therefore, the only integer roots of the original equation are x = 1 and x = -2.\n\nThe answer is \\boxed{-2, 1}",
+  "boxed_answers": [
+    "-2, 1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.263744831085205,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "-2, 1",
+    "predicted_normalized": "-2, 1",
+    "gt_normalized": "-2,1"
+  },
+  "error": null
+}

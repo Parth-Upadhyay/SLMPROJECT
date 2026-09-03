@@ -1,0 +1,26 @@
+{
+  "sample_id": 298,
+  "dataset": "gsm8k",
+  "question": "Carmen goes to an auction to win an antique desk. She accepts the opening bid of $200 and continues bidding until she wins. The bids on the desk rise by $50 each time and 3 other people each bid once. Carmen bids after each of the 3 other people and eventually wins. How much money, in dollars, does the desk cost her?",
+  "ground_truth": "500",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step to determine how much money Carmen spends to win the antique desk.\n\n1. The initial opening bid is $200.\n2. The first other person bids once, and after them, Carmen bids once.\n3. The second other person bids once after Carmen.\n4. The third other person bids once after Carmen.\n\nWe know that the bids rise by $50 each time.\n\nLet's denote the initial opening bid as \\( B_0 \\).\n\\[ B_0 = 200 \\]\n\nThe first person bids after \\( B_0 \\):\n\\[ B_1 = B_0 + 50 = 200 + 50 = 250 \\]\n\nCarmen bids after the first person:\n\\[ B_2 = B_1 + 50 = 250 + 50 = 300 \\]\n\nThe second person bids after Carmen:\n\\[ B_3 = B_2 + 50 = 300 + 50 = 350 \\]\n\nThe third person bids after Carmen:\n\\[ B_4 = B_3 + 50 = 350 + 50 = 400 \\]\n\nCarmen wins the desk with a final bid of $400.\n\nTherefore, the total amount Carmen spends to win the antique desk is \\(\\boxed{400}\\) dollars.\nWait, let me double check this.Sure, let's double-check the problem step by step.\n\n1. The initial opening bid is $200.\n2. The first other person bids once after the opening bid. Let's denote this bid as \\( B_1 \\):\n   \\[ B_1 = 200 + 50 = 250 \\]\n\n3. Carmen bids once after the first person, denoted as \\( B_2 \\):\n   \\[ B_2 = 250 + 50 = 300 \\]\n\n4. The second other person bids once after Carmen, denoted as \\( B_3 \\):\n   \\[ B_3 = 300 + 50 = 350 \\]\n\n5. The third other person bids once after Carmen, denoted as \\( B_4 \\):\n   \\[ B_4 = 350 + 50 = 400 \\]\n\nCarmen wins the desk with the final bid of $400.\n\nTherefore, the total amount Carmen spends to win the antique desk is \\(\\boxed{400}\\) dollars.",
+  "boxed_answers": [
+    "400",
+    "500",
+    "350"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 51.67790246009827,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "400",
+    "ground_truth_clean": "500"
+  },
+  "error": null
+}

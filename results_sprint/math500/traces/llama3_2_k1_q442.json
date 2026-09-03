@@ -1,0 +1,25 @@
+{
+  "sample_id": 442,
+  "dataset": "math500",
+  "question": "Let $f(x) = 2^x.$ Find $\\sqrt{f(f(f(f(1))))}.$",
+  "ground_truth": "256",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: Evaluate the innermost function, f(1)\nf(1) = 2^1 = 2\n\nStep 2: Evaluate the next innermost function, f(f(1))\nf(f(1)) = f(2) = 2^2 = 4\n\nStep 3: Evaluate the next innermost function, f(f(f(1)))\nf(f(f(1))) = f(4) = 2^4 = 16\n\nStep 4: Evaluate the outermost function, f(f(f(f(1))))\nf(f(f(f(1)))) = f(16) = 2^16 = 65536\n\nStep 5: Find the square root of the result\n\u221af(f(f(f(1)))) = \u221a65536 = 256\n\nThe answer is \\boxed{256}.",
+  "boxed_answers": [
+    "256"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.0753960609436035,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "256",
+    "predicted_normalized": "256",
+    "gt_normalized": "256"
+  },
+  "error": null
+}

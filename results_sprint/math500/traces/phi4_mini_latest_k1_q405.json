@@ -1,0 +1,25 @@
+{
+  "sample_id": 405,
+  "dataset": "math500",
+  "question": "If no one shares an office, in how many ways can 3 people be assigned to 5 different offices? (Each person gets exactly one office).",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the number of ways to assign 3 people to 5 different offices, where each person gets exactly one office. This is a permutation problem because the order in which we assign the offices matters.\n\nWe can break this down into two steps:\n1. Choose 3 offices out of the 5 available offices.\n2. Assign the 3 people to the chosen 3 offices.\n\nStep 1: Choose 3 offices out of 5.\nThe number of ways to choose 3 offices out of 5 is given by the combination formula C(n, k):\n\\[ C(5, 3) = \\frac{5!}{3!(5-3)!} = \\frac{5!}{3! \\cdot 2!} = \\frac{5 \\cdot 4 \\cdot 3!}{3! \\cdot 2 \\cdot 1} = \\frac{5 \\cdot 4}{2 \\cdot 1} = 10 \\]\n\nStep 2: Assign 3 people to the chosen 3 offices.\nThe number of ways to assign 3 people to 3 offices is given by the permutation formula P(n, k):\n\\[ P(3, 3) = 3! = 3 \\cdot 2 \\cdot 1 = 6 \\]\n\nNow, we multiply the results of Step 1 and Step 2 to get the total number of ways to assign 3 people to 5 offices:\n\\[ 10 \\times 6 = 60 \\]\n\nThe answer is \\boxed{60}.",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.201205015182495,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "60"
+  },
+  "error": null
+}

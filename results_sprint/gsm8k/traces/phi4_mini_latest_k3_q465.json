@@ -1,0 +1,25 @@
+{
+  "sample_id": 465,
+  "dataset": "gsm8k",
+  "question": "Miss Maria is a middle school teacher, and she loves to collect sports cards. She has six decks with 25 basketball cards in each deck and five boxes with 40 baseball cards in each box. She keeps 50 cards and gives the remaining cards to her students. If her students got ten cards each, how many students does Miss Maria have?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "First, let's calculate the total number of basketball cards Miss Maria has:\nSix decks with 25 basketball cards each = 6 * 25 = 150 basketball cards.\n\nNext, let's calculate the total number of baseball cards she has:\nFive boxes with 40 baseball cards each = 5 * 40 = 200 baseball cards.\n\nNow let's find the total number of cards Miss Maria has before giving any to her students:\nTotal basketball cards + Total baseball cards = 150 + 200 = 350 cards.\n\nMiss Maria keeps 50 cards, so let's subtract those from the total:\n350 cards - 50 cards kept = 300 cards given to students.\n\nMiss Maria gives 10 cards to each student. To find out how many students she has, we divide the total number of cards given to students by the number of cards each student receives:\n300 cards / 10 cards per student = 30 students.\n\nThe final answer is \\boxed{30}.",
+  "boxed_answers": [
+    "30",
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.143303871154785,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

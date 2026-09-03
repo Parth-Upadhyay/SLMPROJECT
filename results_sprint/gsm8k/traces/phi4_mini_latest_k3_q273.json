@@ -1,0 +1,25 @@
+{
+  "sample_id": 273,
+  "dataset": "gsm8k",
+  "question": "Terri is knitting a sweater with two sleeves, a collar, and a decorative rosette. The body of the sweater takes 900 stitches to complete, the collar takes a tenth of that number of stitches, and the rosette takes twice as many as the collar. The whole sweater is an 1800-stitch project. How many stitches does each sleeve take?",
+  "ground_truth": "315",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step to find out how many stitches each sleeve takes.\n\n1. **Total stitches for the whole sweater**: 1800 stitches\n\n2. **Stitches for the body of the sweater**: 900 stitches\n\n3. **Stitches for the collar**: A tenth of the body's stitches\n   \\[\n   \\text{Stitches for the collar} = \\frac{900}{10} = 90 \\text{ stitches}\n   \\]\n\n4. **Stitches for the rosette**: Twice as many as the collar\n   \\[\n   \\text{Stitches for the rosette} = 2 \\times 90 = 180 \\text{ stitches}\n   \\]\n\n5. **Total stitches accounted for (body + collar + rosette)**:\n   \\[\n   \\text{Total stitches accounted for} = 900 + 90 + 180 = 1170 \\text{ stitches}\n   \\]\n\n6. **Stitches remaining for both sleeves combined**:\n   \\[\n   \\text{Stitches remaining for sleeves} = 1800 - 1170 = 630 \\text{ stitches}\n   \\]\n\n7. **Since there are two sleeves**, the stitches for each sleeve is:\n   \\[\n   \\text{Stitches for each sleeve} = \\frac{630}{2} = 315 \\text{ stitches}\n   \\]\n\nSo, each sleeve takes \\(\\boxed{315}\\) stitches.",
+  "boxed_answers": [
+    "315",
+    "315"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 33.128867864608765,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "315",
+    "ground_truth_clean": "315"
+  },
+  "error": null
+}

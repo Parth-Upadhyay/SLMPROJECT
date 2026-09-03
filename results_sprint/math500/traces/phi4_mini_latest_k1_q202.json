@@ -1,0 +1,15 @@
+{
+  "sample_id": 202,
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "predicted_answer": "Let's denote the probability that Alice wins as P(Alice) and the probability that Bob wins as P(Bob).\n\nSince Alice starts the game, there is a 50% chance that she wins on her first flip (getting heads). If she doesn't win, Bob gets a turn, and there is a 50% chance that he wins (getting tails). If Bob doesn't win, it goes back to Alice, and the game continues in the same pattern.\n\nSo we have:\nP(Alice) = (1/2) * 1 + (1/2) * (1/2) * P(Alice) + (1/2) * (1/2) * (1/2) * P(Alice) + ...\n\nNotice that this series can be summed up as an infinite geometric series, where each term is half of the previous term. The sum of an infinite geometric series with a first term a and a common ratio r (where |r| < 1) is given by the formula S = a / (1 - r).\n\nIn this case, a = (1/2) (the probability that Alice wins on her first flip), and r = (1/2) (the probability that it goes back to Alice on subsequent turns).\n\nSo the sum (the total probability that Alice wins) is:\nP(Alice) = (1/2) / (1 - 1/2) = (1/2) / (1/2) = 1\n\nTherefore, the probability that Alice wins the game is 1 (or 100%).\n\n\\boxed{1}\n\nAlice will always win because she starts the game, and the game is structured so that Alice will always have a chance to flip before Bob can get his turn.",
+  "boxed_answer": "1",
+  "ground_truth": "\\frac{2}{3}",
+  "correct": false,
+  "latency_seconds": 18.362687349319458,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

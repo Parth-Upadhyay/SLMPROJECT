@@ -1,0 +1,25 @@
+{
+  "sample_id": 245,
+  "dataset": "gsm8k",
+  "question": "There are 4 snails in one aquarium and 32 snails in another aquarium. The difference between the number of snails in the two aquariums is twice the amount of fish in both aquariums. If both aquariums have the same number of fish in them, how many fish are there in each aquarium?",
+  "ground_truth": "7",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's call the number of fish in each aquarium F. \n\nAccording to the information given, the difference between the number of snails in the two aquariums is twice the number of fish in both aquariums. We can write this as an equation:\n\n|4 - 32| = 2 * (2 * F)\n\nNow, let's solve for F step by step:\n\nStep 1: Find the absolute difference between the number of snails in the two aquariums.\n|4 - 32| = |-28| = 28\n\nStep 2: Write the equation with the absolute difference.\n28 = 2 * (2 * F)\n\nStep 3: Simplify the equation.\n28 = 4 * F\n\nStep 4: Divide both sides by 4 to solve for F.\nF = 28 / 4\nF = 7\n\nThe answer is \\boxed{7}. There are 7 fish in each aquarium.",
+  "boxed_answers": [
+    "7",
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.022924661636353,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "7",
+    "ground_truth_clean": "7"
+  },
+  "error": null
+}

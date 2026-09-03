@@ -1,0 +1,25 @@
+{
+  "sample_id": 349,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "ground_truth": "10080",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: This is a circular permutation problem with a twist due to the square table shape.\n\nStep 1: Fix one person's position. Since rotations are considered equivalent, we can fix one person's position to eliminate identical rotations.\n\nStep 2: Arrange the remaining 7 people. This is a permutation problem of 7 people, which is calculated as 7!.\n\nStep 3: Calculate 7!.\n\n7! = 7 * 6 * 5 * 4 * 3 * 2 * 1 = 5040\n\nThe answer is \\boxed{5040}\n\nNote: The answer assumes that the table is large enough to seat all 8 people and that rotations of the same seating arrangement are not considered distinct.",
+  "boxed_answers": [
+    "5040"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.843420267105103,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5040",
+    "predicted_normalized": "5040",
+    "gt_normalized": "10080"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 133,
+  "dataset": "gsm8k",
+  "question": "On Monday, Walt walked 4 miles. Tuesday, he walked 6 times as many miles as he walked on Monday. His total mileage Monday through Wednesday was 41 miles. How many miles did he walk on Wednesday?",
+  "ground_truth": "13",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, we need to determine how many miles Walt walked on Tuesday.\n\nStep 1: Calculate Tuesday's mileage.\nWalt walked 6 times as many miles on Tuesday as he did on Monday.\nSo, Tuesday's mileage = 6 * Monday's mileage = 6 * 4 = 24 miles.\n\nNext, we need to find out how many miles Walt walked on Wednesday.\n\nStep 2: Calculate Wednesday's mileage.\nWe know the total mileage for Monday through Wednesday is 41 miles.\nSo, we can set up the equation:\nMonday's mileage + Tuesday's mileage + Wednesday's mileage = Total mileage\n4 + 24 + Wednesday's mileage = 41\n\nStep 3: Solve for Wednesday's mileage.\nWednesday's mileage = 41 - (4 + 24)\nWednesday's mileage = 41 - 28\nWednesday's mileage = 13 miles\n\nThe answer is \\boxed{13}.",
+  "boxed_answers": [
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.323006629943848,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "13",
+    "ground_truth_clean": "13"
+  },
+  "error": null
+}

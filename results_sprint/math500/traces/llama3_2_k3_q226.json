@@ -1,0 +1,27 @@
+{
+  "sample_id": 226,
+  "dataset": "math500",
+  "question": "How many ways are there to put 5 balls in 2 boxes if the balls are not distinguishable and neither are the boxes?",
+  "ground_truth": "3",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nWait, let me double check this.Question: How many ways are there to put 5 balls in 2 boxes if the balls are not distinguishable and neither are the boxes?\n\nSolution: This is a combination problem where we need to find the number of ways to distribute 5 identical items into 2 identical groups.\n\nStep 1: Let's consider the possible distributions:\n- All 5 balls in one box, and none in the other.\n- 4 balls in one box, and 1 ball in the other.\n- 3 balls in one box, and 2 balls in the other.\n- 2 balls in one box, and 3 balls in the other.\n- 1 ball in one box, and 4 balls in the other.\n- 0 balls in one box, and 5 balls in the other.\n\nStep 2: Since the boxes are identical, the order of the distributions doesn't matter. We just need to count the number of unique distributions.\n\nStep 3: There are 6 possible distributions, but since the boxes are identical, we should count only the number of unique distributions.\n\nStep 4: The number of unique distributions is 6, but we need to divide by 2, since the boxes are identical.\n\nStep 5: Therefore, there are 6/2 = 3 unique distributions.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "---",
+    "6",
+    "Here's the solution to the problem:"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 24.211742639541626,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 312,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\frac{1}{x - 5} > 0.\\]Enter your answer using interval notation.",
+  "ground_truth": "(5,\\infty)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the values of x that make the inequality true.\n\nStep 1: The denominator of the fraction is zero when x - 5 = 0, so x = 5. This means that the inequality is not defined at x = 5.\n\nStep 2: To solve the inequality, we need to find the intervals where the fraction is positive. The fraction is positive when x - 5 > 0, which means x > 5.\n\nStep 3: We also need to consider the signs of the numerator and denominator separately. The numerator 1 is always positive. The denominator x - 5 is positive when x > 5.\n\nStep 4: Since the inequality is strict, we need to exclude the value x = 5 from the solution.\n\nTherefore, the solution in interval notation is:\n\n\\boxed{(5, \\infty)}",
+  "boxed_answers": [
+    "(5, \\infty)",
+    "(-\\infty, 5) \\cup (5, \\infty)",
+    "(5, \\infty)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 22.136730194091797,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(5, \\infty)",
+    "predicted_normalized": "(5, \\infty)",
+    "gt_normalized": "(5,\\infty)"
+  },
+  "error": null
+}

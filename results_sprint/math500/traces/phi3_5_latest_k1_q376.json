@@ -1,0 +1,25 @@
+{
+  "sample_id": 376,
+  "dataset": "math500",
+  "question": "Determine the coordinates of the point $P$ on the line $y=-x+6$ such that $P$ is equidistant from the points $A(10,-10)$ and $O(0,0)$ (that is, so that $PA=PO$).  Express your answer as an ordered pair $(a,b)$.",
+  "ground_truth": "(8,-2)",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the point $P$ on the line $y=-x+6$ such that the distance from $P$ to $A(10,-10)$ is equal to the distance from $P$ to $O(0,0)$.\n\nLet the coordinates of point $P$ be $(a, b)$.\n\nStep 1: Write the distance formula for $PA$ and $PO$.\n\n$PA = \\sqrt{(a-10)^2 + (b+10)^2}$\n\n$PO = \\sqrt{a^2 + b^2}$\n\nStep 2: Set the two distances equal to each other.\n\n$\\sqrt{(a-10)^2 + (b+10)^2} = \\sqrt{a^2 + b^2}$\n\nStep 3: Square both sides to eliminate the square roots.\n\n$(a-10)^2 + (b+10)^2 = a^2 + b^2$\n\nStep 4: Expand and simplify the equation.\n\n$a^2 - 20a + 100 + b^2 + 20b + 100 = a^2 + b^2$\n\n$-20a + 20b + 200 = 0$\n\nStep 5: Since $P$ lies on the line $y=-x+6$, we have $b = -a + 6$. Substitute this into the equation.\n\n$-20a + 20(-a + 6) + 200 = 0$\n\n$-40a + 200 = 0$\n\nStep 6: Solve for $a$.\n\n$a = 5$\n\nStep 7: Substitute $a$ back into the equation $b = -a + 6$ to find $b$.\n\n$b = -5 + 6 = 1$\n\nThe coordinates of point $P$ are $(5, 1)$.\n\nThe answer is \\boxed{(5,1)} \n\n\n",
+  "boxed_answers": [
+    "(5,1)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 35.37922143936157,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(5,1)",
+    "predicted_normalized": "(5,1)",
+    "gt_normalized": "(8,-2)"
+  },
+  "error": null
+}

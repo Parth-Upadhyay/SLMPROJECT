@@ -1,0 +1,25 @@
+{
+  "sample_id": 376,
+  "dataset": "math500",
+  "question": "Determine the coordinates of the point $P$ on the line $y=-x+6$ such that $P$ is equidistant from the points $A(10,-10)$ and $O(0,0)$ (that is, so that $PA=PO$).  Express your answer as an ordered pair $(a,b)$.",
+  "ground_truth": "(8,-2)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the point $P$ on the line $y=-x+6$ that is equidistant from the points $A(10,-10)$ and $O(0,0)$.\n\nStep 1: Let's assume the coordinates of point $P$ are $(x,y)$. Since $P$ lies on the line $y=-x+6$, we can write $y=-x+6$.\n\nStep 2: The distance between $P$ and $A$ is given by $PA = \\sqrt{(x-10)^2 + (y+10)^2}$. The distance between $P$ and $O$ is given by $PO = \\sqrt{x^2 + y^2}$.\n\nStep 3: Since $P$ is equidistant from $A$ and $O$, we can set up the equation $PA = PO$. Substituting the expressions for $PA$ and $PO$, we get:\n\n$\\sqrt{(x-10)^2 + (y+10)^2} = \\sqrt{x^2 + y^2}$\n\nStep 4: Squaring both sides of the equation, we get:\n\n$(x-10)^2 + (y+10)^2 = x^2 + y^2$\n\nStep 5: Expanding and simplifying the equation, we get:\n\n$x^2 - 20x + 100 + y^2 + 20y + 100 = x^2 + y^2$\n\nStep 6: Canceling out the $x^2$ and $y^2$ terms, we get:\n\n$-20x + 20y = -200$\n\nStep 7: Dividing both sides of the equation by $-20$, we get:\n\n$x - y = 10$\n\nStep 8: Now we have a system of two equations:\n\n$y = -x + 6$ (from Step 1)\n\n$x - y = 10$ (from Step 7)\n\nStep 9: Substituting the expression for $y$ from the first equation into the second equation, we get:\n\n$x - (-x + 6) = 10$\n\nStep 10: Simplifying the equation, we get:\n\n$2x - 6 = 10$\n\nStep 11: Adding 6 to both sides of the equation, we get:\n\n$2x = 16$\n\nStep 12: Dividing both sides of the equation by 2, we get:\n\n$x = 8$\n\nStep 13: Now that we have the value of $x$, we can substitute it into the first equation to find the value of $y$:\n\n$y = -x + 6$\n$y = -8 + 6$\n$y = -2$\n\nStep 14: Therefore, the coordinates of point $P$ are $(8, -2)$.\n\nThe answer is \\boxed{(8, -2)}",
+  "boxed_answers": [
+    "(8, -2)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.613316774368286,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(8, -2)",
+    "predicted_normalized": "(8, -2)",
+    "gt_normalized": "(8,-2)"
+  },
+  "error": null
+}

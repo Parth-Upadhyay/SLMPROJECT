@@ -1,0 +1,25 @@
+{
+  "sample_id": 191,
+  "dataset": "gsm8k",
+  "question": "Ducks need to eat 3.5 pounds of insects each week to survive. If there is a flock of ten ducks, how many pounds of insects do they need per day?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\nFirst, determine the total amount of insects needed by the flock of ducks per week:\n- Each duck eats 3.5 pounds of insects per week.\n- There are 10 ducks.\n\nTotal weekly insect consumption:\n\\[ 3.5 \\text{ pounds/duck/week} \\times 10 \\text{ ducks} = 35 \\text{ pounds/week} \\]\n\nNext, convert the weekly consumption to daily consumption. There are 7 days in a week.\n\nTotal daily insect consumption:\n\\[ \\frac{35 \\text{ pounds/week}}{7 \\text{ days/week}} = 5 \\text{ pounds/day} \\]\n\nTherefore, the flock of ducks needs \\boxed{5} pounds of insects per day.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.00880241394043,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

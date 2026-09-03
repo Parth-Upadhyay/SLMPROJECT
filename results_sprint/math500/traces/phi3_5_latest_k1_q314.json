@@ -1,0 +1,25 @@
+{
+  "sample_id": 314,
+  "dataset": "math500",
+  "question": "The point $(0,0)$ is reflected over the vertical line $x=1$.  When its image is then reflected over the line $y=2$, what is the resulting point?\n\nWrite your answer in the form $(x, y)$ where $x$ and $y$ are real numbers.",
+  "ground_truth": "(2,4)",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Reflect the point $(0,0)$ over the vertical line $x=1$.\n\nWhen a point is reflected over a vertical line, its x-coordinate changes while its y-coordinate remains the same. The distance from the original x-coordinate to the line of reflection is the same as the distance from the new x-coordinate to the line of reflection, but on the opposite side.\n\nThe original x-coordinate is 0, and the line of reflection is at x=1. The distance from the original x-coordinate to the line of reflection is 1. So, the new x-coordinate will be 1 (the line of reflection) + 1 (the distance) = 2.\n\nSo, after the reflection, the point becomes $(2,0)$.\n\nStep 2: Reflect the point $(2,0)$ over the line $y=2$.\n\nWhen a point is reflected over a horizontal line, its y-coordinate changes while its x-coordinate remains the same. The distance from the original y-coordinate to the line of reflection is the same as the distance from the new y-coordinate to the line of reflection, but on the opposite side.\n\nThe original y-coordinate is 0, and the line of reflection is at y=2. The distance from the original y-coordinate to the line of reflection is 2. So, the new y-coordinate will be 2 (the line of reflection) - 2 (the distance) = 0.\n\nSo, after the reflection, the point remains $(2,0)$.\n\nThe answer is \\boxed{(2,0)}\n\nThe answer is: (2,0)",
+  "boxed_answers": [
+    "(2,0)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.700664520263672,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(2,0)",
+    "predicted_normalized": "(2,0)",
+    "gt_normalized": "(2,4)"
+  },
+  "error": null
+}

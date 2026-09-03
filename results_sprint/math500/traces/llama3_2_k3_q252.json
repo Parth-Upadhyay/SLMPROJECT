@@ -1,0 +1,27 @@
+{
+  "sample_id": 252,
+  "dataset": "math500",
+  "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+  "ground_truth": "81",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Solution: To find the maximum value of $4(x + 7)(2 - x)$, we need to find the critical points of the function.\n\nStep 1: Expand the expression: $4(x + 7)(2 - x) = 4(2x - x^2 + 14 - 7x) = 4(-x^2 + 14 - 3x) = -4x^2 + 56 - 12x$\n\nStep 2: Take the derivative of the function: $f'(x) = -8x + 12$\n\nStep 3: Set the derivative equal to zero and solve for x: $-8x + 12 = 0 \\implies -8x = -12 \\implies x = \\frac{-12}{-8} = \\frac{3}{2}$\n\nStep 4: Take the second derivative of the function: $f''(x) = -8$\n\nStep 5: Evaluate the second derivative at x = 3/2: $f''(\\frac{3}{2}) = -8 < 0$\n\nStep 6: Since the second derivative is negative, the function has a maximum at x = 3/2.\n\nStep 7: Evaluate the function at x = 3/2: $f(\\frac{3}{2}) = -4(\\frac{3}{2})^2 + 56 - 12(\\frac{3}{2}) = -4(\\frac{9}{4}) + 56 - 18 = -9 + 56 - 18 = 29$\n\nThe answer is \\boxed{29}\nWait, let me double check this.Question: What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?\n\nSolution: To find the maximum value of $4(x + 7)(2 - x)$, we need to find the critical points of the function.\n\nStep 1: Expand the expression: $4(x + 7)(2 - x) = 4(2x - x^2 + 14 - 7x) = 4(-x^2 + 14 - 3x) = -4x^2 + 56 - 12x$\n\nStep 2: Take the derivative of the function: $f'(x) = -8x + 12$\n\nStep 3: Set the derivative equal to zero and solve for x: $-8x + 12 = 0 \\implies -8x = -12 \\implies x = \\frac{-12}{-8} = \\frac{3}{2}$\n\nStep 4: Take the second derivative of the function: $f''(x) = -8$\n\nStep 5: Evaluate the second derivative at x = 3/2: $f''(\\frac{3}{2}) = -8 < 0$\n\nStep 6: Since the second derivative is negative, the function has a maximum at x = 3/2.\n\nStep 7: Evaluate the function at x = 3/2: $f(\\frac{3}{2}) = -4(\\frac{3}{2})^2 + 56 - 12(\\frac{3}{2}) = -4(\\frac{9}{4}) + 56 - 18 = -9 + 56 - 18 = 29$\n\nThe answer is \\boxed{29}",
+  "boxed_answers": [
+    "29",
+    "24",
+    "9"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 52.40246224403381,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "29",
+    "predicted_normalized": "29",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 81,
+  "dataset": "gsm8k",
+  "question": "Charlie had 10 stickers. He bought 21 stickers from a store in the mall and got 23 stickers for his birthday. Then Charlie gave 9 of the stickers to his sister and used 28 to decorate a greeting card. How many stickers does Charlie have left?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Charlie starts with 10 stickers.\n2. He buys 21 stickers from a store.\n3. He gets 23 stickers for his birthday.\n\nFirst, we calculate the total number of stickers Charlie has after buying and receiving stickers:\n\\[ 10 + 21 + 23 = 54 \\]\n\n4. Charlie gives 9 stickers to his sister.\n5. He uses 28 stickers to decorate a greeting card.\n\nNext, we subtract the stickers he gives away and uses:\n\\[ 54 - 9 - 28 = 54 - 37 = 17 \\]\n\nSo, Charlie has \\(\\boxed{17}\\) stickers left.",
+  "boxed_answers": [
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.964740753173828,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "17",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

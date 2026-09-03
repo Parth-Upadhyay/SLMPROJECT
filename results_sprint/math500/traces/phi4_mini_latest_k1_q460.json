@@ -1,0 +1,25 @@
+{
+  "sample_id": 460,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. Find the measure of $\\angle STR$ in degrees.\n\n[asy]\npair P,Q,R,SS,T;\nQ = (0,0);\nR = (1,0);\nP = (1.1,0.5);\nSS = 0.6*P;\nT = R + 0.6*(P-R);\ndraw(T--SS--P--R--Q--SS);\nlabel(\"$P$\",P,N);\nlabel(\"$S$\",SS,NW);\nlabel(\"$Q$\",Q,S);\nlabel(\"$R$\",R,S);\nlabel(\"$T$\",T,ENE);\n[/asy]",
+  "ground_truth": "75^\\circ",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve for the measure of \\(\\angle STR\\), we need to use the properties of parallel lines and the angles given in the problem.\n\nGiven:\n- \\(\\overline{ST} \\parallel \\overline{QR}\\)\n- \\(\\angle P = 40^\\circ\\)\n- \\(\\angle Q = 35^\\circ\\)\n\nWe need to find \\(\\angle STR\\).\n\nStep 1: Identify corresponding angles.\nSince \\(\\overline{ST} \\parallel \\overline{QR}\\) and \\(\\overline{PQ}\\) is a transversal, \\(\\angle P\\) and \\(\\angle STR\\) are corresponding angles. Therefore, \\(\\angle STR = \\angle P = 40^\\circ\\).\n\nStep 2: Verify using alternate interior angles.\nSince \\(\\overline{ST} \\parallel \\overline{QR}\\) and \\(\\overline{PQ}\\) is a transversal, \\(\\angle Q\\) and \\(\\angle STR\\) are alternate interior angles. Therefore, \\(\\angle STR = \\angle Q = 35^\\circ\\).\n\nHowever, there seems to be a contradiction here. Let's re-evaluate the problem carefully.\n\nGiven that \\(\\overline{ST} \\parallel \\overline{QR}\\), we should consider the angles formed by the transversal \\(\\overline{PQ}\\).\n\nStep 1: Re-evaluate the angles.\nSince \\(\\overline{ST} \\parallel \\overline{QR}\\) and \\(\\overline{PQ}\\) is a transversal, \\(\\angle P\\) and \\(\\angle STR\\) are corresponding angles. Therefore, \\(\\angle STR = \\angle P = 40^\\circ\\).\n\nStep 2: Re-evaluate the angles.\nSince \\(\\overline{ST} \\parallel \\overline{QR}\\) and \\(\\overline{PQ}\\) is a transversal, \\(\\angle Q\\) and \\(\\angle STR\\) are alternate interior angles. Therefore, \\(\\angle STR = \\angle Q = 35^\\circ\\).\n\nThere seems to be an inconsistency in the problem statement or diagram interpretation. Given the standard properties of parallel lines and transversals, the correct measure of \\(\\angle STR\\) should be consistent with the corresponding or alternate interior angles.\n\nTherefore, the correct measure of \\(\\angle STR\\) is \\(\\boxed{40^\\circ}\\) based on the corresponding angle property.",
+  "boxed_answers": [
+    "40^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.902838468551636,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "40^\\circ",
+    "predicted_normalized": "40",
+    "gt_normalized": "75"
+  },
+  "error": null
+}

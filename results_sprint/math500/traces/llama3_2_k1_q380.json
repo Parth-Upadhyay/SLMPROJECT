@@ -1,0 +1,25 @@
+{
+  "sample_id": 380,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve the inequality, we need to find the values of x that make the expression negative.\n\nStep 1: Factor the numerator and denominator.\n\nThe numerator can be factored as |x^2 - 81| = |(x - 9)(x + 9)|.\n\nThe denominator can be factored as x^2 - 36x = x(x - 36).\n\nSo, the inequality becomes:\n\n\\[\\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0.\\]\n\nStep 2: Find the critical points.\n\nThe critical points occur when the numerator or denominator is equal to zero.\n\nThe critical points are x = -9, x = 9, x = 0, and x = 36.\n\nStep 3: Test the intervals.\n\nWe need to test the intervals (-\u221e, -9), (-9, 0), (0, 9), (9, 36), and (36, \u221e) to see which intervals make the expression negative.\n\nStep 4: Test a value in each interval.\n\nFor x < -9, let's test x = -10. Plugging in x = -10, we get:\n\n\\[\\frac{|(-10 - 9)(-10 + 9)|}{(-10)(-10 - 36)} = \\frac{|(-19)(-1)|}{(-10)(-46)} = \\frac{19}{460} > 0.\\]\n\nFor -9 < x < 0, let's test x = -1. Plugging in x = -1, we get:\n\n\\[\\frac{|(-1 - 9)(-1 + 9)|}{(-1)(-1 - 36)} = \\frac{|(-10)(8)|}{(-1)(-37)} = \\frac{80}{37} > 0.\\]\n\nFor 0 < x < 9, let's test x = 1. Plugging in x = 1, we get:\n\n\\[\\frac{|(1 - 9)(1 + 9)|}{(1)(1 - 36)} = \\frac{|(-8)(10)|}{(1)(-35)} = \\frac{80}{35} > 0.\\]\n\nFor 9 < x < 36, let's test x = 10. Plugging in x = 10, we get:\n\n\\[\\frac{|(10 - 9)(10 + 9)|}{(10)(10 - 36)} = \\frac{|(1)(19)|}{(10)(-26)} = \\frac{19}{-260} < 0.\\]\n\nFor x > 36, let's test x = 40. Plugging in x = 40, we get:\n\n\\[\\frac{|(40 - 9)(40 + 9)|}{(40)(40 - 36)} = \\frac{|(31)(49)|}{(40)(4)} = \\frac{1519}{160} > 0.\\]\n\nStep 5: Determine the solution set.\n\nThe expression is negative when 9 < x < 36.\n\nThe final answer is \\boxed{(9, 36)}.",
+  "boxed_answers": [
+    "(9, 36)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.041495084762573,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(9, 36)",
+    "predicted_normalized": "(9, 36)",
+    "gt_normalized": "(0,9) \\cup (9,36)"
+  },
+  "error": null
+}

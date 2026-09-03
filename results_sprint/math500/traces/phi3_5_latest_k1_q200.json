@@ -1,0 +1,25 @@
+{
+  "sample_id": 200,
+  "dataset": "math500",
+  "question": "If 4 daps = 7 yaps, and 5 yaps = 3 baps, how many daps equal 42 baps?",
+  "ground_truth": "40",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis problem involves converting between daps, yaps, and baps. We'll solve it step by step:\n\nStep 1: Convert yaps to daps using the given ratio 4 daps = 7 yaps.\nSo, 1 yap = 4/7 daps.\n\nStep 2: Convert yaps to baps using the given ratio 5 yaps = 3 baps.\nSo, 1 yap = 3/5 baps.\n\nStep 3: Combine the two ratios to convert baps to daps.\n1 bap = (4/7) * (3/5) daps = 12/35 daps.\n\nStep 4: Now, we need to find how many daps are equivalent to 42 baps.\nSo, 42 baps = 42 * (12/35) daps = (42 * 12) / 35 daps.\n\nStep 5: Simplify the expression.\n= (42/1) * (12/35) daps = (42/1) * (2/5) daps = 84/5 daps.\n\nThe answer is \\boxed{\\frac{84}{5}} or 16.8 daps.\n\nNote: The answer is in decimal form, but it's often more precise to leave it as a fraction when dealing with ratios and conversions.\n",
+  "boxed_answers": [
+    "\\frac{84}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.240319967269897,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{84}{5}",
+    "predicted_normalized": "\\frac{84}{5}",
+    "gt_normalized": "40"
+  },
+  "error": null
+}

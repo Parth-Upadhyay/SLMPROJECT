@@ -1,0 +1,25 @@
+{
+  "sample_id": 388,
+  "dataset": "math500",
+  "question": "What is the smallest real number $x$ in the domain of the function $$g(x) = \\sqrt{(x-3)^2-(x-8)^2}~?$$",
+  "ground_truth": "\\frac{11}{2}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the domain of the function $g(x) = \\sqrt{(x-3)^2-(x-8)^2}$, we need to find the values of $x$ for which the expression under the square root is non-negative, because the square root of a negative number is not a real number.\n\nThe expression under the square root is $(x-3)^2-(x-8)^2$. Let's simplify this expression:\n\n$(x-3)^2-(x-8)^2 = (x^2 - 6x + 9) - (x^2 - 16x + 64)$\n\nNow, let's expand and simplify:\n\n$x^2 - 6x + 9 - x^2 + 16x - 64 = -6x + 16x + 9 - 64 = 10x - 55$\n\nSo, the expression under the square root becomes $10x - 55$. For this expression to be non-negative, we must have:\n\n$10x - 55 \\geq 0$\n\nNow, let's solve for $x$:\n\n$10x \\geq 55$\n\n$x \\geq \\frac{55}{10}$\n\n$x \\geq 5.5$\n\nTherefore, the smallest real number $x$ in the domain of the function $g(x)$ is $x = 5.5$.\n\nThe answer is $\\boxed{5.5}$.",
+  "boxed_answers": [
+    "5.5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.317312240600586,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5.5",
+    "predicted_normalized": "5.5",
+    "gt_normalized": "\\frac{11}{2}"
+  },
+  "error": null
+}

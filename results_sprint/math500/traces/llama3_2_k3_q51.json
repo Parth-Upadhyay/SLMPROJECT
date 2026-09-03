@@ -1,0 +1,27 @@
+{
+  "sample_id": 51,
+  "dataset": "math500",
+  "question": "Find the quotient when $x^6 - 3$ is divided by $x + 1.$",
+  "ground_truth": "x^5 - x^4 + x^3 - x^2 + x - 1",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the quotient when $x^6 - 3$ is divided by $x + 1,$ we can use polynomial long division or synthetic division.\n\nLet's use polynomial long division:\n\nStep 1: Divide the leading term of the dividend ($x^6$) by the leading term of the divisor ($x$): $x^5$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($x^5$): $x^6 + x^5$\n\nStep 3: Subtract the result from Step 2 from the dividend ($x^6 - 3$): $-x^5 - 3$\n\nStep 4: Bring down the next term (none in this case) and repeat the process:\n\nStep 1: Divide the leading term of the new dividend ($-x^5$) by the leading term of the divisor ($x$): $-x^4$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($-x^4$): $-x^5 - x^4$\n\nStep 3: Subtract the result from Step 2 from the new dividend ($-x^5 - 3$): $x^4 - 3$\n\nStep 4: Bring down the next term (none in this case) and repeat the process:\n\nStep 1: Divide the leading term of the new dividend ($x^4$) by the leading term of the divisor ($x$): $x^3$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($x^3$): $x^4 + x^3$\n\nStep 3: Subtract the result from Step 2 from the new dividend ($x^4 - 3$): $-x^3 - 3$\n\nStep 5: Bring down the next term (none in this case) and repeat the process:\n\nStep 1: Divide the leading term of the new dividend ($-x^3$) by the leading term of the divisor ($x$): $-x^2$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($-x^2$): $-x^3 - x^2$\n\nStep 3: Subtract the result from Step 2 from the new dividend ($-x^3 - 3$): $x^2 - 3$\n\nStep 6: Bring down the next term (none in this case) and repeat the process:\n\nStep 1: Divide the leading term of the new dividend ($x^2$) by the leading term of the divisor ($x$): $x$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($x$): $x^2 + x$\n\nStep 3: Subtract the result from Step 2 from the new dividend ($x^2 - 3$): $-x - 3$\n\nStep 7: Bring down the next term (none in this case) and repeat the process:\n\nStep 1: Divide the leading term of the new dividend ($-x$) by the leading term of the divisor ($x$): $-1$\n\nStep 2: Multiply the entire divisor ($x + 1$) by the result from Step 1 ($-1$): $-x - 1$\n\nStep 3: Subtract the result from Step 2 from the new dividend ($-x - 3$): $-2$\n\nSince the degree of the remainder ($-2$) is less than the degree of the divisor ($x + 1$), we stop here.\n\nThe quotient is $x^5 - x^4 + x^3 + x^2 - x - 1$.\n\nThe answer is \\boxed{x^5 - x^4 + x^3 + x^2 - x - 1}",
+  "boxed_answers": [
+    "x^5 - x^4 - x^3 - x^2 - x - 3",
+    "x^5 - x^4 + x^3 + x^2 - x - 1",
+    "-x^5 - x^4 - x^3 + x^2 + x - 1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 67.26997470855713,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "x^5 - x^4 + x^3 + x^2 - x - 1",
+    "predicted_normalized": "x^5 - x^4 + x^3 + x^2 - x - 1",
+    "gt_normalized": "x^5 - x^4 + x^3 - x^2 + x - 1"
+  },
+  "error": null
+}

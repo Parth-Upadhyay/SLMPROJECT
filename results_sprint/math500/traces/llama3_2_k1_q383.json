@@ -1,0 +1,25 @@
+{
+  "sample_id": 383,
+  "dataset": "math500",
+  "question": "For what values of $x$ is it true that $x^2 - 5x - 4 \\le 10$? Express your answer in interval notation.",
+  "ground_truth": "x \\in [-2,7]",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve the inequality $x^2 - 5x - 4 \\le 10$, we need to isolate the quadratic expression on one side of the inequality.\n\nStep 1: Subtract 10 from both sides: $x^2 - 5x - 14 \\le 0$\n\nStep 2: Factor the quadratic expression: $(x - 7)(x + 2) \\le 0$\n\nStep 3: Find the critical points by setting each factor equal to zero: $x - 7 = 0$ or $x + 2 = 0$\n$x = 7$ or $x = -2$\n\nStep 4: Create a sign chart to determine the intervals where the inequality is true:\n```\n  x | -2 | 7\n ---------\n  - | - | +\n  + | + | +\n```\nStep 5: From the sign chart, we can see that the inequality is true when $-2 \\le x \\le 7$.\n\nThe answer is \\boxed{[-2, 7]}",
+  "boxed_answers": [
+    "[-2, 7]"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.53732180595398,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "[-2, 7]",
+    "predicted_normalized": "[-2, 7]",
+    "gt_normalized": "x \\in [-2,7]"
+  },
+  "error": null
+}

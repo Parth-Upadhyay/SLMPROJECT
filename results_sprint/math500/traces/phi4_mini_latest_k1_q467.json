@@ -1,0 +1,25 @@
+{
+  "sample_id": 467,
+  "dataset": "math500",
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the area of the shaded triangle, we first need to determine its base and height.\n\nFrom the diagram, we can see that the base of the shaded triangle is the segment connecting (0, 0) to (10, 0), which is 10 cm long. The height of the shaded triangle is the vertical distance from the base to the top vertex (2, 3), which is 3 cm.\n\nThe formula for the area of a triangle is:\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nPlugging in the values we found:\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} \\]\n\\[ \\text{Area} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 \\]\n\\[ \\text{Area} = 15 \\, \\text{cm}^2 \\]\n\nThe answer is \\boxed{15 \\, \\text{cm}^2}.",
+  "boxed_answers": [
+    "15 \\, \\text{cm}^2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.560859680175781,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "15 \\, \\text{cm}^2",
+    "predicted_normalized": "15 \\, ^2",
+    "gt_normalized": "15\\mbox{ cm}^2"
+  },
+  "error": null
+}

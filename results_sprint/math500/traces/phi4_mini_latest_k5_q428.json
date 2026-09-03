@@ -1,0 +1,23 @@
+{
+  "sample_id": 428,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "predicted_answer": "We start with the expression to minimize:\n\\[\n\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\n\\]\nWe are given that \\(a + b + c + d = 1\\).\n\nTo find the minimum value, we can employ the method of Lagrange multipliers. We need to find the critical points by setting up the equations using the Lagrange function:\n\\[\n\\mathcal{L} = \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} + \\lambda (a + b + c + d - 1).\n\\]\nTaking partial derivatives with respect to each variable and setting them to zero:\n\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial a} = -\\frac{1}{a^2} + \\lambda = 0 \\implies \\lambda = \\frac{1}{a^2},\n\\]\n\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial b} = -\\frac{1}{b^2} + \\lambda = 0 \\implies \\lambda = \\frac{1}{b^2},\n\\]\n\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial c} = -\\frac{4}{c^2} + \\lambda = 0 \\implies \\lambda = \\frac{4}{c^2},\n\\]\n\n\\[\n\\frac{\\partial \\mathcal{L}}{\\partial d} = -\\frac{16}{d^2} + \\lambda = 0 \\implies \\lambda = \\frac{16}{d^2}.\n\\]\n\nSince \\(\\lambda\\) must be consistent across all equations, we set up the following relationships:\n\\[\n\\frac{1}{a^2} = \\frac{1}{b^2} = \\frac{4}{c^2} = \\frac{16}{d^2}.\n\\]\n\nFrom \\(\\frac{1}{a^2} = \\frac{1}{b^2}\\), we get \\(a = b\\).\nFrom \\(\\frac{1}{a^2} = \\frac{4}{c^2}\\), we get \\(c = 2a\\).\nFrom \\(\\frac{1}{a^2} = \\frac{16}{d^2}\\), we get \\(d = 4a\\).\n\nSubstituting these relationships into the constraint \\(a + b + c + d = 1\\), we have:\n\\[\na + a + 2a + 4a = 1 \\implies 8a = 1 \\implies a = \\frac{1}{8}.\n\\]\n\nThus,\n\\[\nb = a = \\frac{1}{8}, \\quad c = 2a = \\frac{1}{4}, \\quad d = 4a = \\frac{1}{2}.\n\\]\n\nNow substituting these values back into the original expression:\n\\[\n\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} = \\frac{1}{\\frac{1}{8}} + \\frac{1}{\\frac{1}{8}} + \\frac{4}{\\frac{1}{4}} + \\frac{16}{\\frac{1}{2}} = 8 + 8 + 16 + 32 = 64.\n\\]\n\nTherefore, the minimum value is:\n\\[\n\\boxed{64}.\n\\]",
+  "ground_truth": "64",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "32",
+    "64",
+    "192",
+    "64",
+    "64"
+  ],
+  "latency_seconds": 248.43642473220825
+}

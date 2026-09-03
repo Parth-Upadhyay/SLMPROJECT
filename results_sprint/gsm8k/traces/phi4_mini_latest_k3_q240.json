@@ -1,0 +1,25 @@
+{
+  "sample_id": 240,
+  "dataset": "gsm8k",
+  "question": "James has 6 more candies than Robert. John has twice as many candies as Robert. If John has 54 candies, how many more candies does John have than James?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of candies Robert has as \\( R \\).\n\nAccording to the problem:\n- John has twice as many candies as Robert, so \\( J = 2R \\).\n- John has 54 candies, thus \\( 54 = 2R \\).\n\nFirst, we solve for \\( R \\):\n\\[ 54 = 2R \\]\n\\[ R = \\frac{54}{2} \\]\n\\[ R = 27 \\]\n\nNow that we know Robert has 27 candies, we can find out how many candies James has:\n- James has 6 more candies than Robert, so \\( J_a = R + 6 \\).\n\\[ J_a = 27 + 6 \\]\n\\[ J_a = 33 \\]\n\nNext, we find out how many more candies John has than James:\n- John has 54 candies and James has 33 candies.\n\\[ \\text{Difference} = 54 - 33 \\]\n\\[ \\text{Difference} = 21 \\]\n\nThe final answer is:\n\\[\n\\boxed{21}\n\\]",
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.3762264251709,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

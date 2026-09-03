@@ -1,0 +1,25 @@
+{
+  "sample_id": 260,
+  "dataset": "gsm8k",
+  "question": "Two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. How many cups of flour will Carla need to bake the cookies today and tomorrow?",
+  "ground_truth": "11",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we will break it down into steps.\n\nFirst, let's determine the total number of cookies Carla is making:\n\n- Today: 36 cookies\n- Tomorrow: 30 cookies\n\nTotal number of cookies = 36 + 30 = 66 cookies\n\nNext, we know that two cups of flour are needed to make a dozen (12) cookies. We need to find out how many cups of flour are needed for 66 cookies.\n\nWe can use a proportion to solve this:\n\n\\[\n\\frac{\\text{cups of flour}}{\\text{number of cookies}} = \\frac{2 \\text{ cups}}{12 \\text{ cookies}}\n\\]\n\nWe want to find out how many cups of flour (let's call it \\( x \\)) are needed for 66 cookies:\n\n\\[\n\\frac{x \\text{ cups}}{66 \\text{ cookies}} = \\frac{2 \\text{ cups}}{12 \\text{ cookies}}\n\\]\n\nSolving for \\( x \\) involves cross-multiplying and solving the resulting equation:\n\n\\[\nx \\times 12 = 2 \\times 66\n\\]\n\n\\[\n12x = 132\n\\]\n\n\\[\nx = \\frac{132}{12}\n\\]\n\n\\[\nx = 11\n\\]\n\nThus, Carla will need \\( 11 \\) cups of flour to bake all the cookies today and tomorrow.\n\nThe final answer is \\boxed{11}.",
+  "boxed_answers": [
+    "11",
+    "11"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 33.49831700325012,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "11",
+    "ground_truth_clean": "11"
+  },
+  "error": null
+}

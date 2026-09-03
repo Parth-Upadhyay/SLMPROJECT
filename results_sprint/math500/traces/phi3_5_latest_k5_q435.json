@@ -1,0 +1,29 @@
+{
+  "sample_id": 435,
+  "dataset": "math500",
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the domain of the function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$, we must first identify all x values for which the function is defined. This means finding all values of x for which the denominator, $\\sqrt{x^2-5x+6}$, is not equal to zero.\n\nStep 1: Set the denominator not equal to zero:\n$x^2 - 5x + 6 \\neq 0$\n\nStep 2: Factor the quadratic expression:\n$(x - 2)(x - 3) \\neq 0$\n\nThis equation is satisfied when x \u2260 2 and x \u2260 3.\n\nStep 3: Therefore, the domain of the function are all real numbers except 2 and 3.\n\nThe answer is \\boxed{(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)}\n\n\nNote: The domain is often expressed in interval notation, which this answer does. The intervals (-\\infty, 2), (2, 3), and (3, \\infty) represent all real numbers less than 2, between 2 and 3, and greater than 3, respectively. The numbers 2 and 3 are not included because they make the denominator zero, and the function is undefined at these points.\n\n\nAnswer: (-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty). \n\n",
+  "boxed_answers": [
+    "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)",
+    "",
+    "\\Union(Union(Interval.open(-\\infty, 2), Interval.open(3, \\infty)))",
+    "\\{x \\in \\mathbb{R} : x \\neq 2, 3\\}",
+    "(-\\infty, 2) \\cup (2, 3) \\cup (3, +\\infty)"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 184.70280718803406,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)",
+    "predicted_normalized": "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)",
+    "gt_normalized": "(-\\infty, 2) \\cup (3, \\infty)"
+  },
+  "error": null
+}

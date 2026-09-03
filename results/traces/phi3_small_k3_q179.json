@@ -1,0 +1,20 @@
+{
+  "sample_id": 179,
+  "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+  "predicted_answer": "To find the equation of the plane containing the given points, we first need to find two vectors that lie in the plane. We can do this by subtracting the coordinates of two pairs of points.\n\nLet's choose points A(0, -1, -1), B(-4, 4, 4), and C(4, 5, 1). We can obtain two vectors:\n\nVector AB: B - A = (-4, 4, 4) - (0, -1, -1) = (-4, 5, 5)\nVector AC: C - A = (4, 5, 1) - (0, -1, -1) = (4, 6, 2)\n\nNow, we find the cross product of these two vectors to get a vector normal (perpendicular) to the plane:\n\nNormal Vector = AB \u00d7 AC = \n|i    j    k |\n|-4   5    5 |\n| 4   6    2 |\n\n= (5*2 - 5*6)i - (-4*2 - 4*5)j + (-4*6 - 5*4)k\n= (-20)i + (4*2 - 4*5)j + (-24 - 20)k\n= -20i - 16j - 44k\n\nSo, the normal vector is (-20, -16, -44). To make the coefficients positive (as required), we can multiply each component by -1:\n\nNormal Vector = (20, 16, 44)\n\nNow, we have a normal vector (A, B, C) = (20, 16, 44). We can use any of the three points to plug into the plane equation:\n\n20(x - 0) + 16(y + 1) + 44(z + 1) = 0\n\nSimplify:\n\n20x + 16y + 44z + 16 + 44 = 0\n\n20x + 16y + 44z + 60 = 0\n\nTo make the coefficients in integer form with gcd(20, 16, 44, 60) = 4, divide the entire equation by 4:\n\n5x + 4y + 11z + 15 = 0\n\nNow, let's make the constant term -15:\n\n5x + 4y + 11z - 15 = 0\n\nThe final equation of the plane containing the given points is:\n\n\\boxed{5x + 4y + 11z - 15 = 0}\n\nThe answer is: 5x + 4y + 11z - 15 = 0.",
+  "ground_truth": "5x - 7y + 11z + 4 = 0",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5x + 4y + 11z - 15 = 0",
+    "5x - 8y + 8z - 6 = 0"
+  ],
+  "latency_seconds": 92.76050329208374
+}

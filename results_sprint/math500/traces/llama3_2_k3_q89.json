@@ -1,0 +1,27 @@
+{
+  "sample_id": 89,
+  "dataset": "math500",
+  "question": "Find the greatest common divisor of $3339$, $2961$, and $1491$.",
+  "ground_truth": "21",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: We will use the Euclidean algorithm to find the greatest common divisor (GCD) of the three numbers.\nFirst, we need to find the GCD of 3339 and 2961.\n\nStep 2: Divide 3339 by 2961: 3339 = 1 * 2961 + 378\nStep 3: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 2961 and 378.\nStep 4: Divide 2961 by 378: 2961 = 7 * 378 + 279\nStep 5: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 378 and 279.\nStep 6: Divide 378 by 279: 378 = 1 * 279 + 99\nStep 7: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 279 and 99.\nStep 8: Divide 279 by 99: 279 = 2 * 99 + 81\nStep 9: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 99 and 81.\nStep 10: Divide 99 by 81: 99 = 1 * 81 + 18\nStep 11: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 81 and 18.\nStep 12: Divide 81 by 18: 81 = 4 * 18 + 9\nStep 13: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 18 and 9.\nStep 14: Divide 18 by 9: 18 = 2 * 9 + 0\n\nStep 15: We found that 9 is the last non-zero remainder, so the GCD of 3339 and 2961 is 9.\n\nStep 16: Now we will find the GCD of 9 and 1491.\nStep 17: Divide 1491 by 9: 1491 = 165 * 9 + 6\nStep 18: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 9 and 6.\nStep 19: Divide 9 by 6: 9 = 1 * 6 + 3\nStep 20: Now we use the remainder as the new divisor and the old divisor as the new dividend. We will find the GCD of 6 and 3.\nStep 21: Divide 6 by 3: 6 = 2 * 3 + 0\n\nStep 22: We found that 3 is the last non-zero remainder, so the GCD of 9 and 1491 is 3.\n\nStep 23: Since the GCD of 3339 and 2961 is 9 and the GCD of 9 and 1491 is 3, the greatest common divisor of $3339$, $2961$, and $1491$ is 3.\n\n\\boxed{3}",
+  "boxed_answers": [
+    "33",
+    "3",
+    "3"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 38.75024080276489,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "21"
+  },
+  "error": null
+}

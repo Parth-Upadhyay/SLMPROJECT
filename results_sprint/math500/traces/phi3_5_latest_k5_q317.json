@@ -1,0 +1,29 @@
+{
+  "sample_id": 317,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "ground_truth": "0",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the degree of the polynomial $p(x)$, we first simplify the expression within $p(x)$. We can distribute the terms in the numerator and combine like terms:\n\n\\[\n\\begin{align*}\np(x) &= \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)} \\\\\n&= \\frac{x^2 - (a + b)x + bc}{(a - b)(a - c)} + \\frac{x^2 - (a + c)x + ac}{(b - a)(b - c)} + \\frac{x^2 - (a + b)x + ab}{(c - a)(c - b)}\n\\end all terms.\n\\end all terms.\n\\end all terms.\n\nNow, notice that the numerator of each fraction has a degree of 2, and the denominator of each fraction has a degree of 2 as well. This means that when we combine the fractions, the resulting polynomial will still have terms with x raised to the power of 2.\n\nTo combine the fractions, we need a common denominator, which is the product of the three denominators:\n\n\\[(a - b)(a - c)(b - a)(b - c)(c - a)(c - b)\\]\n\nNow, let's rewrite each fraction with the common denominator:\n\n\\[\n\\begin{align*}\np(x) &= \\frac{(x^2 - (a + b)x + bc)(b - c)(c - b)}{(a - b)(a - c)(b - a)(b - c)(c - a)(c - b)} + \\dots\n\\end all terms.\n\\end all terms.\n\\end all terms.\n\\end all terms.\n\\end all terms.\n\nThe numerator now contains terms with different powers of x. The highest power of x in each term is 2, and there are no terms with x raised to a higher power. Therefore, the degree of the polynomial $p(x)$ is 2.\n\nThe answer is \\boxed{2}.\n\nThe answer is: 2",
+  "boxed_answers": [
+    "2",
+    "4",
+    "The answer is: 2",
+    "2",
+    "1"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 191.6883955001831,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "0"
+  },
+  "error": null
+}

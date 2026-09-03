@@ -1,0 +1,24 @@
+{
+  "sample_id": 439,
+  "dataset": "gsm8k",
+  "question": "Wayne and Bernadette are movie stars heading to the premiere of their latest film. Bernadette wants to arrive 5 minutes before Wayne. Wayne is staying at a hotel close to the premiere theater, and Bernadette is staying at her high-rise apartment in the same city. The drive from Bernadette\u2019s apartment takes four times as long as the drive from Wayne\u2019s hotel. If it takes Wayne four minutes to be driven to the theater, how much earlier should Bernadette leave than Wayne to get to the theater first?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the time it takes Wayne to get to the theater as \\( W \\) and the time it takes Bernadette to get to the theater as \\( B \\).\n\nAccording to the problem, Wayne takes 4 minutes to get to the theater. So, \\( W = 4 \\) minutes.\n\nIt is also given that the drive from Bernadette\u2019s apartment takes four times as long as the drive from Wayne\u2019s hotel. Therefore, \\( B = 4W \\).\n\nSubstituting the value of \\( W \\) into the equation for \\( B \\), we get:\n\\( B = 4 \\times 4 = 16 \\) minutes.\n\nBernadette wants to arrive 5 minutes before Wayne. So, we need to find out how much earlier Bernadette should leave than Wayne.\n\nSince Wayne takes 4 minutes and Bernadette takes 16 minutes, Bernadette should leave \\( B - W \\) minutes earlier than Wayne.\n\n\\( B - W = 16 - 4 = 12 \\) minutes.\n\nBernadette should leave 12 minutes earlier than Wayne to get to the theater first.\n\nThe answer is \\boxed{12}.",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.081544160842896,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

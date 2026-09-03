@@ -1,0 +1,25 @@
+{
+  "sample_id": 238,
+  "dataset": "gsm8k",
+  "question": "Mary is two years younger than Joan, who is five years older than Jessa. If Jessa is 20 years old, what is the sum of the ages of the three girls?",
+  "ground_truth": "68",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Identify the ages of each girl:\n    - Jessa's age: 20 years old.\n    - Joan's age: Joan is five years older than Jessa.\n      Joan's age = Jessa's age + 5\n      Joan's age = 20 + 5 = 25 years old.\n    - Mary's age: Mary is two years younger than Joan.\n      Mary's age = Joan's age - 2\n      Mary's age = 25 - 2 = 23 years old.\n\n2. Calculate the sum of their ages:\n   Sum of ages = Jessa's age + Joan's age + Mary's age\n                 = 20 + 25 + 23\n                 = 68\n\nTherefore, the sum of the ages of the three girls is \\boxed{68}.",
+  "boxed_answers": [
+    "68",
+    "68"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.79819416999817,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "68",
+    "ground_truth_clean": "68"
+  },
+  "error": null
+}

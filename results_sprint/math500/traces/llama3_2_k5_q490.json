@@ -1,0 +1,29 @@
+{
+  "sample_id": 490,
+  "dataset": "math500",
+  "question": "Suppose the polynomial\n$$f(x) = a_nx^n + a_{n-1}x^{n-1} + \\cdots + a_2x^2 + a_1x + a_0$$has integer coefficients, and its roots are distinct integers.\n\nGiven that $a_n=2$ and $a_0=66$, what is the least possible value of $|a_{n-1}|$?",
+  "ground_truth": "14",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Question: Suppose the polynomial\n$$f(x) = a_nx^n + a_{n-1}x^{n-1} + \\cdots + a_2x^2 + a_1x + a_0$$has integer coefficients, and its roots are distinct integers.\n\nGiven that $a_n=2$ and $a_0=66$, what is the least possible value of $|a_{n-1}|$?\n\nSolution: \nTo minimize $|a_{n-1}|$, we want the roots of $f(x)$ to be as small as possible. By Vieta's formulas, we know that $a_{n-1} = a_n\\cdot \\sum_{i=1}^n r_i$, where $r_i$ are the roots.\n\nSince the $r_i$ are distinct integers and $a_n=2$, the smallest value of $\\sum_{i=1}^n r_i$ is 1, which occurs when the roots are 1, -1, 2, -2, etc. This is possible when n is odd.\n\nIf n is odd, then $a_{n-1} = 2\\cdot \\sum_{i=1}^n r_i = 2\\cdot 1 = 2$. We can check that if $a_0 = 66$, the polynomial $f(x)$ has roots 2, -2, 3, -3, 4, -4, 5, -5, 6, -6, 7, -7, 11, -11, and -1, 1, which have sum 1. Therefore, we have found a polynomial $f(x)$ with integer coefficients, and roots that are distinct integers, and $a_0 = 66$ and $a_n=2$, such that the least possible value of $|a_{n-1}|$ is $|2|=\\boxed{2}$.",
+  "boxed_answers": [
+    "---",
+    "\\frac{15}{2}",
+    "66&amp;=-(r_1 r_2+r_1 r_3+\\cdots+r_1",
+    "47",
+    "2"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 128.5288965702057,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

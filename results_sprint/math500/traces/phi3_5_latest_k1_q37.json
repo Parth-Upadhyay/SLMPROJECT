@@ -1,0 +1,25 @@
+{
+  "sample_id": 37,
+  "dataset": "math500",
+  "question": "A regular pentagon is rotated counterclockwise about its center. What is the minimum number of degrees it must be rotated until it coincides with its original position?",
+  "ground_truth": "72",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: A regular pentagon has 5 equal sides and angles. When rotating a regular polygon, the minimum rotation to bring it back to its original position is equal to the angle of one of its internal angles.\n\nStep 1: Calculate the internal angle of a regular pentagon. The formula for the sum of internal angles of a polygon is (n-2) * 180\u00b0, where n is the number of sides.\n\nStep 2: Substitute n = 5 (since a pentagon has 5 sides) into the formula: (5-2) * 180\u00b0 = 3 * 180\u00b0 = 540\u00b0\n\nStep 3: Divide the total internal angle sum by the number of sides to find the measure of one internal angle: 540\u00b0 / 5 = 108\u00b0\n\nThe minimum rotation to bring the pentagon back to its original position is 108\u00b0.\n\nThe answer is \\boxed{108}\n\n\n",
+  "boxed_answers": [
+    "108"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.531915664672852,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "108",
+    "predicted_normalized": "108",
+    "gt_normalized": "72"
+  },
+  "error": null
+}

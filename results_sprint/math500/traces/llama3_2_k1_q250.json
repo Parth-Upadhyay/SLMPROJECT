@@ -1,0 +1,25 @@
+{
+  "sample_id": 250,
+  "dataset": "math500",
+  "question": "If $a$ is the $x$-intercept, $b$ is the $y$-intercept, and $m$ is the slope of the line with equation $\\frac{x}4 + \\frac{y}{12} = 1$, then what is the value of $a + b + m$?",
+  "ground_truth": "13",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the value of $a + b + m$, we need to first find the values of $a$, $b$, and $m$.\n\nThe equation of the line is $\\frac{x}{4} + \\frac{y}{12} = 1$. To find the $x$-intercept, we set $y = 0$ and solve for $x$.\n\n$\\frac{x}{4} + \\frac{0}{12} = 1$\n\n$\\frac{x}{4} = 1$\n\n$x = 4$\n\nSo, the $x$-intercept is $a = 4$.\n\nTo find the $y$-intercept, we set $x = 0$ and solve for $y$.\n\n$\\frac{0}{4} + \\frac{y}{12} = 1$\n\n$\\frac{y}{12} = 1$\n\n$y = 12$\n\nSo, the $y$-intercept is $b = 12$.\n\nTo find the slope $m$, we can rewrite the equation in slope-intercept form, $y = mx + b$. We can do this by multiplying both sides of the equation by 12.\n\n$\\frac{x}{4} + \\frac{y}{12} = 1$\n\n$12(\\frac{x}{4} + \\frac{y}{12}) = 12(1)$\n\n$3x + y = 12$\n\n$y = -3x + 12$\n\nComparing this to the slope-intercept form, we can see that the slope is $m = -3$.\n\nNow, we can find the value of $a + b + m$.\n\n$a + b + m = 4 + 12 + (-3)$\n\n$a + b + m = 13$\n\nThe answer is \\boxed{13}.",
+  "boxed_answers": [
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.738390445709229,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "13",
+    "predicted_normalized": "13",
+    "gt_normalized": "13"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 467,
+  "dataset": "math500",
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the base and height of the triangle.\nIn the given diagram, the base of the triangle is the line segment between (0,0) and (10,0), which has a length of 10 cm. The height of the triangle is the line segment between (0,0) and (0,3), which has a length of 3 cm.\n\nStep 2: Use the formula for the area of a triangle.\nThe area of a triangle is given by the formula: Area = (base * height) / 2.\n\nStep 3: Plug in the values for the base and height.\nArea = (10 cm * 3 cm) / 2 = 30 cm^2 / 2 = 15 cm^2.\n\nThe answer is \\boxed{15}.\n\n",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.482860803604126,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "15",
+    "predicted_normalized": "15",
+    "gt_normalized": "15\\mbox{ cm}^2"
+  },
+  "error": null
+}

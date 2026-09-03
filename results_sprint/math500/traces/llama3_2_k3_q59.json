@@ -1,0 +1,26 @@
+{
+  "sample_id": 59,
+  "dataset": "math500",
+  "question": "In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?",
+  "ground_truth": "5",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?\n\nSolution: We can use the principle of inclusion-exclusion to solve this problem.\n\nLet's first find the total number of students who participate in either MATHCOUNTS or science club or both. This is the complement of the set of students who participate in neither. \n\nNumber of students who participate in either MATHCOUNTS or science club or both = Total number of students - Number of students who participate in neither \n= 50 - 6\n= 44\n\nNow, using the principle of inclusion-exclusion, we can write the following equation:\n\nMATHCOUNTS + Science Club - Both = Total number of students who participate in either MATHCOUNTS or science club or both \n\nWe know the values of MATHCOUNTS and science club, but not the value of \"Both\". So, we can write this equation as:\n\n28 + 21 - Both = 44\n\nStep 1: Combine the constants on the left side: 49 - Both = 44\nStep 2: Subtract 49 from both sides: -Both = 44 - 49 = -5\nStep 3: Multiply both sides by -1: Both = -5 * -1 = 5\n\nThe answer is \\boxed{5}",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.01757025718689,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

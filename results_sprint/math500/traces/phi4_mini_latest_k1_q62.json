@@ -1,0 +1,15 @@
+{
+  "sample_id": 62,
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "predicted_answer": "We want to find the smallest positive real number $C$ such that\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]\nfor all two-dimensional vectors $\\bold{v}$.\n\nRecall that $\\|\\bold{v}\\|$ represents the magnitude of the vector $\\bold{v}$. For a two-dimensional vector $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$, we have $\\|\\bold{v}\\| = \\sqrt{x^2 + y^2}$.\n\nTo find the norm of the matrix-vector product $\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v}$, we need to calculate the matrix-vector product first.\n\nLet $\\bold{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$. Then\n\\[\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix}.\\]\n\nNow, we can calculate the magnitude of this resulting vector:\n\\[\\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\| = \\sqrt{(2x + 3y)^2 + (-2y)^2} = \\sqrt{4x^2 + 12xy + 9y^2 + 4y^2} = \\sqrt{4x^2 + 12xy + 13y^2}.\\]\n\nSo, we have\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| = \\sqrt{4x^2 + 12xy + 13y^2}.\\]\n\nWe want to find the smallest positive real number $C$ such that\n\\[\\sqrt{4x^2 + 12xy + 13y^2} \\le C \\sqrt{x^2 + y^2}.\\]\n\nSquaring both sides of the inequality (to eliminate the square roots), we get\n\\[4x^2 + 12xy + 13y^2 \\le C^2 (x^2 + y^2).\\]\n\nExpanding the right side of the inequality, we have\n\\[4x^2 + 12xy + 13y^2 \\le C^2 x^2 + C^2 y^2.\\]\n\nTo satisfy this inequality for all values of $x$ and $y$, we must have\n\\[4x^2 + 12xy + 13y^2 \\le C^2 x^2 + C^2 y^2.\\]\n\nComparing the coefficients of $x^2$ and $y^2$ on both sides of the inequality, we get\n\\[4 \\le C^2,\\]\n\\[13 \\le C^2,\\]\nand $12xy$ term disappears since it does not appear on the right side.\n\nThe smallest positive real number $C$ that satisfies both inequalities is $\\boxed{2}$.\nThe answer is: 2",
+  "boxed_answer": "2",
+  "ground_truth": "4",
+  "correct": false,
+  "latency_seconds": 37.597689151763916,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

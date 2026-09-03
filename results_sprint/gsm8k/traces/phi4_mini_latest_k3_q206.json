@@ -1,0 +1,25 @@
+{
+  "sample_id": 206,
+  "dataset": "gsm8k",
+  "question": "Micheal loves riding a bike. He rode it at least 5 times a week and makes 25 kilometers each time. He did that for four weeks, and then he decided, to ride the bike only 2 times a week, but for 60 kilometers each time, and he did that for 3 weeks. How many kilometers did Micheal do in total?",
+  "ground_truth": "860",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total number of kilometers Micheal rode his bike, we need to calculate the distance for both periods separately and then add them together.\n\n1. **First period (5 times a week for 4 weeks):**\n   - Michael rode the bike 5 times a week for 4 weeks.\n   - Each time he rode, he covered 25 kilometers.\n   - Total distance for this period:\n     \\[\n     \\text{Total distance (first period)} = 5 \\text{ times/week} \\times 25 \\text{ km/time} \\times 4 \\text{ weeks}\n     \\]\n     \\[\n     = 5 \\times 25 \\times 4\n     \\]\n     \\[\n     = 125 \\times 4\n     \\]\n     \\[\n     = 500 \\text{ kilometers}\n     \\]\n\n2. **Second period (2 times a week for 3 weeks):**\n   - Michael rode the bike 2 times a week for 3 weeks.\n   - Each time he rode, he covered 60 kilometers.\n   - Total distance for this period:\n     \\[\n     \\text{Total distance (second period)} = 2 \\text{ times/week} \\times 60 \\text{ km/time} \\times 3 \\text{ weeks}\n     \\]\n     \\[\n     = 2 \\times 60 \\times 3\n     \\]\n     \\[\n     = 120 \\times 3\n     \\]\n     \\[\n     = 360 \\text{ kilometers}\n     \\]\n\n3. **Total distance ridden over both periods:**\n   \\[\n   \\text{Total distance} = \\text{Total distance (first period)} + \\text{Total distance (second period)}\n   \\]\n   \\[\n   = 500 + 360\n   \\]\n   \\[\n   = 860 \\text{ kilometers}\n   \\]\n\nTherefore, Micheal rode his bike for a total of \\(\\boxed{860}\\) kilometers.",
+  "boxed_answers": [
+    "860",
+    "860"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 39.686485052108765,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "860",
+    "ground_truth_clean": "860"
+  },
+  "error": null
+}

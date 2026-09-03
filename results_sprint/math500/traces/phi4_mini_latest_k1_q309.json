@@ -1,0 +1,15 @@
+{
+  "sample_id": 309,
+  "question": "The product of a set of distinct positive integers is 84. What is the least possible sum of these integers?",
+  "predicted_answer": "To solve this problem, we first need to factorize 84 into its prime factors:\n\\[\n84 = 2^2 \\times 3^1 \\times 7^1\n\\]\n\nNow, we aim to find the least possible sum of distinct positive integers that multiply to 84. This can be achieved by choosing factors that are as close to each other as possible. Let us find the factors step by step:\n\n1. Start with the smallest prime factors and build up:\n   - \\(2 \\times 2 = 4\\)\n   - \\(2 \\times 2 \\times 3 = 12\\)\n   - \\(2 \\times 2 \\times 3 \\times 7 = 84\\)\n\nWe observe that the distinct integers \\(2, 2, 3,\\) and \\(7\\) multiply to 84. However, we need distinct integers. Therefore, we need to find a combination of distinct factors.\n\nLet's try another combination:\n1. \\(2 \\times 3 = 6\\)\n2. \\(6 \\times 7 = 42\\) (not useful since we need another factor)\n3. \\(2 \\times 2 = 4\\)\n4. \\(4 \\times 21 = 84\\) (again, not useful as 21 is not a factor of 84)\n5. Trying \\(1 \\times 84\\) (not useful as 1 is not distinct)\n6. Trying \\(2 \\times 3 \\times 14\\) (not useful as 14 is not a factor)\n7. Trying \\(2 \\times 2 \\times 21 = 84\\) (again, not useful as 21 is not a factor)\n\nFinally, let us break it down into smaller factors:\n- We start with the prime factors already known: \\(2, 2, 3, 7\\).\n\nWe realize that the smallest distinct combination to reach the product 84 is directly using the prime factors themselves because breaking them into smaller distinct integers isn't feasible without repeating values or including non-factors like 1.\n\nThus, using \\(2, 3, 7,\\) we get:\n\\[\n2 + 3 + 7 = 12\n\\]\n\nTherefore, the least possible sum of these distinct positive integers that multiply to 84 is:\n\\[\n\\boxed{12}\n\\]",
+  "boxed_answer": "12",
+  "ground_truth": "14",
+  "correct": false,
+  "latency_seconds": 23.991683959960938,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

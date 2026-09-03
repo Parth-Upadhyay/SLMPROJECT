@@ -1,0 +1,25 @@
+{
+  "sample_id": 172,
+  "dataset": "math500",
+  "question": "If the fourth term of an arithmetic sequence is $200$ and the eighth term is $500$, what is the sixth term?",
+  "ground_truth": "350",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the common difference and the first term of the arithmetic sequence.\nStep 1: Let's denote the first term as a and the common difference as d.\nStep 2: The fourth term is given by a + 3d = 200.\nStep 3: The eighth term is given by a + 7d = 500.\nStep 4: Subtract the first equation from the second equation: (a + 7d) - (a + 3d) = 500 - 200\nStep 5: This simplifies to 4d = 300, so d = 300/4 = 75.\nStep 6: Now that we have the common difference, we can find the first term: a + 3(75) = 200\nStep 7: This simplifies to a + 225 = 200, so a = 200 - 225 = -25.\nStep 8: Now that we have the first term and the common difference, we can find the sixth term: a + 5d = -25 + 5(75) = -25 + 375 = 350\n\nThe answer is \\boxed{350}",
+  "boxed_answers": [
+    "350"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.06080436706543,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "350",
+    "predicted_normalized": "350",
+    "gt_normalized": "350"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 131,
+  "dataset": "math500",
+  "question": "If $f(x)=ax^4-bx^2+x+5$ and $f(-3)=2,$ then what is the value of $f(3)$?",
+  "ground_truth": "8",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve for $f(3)$, we first need to find the value of $a$.\n\nWe are given that $f(-3) = 2$. Plugging in $x = -3$, we get:\n\n$f(-3) = a(-3)^4 - b(-3)^2 + (-3) + 5 = 2$\n\nSimplifying, we get:\n\n$81a - 9b - 3 + 5 = 2$\n\n$81a - 9b + 2 = 2$\n\n$81a - 9b = 0$\n\nStep 1: Divide both sides by 9:\n\n$9a - b = 0$\n\nStep 2: Add $b$ to both sides:\n\n$9a = b$\n\nStep 3: Divide both sides by 9:\n\n$a = b/9$\n\nNow that we have $a = b/9$, we can substitute this value into the original function:\n\n$f(x) = ax^4 - bx^2 + x + 5$\n$f(x) = (b/9)x^4 - bx^2 + x + 5$\n\nWe want to find $f(3)$, so we plug in $x = 3$:\n\n$f(3) = (b/9)(3)^4 - b(3)^2 + 3 + 5$\n\nSimplifying, we get:\n\n$f(3) = (b/9)(81) - b(9) + 3 + 5$\n$f(3) = 9b - 9b + 3 + 5$\n$f(3) = 8$\n\nThe answer is \\boxed{8}.",
+  "boxed_answers": [
+    "8",
+    "9a + 8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.16140604019165,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "8"
+  },
+  "error": null
+}

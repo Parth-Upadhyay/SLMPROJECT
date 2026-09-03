@@ -1,0 +1,25 @@
+{
+  "sample_id": 218,
+  "dataset": "gsm8k",
+  "question": "Adrian's age is three times the age of Harriet, and Harriet is half the age of Zack. Calculate the average age of the three in three years if Harriet is 21 years old now.",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step:\n\n1. Determine Adrian's current age:\n   - Harriet's current age: 21 years\n   - Harriet's age is half the age of Zack. Therefore, Zack's current age is 2 * 21 = 42 years.\n   - Adrian's age is three times the age of Harriet. Therefore, Adrian's age is 3 * 21 = 63 years.\n\n2. Determine their ages in three years:\n   - Harriet's age in three years: 21 + 3 = 24 years\n   - Zack's age in three years: 42 + 3 = 45 years\n   - Adrian's age in three years: 63 + 3 = 66 years\n\n3. Calculate the average age of the three in three years:\n   - Total age in three years = 24 + 45 + 66 = 135 years\n   - Average age = Total age / Number of people = 135 / 3 = 45 years\n\nThe average age of the three in three years is \\boxed{45}.",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 33.88536095619202,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

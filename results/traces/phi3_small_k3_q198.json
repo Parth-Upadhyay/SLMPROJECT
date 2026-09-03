@@ -1,0 +1,20 @@
+{
+  "sample_id": 198,
+  "question": "In how many ways can 6 girls and 2 boys sit in a row if the 2 boys insist on sitting next to each other?",
+  "predicted_answer": "\nThis problem can be approached by considering the 2 boys as a single unit since they want to sit next to each other. Then, we have effectively 7 entities to arrange (6 girls + 1 unit of boys).\n\nStep 1: Arrange the 7 entities (6 girls + 1 unit of boys).\n7! = 7 * 6 * 5 * 4 * 3 * 2 * 1 = 5040\n\nStep 2: However, within the \"unit of boys\", the 2 boys can switch places.\n2! = 2 * 1 = 2\n\nSo, we multiply these two together:\n5040 * 2 = 10080\n\nThe answer is \\boxed{10080}. There are 10080 ways for the 6 girls and 2 boys to sit in a row with the boys sitting next to each other.\n\n\n",
+  "ground_truth": "10,\\!080",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "10080",
+    "10080"
+  ],
+  "latency_seconds": 26.657337427139282
+}

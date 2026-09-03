@@ -1,0 +1,25 @@
+{
+  "sample_id": 12,
+  "dataset": "gsm8k",
+  "question": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it will grow 7 lemons, which he can sell for $1.5 each. It costs $3 a year to water and feed the tree. How many years will it take before he starts earning money on the lemon tree?",
+  "ground_truth": "13",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's calculate the total annual earnings and the total annual costs first, and then find out when Carlos will start earning money.\n\nStep 1: Calculate the annual earnings from selling lemons.\nCarlos will sell 7 lemons each year at $1.5 per lemon.\nAnnual earnings = 7 lemons/year * $1.5/lemon = $10.5/year\n\nStep 2: Calculate the annual costs for watering and feeding the tree.\nAnnual costs = $3/year\n\nStep 3: Determine the net annual earnings.\nNet annual earnings = Annual earnings - Annual costs\nNet annual earnings = $10.5/year - $3/year = $7.5/year\n\nNow let's find out how many years it will take to recover the initial cost of $90 for planting the tree.\n\nStep 4: Divide the initial cost by the net annual earnings.\nNumber of years to recover the initial cost = Initial cost / Net annual earnings\nNumber of years = $90 / $7.5/year = 12 years\n\nCarlos will start earning money after 12 years.\n\nThe answer is \\boxed{12} years.",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 39.63822865486145,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "13"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 348,
+  "dataset": "math500",
+  "question": "Compute $\\dbinom{31}{28}$.",
+  "ground_truth": "4495",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we will use the combination formula: C(n, k) = n! / (k!(n-k)!)\n\nStep 1: C(31, 28) = 31! / (28!(31-28)!)\n\nStep 2: Simplify the factorial expressions:\n\n= (31 * 30 * 29 * 28!) / (28! * 3!)\n\nStep 3: Cancel out the common factor of 28! in the numerator and denominator:\n\n= (31 * 30 * 29) / (3 * 2 * 1)\n\nStep 4: Perform the multiplication and division:\n\n= 26,730 / 6\n\nStep 5: Simplify the fraction:\n\n= 4,455\n\nThe answer is \\boxed{4455}.\n\nNote: The original answer provided was incorrect. The correct answer is \\boxed{4455}.\n",
+  "boxed_answers": [
+    "4455"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.586830615997314,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4455",
+    "predicted_normalized": "4455",
+    "gt_normalized": "4495"
+  },
+  "error": null
+}

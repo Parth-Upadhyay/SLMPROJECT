@@ -1,0 +1,29 @@
+{
+  "sample_id": 194,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[\\frac{x - y}{x^4 + y^4 + 6}\\]over all real numbers $x$ and $y.$",
+  "ground_truth": "\\frac{1}{4}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To find the maximum value of the given expression, we can use the AM-GM inequality (Arithmetic Mean - Geometric Mean inequality). The AM-GM inequality states that for any non-negative real numbers $a_1, a_2, ..., a_n$, the following inequality holds:\n\n\\[ \\frac{a_1 + a_2 + ... + a_n}{n} \\geq \\sqrt[n]{a_1 \\cdot a_2 \\cdot ... \\cdot a_n} \\]\n\nwith equality if and only if $a_1 = a_2 = ... = a_n$.\n\nNow, let's apply the AM-GM inequality to the denominator of the given expression:\n\n\\[\\frac{x^4 + y^4 + 6}{3} \\geq \\sqrt[3]{x^4 \\cdot y^4 \\cdot 6} \\]\n\nSimplifying the expression, we get:\n\n\\[\\frac{x^4 + y^4 + 6}{3} \\geq \\sqrt[3]{6x^4y^4} \\]\n\\[\\frac{x^4 + y^4 + 6}{3} \\geq (xy)^4\\sqrt[3]{6} \\]\n\nNow, let's rewrite the given expression:\n\n\\[\\frac{x - y}{x^4 + y^4 + 6} \\leq \\frac{x - y}{\\frac{1}{6} x^4y^4} \\]\n\nNotice that the expression in the right-hand side is a reciprocal function of the form $\\frac{1}{x^4y^4}$, which is a decreasing function for positive values of $x$ and $y$. Therefore, the expression in the right-hand side will have a maximum value when $x = y$.\n\nWhen $x = y$, the expression becomes:\n\n\\[\\frac{x - x}{x^4 + x^4 + 6} = \\frac{0}{2x^4 + 6} = 0 \\]\n\nSo, the maximum value of the given expression is 0, and this occurs when $x = y$.\n\nThe answer is \\boxed{0}.\n\nThe answer is: 0",
+  "boxed_answers": [
+    "0",
+    "\\frac{1}{7}",
+    "\\text{No maximum value}",
+    "0",
+    "0"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 197.07246685028076,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "\\frac{1}{4}"
+  },
+  "error": null
+}

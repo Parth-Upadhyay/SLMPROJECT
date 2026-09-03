@@ -1,0 +1,26 @@
+{
+  "sample_id": 320,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "ground_truth": "-\\frac{24}{25}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given that $\\sin \\angle RPQ = \\frac{7}{25}$, and we want to find $\\cos \\angle RPS$.\n\nStep 1:  Recall the identity $\\cos \\theta = \\pm \\sqrt{1 - \\sin^2 \\theta}$.\n\nStep 2:  Since $\\sin \\angle RPQ = \\frac{7}{25}$, we can use this to find $\\cos \\angle RPQ$. We have $\\cos \\angle RPQ = \\pm \\sqrt{1 - \\left(\\frac{7}{25}\\right)^2}$.\n\nStep 3:  To find $\\cos \\angle RPS$, we need to use the identity $\\cos (\\pi - \\theta) = -\\cos \\theta$. In this case, $\\angle RPS = \\pi - \\angle RPQ$, so $\\cos \\angle RPS = -\\cos \\angle RPQ$.\n\nStep 4:  We can now find $\\cos \\angle RPS$ using the expression we found in Step 2. We have $\\cos \\angle RPS = -\\sqrt{1 - \\left(\\frac{7}{25}\\right)^2}$.\n\nStep 5:  Evaluating the expression under the square root, we get $\\cos \\angle RPS = -\\sqrt{1 - \\frac{49}{625}} = -\\sqrt{\\frac{576}{625}}$.\n\nStep 6:  Evaluating the square root, we get $\\cos \\angle RPS = -\\frac{24}{25}$.\n\nThe answer is \\boxed{-\\frac{24}{25}}.",
+  "boxed_answers": [
+    "-\\frac{24}{25}",
+    "-\\frac{24}{25}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.396358251571655,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-\\frac{24}{25}",
+    "predicted_normalized": "-\\frac{24}{25}",
+    "gt_normalized": "-\\frac{24}{25}"
+  },
+  "error": null
+}

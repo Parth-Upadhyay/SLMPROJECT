@@ -1,0 +1,25 @@
+{
+  "sample_id": 209,
+  "dataset": "math500",
+  "question": "When the two-digit integer $``\\text{AB}\"$ is cubed, the value is $912,\\!673$. What is $A + B$?",
+  "ground_truth": "16",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to find the two-digit integer $AB$ such that $AB^3 = 912,\\!673$.\n\nStep 1: Notice that $912,\\!673$ is close to $9,\\!700,\\!000 = 970,\\!000^3$. Since $970,\\!000$ is a three-digit number, it cannot be the cube root of $912,\\!673$.\n\nStep 2: We can try to find the cube root of $912,\\!673$ by estimating. We know that $30^3 = 27,\\!000$ and $40^3 = 64,\\!000$. So, the cube root of $912,\\!673$ must be between 30 and 40.\n\nStep 3: We can try different numbers between 30 and 40 to see if their cubes are close to $912,\\!673$. We find that $35^3 = 42,\\!750$ and $36^3 = 46,\\!036$. Since $46,\\!036$ is closer to $912,\\!673$, we can try $37^3 = 50,\\!653$.\n\nStep 4: We continue this process and find that $38^3 = 54,\\!384$ and $39^3 = 59,\\!601$. Since $59,\\!601$ is closer to $912,\\!673$, we can try $40^3 = 64,\\!000$.\n\nStep 5: We find that $40^3 = 64,\\!000$ is too large, so the cube root of $912,\\!673$ must be between 38 and 40.\n\nStep 6: We continue this process and find that $39^3 = 59,\\!601$ is too large, so the cube root of $912,\\!673$ must be 39.\n\nStep 7: Therefore, the two-digit integer $AB$ is $39$.\n\nThe answer is \\boxed{3+9=12}\n\nThe answer is: 12",
+  "boxed_answers": [
+    "3+9=12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 34.714162826538086,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3+9=12",
+    "predicted_normalized": "3+9=12",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

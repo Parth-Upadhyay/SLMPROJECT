@@ -1,0 +1,24 @@
+{
+  "sample_id": 93,
+  "dataset": "gsm8k",
+  "question": "Lee used to be able to run the 400-meter hurdles two seconds faster than Gerald would run the 400-meter hurdles.  But Gerald changed his diet, which improved his speed by 10%.  If Lee runs the 400-meter hurdles in 38 seconds, how fast can Gerald, with his improved diet, run the 400-meter hurdles, in seconds?",
+  "ground_truth": "36",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Lee runs the 400-meter hurdles in 38 seconds.\n2. Lee used to run 2 seconds faster than Gerald. So, Gerald's original time was 38 + 2 = 40 seconds.\n3. Gerald improved his speed by 10%. To find his new time, we need to reduce his original time by 10%.\n\nFirst, let's calculate 10% of Gerald's original time:\n10% of 40 seconds = 0.10 * 40 = 4 seconds.\n\nNow, we subtract this 10% improvement from Gerald's original time to find his new time:\nGerald's new time = 40 seconds - 4 seconds = 36 seconds.\n\nSo, with his improved diet, Gerald can run the 400-meter hurdles in \\boxed{36} seconds.",
+  "boxed_answers": [
+    "36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.261045217514038,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "36",
+    "ground_truth_clean": "36"
+  },
+  "error": null
+}

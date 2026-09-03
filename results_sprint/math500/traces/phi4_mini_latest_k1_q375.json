@@ -1,0 +1,15 @@
+{
+  "sample_id": 375,
+  "question": "If $A$ is the sum of the positive divisors of $500$, what is the sum of the distinct prime divisors of $A$?",
+  "predicted_answer": "To find the sum of the positive divisors of 500, we start by performing its prime factorization. The number 500 can be expressed as:\n\n\\[ 500 = 2^2 \\times 5^3 \\]\n\nUsing this factorization, we can find the sum of the divisors using the formula for the sum of divisors of a number \\( n = p_1^{e_1} \\times p_2^{e_2} \\times ... \\times p_k^{e_k} \\):\n\n\\[ \\sigma(n) = (1 + p_1 + p_1^2 + ... + p_1^{e_1})(1 + p_2 + p_2^2 + ... + p_2^{e_2})...(1 + p_k + p_k^2 + ... + p_k^{e_k}) \\]\n\nApplying this to 500:\n\n\\[ \\sigma(500) = (1 + 2 + 2^2)(1 + 5 + 5^2 + 5^3) \\]\n\nLet's compute each part separately:\n\n1. For \\( 2^2 \\):\n\n\\[ 1 + 2 + 2^2 = 1 + 2 + 4 = 7 \\]\n\n2. For \\( 5^3 \\):\n\n\\[ 1 + 5 + 5^2 + 5^3 = 1 + 5 + 25 + 125 = 156 \\]\n\nNow multiply these results together to get the sum of the divisors of 500:\n\n\\[ \\sigma(500) = 7 \\times 156 = 1092 \\]\n\nNext, we need to find the sum of the distinct prime divisors of 1092. First, we factorize 1092:\n\n1. Divide by 2:\n\n\\[ 1092 \\div 2 = 546 \\]\n\n2. Divide 546 by 2:\n\n\\[ 546 \\div 2 = 273 \\]\n\n3. Divide 273 by 3:\n\n\\[ 273 \\div 3 = 91 \\]\n\n4. Factorize 91:\n\n\\[ 91 = 7 \\times 13 \\]\n\nSo, the prime factorization of 1092 is:\n\n\\[ 1092 = 2^2 \\times 3 \\times 7 \\times 13 \\]\n\nThe distinct prime divisors of 1092 are 2, 3, 7, and 13. Adding these together:\n\n\\[ 2 + 3 + 7 + 13 = 25 \\]\n\nThus, the sum of the distinct prime divisors of \\( A \\) is:\n\n\\[\n\\boxed{25}\n\\]",
+  "boxed_answer": "25",
+  "ground_truth": "25",
+  "correct": true,
+  "latency_seconds": 27.29970669746399,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

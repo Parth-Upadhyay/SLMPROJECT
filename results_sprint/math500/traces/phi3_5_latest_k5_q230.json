@@ -1,0 +1,29 @@
+{
+  "sample_id": 230,
+  "dataset": "math500",
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "ground_truth": "\\frac{16}{5}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the maximum value of $e$, we can use the Cauchy-Schwarz inequality, which states that for any real numbers $x_1, x_2, ..., x_n$ and $y_1, y_2, ..., y_n$,\n\n\\[(x_1y_1 + x_2y_2 + ... + x_ny_n)^2 \\leq (x_1^2 + x_2^2 + ... + x_n^2)(y_1^2 + y_2^2 + ... + y_n^2).\\]\n\nIn our case, we can set $x_1 = a, x_2 = b, x_3 = c, x_4 = d, x_5 = e$ and $y_1 = y_2 = y_3 = y_4 = y_5 = 1$. Then, the Cauchy-Schwarz inequality becomes\n\n\\[(a + b + c + d + e)^2 \\leq (a^2 + b^2 + c^2 + d^2 + e^2)(1^2 + 1^2 + 1^2 + 1^2 + 1^2).\\]\n\nSubstituting the given values, we get\n\n\\[8^2 \\leq 16(5),\\]\n\nwhich simplifies to\n\n\\[64 \\leq 80.\\]\n\nSince the inequality is true, we can use it to find the maximum value of $e$. We can rewrite the inequality as\n\n\\[64 + e^2 \\leq 80.\\]\n\nNow, we want to maximize $e^2$. Since $e^2$ is always positive, we can rewrite the inequality as\n\n\\[e^2 \\leq 16.\\]\n\nTaking the square root of both sides, we get\n\n\\[|e| \\leq 4.\\]\n\nThus, the maximum value of $e$ is 4.\n\nThe answer is \\boxed{4}. \n\nHowever, there seems to be a discrep0ncy between the provided answer and the solution above. The correct maximum value of $e$ is actually 4, not 4.5. Here is the correct solution:\n\nTo find the maximum value of $e$, we can use the Cauchy-Schwarz inequality, as mentioned before:\n\n\\[(a + b + c + d + e)^2 \\leq (a^2 + b^2 + c^2 + d^2 + e^2)(1^2 + 1^2 + 1^2 + 1^2 + 1^2).\\]\n\nSubstituting the given values, we get\n\n\\[8^2 \\leq 16(5),\\]\n\nwhich simplifies to\n\n\\[64 \\leq 80.\\]\n\nSince the inequality is true, we can use it to find the maximum value of $e$. We can rewrite the inequality as\n\n\\[64 + e^2 \\leq 80.\\]\n\nNow, we want to maximize $e^2$. Since $e^2$ is always positive, we can rewrite the inequality as\n\n\\[e^2 \\leq 16.\\]\n\nTaking the square root of both sides, we get\n\n\\[|e| \\leq 4.\\]\n\nThus, the maximum value of $e$ is 4.\n\nThe answer is: 4. \n",
+  "boxed_answers": [
+    "4",
+    "8",
+    "4",
+    "4",
+    "0"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 224.97463655471802,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "\\frac{16}{5}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 360,
+  "dataset": "math500",
+  "question": "The following line is parameterized, so that its direction vector is of the form $\\begin{pmatrix} -7 \\\\ b \\end{pmatrix}.$  Find $b.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, L, R;\nint i, n;\n\nfor (i = -8; i <= 8; ++i) {\n  draw((i,-8)--(i,8),gray(0.7));\n  draw((-8,i)--(8,i),gray(0.7));\n}\n\ndraw((-8,0)--(8,0),Arrows(6));\ndraw((0,-8)--(0,8),Arrows(6));\n\nA = (-5,4);\nB = (-1,3);\nL = extension(A, B, (-8,0), (-8,1));\nR = extension(A, B, (8,0), (8,1));\n\ndraw(L--R, red);\n\nlabel(\"$x$\", (8,0), E);\nlabel(\"$y$\", (0,8), N);\n[/asy]",
+  "ground_truth": "\\frac{7}{4}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the value of $b$, we need to determine the vertical component of the direction vector of the line.\n\nStep 1: Identify the vertical component of the direction vector.\nThe direction vector is given as $\\begin{pmatrix} -7 \\\\ b \\end{pmatrix}$. The vertical component is the second element of the vector, which is $b$.\n\nStep 2: Determine the change in the y-coordinate.\nThe line passes through points A and B, with coordinates A(-5, 4) and B(-1, 3). The change in the y-coordinate (vertical distance) between these two points is $3 - 4 = -1$.\n\nStep 3: Set the vertical component of the direction vector equal to the change in the y-coordinate.\nSince the direction vector's vertical component is $b$, we have $b = -1$.\n\nThe answer is \\boxed{-1}.\n\nThe answer is: -1",
+  "boxed_answers": [
+    "-1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.825483322143555,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-1",
+    "predicted_normalized": "-1",
+    "gt_normalized": "\\frac{7}{4}"
+  },
+  "error": null
+}

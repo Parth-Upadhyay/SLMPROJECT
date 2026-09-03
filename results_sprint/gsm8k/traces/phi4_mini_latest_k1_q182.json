@@ -1,0 +1,24 @@
+{
+  "sample_id": 182,
+  "dataset": "gsm8k",
+  "question": "Jean is two years older than Mark.  Two years ago Mark was 5 years older than half Jan's age.  If Jan is 30 how old is Jean?",
+  "ground_truth": "23",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Jean is two years older than Mark.\n   Let Mark's age be \\( M \\).\n   Then Jean's age is \\( J = M + 2 \\).\n\n2. Two years ago, Mark was 5 years older than half Jan's age.\n   Jan's current age is 30.\n   Two years ago, Jan's age was \\( 30 - 2 = 28 \\).\n   Half of Jan's age two years ago is \\( \\frac{28}{2} = 14 \\).\n   Two years ago, Mark's age was \\( 14 + 5 = 19 \\).\n\n3. Mark's current age is \\( M = 19 + 2 = 21 \\).\n\n4. Jean's current age is \\( J = M + 2 = 21 + 2 = 23 \\).\n\nThe final answer is \\boxed{23}.",
+  "boxed_answers": [
+    "23"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.64454960823059,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "23",
+    "ground_truth_clean": "23"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 159,
+  "dataset": "gsm8k",
+  "question": "Finn watches 11 tadpoles swimming in the pond.  Suddenly he sees 6 of them come out of hiding from under a lily pad ,then he sees 2 of them hide under a rock.  How many tadpoles can Finn see in the pond now?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Finn initially sees 11 tadpoles swimming in the pond.\n2. Finn sees 6 tadpoles come out of hiding from under a lily pad.\n3. Finn sees 2 tadpoles hide under a rock.\n\nTo find out how many tadpoles Finn can see now, we need to consider the following:\n\n- The 6 tadpoles that came out of hiding are still visible.\n- The 2 tadpoles that hid under a rock are no longer visible.\n\nSo, Finn can see:\n- 6 tadpoles (that came out of hiding)\n- 11 - 2 = 9 tadpoles (that are still swimming in the pond)\n\nAdding these together, Finn can see:\n6 (from the lily pad) + 9 (still swimming) = 15 tadpoles.\n\nThe answer is \\boxed{15}.",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.913482189178467,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

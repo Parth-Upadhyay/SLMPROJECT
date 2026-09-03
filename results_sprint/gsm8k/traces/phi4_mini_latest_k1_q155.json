@@ -1,0 +1,24 @@
+{
+  "sample_id": 155,
+  "dataset": "gsm8k",
+  "question": "Bill bakes 300 rolls, 120 chocolate croissants, and 60 baguettes every day. Each roll is 4 inches long, each croissant is 6 inches long, and each baguette is two feet long. If Bill puts all the baked goods end to end, how long will they be in feet?",
+  "ground_truth": "280",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total length of all the baked goods in inches first, and then convert the total length to feet.\n\n1. Calculate the total length of the rolls in inches:\n   - Each roll is 4 inches long.\n   - Bill bakes 300 rolls.\n   - Total length of rolls = 300 rolls * 4 inches/roll = 1200 inches.\n\n2. Calculate the total length of the chocolate croissants in inches:\n   - Each croissant is 6 inches long.\n   - Bill bakes 120 chocolate croissants.\n   - Total length of croissants = 120 croissants * 6 inches/croissant = 720 inches.\n\n3. Calculate the total length of the baguettes in inches:\n   - Each baguette is 2 feet long.\n   - There are 12 inches in a foot.\n   - Each baguette is 2 feet * 12 inches/foot = 24 inches.\n   - Bill bakes 60 baguettes.\n   - Total length of baguettes = 60 baguettes * 24 inches/baguette = 1440 inches.\n\n4. Add up the total lengths of all the baked goods in inches:\n   - Total length in inches = 1200 inches (rolls) + 720 inches (croissants) + 1440 inches (baguettes) = 3360 inches.\n\n5. Convert the total length from inches to feet:\n   - There are 12 inches in a foot.\n   - Total length in feet = 3360 inches / 12 inches/foot = 280 feet.\n\nThe total length of all the baked goods end to end is \\boxed{280} feet.",
+  "boxed_answers": [
+    "280"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.654902696609497,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "280",
+    "ground_truth_clean": "280"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 409,
+  "dataset": "gsm8k",
+  "question": "Carolyn works for a delivery service company that hires on a contract basis. In May, they hired 40 employees, paying each employee $15 per hour for a 40-hour workweek. In June, 1/4 of the employees' contracts expired. Calculate the total amount of money the company paid to the employees in the two months.",
+  "ground_truth": "168000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n**May:**\n1. Number of employees hired in May = 40\n2. Hourly wage per employee = $15\n3. Number of hours worked per week = 40\n4. Number of weeks in May = 4 (assuming a standard month)\n\nFirst, calculate the total weekly wage for one employee:\n\\[ 15 \\text{ dollars/hour} \\times 40 \\text{ hours/week} = 600 \\text{ dollars/week} \\]\n\nNext, calculate the total wage for one employee for the entire month of May:\n\\[ 600 \\text{ dollars/week} \\times 4 \\text{ weeks} = 2400 \\text{ dollars/month} \\]\n\nThen, calculate the total wage for all 40 employees for May:\n\\[ 2400 \\text{ dollars/month} \\times 40 \\text{ employees} = 96,000 \\text{ dollars} \\]\n\n**June:**\n1. Number of employees whose contracts expired = \\(\\frac{1}{4} \\times 40 = 10\\)\n2. Number of employees remaining = 40 - 10 = 30\n\nFirst, calculate the total weekly wage for one employee:\n\\[ 15 \\text{ dollars/hour} \\times 40 \\text{ hours/week} = 600 \\text{ dollars/week} \\]\n\nNext, calculate the total wage for one employee for the entire month of June:\n\\[ 600 \\text{ dollars/week} \\times 4 \\text{ weeks} = 2400 \\text{ dollars/month} \\]\n\nThen, calculate the total wage for all 30 employees for June:\n\\[ 2400 \\text{ dollars/month} \\times 30 \\text{ employees} = 72,000 \\text{ dollars} \\]\n\nFinally, add the total wages for May and June to get the total amount paid to employees in the two months:\n\\[ 96,000 \\text{ dollars} + 72,000 \\text{ dollars} = 168,000 \\text{ dollars} \\]\n\nThe total amount of money the company paid to the employees in the two months is \\(\\boxed{168,000}\\) dollars.",
+  "boxed_answers": [
+    "168,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.487069368362427,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "168000",
+    "ground_truth_clean": "168000"
+  },
+  "error": null
+}

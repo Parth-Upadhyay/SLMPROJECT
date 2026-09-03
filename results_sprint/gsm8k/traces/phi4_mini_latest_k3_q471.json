@@ -1,0 +1,25 @@
+{
+  "sample_id": 471,
+  "dataset": "gsm8k",
+  "question": "There are 30 students in Marissa\u2019s class. Each student started the year with 10 pencils. After two months, 1/5 of the total pencils in class were used. At the end of the year, only 1/3 of the remaining pencils were left. How many pencils were left?",
+  "ground_truth": "80",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve the problem step by step:\n\n1. First, calculate the total number of pencils Marissa's class started with:\n   \\[\n   \\text{Total pencils at the start} = 30 \\text{ students} \\times 10 \\text{ pencils/student} = 300 \\text{ pencils}\n   \\]\n\n2. Next, determine how many pencils were used after two months. Since 1/5 of the total pencils were used:\n   \\[\n   \\text{Pencils used} = \\frac{1}{5} \\times 300 = 60 \\text{ pencils}\n   \\]\n\n3. Subtract the used pencils from the total to find how many pencils remain after two months:\n   \\[\n   \\text{Pencils remaining after 2 months} = 300 - 60 = 240 \\text{ pencils}\n   \\]\n\n4. Finally, determine how many pencils were left after the end of the year. Since only 1/3 of the remaining pencils were left:\n   \\[\n   \\text{Pencils left} = \\frac{1}{3} \\times 240 = 80 \\text{ pencils}\n   \\]\n\nThe answer is \\boxed{80}.",
+  "boxed_answers": [
+    "80",
+    "80"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.909475326538086,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "80",
+    "ground_truth_clean": "80"
+  },
+  "error": null
+}

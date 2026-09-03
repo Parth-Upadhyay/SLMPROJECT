@@ -1,0 +1,27 @@
+{
+  "sample_id": 156,
+  "dataset": "math500",
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the maximum value of angle APB.\n\nStep 1: Let's denote the distance from O to A as x, and the distance from O to P as y.\n\nStep 2: Since the observer stands at point P so that OP is perpendicular to the track, we can draw a right triangle OPB.\n\nStep 3: The angle APB can be found using the law of cosines: cos(\u2220APB) = (x^2 + y^2 - (3x)^2) / (2xy)\n\nStep 4: Simplify the equation: cos(\u2220APB) = (x^2 + y^2 - 9x^2) / (2xy) = (-8x^2 + y^2) / (2xy)\n\nStep 5: To maximize the angle APB, we need to maximize the numerator (-8x^2 + y^2). Since x and y are distances, we can assume that x > 0 and y > 0.\n\nStep 6: By the Pythagorean theorem, we know that x^2 + y^2 = (3x)^2 = 9x^2. So we can substitute y^2 = 9x^2 into the equation.\n\nStep 7: Now we have: cos(\u2220APB) = (-8x^2 + 9x^2) / (2xy) = x^2 / (2xy)\n\nStep 8: We want to maximize this expression. Since x and y are positive, we can assume that x < y.\n\nStep 9: By the AM-GM inequality, we have: (x^2) / (2xy) <= x^2 / (2y) * (y/2x) = 1/2 * (y/x) <= 1/2.\n\nStep 10: Therefore, we have: cos(\u2220APB) <= 1/2.\n\nStep 11: Since the cosine of the angle can be at most 1/2, the maximum value of \u2220APB is when cos(\u2220APB) = 1/2, which corresponds to \u2220APB = 60 degrees.\n\nThe answer is \\boxed{60}\nWait, let me double check this.Let's review the steps:\n\nStep 1: Let's denote the distance from O to A as x, and the distance from O to P as y.\n\nStep 2: Since the observer stands at point P so that OP is perpendicular to the track, we can draw a right triangle OPB.\n\nStep 3: The angle APB can be found using the law of cosines: cos(\u2220APB) = (x^2 + y^2 - (3x)^2) / (2xy)\n\nStep 4: Simplify the equation: cos(\u2220APB) = (x^2 + y^2 - 9x^2) / (2xy) = (-8x^2 + y^2) / (2xy)\n\nStep 5: To maximize the angle APB, we need to maximize the numerator (-8x^2 + y^2). Since x and y are distances, we can assume that x > 0 and y > 0.\n\nStep 6: By the Pythagorean theorem, we know that x^2 + y^2 = (3x)^2 = 9x^2. So we can substitute y^2 = 9x^2 into the equation.\n\nStep 7: Now we have: cos(\u2220APB) = (-8x^2 + 9x^2) / (2xy) = x^2 / (2xy)\n\nStep 8: We want to maximize this expression. Since x and y are positive, we can assume that x < y.\n\nStep 9: By the AM-GM inequality, we have: (x^2) / (2xy) <= x^2 / (2y) * (y/2x) = 1/2 * (y/x) <= 1/2.\n\nStep 10: Therefore, we have: cos(\u2220APB) <= 1/2.\n\nStep 11: Since the cosine of the angle can be at most 1/2, the maximum value of \u2220APB is actually when cos(\u2220APB) = 1/2, which corresponds to \u2220APB = 60 degrees.\n\n Wait, we can do better than that! Recall that, the cosine of the angle can be at most 1, but it cannot be equal to 1. So, we can set cos(\u2220APB) = 1/2 and solve for \u2220APB",
+  "boxed_answers": [
+    "60",
+    "90",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 51.76250386238098,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

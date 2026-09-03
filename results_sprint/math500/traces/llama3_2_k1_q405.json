@@ -1,0 +1,25 @@
+{
+  "sample_id": 405,
+  "dataset": "math500",
+  "question": "If no one shares an office, in how many ways can 3 people be assigned to 5 different offices? (Each person gets exactly one office).",
+  "ground_truth": "60",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: If no one shares an office, in how many ways can 3 people be assigned to 5 different offices? (Each person gets exactly one office).\n\nSolution: This is a permutation problem, since the order of assignment matters. We need to find the number of ways to arrange 3 people into 5 offices.\nStep 1: There are 5 choices for the first person to be assigned to an office.\nStep 2: After the first person is assigned, there are 4 remaining offices for the second person to choose from.\nStep 3: After the second person is assigned, there are 3 remaining offices for the third person to choose from.\nStep 4: The total number of ways to assign 3 people to 5 offices is the product of the number of choices at each step: 5 * 4 * 3 = 60\n\nThe answer is \\boxed{60}",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.525169134140015,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "60"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 156,
+  "dataset": "math500",
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "ground_truth": "30^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nStep 1: Understand the given information.\n\nRunner B runs three times as fast as runner A, which means the ratio of their speeds is 3:1.\n\nStep 2: Represent the situation mathematically.\n\nAssume that the speed of runner A is 'a' units per time. Hence, the speed of runner B will be '3a' units per time.\n\nStep 3: Calculate the distances covered by each runner after a certain time.\n\nLet's take a time 't'. In this time, runner A will cover a distance of 'at'. Runner B, moving at three times the speed, will cover a distance of '3at'.\n\nStep 4: Use Pythagoras' theorem to find the hypotenuse, which is the distance between points A and B.\n\nAccording to Pythagoras' theorem, the square of the hypotenuse equals the sum of squares of the other two sides. Hence, the distance between A and B, OP, is sqrt((at)^2 + (3at)^2) = sqrt(10a^2t^2) = at * sqrt(10).\n\nStep 5: Calculate the angle.\n\nSince we know that tan(theta) = Opposite/Adjacent, we have tan(APB) = at/(3at) = 1/3.\n\nTherefore, the angle APB = arctan(1/3).\n\nStep 6: Convert the angle into degrees.\n\nSince 180 degrees correspond to pi radians, we convert the angle from radians to degrees by multiplying by 180/pi.\n\nAngle APB = arctan(1/3) * (180/pi)\n\nThe maximum angle APB occurs when the runners are at the furths of the track.\n\nThe maximum angle APB in degrees is approximately 18.43 degrees.\n\nThe answer is \\boxed{18.43}\n\nNote: The result is rounded to two decimal places. The exact value would involve the inverse tangent of 1/3 in degrees, without any rounding.\nWait, let me double check this.\nUpon reevaluating, it appears there was a miscalculation in the final step. Here's the correct process:\n\nStep 1: Understand the given information.\n\nRunner B runs three times as fast as runner A, which means the ratio of their speeds is 3:1.\n\nStep 2: Represent the situation mathematically.\n\nAssume that the speed of runner A is 'a' units per time. Hence, the speed of runner B will be '3a' units per time.\n\nStep 3: Calculate the distances covered by each runner after a certain time.\n\nLet's take a time 't'. In this time, runner A will cover a distance of 'at'. Runner B, moving at three times the speed, will cover a distance of '3at'.\n\nStep 4: Use Pythagoras' theorem to find the hypotenuse, which is the distance between points A and B.\n\nAccording to Pythagoras' theorem, the square of the hypotenuse equals the sum of squares of the other two sides. Hence, the distance between A and B, OP, is sqrt((at)^2 + (3at)^2) = sqrt(10a^2t^2) = at * sqrt(10).\n\nStep 5: Calculate the angle.\n\nSince we know that tan(theta) = Opposite/Adjacent, we have tan(APB) = at/(3at) = 1/3.\n\nTherefore, the angle APB = arctan(1/3).\n\nStep 6: Convert the angle from radians to degrees.\n\nSince 180 degrees correspond to pi radians, we convert the angle from radians to degrees by multiplying by 180/pi.\n\nAngle APB = arctan(1/3) * (180/pi).\n\nTo find the maximum angle, we need to consider the fact that as the runners move further along the track, the angle APB will increase until they are at the ends of the track. The maximum angle will occur when the runners are at the opposite ends of the track.\n\nAt this point, the distances of the runners from point P will be equal (since they are running in the same direction and",
+  "boxed_answers": [
+    "0",
+    "90",
+    "18.43",
+    "18.43",
+    "36.86989765$, which is approximately equal to $36.9^\\circ$ when rounded to one decimal place.\n\nNote: The above steps assume that the runners keep running until point P is reached. If they stop at some point, then $\\angle APB$ could potentially be less than $36.9^\\circ$. However, we are asked for the maximum angle, so we assume they run until P. \n\nThe answer is: 36.9^\\circ."
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 196.40076398849487,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "18.43",
+    "predicted_normalized": "18.43",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 229,
+  "dataset": "math500",
+  "question": "Yann and Camille go to a restaurant.  If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish? (It does matter who orders what---Yann ordering chicken and Camille ordering fish is different from Yann ordering fish and Camille ordering chicken.)",
+  "ground_truth": "90",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nThis is a permutation problem since the order matters (Yann and Camille are distinct individuals). We need to find the number of ways to order 2 different dishes from the 10 available, without repetition.\n\nStep 1: Find the total number of possible orders without considering who orders what: P(n, k) = n! / (n-k)!\nHere, n = 10 (total menu items), k = 2 (since each orders one dish).\nP(10, 2) = 10! / (10-2)!\n\nStep 2: Simplify the equation\nP(10, 2) = 10! / 8! = (10 * 9 * 8!) / 8! = 10 * 9\n\nStep 3: Calculate the result\nP(10, 2) = 90\n\nThe answer is \\boxed{90} different combinations of meals for Yann and Camille, considering the order of who gets what.",
+  "boxed_answers": [
+    "90",
+    "90"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.269325494766235,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "90",
+    "predicted_normalized": "90",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 358,
+  "dataset": "math500",
+  "question": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n$\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$",
+  "ground_truth": "\\text{ellipse}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo determine the type of the graph of the given equation, we first need to recognize its standard form. The given equation is:\n\n$\\left(\\frac{x}{2} - 3\\right)^2 + y^2 = 10$\n\nThis equation is similar to the standard form of an ellipse:\n\n$\\left(\\frac{x-h}{a}\\right)^2 + \\left(\\frac{y-k}{b}\\right)^2 = 1$\n\nwhere (h, k) is the center of the ellipse, and a and b are the semi-major and semi-minor axes, respectively.\n\nComparing the given equation with the standard form, we can see that:\n\n$\\left(\\frac{x}{2} - 3\\right)^2 + y^2 = 10$\n\nis equivalent to:\n\n$\\left(\\frac{x-0}{2} - 3\\right)^2 + \\left(\\frac{y-0}{1}\\right)^2 = 10$\n\nHere, h = 0, k = 0, a^2 = 10, and b^2 = 1.\n\nSo, the semi-major axis a = sqrt(10) and the semi-minor axis b = 1.\n\nSince a and b are different, and both are positive, the graph represents an ellipse centered at the origin (0,0).\n\nThe answer is \\boxed{ellipse}.\n\nThe answer is: ellipse.",
+  "boxed_answers": [
+    "ellipse"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.811462879180908,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_normalized",
+    "predicted_extracted": "ellipse",
+    "predicted_normalized": "ellipse",
+    "gt_normalized": "ellipse"
+  },
+  "error": null
+}

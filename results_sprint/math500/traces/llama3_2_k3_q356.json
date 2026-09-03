@@ -1,0 +1,27 @@
+{
+  "sample_id": 356,
+  "dataset": "math500",
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the inequality $-4 < x^4 + 4x^2 < 21$, we need to find the values of x that satisfy the given inequality. We will break this down into two separate inequalities.\n\nInequality 1: $-4 < x^4 + 4x^2$\n\nSolution: We can factor $x^4 + 4x^2$ as $x^2(x^2 + 4)$. This expression is always greater than $-4$ when $x \\neq 0$. However, we must consider the values of $x^2 + 4$.\n\nStep 1: For $x^2 + 4 > 0$, we have $x^2 > -4$. This is true for all real $x$, as $x^2 \\geq 0$ for all $x$.\n\nStep 2: We need to find the values of $x$ for which $x^2 + 4 > -4$. This is true for all real $x$.\n\nSo, we have $x^2 > -4$.\n\nInequality 2: $x^4 + 4x^2 < 21$\n\nSolution: We can factor $x^4 + 4x^2$ as $x^2(x^2 + 4)$. This expression is less than $21$ when $x^2(x^2 + 4) < 21$.\n\nStep 1: For $x^2 > 0$, we have $x^2(x^2 + 4) < 21$. We can divide both sides by $x^2$ to get $x^2 + 4 < \\frac{21}{x^2}$.\n\nStep 2: Since $x^2 > 0$, we can add $4$ to both sides to get $x^2 < \\frac{21}{x^2} + 4$.\n\nStep 3: We can multiply both sides by $x^2$ to get $x^4 < 21 + 4x^2$.\n\nStep 4: We can rearrange the inequality to get $x^4 - 4x^2 - 21 < 0$.\n\nStep 5: Let $u = x^2$. The inequality becomes $u^2 - 4u - 21 < 0$. We can factor the left-hand side to get $(u + 3)(u - 7) < 0$.\n\nStep 6: The roots of the quadratic are $u = -3$ and $u = 7$. Since $u = x^2$, we know that $x^2 > 0$. So, we have $-3 < u < 7$. We can substitute back $u = x^2$ to get $-3 < x^2 < 7$.\n\nStep 7: Taking the square root of all sides, we get $-\\sqrt{7} < x < -\\sqrt{3}$ or $\\sqrt{3} < x < \\sqrt{7}$.\n\nThe final answer is: $\\boxed{(-\\sqrt{7}, -\\sqrt{3}) \\cup (\\sqrt{3}, \\sqrt{7})}$\nWait, let me double check this.We can factor $x^2(x^2 + 4)$ as $(x^2 + 4)(x^2)$. This expression is less than $21$ when $(x^2 + 4)(x^2) < 21$.\n\nStep 1: For $x^2 > 0$, we have $x^2(x^2 + 4) < 21$. We can divide both sides by $x^2$ to get $x^2 + 4 < \\frac{21}{x^2}$.\n\nStep 2: Since $x^2 > 0$, we can add $4$ to both sides to get $x^2 + 4 < \\frac{21}{x^2} + 4$.\n\nStep 3: We can subtract $4$ from both sides to get $x^2 < \\frac{21}{x^2}$.\n\nStep 4: We can multiply both sides by $x^2$ to get $x^4 < 21$.\n\nStep 5: We can take the fourth root of both sides to get $x < \\sqrt[4]{21}$.\n\nStep 6: We can also consider the case where $x^2 + 4 > 0$. In this case, we have $x^2 + 4 > -4$. We can subtract $4$ from both sides to get $x^2 > -8$. We can take the square root of both sides to get $x > -\\sqrt{8}$.\n\nStep 7: Since $x^2 + 4 > 0$, we also have $x^2 > -4$. We can take the square root of both sides to get $x > -2$.\n\nStep 8: However, we also have $x^2 + 4 < 21$. We can subtract $4$ from both sides to get $x^2 < 17$. We can take the square root of both sides to get $x < \\sqrt{17}$.\n\nStep 9: Combining the results from steps 6, 7, and 8, we have $-\\sqrt{8} < x < -2$ or $-2 < x < \\sqrt{17}$ or $\\sqrt{17} < x < \\sqrt[4]{21}$.\n\nStep 10: However, we also have $x^2 > -4$. We can take the square root",
+  "boxed_answers": [
+    "(-\\sqrt{7}, -\\sqrt{3}) \\cup (\\sqrt{3}, \\sqrt{7})",
+    "(-2, \\sqrt{21 - 2\\sqrt{21}})",
+    "(-\\sqrt{3}, \\sqrt{3})"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 58.03424286842346,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(-\\sqrt{7}, -\\sqrt{3}) \\cup (\\sqrt{3}, \\sqrt{7})",
+    "predicted_normalized": "(-\\sqrt{7}, -\\sqrt{3}) \\cup (\\sqrt{3}, \\sqrt{7})",
+    "gt_normalized": "(-\\sqrt{3}, \\sqrt{3})"
+  },
+  "error": null
+}

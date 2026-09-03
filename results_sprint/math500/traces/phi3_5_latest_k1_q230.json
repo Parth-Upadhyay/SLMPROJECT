@@ -1,0 +1,25 @@
+{
+  "sample_id": 230,
+  "dataset": "math500",
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "ground_truth": "\\frac{16}{5}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the Cauchy-Schwarz inequality, which states that for any real numbers $x_1, x_2, \\dots, x_n$ and $y_1, y_2, \\dots, y_n$, the following inequality holds:\n\n$(x_1y_1 + x_2y_2 + \\dots + x_ny_n)^2 \\leq (x_1^2 + x_2^2 + \\dots + x_n^2)(y_1^2 + y_2^2 + \\dots + y_n^2)$.\n\nIn our case, we can let $x_1 = a, x_2 = b, x_3 = c, x_4 = d, x_5 = e$ and $y_1 = y_2 = y_3 = y_4 = y_5 = 1$. Then, the inequality becomes:\n\n$(a + b + c + d + e)^2 \\leq (a^2 + b^2 + c^2 + d^2 + e^2)(1^2 + 1^2 + 1^2 + 1^2 + 1^2)$.\n\nSubstituting the given values, we get:\n\n$8^2 \\leq 16(5)$.\n\n$64 \\leq 80$.\n\nSince the inequality holds, we can apply the Cauchy-Schwarz inequality to find the maximum value of $e$.\n\nNow, let's rewrite the inequality in terms of $e$:\n\n$(a + b + c + d)^2 + e^2 \\leq 80$.\n\nSince $a + b + c + d = 8 - e$, we have:\n\n$(8 - e)^2 + e^2 \\leq 80$.\n\nExpanding and simplifying, we get:\n\n$64 - 16e + e^2 + e^2 \\leq 80$.\n\n$2e^2 - 16e \\leq 16$.\n\nDividing by 2:\n\n$e^2 - 8e \\leq 8$.\n\nCompleting the square:\n\n$(e - 4)^2 \\leq 8$.\n\nTaking the square root:\n\n$-2 \\leq e - 4 \\leq 2$.\n\nAdding 4 to all parts of the inequality:\n\n$2 \\leq e \\leq 6$.\n\nThus, the maximum value of $e$ is $\\boxed{6}$.\n\nThe answer is: 6",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 41.19176006317139,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "\\frac{16}{5}"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 393,
+  "dataset": "math500",
+  "question": "It's a well-known physics formula that force equals mass times acceleration.  Jen wants to throw a softball with the same force as Jack throws a baseball.  If the softball has a mass of $200$ g and the baseball has a mass of $150$ g, what is the ratio of acceleration of Jen's ball to Jack's?  Answer as a fraction in lowest terms.",
+  "ground_truth": "\\frac 34",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we will use the formula for force, which is F = ma (force equals mass times acceleration).\n\nStep 1: Convert the mass of both balls from grams to kilograms since the standard unit of mass is kg.\nJen's softball: 200 g = 0.2 kg\nJack's baseball: 150 g = 0.15 kg\n\nStep 2: Set up the ratio of the forces. Since Jen wants to throw her softball with the same force as Jack throws his baseball, we have:\n(0.2 kg * a_Jen) = (0.15 kg * a_Jack)\n\nStep 3: Solve for the ratio of acceleration (a_Jen/a_Jack):\na_Jen/a_Jack = (0.15 kg * a_Jack) / (0.2 kg)\n\nStep 4: Simplify the expression:\na_Jen/a_Jack = (0.15/0.2) * (a_Jack/a_Jack)\n\nStep 5: Since (a_Jack/a_Jack) is equal to 1, we have:\na_Jen/a_Jack = 0.15/0.2\n\nStep 6: Simplify the fraction:\na_Jen/a_Jack = 3/4\n\nThe ratio of acceleration of Jen's ball to Jack'se ball is 3/4.\n\nThe answer is \\boxed{\\frac{3}{4}}",
+  "boxed_answers": [
+    "\\frac{3}{4}",
+    "\\frac{3}{4}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 67.87515616416931,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{3}{4}",
+    "predicted_normalized": "\\frac{3}{4}",
+    "gt_normalized": "\\frac{3}{4}"
+  },
+  "error": null
+}

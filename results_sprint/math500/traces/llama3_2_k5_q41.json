@@ -1,0 +1,29 @@
+{
+  "sample_id": 41,
+  "dataset": "math500",
+  "question": "The coordinates of a parallelogram are (5, 3), (6, 8), (7, 4) and $(x, y)$ and $x > 7$. What is the value of $x + y$?",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---\n\nWait, let me double check this.To solve this problem, we need to find the coordinates of the fourth vertex of the parallelogram.\n\nStep 1: The midpoint of the diagonal formed by the points (5, 3) and (7, 4) is ((5+7)/2, (3+4)/2) = (6, 3.5).\n\nStep 2: The midpoint of the diagonal formed by the points (6, 8) and (x, y) is ((6+x)/2, (8+y)/2).\n\nStep 3: Since the diagonals of a parallelogram bisect each other, the midpoints of the two diagonals must be the same. Therefore, we can set up the following equations:\n\n(6+x)/2 = 6\n(8+y)/2 = 3.5\n\nStep 4: Solve for x and y.\n\n(6+x)/2 = 6\n6+x = 12\nx = 6\n\n(8+y)/2 = 3.5\n8+y = 7\ny = -1\n\nStep 5: Find x + y.\n\nx + y = 6 + (-1) = 5\n\nThe answer is \\boxed{5}.",
+  "boxed_answers": [
+    "17",
+    "5",
+    "---",
+    "---",
+    "---"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 39.66598844528198,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

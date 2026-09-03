@@ -1,0 +1,29 @@
+{
+  "sample_id": 260,
+  "dataset": "math500",
+  "question": "Let $A = (1,-11,2),$ $B = (3,-4,1),$ and $C = (-2,1,-1).$  Compute $\\angle ABC,$ in degrees.",
+  "ground_truth": "120^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can use the Law of Cosines to find the angle $\\angle ABC.$\n\nStep 1: First, we need to find the lengths of the sides of the triangle. We can use the distance formula:\n\nAB = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((3 - 1)^2 + (-4 - (-11))^2 + (1 - 2)^2)\n= sqrt(2^2 + 7^2 + (-1)^2)\n= sqrt(4 + 49 + 1)\n= sqrt(54)\n\nBC = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((-2 - 3)^2 + (1 - (-4))^2 + (-1 - 1)^2)\n= sqrt((-5)^2 + 5^2 + (-2)^2)\n= sqrt(25 + 25 + 4)\n= sqrt(54)\n\nCA = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((1 - (-2))^2 + (-11 - 1)^2 + (2 - (-1))^2)\n= sqrt(3^2 + (-12)^2 + 3^2)\n= sqrt(9 + 144 + 9)\n= sqrt(162)\n\nStep 2: Now, we can plug these values into the Law of Cosines:\n\ncos(\u2220ABC) = (AB^2 + BC^2 - CA^2) / (2 * AB * BC)\n= (54 + 54 - 162) / (2 * sqrt(54) * sqrt(54))\n= (-54) / (2 * 54)\n= -54 / 108\n= -1/2\n\nStep 3: Finally, we can find the angle by taking the inverse cosine:\n\n\u2220ABC = arccos(-1/2) = 120\u00b0\n\nThe answer is \\boxed{120}\nWait, let me double check this.Question: Let $A = (1,-11,2),$ $B = (3,-4,1),$ and $C = (-2,1,-1).$  Compute $\\angle ABC,$ in degrees.We can use the Law of Cosines to find the angle $\\angle ABC.$\n\nStep 1: First, we need to find the lengths of the sides of the triangle. We can use the distance formula:\n\nAB = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((3 - 1)^2 + (-4 - (-11))^2 + (1 - 2)^2)\n= sqrt(2^2 + 7^2 + (-1)^2)\n= sqrt(4 + 49 + 1)\n= sqrt(54)\n\nBC = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((-2 - 3)^2 + (1 - (-4))^2 + (-1 - 1)^2)\n= sqrt((-5)^2 + 5^2 + (-2)^2)\n= sqrt(25 + 25 + 4)\n= sqrt(54)\n\nCA = sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)\n= sqrt((1 - (-2))^2 + (-11 - 1)^2 + (2 - (-1))^2)\n= sqrt(3^2 + (-12)^2 + 3^2)\n= sqrt(9 + 144 + 9)\n= sqrt(162)\n\nStep 2: Now, we can plug these values into the Law of Cosines:\n\ncos(\u2220ABC) = (AB^2 + BC^2 - CA^2) / (2 * AB * BC)\n= (54 + 54 - 162) / (2 * sqrt(54) * sqrt(54))\n= (-54) / (2 * 54)\n= -54 / 108\n= -1/2\n\nStep 3: Finally, we can find the angle by taking the inverse cosine:\n\n\u2220ABC = arccos(-1/2) = 120\u00b0\n\nThe answer is \\boxed{120}",
+  "boxed_answers": [
+    "120",
+    "60",
+    "90",
+    "120",
+    "180"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 104.27168655395508,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

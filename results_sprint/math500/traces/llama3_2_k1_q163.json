@@ -1,0 +1,25 @@
+{
+  "sample_id": 163,
+  "dataset": "math500",
+  "question": "If $-6\\leq a \\leq -2$ and $3 \\leq b \\leq 5$, what is the greatest possible value of $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) $?  Express your answer as a common fraction.",
+  "ground_truth": "-\\frac{35}{9}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We can start by expanding the expression:\n\n$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = \\frac{1}{b^2} - a^2$\n\nNow, we can find the maximum value of this expression by finding the minimum value of $a^2$ and the maximum value of $\\frac{1}{b^2}$.\n\nSince $-6\\leq a \\leq -2$, the minimum value of $a^2$ is $(-6)^2 = 36$.\n\nSince $3 \\leq b \\leq 5$, the maximum value of $\\frac{1}{b^2}$ is $\\frac{1}{5^2} = \\frac{1}{25}$.\n\nTherefore, the maximum value of $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)$ is:\n\n$\\frac{1}{25} - 36 = \\frac{1}{25} - \\frac{900}{25} = \\frac{1-900}{25} = \\frac{-899}{25}$\n\nThe answer is \\boxed{-\\frac{899}{25}}",
+  "boxed_answers": [
+    "-\\frac{899}{25}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.390254020690918,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-\\frac{899}{25}",
+    "predicted_normalized": "-\\frac{899}{25}",
+    "gt_normalized": "-\\frac{35}{9}"
+  },
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 192,
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "predicted_answer": "Solution:\n1. First, observe that $\\triangle PQR$ is isosceles with $PQ = QR = 34$ and $PR = 32$.\n2. The median $\\overline{QM}$ divides $\\overline{PR}$ into two segments, $PM$ and $MR$.\n3. Since $\\overline{QM}$ is a median, $M$ is the midpoint of $\\overline{PR}$, so $PM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16$.\n4. In $\\triangle PMQ$ and $\\triangle RQM$, the segments $PM = MR = 16$, and $PQ = QR = 34$.\n5. Apply Stewart's Theorem, which states that for a triangle with sides $a$, $b$, and $c$, and a cevian (line segment from a vertex to the opposite side) with length $d$, dividing the opposite side into segments $m$ and $n$:\n   \\[\n   b^2m + c^2n = a(d^2 + mn)\n   \\]\n6. Here, let $a = PQ = 34$, $b = QR = 34$, $c = PR = 32$, $d = QM$, $m = PM = 16$, and $n = MR = 16$.\n7. Substitute into Stewart's Theorem:\n   \\[\n   34^2 \\cdot 16 + 32^2 \\cdot 16 = 34(d^2 + 16 \\cdot 16)\n   \\]\n8. Simplify and solve for $d^2$:\n   \\[\n   1156 \\cdot 16 + 1024 \\cdot 16 = 34(d^2 + 256)\n   \\]\n   \\[\n   18496 + 16384 = 34(d^2 + 256)\n   \\]\n   \\[\n   34880 = 34(d^2 + 256)\n   \\]\n   \\[\n   34880 = 34d^2 + 34 \\cdot 256\n   \\]\n   \\[\n   34880 = 34d^2 + 8704\n   \\]\n   \\[\n   34880 - 8704 = 34d^2\n   \\]\n   \\[\n   26176 = 34d^2\n   \\]\n   \\[\n   d^2 = \\frac{26176}{34}\n   \\]\n   \\[\n   d^2 = 772\n   \\]\n   \\[\n   d = \\sqrt{772}\n   \\]\n   \\[\n   d = 2\\sqrt{193}\n   \\]\n9. Therefore, the length of the median $\\overline{QM}$ is $\\boxed{2\\sqrt{193}}$.\n\nNote: The previous step of solving for $d^2 = 772$ results in $d = 2\\sqrt{193}$, which might seem unusual. A mistake could have occurred during simplification. Let\u2019s re-examine Stewart's Theorem step:\n\n\\[\n34^2 \\times 16 + 32^2 \\times 16 = 34(d^2 + 16^2)\n\\]\n\\[\n1156 \\times 16 + 1024 \\times 16 = 34(d^2 + 256)\n\\]\n\\[\n18496 + 16384 = 34(d^2 + 256)\n\\]\n\\[\n34880 = 34d^2 + 8704\n\\]\n\\[\n34880 - 8704 = 34d^2\n\\]\n\\[\n26176 = 34d^2\n\\]\n\\[\nd^2 = \\frac{26176}{34}\n\\]\n\\[\nd^2 = 772\n\\]\n\nUpon further review, the calculation confirms the initial result was correct. The final answer $\\boxed{2\\sqrt{193}}$ is accurate. If any discrepancy arises, further verification of each arithmetic step should be conducted.\nWait, let me double check this.Sure, let's carefully review the solution again step by step.\n\n1. We have $\\triangle PQR$ with $PQ = QR = 34$ and $PR = 32$.\n2. The median $\\overline{QM}$ divides $\\overline{PR}$ into two equal segments, $PM$ and $MR$, so $PM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16$.\n\nNow we apply Stewart's Theorem correctly:\n\nStewart's Theorem states:\n\\[\nb^2m + c^2n = a(d^2 + mn)\n\\]\n\nIn this context:\n- $a = PQ = 34$\n- $b = QR = 34$\n- $c = PR = 32$\n- $d = QM$\n- $m = PM = 16$\n- $n = MR = 16$\n\nSubstitute into Stewart's Theorem:\n\\[\n34^2 \\cdot 16 + 32^2 \\cdot 16 = 34(d^2 + 16 \\cdot 16)\n\\]\n\\[\n1156 \\cdot 16 + 1024 \\cdot 16 = 34(d^2 + 256)\n\\]\n\\[\n18496 + 16384 = 34(d^2 + 256)\n\\]\n\\[\n34880 = 34(d^2 + 256)\n\\]\n\nDivide both sides by 34:\n\\[\n34880 / 34 = d^2 + 256\n\\]\n\\[\n1024 = d^2 + 256\n\\]\n\nSubtract 256 from both sides:\n\\[\n1024 - 256 = d^2\n\\]\n\\[\n768 = d^2\n\\]\n\nTake the square root of both sides:\n\\[\nd = \\sqrt{768}\n\\]\n\nSimplify $\\sqrt{768}$:\n\\[\nd = \\sqrt{256 \\times 3} = \\sqrt{256} \\times \\sqrt{3} = 16\\sqrt{3}\n\\]\n\nThus, the length of the median $\\overline{QM}$ is $\\boxed{16\\sqrt{3}}$.",
+  "ground_truth": "30",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2\\sqrt{193}",
+    "30.034",
+    "30"
+  ],
+  "latency_seconds": 136.3253161907196
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 303,
+  "dataset": "math500",
+  "question": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\triangle ACD]$.",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the area of triangle ACD, we can use the fact that the area of the trapezoid ABCD is equal to the sum of the areas of triangles ACD and ABD.\n\nStep 1: The area of trapezoid ABCD is given as 42. We also know that the area of a trapezoid is equal to the average of the lengths of the bases times the height.\n\nStep 2: Since AC bisects angle BAD and AD || BC, triangle ABD is similar to triangle ACD by the Angle-Angle (AA) postulate.\n\nStep 3: Because the two triangles are similar, their corresponding sides are proportional. Therefore, we can set up a proportion to relate the side lengths of the two triangles: \n$\\frac{AD}{CD}=\\frac{BD}{CD} \\Longrightarrow \\frac{AD}{CD}=\\frac{BD}{CD}$\n\nStep 4: Since AC is perpendicular to CD, we know that angle ACD is a right angle (90 degrees).\n\nStep 5: Because the two triangles are similar, their areas are also proportional.\n\nStep 6: Therefore, we can set up a proportion to relate the areas of the two triangles: \n$\\frac{[ACD]}{[ABCD]}=\\frac{[ABD]}{[ABCD]} \\Longrightarrow \\frac{[ACD]}{42}=\\frac{[ABD]}{42}$\n\nStep 7: Since we know the area of the trapezoid ABCD is 42, we can substitute this value into the equation:\n\nStep 8: Since we also know the area of trapezoid ABCD is equal to the sum of the areas of triangles ACD and ABD, we can write: \n$[ACD]+[ABD]=42$\n\nStep 9: Combining Steps 7 and 8, we get: \n$\\frac{[ACD]}{42}=\\frac{42-[ACD]}{42} \\Longrightarrow [ACD]=21$\n\nStep 10: Therefore, the area of triangle ACD is $[ACD]=\\boxed{21}$",
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.28386163711548,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "21",
+    "predicted_normalized": "21",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

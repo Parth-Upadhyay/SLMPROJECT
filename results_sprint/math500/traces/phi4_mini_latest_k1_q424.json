@@ -1,0 +1,25 @@
+{
+  "sample_id": 424,
+  "dataset": "math500",
+  "question": "The value of $y$ varies inversely as $\\sqrt x$ and when $x=24$, $y=15$. What is $x$ when $y=3$?",
+  "ground_truth": "600",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We are given that $y$ varies inversely as $\\sqrt{x}$, which means $y = \\frac{k}{\\sqrt{x}}$ for some constant $k$.\n\nStep 1: Find the constant $k$ using the given values $x=24$ and $y=15$.\n\\[ 15 = \\frac{k}{\\sqrt{24}} \\]\n\\[ k = 15 \\cdot \\sqrt{24} \\]\n\\[ k = 15 \\cdot 2\\sqrt{6} \\]\n\\[ k = 30\\sqrt{6} \\]\n\nStep 2: Now we have the equation $y = \\frac{30\\sqrt{6}}{\\sqrt{x}}$. We need to find $x$ when $y=3$.\n\\[ 3 = \\frac{30\\sqrt{6}}{\\sqrt{x}} \\]\n\\[ \\sqrt{x} = \\frac{30\\sqrt{6}}{3} \\]\n\\[ \\sqrt{x} = 10\\sqrt{6} \\]\n\nStep 3: Square both sides to solve for $x$.\n\\[ x = (10\\sqrt{6})^2 \\]\n\\[ x = 100 \\cdot 6 \\]\n\\[ x = 600 \\]\n\nThe answer is \\boxed{600}.",
+  "boxed_answers": [
+    "600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.450292587280273,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "600",
+    "predicted_normalized": "600",
+    "gt_normalized": "600"
+  },
+  "error": null
+}

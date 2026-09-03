@@ -1,0 +1,25 @@
+{
+  "sample_id": 445,
+  "dataset": "math500",
+  "question": "The circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$ have two common tangents, forming four points of tangency.  Find the area of the quadrilateral formed by the four points of tangency.\n\n[asy]\nunitsize(0.8 cm);\n\nreal upperparab (real x) {\n  return (sqrt(8*x));\n}\n\nreal lowerparab (real x) {\n  return (-sqrt(8*x));\n}\n\npair A, B, C, D;\n\nA = (-1,1);\nB = (2,4);\nC = (-1,-1);\nD = (2,-4);\n\ndraw(graph(upperparab,0,3));\ndraw(graph(lowerparab,0,3));\ndraw(Circle((0,0),sqrt(2)));\ndraw(interp(A,B,-0.2)--interp(A,B,1.2));\ndraw(interp(C,D,-0.2)--interp(C,D,1.2));\ndraw(A--C);\ndraw(B--D);\n\ndot(A);\ndot(B);\ndot(C);\ndot(D);\n[/asy]",
+  "ground_truth": "15",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "---Question: Find the area of the quadrilateral formed by the four points of tangency.\n\nSolution: The first step is to find the points of tangency. We can do this by finding the intersection points of the circle and the parabola.\n\nStep 1: The equation of the circle is $x^2 + y^2 = 2$. The equation of the parabola is $y^2 = 8x$.\n\nStep 2: We can substitute $y^2$ from the parabola equation into the circle equation: $x^2 + 8x = 2$.\n\nStep 3: Rearranging the equation, we get $x^2 + 8x - 2 = 0$.\n\nStep 4: We can solve this quadratic equation using the quadratic formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.\n\nStep 5: Plugging in the values, we get $x = \\frac{-8 \\pm \\sqrt{64 + 8}}{2} = \\frac{-8 \\pm \\sqrt{72}}{2} = \\frac{-8 \\pm 6\\sqrt{2}}{2} = -4 \\pm 3\\sqrt{2}$.\n\nStep 6: Now that we have the x-coordinates of the intersection points, we can find the y-coordinates by substituting these values into the parabola equation: $y^2 = 8(-4 \\pm 3\\sqrt{2})$.\n\nStep 7: Simplifying, we get $y^2 = -32 \\pm 24\\sqrt{2}$.\n\nStep 8: Taking the square root of both sides, we get $y = \\pm \\sqrt{-32 \\pm 24\\sqrt{2}}$.\n\nStep 9: Now that we have the coordinates of the four points of tangency, we can find the distance between them.\n\nStep 10: The distance between two points $(x_1, y_1)$ and $(x_2, y_2)$ is given by $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.\n\nStep 11: Plugging in the coordinates, we get $\\sqrt{(-4 + 3\\sqrt{2} - (-4 - 3\\sqrt{2}))^2 + (\\sqrt{-32 + 24\\sqrt{2}} - (-\\sqrt{-32 + 24\\sqrt{2}}))^2}$.\n\nStep 12: Simplifying, we get $\\sqrt{(6\\sqrt{2})^2 + (2\\sqrt{-32 + 24\\sqrt{2}})^2}$.\n\nStep 13: Further simplifying, we get $\\sqrt{72 + 4(-32 + 24\\sqrt{2})}$.\n\nStep 14: Simplifying again, we get $\\sqrt{72 - 128 + 96\\sqrt{2}}$.\n\nStep 15: Simplifying once more, we get $\\sqrt{-56 + 96\\sqrt{2}}$.\n\nStep 16: Now that we have the distance between the points of tangency, we can find the area of the quadrilateral.\n\nStep 17: The quadrilateral is a kite, and the area of a kite is given by $\\frac{1}{2}d_1d_2$, where $d_1$ and $d_2$ are the lengths of the diagonals.\n\nStep 18: The diagonals of the kite are the lines connecting the points of tangency.\n\nStep 19: The length of the first diagonal is the distance between the points of tangency on the circle.\n\nStep 20: The length of the second diagonal is the distance between the points of tangency on the parabola.\n\nStep 21: The length of the first diagonal is $\\sqrt{-56 + 96\\sqrt{2}}$.\n\nStep 22: The length of the second diagonal is $4\\sqrt{2}$.\n\nStep 23: Plugging in the values, we get $\\frac{1}{2}(\\sqrt{-56 + 96\\sqrt{2}})(4\\sqrt{2})$.\n\nStep 24: Simplifying, we get $2\\sqrt{-56 + 96\\sqrt{2}}$.\n\nStep 25: Now that we have the area of the quadrilateral, we can simplify the expression.\n\nStep 26: The area of the quadrilateral is $2\\sqrt{-56 + 96\\sqrt{2}}$.\n\nStep 27: Simplifying the expression, we get $2\\sqrt{(-8 + 6\\sqrt{2})^2}$.\n\nStep 28: Further simplifying, we get $2(-8 + 6\\sqrt{2})$.\n\nStep 29: Finally, simplifying once more, we get $\\boxed{16\\sqrt{2} - 16}$.\n\nThe answer is $\\boxed{16\\sqrt{2} - 16}$.",
+  "boxed_answers": [
+    "16\\sqrt{2} - 16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 34.28560256958008,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16\\sqrt{2} - 16",
+    "predicted_normalized": "16\\sqrt{2} - 16",
+    "gt_normalized": "15"
+  },
+  "error": null
+}

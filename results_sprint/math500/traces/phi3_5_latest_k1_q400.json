@@ -1,0 +1,25 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use similar triangles and properties of a right triangle.\n\nStep 1: Identify the right triangle formed by the radii $AQ$, $BQ$, and the line segment connecting the points where the semicircles touch the circle. Let's call the point where the semicircles touch the circle $C$.\n\nStep 2: Notice that triangle $ABC$ is a right triangle, with $AC$ and $BC$ being the radii of the smaller semicircles. Since $AC$ and $BC$ are radii of the semicircles, they are half the length of the smaller semicircle's diameter.\n\nStep 3: In right triangle $ABC$, we have $AC = BC$ (because they are both radii of the smaller semicircles). Let's denote the radius of the smaller semicircle as $r$.\n\nStep 4: Using the Pythagorean theorem for right triangle $ABC$, we have:\n\n$AQ^2 = AC^2 + BC^2$\n\nSince $AQ$ is the radius of the circle, we have $AQ = 14$. Also, $AC = BC = r$.\n\nSo, the equation becomes:\n\n$14^2 = r^2 + r^2$\n\nStep 5: Simplify the equation:\n\n$196 = 2r^2$\n\nStep 6: Divide both sides by 2:\n\n$98 = r^2$\n\nStep 7: Take the square root of both sides:\n\n$r = \\sqrt{98}$\n\nStep 8: Simplify the square root:\n\n$r = \\sqrt{49 * 2}$\n\n$r = 7\\sqrt{2}$\n\nThe radius of the smaller semicircle is $7\\sqrt{2}$ inches.\n\nThe answer is \\boxed{\\frac{7\\sqrt{2}}{1}} or simply \\boxed{7\\sqrt{2}} (since the answer is already in simplest radical form).\n\nNote: The answer is expressed as a common fraction, which in this case is the simplest radical form.\n\n\n",
+  "boxed_answers": [
+    "7\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 33.107595682144165,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7\\sqrt{2}",
+    "predicted_normalized": "7\\sqrt{2}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

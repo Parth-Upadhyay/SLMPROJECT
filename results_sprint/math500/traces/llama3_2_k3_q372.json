@@ -1,0 +1,27 @@
+{
+  "sample_id": 372,
+  "dataset": "math500",
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "ground_truth": "90^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We know that triangle $ABC$ is isosceles because $AD=BD=CD.$\nStep 1: Find $\\angle BAC$ and $\\angle BCA$.\nSince $AD=BD,$ we know that $\\angle ABD = \\angle DBC$. \nWe know that the sum of the angles in a triangle is $180^\\circ.$\nStep 2: Using the above information, we can find $\\angle BAC.$\n\\begin{align*}\n\\angle BAC + \\angle BCA + \\angle ABC &= 180^\\circ\\\\\n\\angle BAC + 40^\\circ + \\angle BAC &= 180^\\circ\\\\\n2\\angle BAC + 40^\\circ &= 180^\\circ\\\\\n2\\angle BAC &= 140^\\circ\\\\\n\\angle BAC &= 70^\\circ\\\\\n\\end{align*}\n\nThe answer is $\\boxed{70}$.\nWait, let me double check this.---Question: In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\nSolution: We know that triangle $ABC$ is isosceles because $AD=BD=CD.$\nStep 1: Find $\\angle BAC$ and $\\angle BCA$.\nSince $AD=BD,$ we know that $\\angle ABD = \\angle DBC$. \nWe know that the sum of the angles in a triangle is $180^\\circ.$\nStep 2: Using the above information, we can find $\\angle BAC.$\n\\begin{align*}\n\\angle BAC + \\angle BCA + \\angle ABC &= 180^\\circ\\\\\n\\angle BAC + 40^\\circ + \\angle BAC &= 180^\\circ\\\\\n2\\angle BAC + 40^\\circ &= 180^\\circ\\\\\n2\\angle BAC &= 140^\\circ\\\\\n\\angle BAC &= 70^\\circ\\\\\n\\end{align*}\n\nThe answer is \\boxed{70}.",
+  "boxed_answers": [
+    "70",
+    "40",
+    "140"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 36.804771423339844,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "70",
+    "predicted_normalized": "70",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can use the Pythagorean theorem.\n\nStep 1: Let's call the radius of the smaller semicircle r. Then, the radius of the larger semicircle is 14 - r.\n\nStep 2: Using the Pythagorean theorem, we have: (14 - r)^2 = r^2 + (14 - r)^2\n\nStep 3: Simplifying the equation: 196 - 28r + r^2 = r^2 + 196 - 28r + r^2\n\nStep 4: Canceling out the like terms: 0 = 2r^2 - 28r\n\nStep 5: Factoring out the common term: 0 = 2r(r - 14)\n\nStep 6: Solving for r: r = 0 or r = 14\n\nHowever, the radius of the smaller semicircle cannot be 0, so we discard that solution.\n\nThe radius of the smaller semicircle is \\boxed{\\frac{14}{2}}.",
+  "boxed_answers": [
+    "\\frac{14}{2}",
+    "7\\sqrt{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.588059663772583,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{14}{2}",
+    "predicted_normalized": "\\frac{14}{2}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

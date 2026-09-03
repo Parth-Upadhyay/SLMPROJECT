@@ -1,0 +1,25 @@
+{
+  "sample_id": 149,
+  "dataset": "math500",
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "ground_truth": "49",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?\n\nSolution: We need to find the least common multiple (LCM) of 2, 3, 4, and 6, which is 12. Since Rosa's age leaves a remainder of 1 when divided by 12, we can write her age as 12k + 1, where k is a positive integer.\n\nStep 1: We know that Rosa's age is divisible by 7, so 12k + 1 must be divisible by 7. We can try different values of k to find the smallest value that satisfies this condition.\n\nStep 2: We can start by trying k = 1: 12(1) + 1 = 13, which is not divisible by 7.\n\nStep 3: We can try k = 2: 12(2) + 1 = 25, which is not divisible by 7.\n\nStep 4: We can try k = 3: 12(3) + 1 = 37, which is not divisible by 7.\n\nStep 5: We can try k = 4: 12(4) + 1 = 49, which is divisible by 7.\n\nStep 6: Since 49 is the smallest value of 12k + 1 that is divisible by 7, we can conclude that Rosa's age is 49.\n\nThe answer is \\boxed{49}.",
+  "boxed_answers": [
+    "49"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.595410346984863,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "49",
+    "predicted_normalized": "49",
+    "gt_normalized": "49"
+  },
+  "error": null
+}

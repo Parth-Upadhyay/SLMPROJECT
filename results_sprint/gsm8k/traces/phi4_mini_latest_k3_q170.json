@@ -1,0 +1,25 @@
+{
+  "sample_id": 170,
+  "dataset": "gsm8k",
+  "question": "The marching band is ordering new uniforms. Each uniform comes with a hat that costs $25, a jacket that costs three times as much as the hat, and pants that cost the average of the costs of the hat and jacket. How much does each uniform cost total?",
+  "ground_truth": "150",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the costs step by step.\n\n1. The cost of the hat is $25.\n\n2. The cost of the jacket is three times the cost of the hat.\n   - Cost of the jacket = 3 * $25 = $75\n\n3. The cost of the pants is the average of the costs of the hat and jacket.\n   - Average cost = (Cost of the hat + Cost of the jacket) / 2\n   - Average cost = ($25 + $75) / 2 = $100 / 2 = $50\n\n4. Now, we add up all the costs to find the total cost of each uniform.\n   - Total cost = Cost of the hat + Cost of the jacket + Cost of the pants\n   - Total cost = $25 + $75 + $50 = $150\n\nThe total cost of each uniform is \\boxed{150}.",
+  "boxed_answers": [
+    "150",
+    "150"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.280816793441772,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "150",
+    "ground_truth_clean": "150"
+  },
+  "error": null
+}

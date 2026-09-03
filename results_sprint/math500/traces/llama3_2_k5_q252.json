@@ -1,0 +1,26 @@
+{
+  "sample_id": 252,
+  "dataset": "math500",
+  "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+  "ground_truth": "81",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Solution: We need to find the maximum value of the expression $4(x + 7)(2 - x)$. To do this, we can expand the expression using the distributive property.\n\nStep 1: Expand the expression: $4(x + 7)(2 - x) = 4(2x + 14 - x^2 - 7x) = 4(-x^2 - 5x + 14)$\n\nStep 2: Simplify the expression: $-4x^2 - 20x + 56$\n\nStep 3: To find the maximum value, we need to find the critical points of the expression. Take the derivative with respect to x and set it equal to 0.\n\nStep 4: $d(-4x^2 - 20x + 56)/dx = -8x - 20 = 0$\n\nStep 5: Solve for x: $-8x = 20$\n\nStep 6: $x = -20/8 = -5/2$\n\nStep 7: To verify that this is a maximum, we can take the second derivative.\n\nStep 8: $d(-8x - 20)/dx = -8$\n\nStep 9: Since the second derivative is negative, $x = -5/2$ is a maximum.\n\nStep 10: Plug in $x = -5/2$ into the original expression to find the maximum value.\n\nStep 11: $4((-5/2) + 7)(2 - (-5/2)) = 4(-5/2 + 7)(9/2) = 4(1/2)(9/2) = 4(9/4) = 9$\n\nThe answer is \\boxed{9}",
+  "boxed_answers": [
+    "9",
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.85326337814331,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

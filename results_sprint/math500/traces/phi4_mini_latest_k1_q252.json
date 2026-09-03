@@ -1,0 +1,15 @@
+{
+  "sample_id": 252,
+  "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+  "predicted_answer": "We start by expanding the given expression,\n\\[4(x + 7)(2 - x) = 4(2x - x^2 + 14 - 7x) = 4(-x^2 + x + 14).\\]\nWe want to find the maximum value of this expression over all real numbers $x$.\nSince $-x^2$ is a downward-opening parabola, the maximum value occurs at the vertex.\nThe $x$-coordinate of the vertex of a parabola in the form $ax^2 + bx + c$ is given by $-\\frac{b}{2a}$.\nIn this case, $a = -1$ and $b = 1$, so the $x$-coordinate of the vertex is $-\\frac{1}{2(-1)} = \\frac{1}{2}$.\nPlugging this value back into the expression, we get\n\\[4(-\\left(\\frac{1}{2}\\right)^2 + \\frac{1}{2} + 14) = 4\\left(-\\frac{1}{4} + \\frac{1}{2} + 14\\right) = 4\\left(\\frac{1}{4} + 14\\right) = 4\\left(\\frac{57}{4}\\right) = \\boxed{57}.\\]\nThe answer is: 57",
+  "boxed_answer": "57",
+  "ground_truth": "81",
+  "correct": false,
+  "latency_seconds": 16.51092219352722,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

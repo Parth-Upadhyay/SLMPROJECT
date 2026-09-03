@@ -1,0 +1,29 @@
+{
+  "sample_id": 453,
+  "dataset": "math500",
+  "question": "The 7th and 8th grades have enrollments of 520 and 650 respectively. The two grades have a total of 18 representatives on the Student Council. How many representatives should the 8th grade have if there is to be a fair representation of the two grades?",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we need to first determine the total enrollment for both grades combined:\n\nTotal Enrollment = 7th Grade + 8th Grade\nTotal Enrollment = 520 + 650\nTotal Enrollment = 1170\n\nNow, we will calculate the ratio of each grade's enrollment to the total enrollment:\n\n7th Grade Ratio = 520 / 1170 \u2248 0.4444\n8th Grade Ratio = 650 / 1170 \u2248 0.5556\n\nTo ensure fair representation, the number of representatives from each grade should correspond to their ratio of the total enrollment. So, we multiply the total number of representatives (18) by each grade's ratio:\n\n7th Grade Representatives = 18 * 0.4444 \u2248 8\n8th Grade Representatives = 18 * 0.5556 \u2248 10\n\nSince we can't have fractions of a representative, we should round the numbers to the nearest whole number. In this case, the 7th grade would get 8 representatives, and the 8th grade would get 10 representatives.\n\nThe answer is \\boxed{10}\n\nNote: In this case, rounding was used to maintain fairness as we cannot have a fraction of a representative. However, this rounding may slightly distort the exact ratio of representation.\n\nNote: In a more rigorous approach, the number of representatives for each grade would need to be a whole number. In the original problem, they should be rounded to the nearest whole number to maintain fairness:\n\n7th Grade Representatives \u2248 8\n8th Grade Representatives \u2248 10\n\nSo, it would be fair for the 8th grade to have 10 representatives, which is the nearest whole number to the calculated ratio.\n\nThe answer is \\boxed{10}\n\n",
+  "boxed_answers": [
+    "8,10",
+    "-65",
+    "10",
+    "10",
+    "10"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 147.57950520515442,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

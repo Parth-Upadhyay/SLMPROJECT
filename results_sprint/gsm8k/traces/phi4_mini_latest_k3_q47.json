@@ -1,0 +1,25 @@
+{
+  "sample_id": 47,
+  "dataset": "gsm8k",
+  "question": "John buys twice as many red ties as blue ties.  The red ties cost 50% more than blue ties.  He spent $200 on blue ties that cost $40 each. How much did he spend on ties?",
+  "ground_truth": "800",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step and solve it.\n\nFirst, determine how many blue ties John bought:\n- John spent $200 on blue ties.\n- Each blue tie costs $40.\n\nNumber of blue ties = Total amount spent on blue ties / Cost per blue tie\nNumber of blue ties = $200 / $40 = 5 blue ties\n\nNext, determine how many red ties John bought:\n- John buys twice as many red ties as blue ties.\n- Number of red ties = 2 * Number of blue ties = 2 * 5 = 10 red ties\n\nNow, find out how much each red tie costs:\n- Each red tie costs 50% more than each blue tie.\n- Original cost of a blue tie = $40.\n- Cost increase = 50% of $40 = 0.50 * $40 = $20.\n- Cost per red tie = $40 + $20 = $60.\n\nCalculate the total amount John spent on red ties:\n- Total spent on red ties = Number of red ties * Cost per red tie\n- Total spent on red ties = 10 * $60 = $600.\n\nFinally, find the total amount John spent on ties:\n- Total amount spent = Total spent on blue ties + Total spent on red ties\n- Total amount spent = $200 + $600 = $800.\n\nThe total amount John spent on ties is \\boxed{$800}.",
+  "boxed_answers": [
+    "$800",
+    "800"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.308573007583618,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "800",
+    "ground_truth_clean": "800"
+  },
+  "error": null
+}

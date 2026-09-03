@@ -1,0 +1,25 @@
+{
+  "sample_id": 401,
+  "dataset": "math500",
+  "question": "Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]",
+  "ground_truth": "\\frac{13}{4}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $|z| = 1.$  We can write $z$ in polar form as $z = e^{i\\theta}$ for some $\\theta.$\n\nStep 1: We can rewrite $|1 + z| + |1 - z + z^2|$ as $|1 + e^{i\\theta}| + |1 - e^{i\\theta} + e^{2i\\theta}|.$\n\nStep 2: Using the fact that $|e^{i\\theta}| = 1,$ we can simplify the expression to $|1 + e^{i\\theta}| + |1 - e^{i\\theta} + e^{2i\\theta}| = |1 + e^{i\\theta}| + |e^{i\\theta} + e^{2i\\theta}|.$\n\nStep 3: We can further simplify the expression to $|1 + e^{i\\theta}| + |e^{i\\theta} + e^{2i\\theta}| = |1 + e^{i\\theta}| + |e^{i\\theta}(1 + e^{i\\theta})|.$\n\nStep 4: Since $|e^{i\\theta}| = 1,$ we can simplify the expression to $|1 + e^{i\\theta}| + |1 + e^{i\\theta}| = 2|1 + e^{i\\theta}|.$\n\nStep 5: We can rewrite $|1 + e^{i\\theta}|$ as $\\sqrt{(1 + \\cos\\theta)^2 + \\sin^2\\theta}.$\n\nStep 6: Simplifying further, we get $\\sqrt{1 + 2\\cos\\theta + \\cos^2\\theta + \\sin^2\\theta} = \\sqrt{2 + 2\\cos\\theta}.$\n\nStep 7: Using the fact that $2\\cos^2\\theta + 2\\sin^2\\theta = 2,$ we can simplify the expression to $\\sqrt{2(1 + \\cos\\theta)}.$\n\nStep 8: Since $-1 \\leq \\cos\\theta \\leq 1,$ we have $0 \\leq 1 + \\cos\\theta \\leq 2.$\n\nStep 9: Therefore, we have $0 \\leq \\sqrt{2(1 + \\cos\\theta)} \\leq \\sqrt{2 \\cdot 2} = 2.$\n\nStep 10: The maximum value of $|1 + z| + |1 - z + z^2|$ is therefore $2 \\cdot 2 = \\boxed{4}.$",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.066537857055664,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "\\frac{13}{4}"
+  },
+  "error": null
+}

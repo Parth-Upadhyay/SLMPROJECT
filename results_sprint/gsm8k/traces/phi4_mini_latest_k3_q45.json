@@ -1,0 +1,25 @@
+{
+  "sample_id": 45,
+  "dataset": "gsm8k",
+  "question": "Meredith is a freelance blogger who writes about health topics and submits to clients each day as her permanent job. A blog article takes an average of 4 hours to research and write about. Last week, she wrote 5 articles on Monday and  2/5 times more articles on Tuesday than on Monday. On Wednesday, she wrote twice the number of articles she wrote on Tuesday. Calculate the total number of hours she spent writing articles in the three days.",
+  "ground_truth": "104",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To calculate the total number of hours Meredith spent writing articles over the three days, we need to break down the problem step by step.\n\n1. **Articles written on Monday:**\n   - Meredith wrote 5 articles on Monday.\n   - Time spent per article = 4 hours.\n   - Total hours spent on Monday = 5 articles * 4 hours/article = 20 hours.\n\n2. **Articles written on Tuesday:**\n   - She wrote 2/5 times more articles on Tuesday than on Monday.\n   - Number of articles on Tuesday = 5 articles + (2/5 * 5 articles) = 5 + 2 = 7 articles.\n   - Total hours spent on Tuesday = 7 articles * 4 hours/article = 28 hours.\n\n3. **Articles written on Wednesday:**\n   - She wrote twice the number of articles she wrote on Tuesday.\n   - Number of articles on Wednesday = 2 * 7 articles = 14 articles.\n   - Total hours spent on Wednesday = 14 articles * 4 hours/article = 56 hours.\n\nFinally, we sum up the total hours spent on all three days:\n- Total hours spent = 20 hours (Monday) + 28 hours (Tuesday) + 56 hours (Wednesday) = 104 hours.\n\nThe answer is \\boxed{104}.",
+  "boxed_answers": [
+    "104",
+    "104"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.61080265045166,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "104",
+    "ground_truth_clean": "104"
+  },
+  "error": null
+}

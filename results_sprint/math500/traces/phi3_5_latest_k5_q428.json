@@ -1,0 +1,29 @@
+{
+  "sample_id": 428,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nWe can solve this problem using the Cauchy-Schwarz Inequality. The inequality states that for any real numbers $x_1, x_2, \\dots, x_n$ and $y_1, y_2, \\dots, y_n$, we have\n\n\\[(x_1 y_1 + x_2 y_2 + \\dots + x_n y_n)^2 \\le (x_1^2 + x_2^2 + \\dots + x_n^2)(y_1^2 + y_2^2 + \\dots + y_n^2).\\]\n\nIn our case, let $x_1 = \\frac{1}{\\sqrt{a}}, x_2 = \\frac{1}{\\sqrt{b}}, x_3 = 2\\sqrt{c}, x_4 = 4\\sqrt{d}$, and $y_1 = \\sqrt{a}, y_2 = \\sqrt{b}, y_3 = \\frac{1}{2}, y_4 = \\frac{1}{4}$.\n\nApplying the inequality, we get\n\n\\[\\left(\\frac{1}{\\sqrt{a}} \\cdot \\sqrt{a} + \\frac{1}{\\sqrt{b}} \\cdot \\sqrt{b} + 2\\sqrt{c} \\cdot \\frac{1}{2} + 4\\sqrt{d} \\cdot \\frac{1}{4}\\right)^2 \\le \\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right)(a + b + 2c + 4d).\\]\n\nSimplifying the left side, we get\n\n\\[(1 + 1 + 1 + 1)^2 = 4^2 = 16.\\]\n\nSince $a + b + c + d = 1$, we have $a + b + 2c + 4d = 1 + 2c + 4d = 1$.\n\nTherefore,\n\n\\[16 \\le \\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right)(1).\\]\n\nThus,\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} \\ge 16.\\]\n\nEquality occurs when $\\frac{1}{\\sqrt{a}} = \\frac{1}{\\sqrt{b}} = \\frac{1}{2} = \\frac{1}{\\sqrt{c}} = 2 = \\frac{1}{4} = \\frac{1}{\\sqrt{d}}$.\n\nSolving these equations, we get $a = b = c = \\frac{1}{4}$ and $d = 1 - a - b - c = \\frac{1}{2}$.\n\nThus, the minimum value of the expression is $\\boxed{16}$.\nThe answer is: 16\nWait, let me double check this.\nUpon reevaluating your solution, it appears there is a mistake in the final part of the reasoning. The mistake lies in the misunderstanding of when equality occurs in the Cauchy-Schwarz Inequality. Here's the correct approach:\n\nLet's reapply the Cauchy-Schwarz Inequality with the correct understanding:\n\nLet $x_1 = \\frac{1}{\\sqrt{a}}$, $x_2 = \\frac{1}{\\sqrt{b}}$, $x_3 = \\frac{2}{\\sqrt{c}}$, $x_4 = \\frac{4}{\\sqrt{d}}$.\n\nWe can rewrite the terms of the expression $\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}$ as $\\left(\\frac{1}{\\sqrt{a}}\\right)^2 + \\left(\\frac{1}{\\sqrt{b}}\\right)^2 + 2\\left(\\frac{2}{\\sqrt{c}}\\right)^2 + 2\\left(\\frac{4}{\\sqrt{d}}\\right)^2$.\n\nNow, applying the Cauchy-Schwarz Inequality, we have:\n\n\\[\\left(\\left(\\frac{1}{\\sqrt{a}}\\right)^2 + \\left(\\frac{1}{\\sqrt{b}}\\right)^2 + 2\\left(\\frac{2}{\\sqrt{c}}\\right)^2 + 2\\left(\\frac{4}{\\sqrt{d}}\\right)^2\\right)(a + b + 2c + 4d) \\ge (1 + 1 + 4 + 16)^2 = 24^2 = 576.\\]\n\nSince $a + b + c + d = 1$, we have $a + b + 2c + 4d = 1 + c + 4d = 1$.\n\nThus,\n\n\\[576 \\ge \\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\right)(1).\\]\n\nTherefore,\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} \\ge",
+  "boxed_answers": [
+    "16",
+    "\\sqrt{12} + 2(\\frac{2}{c} + \\frac{8}{d})",
+    "8",
+    "+\\infty",
+    "\\frac{16}{17}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 464.24964427948,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

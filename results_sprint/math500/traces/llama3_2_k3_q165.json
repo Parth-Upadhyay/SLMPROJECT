@@ -1,0 +1,27 @@
+{
+  "sample_id": 165,
+  "dataset": "math500",
+  "question": "A bookcase has 3 shelves with a total of 24 books. The top shelf has 8 mystery books. The middle shelf has 10 math books. The bottom shelf has 6 science books. Two books are now taken off each shelf. What fraction of the books remaining on the three shelves are math books? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{4}{9}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: A bookcase has 3 shelves with a total of 24 books. The top shelf has 8 mystery books. The middle shelf has 10 math books. The bottom shelf has 6 science books. Two books are now taken off each shelf. What fraction of the books remaining on the three shelves are math books? Express your answer as a common fraction.\n\nSolution: \n\nStep 1: Calculate the total number of books initially.\nTotal number of books = 8 (mystery) + 10 (math) + 6 (science) = 24\n\nStep 2: Calculate the number of books taken off.\nBooks taken off = 2 * 3 = 6\n\nStep 3: Calculate the total number of books remaining after removing 6 books.\nRemaining books = Total number of books - Books taken off\nRemaining books = 24 - 6 = 18\n\nStep 4: Calculate the number of math books remaining.\nRemaining math books = 10 (initial) - 2 = 8\n\nStep 5: Calculate the fraction of the remaining books that are math books.\nFraction = Remaining math books / Remaining books\nFraction = 8 / 18\n\nStep 6: Simplify the fraction.\nFraction = 8 / 18 = 4 / 9\n\nThe answer is \\boxed{\\frac{4}{9}}",
+  "boxed_answers": [
+    "\\frac{5}{9}",
+    "\\frac{4}{9}",
+    "4/9"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 28.86927366256714,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{4}{9}",
+    "predicted_normalized": "\\frac{4}{9}",
+    "gt_normalized": "\\frac{4}{9}"
+  },
+  "error": null
+}

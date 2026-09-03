@@ -1,0 +1,25 @@
+{
+  "sample_id": 423,
+  "dataset": "math500",
+  "question": "What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?",
+  "ground_truth": "1440",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find an integer \\( x \\) that satisfies the following conditions:\n\n1. \\( x \\equiv 5 \\pmod{7} \\)\n2. \\( x \\equiv 10 \\pmod{11} \\)\n3. \\( x \\equiv 10 \\pmod{13} \\)\n\nWe are looking for the largest integer less than 2010 that meets these conditions.\n\nFirst, let's rewrite the congruences in a more convenient form:\n\n1. \\( x = 7k + 5 \\) for some integer \\( k \\)\n2. \\( x = 11m + 10 \\) for some integer \\( m \\)\n3. \\( x = 13n + 10 \\) for some integer \\( n \\)\n\nSince \\( x \\equiv 10 \\pmod{11} \\) and \\( x \\equiv 10 \\pmod{13} \\), we can combine these two congruences into one:\n\n\\[ x \\equiv 10 \\pmod{143} \\]\n\nbecause \\( 11 \\times 13 = 143 \\).\n\nNow we have two congruences to solve simultaneously:\n\n1. \\( x \\equiv 5 \\pmod{7} \\)\n2. \\( x \\equiv 10 \\pmod{143} \\)\n\nWe can express \\( x \\) in terms of the first congruence:\n\n\\[ x = 7k + 5 \\]\n\nSubstitute this into the second congruence:\n\n\\[ 7k + 5 \\equiv 10 \\pmod{143} \\]\n\nSubtract 5 from both sides:\n\n\\[ 7k \\equiv 5 \\pmod{143} \\]\n\nTo solve for \\( k \\), we need to find the multiplicative inverse of 7 modulo 143. We can use the Extended Euclidean Algorithm to find this inverse.\n\nUsing the Extended Euclidean Algorithm:\n\n1. \\( 143 = 20 \\times 7 + 3 \\)\n2. \\( 7 = 2 \\times 3 + 1 \\)\n3. \\( 3 = 3 \\times 1 + 0 \\)\n\nRewriting the equations:\n\n1. \\( 1 = 7 - 2 \\times 3 \\)\n2. \\( 3 = 143 - 20 \\times 7 \\)\n\nSubstitute back:\n\n\\[ 1 = 7 - 2(143 - 20 \\times 7) \\]\n\\[ 1 = 7 - 2 \\times 143 + 40 \\times 7 \\]\n\\[ 1 = 41 \\times 7 - 2 \\times 143 \\]\n\nThus, the multiplicative inverse of 7 modulo 143 is 41.\n\nNow multiply both sides of \\( 7k \\equiv 5 \\pmod{143} \\) by 41:\n\n\\[ k \\equiv 5 \\times 41 \\pmod{143} \\]\n\\[ k \\equiv 205 \\pmod{143} \\]\n\\[ k \\equiv 62 \\pmod{143} \\]\n\nSo, \\( k = 143m + 62 \\) for some integer \\( m \\).\n\nSubstitute back into \\( x = 7k + 5 \\):\n\n\\[ x = 7(143m + 62) + 5 \\]\n\\[ x = 1001m + 434 + 5 \\]\n\\[ x = 1001m + 439 \\]\n\nWe want the largest \\( x \\) less than 2010:\n\n\\[ 1001m + 439 < 2010 \\]\n\\[ 1001m < 1571 \\]\n\\[ m < 1.565 \\]\n\nThe largest integer \\( m \\) is 1.\n\nSo,\n\n\\[ x = 1001 \\times 1 + 439 = 1440 \\]\n\nTherefore, the largest integer less than 2010 that satisfies all the given conditions is:\n\n\\[\n\\boxed{1440}\n\\]",
+  "boxed_answers": [
+    "1440"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 47.48001956939697,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1440",
+    "predicted_normalized": "1440",
+    "gt_normalized": "1440"
+  },
+  "error": null
+}

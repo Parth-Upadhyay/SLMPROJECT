@@ -1,0 +1,21 @@
+{
+  "sample_id": 323,
+  "question": "Four points, $A$, $B$, $C$, and $D$, are chosen randomly and independently on the circumference of a circle. What is the probability that segments $AB$ and $CD$ intersect?",
+  "predicted_answer": "\nThis is a more complex problem. Here's a step-by-step solution:\n\nStep 1: Understand the problem:\nThe probability question is asking for the likelihood that two random segments (AB and CD) drawn from the circumference of a circle will intersect.\n\nStep 2: Consider the circle and its properties:\nA circle has 360 degrees. When we choose a point, the next point must be chosen from the remaining part of the circle. This means the next point falls within the remaining angle at the center of the circle.\n\nStep 3: Break down the problem into cases:\n- Case 1: The angle between A and B is less than 120 degrees.\n- Case 2: The angle between A and B is exactly 120 degrees.\n- Case 3: The angle between A and B is more than 120 degrees.\n\nFor each case, calculate the probability of intersection separately.\n\nStep 4: Case 1:\nIf the angle between A and B is less than 120 degrees, there will be at least one other point that C and D can fall on such that they will intersect with AB. The probability for this case is the ratio of the range (less than 120 degrees) to the total range (360 degrees), which is less than 120/360 = 1/3.\n\nStep 5: Case 2:\nIf the angle between A and B is exactly 120 degrees, the remaining range for C and D to intersect AB is exactly 120 degrees. The probability for this case is 120/360 = 1/3.\n\nStep 6: Case 3:\nIf the angle between A and B is more than 120 degrees, there won't be any room for C and D to intersect AB. The probability for this case is 1/3.\n\nStep 7: Combine the probabilities:\nTo find the total probability of intersection, we sum the probabilities of the three cases. However, as these cases are mutually exclusive (only one can happen at a time), we must find the complement of the sum of the probabilities of cases 1 and 3.\n\nP(intersection) = 1 - (P(case 1) + P(case 3))\n= 1 - ((1/3) + (1/3))\n= 1 - (2/3)\n= 1/3\n\nThe probability that segments AB and CD intersect is 1/3.\n\nThe answer is \\boxed{\\frac{1}{3}}\n\nNote: This solution is simplified and doesn't involve integrals or detailed combinatorial reasoning. A more rigorous approach would involve considering the possible distributions of points along the circle and calculating intersection probabilities for each distinct distribution. The final result, however, will generally converge to 1/3 due to symmetry and uniform distribution of points.\n\nThe answer is: \\frac{1}{3}",
+  "ground_truth": "\\frac{1}{3}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1}{16}",
+    "\\frac{1}{3}",
+    "\\frac{1}{3}"
+  ],
+  "latency_seconds": 83.09427618980408
+}

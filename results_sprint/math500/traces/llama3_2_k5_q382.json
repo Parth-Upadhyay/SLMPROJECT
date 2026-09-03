@@ -1,0 +1,29 @@
+{
+  "sample_id": 382,
+  "dataset": "math500",
+  "question": "A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\n[asy]\nunitsize(1 cm);\n\nfilldraw((0,0)--(3,0)--(3,2)--(0,2)--cycle,lightgreen);\ndraw((0,0)--(3,0),linewidth(2*bp));\ndraw((0,2)--(3,2),linewidth(2*bp));\ndraw(arc((3,1),1,-90,90),linewidth(2*bp));\ndraw(arc((0,1),1,90,270),linewidth(2*bp));\n[/asy]",
+  "ground_truth": "\\frac{20000}{\\pi}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- Question: A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\nSolution: We need to express the area of the field in terms of one variable, so we can use calculus to find the maximum area.\n\nLet's call the width of the track w and the length of the field l.  Then the length of the track is l + 2w, and the area of the field is given by A(l,w) = l * (l + 2w - 2w) = l^2\n\nStep 1: The length of the track is 400 meters.  Since the track consists of two edges of the field, and two semicircles, we know that 2l + 2piw = 400\nStep 2: We can solve for l in terms of w: l = 200 - piw\n\nThe answer is \\boxed{200^2}\nWait, let me double check this.---Question: A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\nSolution: We need to express the area of the field in terms of one variable, so we can use calculus to find the maximum area.\n\nLet's call the width of the track w and the length of the field l.  Then the length of the track is l + 2w, and the area of the field is given by A(l,w) = l * (l + 2w - 2w) = l^2\n\nStep 1: The length of the track is 400 meters.  Since the track consists of two edges of the field, and two semicircles, we know that 2l + 2piw = 400\nStep 2: We can solve for l in terms of w: l = 200 - piw\n\nStep 3: Substitute this expression for l into the area equation: A(l,w) = (200 - piw)^2\n\nStep 4: To find the maximum area, we need to find the critical points of A(l,w).  We can do this by taking the partial derivatives of A with respect to l and w, and setting them equal to zero.\n\nStep 5: The partial derivative of A with respect to l is: dA/dl = 2(200 - piw)(-pi)\nStep 6: The partial derivative of A with respect to w is: dA/dw = 2(200 - piw)(-pi)\nStep 7: Setting both partial derivatives equal to zero, we get: 2(200 - piw)(-pi) = 0\nStep 8: Since -pi is never equal to zero, we must have 200 - piw = 0\nStep 9: Solving for w, we get: w = 200/pi\n\nStep 10: Substitute this value of w back into the expression for l: l = 200 - pi(200/pi) = 200 - 200 = 0\n\nStep 11: However, this value of l is not valid, since it would result in a negative width.  Therefore, we must check the endpoints of the domain.\n\nStep 12: The domain of the function A(l",
+  "boxed_answers": [
+    "200^2",
+    "796.67",
+    "10000",
+    "80000/(1 + \u03c0/2)^2",
+    "---"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 76.87212896347046,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "200^2",
+    "predicted_normalized": "200^2",
+    "gt_normalized": "\\frac{20000}{\\pi}"
+  },
+  "error": null
+}

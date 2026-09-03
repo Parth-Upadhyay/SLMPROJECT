@@ -1,0 +1,20 @@
+{
+  "sample_id": 115,
+  "question": "Determine the number of ways to arrange the letters of the word ELLIPSE.",
+  "predicted_answer": "To determine the number of ways to arrange the letters of the word \"ELLIPSE\", we must account for the repetition of letters. The word \"ELLIPSE\" consists of 7 letters with the following frequencies of each letter:\n\n- E: 2 times\n- L: 2 times\n- I: 1 time\n- P: 1 time\n- S: 1 time\n\nThe formula for the number of distinct arrangements (permutations) of a multiset is given by:\n\n\\[ P = \\frac{n!}{n_1! \\cdot n_2! \\cdot \\ldots \\cdot n_k!} \\]\n\nwhere:\n- \\( n \\) is the total number of items to arrange,\n- \\( n_1, n_2, \\ldots, n_k \\) are the frequencies of each distinct item.\n\nIn this case:\n- Total letters (n) = 7\n- Frequencies: \\( E = 2 \\), \\( L = 2 \\), \\( I = 1 \\), \\( P = 1 \\), \\( S = 1 \\)\n\nSubstitute these values into the formula:\n\n\\[ P = \\frac{7!}{2! \\cdot 2! \\cdot 1! \\cdot 1! \\cdot 1!} \\]\n\nFirst, compute the factorial values:\n\n- \\( 7! = 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 5040 \\)\n- \\( 2! = 2 \\times 1 = 2 \\)\n- \\( 1! = 1 \\)\n\nSo,\n\n\\[ P = \\frac{5040}{2 \\times 2 \\times 1 \\times 1 \\times 1} = \\frac{5040}{4} = 1260 \\]\n\nThe number of ways to arrange the letters of the word \"ELLIPSE\" is \\boxed{1260}.",
+  "ground_truth": "1260",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1260",
+    "1260"
+  ],
+  "latency_seconds": 45.6975417137146
+}

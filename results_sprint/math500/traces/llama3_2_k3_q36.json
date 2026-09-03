@@ -1,0 +1,27 @@
+{
+  "sample_id": 36,
+  "dataset": "math500",
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "ground_truth": "3, 5, 7",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to solve for x in the given equation $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$\n\nStep 1: Expand the equation $(x - 3)^3 + (x -7)^3 = (2x - 10)^3$ using the binomial theorem.\n\n$(x - 3)^3 + (x -7)^3 = x^3 - 9x^2 + 27x - 27 + x^3 - 21x^2 + 147x - 343$\n\nStep 2: Combine like terms on the left side of the equation.\n\n$2x^3 - 30x^2 + 174x - 370 = (2x - 10)^3$\n\nStep 3: Expand the right side of the equation $(2x - 10)^3$ using the binomial theorem.\n\n$2x - 10 = (2x)^3 - 3(2x)^2(10) + 3(2x)(10)^2 - 10^3$\n\n$8x^3 - 120x^2 + 900x - 1000$\n\nStep 4: Set the left side of the equation equal to the expanded right side of the equation.\n\n$2x^3 - 30x^2 + 174x - 370 = 8x^3 - 120x^2 + 900x - 1000$\n\nStep 5: Subtract $2x^3 - 30x^2 + 174x - 370$ from both sides of the equation.\n\n$0 = 6x^3 - 90x^2 + 726x - 630$\n\nStep 6: Divide both sides of the equation by 6.\n\n$0 = x^3 - 15x^2 + 121x - 105$\n\nStep 7: Factor the cubic polynomial.\n\n$0 = (x - 5)(x^2 - 10x + 21)$\n\nStep 8: Solve for x using the quadratic formula.\n\n$x^2 - 10x + 21 = 0$\n\n$x = \\frac{10 \\pm \\sqrt{100 - 84}}{2}$\n\n$x = \\frac{10 \\pm \\sqrt{16}}{2}$\n\n$x = \\frac{10 \\pm 4}{2}$\n\n$x = 5$ or $x = \\frac{10 - 4}{2}$\n\n$x = 5$ or $x = 3$\n\nSince $(x - 5)(x^2 - 10x + 21) = 0$, $x = 5$ is a solution to the original equation.\n\nStep 9: Verify that $x = 5$ is a solution to the original equation.\n\n$(5 - 3)^3 + (5 -7)^3 = (2(5) - 10)^3$\n\n$2^3 + (-2)^3 = 0^3$\n\n$8 + (-8) = 0$\n\n$0 = 0$\n\nThe solution $x = 5$ satisfies the original equation.\n\nSince $x = 3$ does not satisfy the original equation, it is not a solution.\n\nStep 10: Solve for x using the quadratic formula for $x^2 - 10x + 21 = 0$.\n\nSince $x^2 - 10x + 21 = (x - 5)(x - 3) + (x - 5) = (x - 3)(x - 5) + (x - 5)$, $x^2 - 10x + 21$ can be factored as $(x - 5)(x - 3) + (x - 5)$. We see that both $(x - 3)$ and $(x - 5)$ are solutions to $(x - 3)^3 + (x -7)^3 = (2x - 10)^3$.\n\nSo the solutions to $(x - 3)^3 + (x -7)^3 = (2x - 10)^3$ are $x = 5$ and $x = 3$.\n\nThe final answer is \\boxed{5, 3}.\nWait, let me double check this.To verify that $x = 3$ is indeed a solution, we can substitute it into the original equation:\n\n$$(3 - 3)^3 + (3 -7)^3 = (2(3) - 10)^3$$\n\n$$(0)^3 + (-4)^3 = (-4)^3$$\n\n$$0 - 64 = -64$$\n\n$$-64 = -64$$\n\nThe solution $x = 3$ satisfies the original equation.\n\nSince both $x = 3$ and $x = 5$ are solutions to the original equation, the final answer is \\boxed{5, 3}.",
+  "boxed_answers": [
+    "5, 3",
+    "5",
+    "5, \\sqrt{\\frac{51}{4}}, -\\sqrt{\\frac{51}{4}}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 77.08915185928345,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5, 3",
+    "predicted_normalized": "5, 3",
+    "gt_normalized": "3, 5, 7"
+  },
+  "error": null
+}

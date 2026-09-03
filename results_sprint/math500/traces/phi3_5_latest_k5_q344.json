@@ -1,0 +1,26 @@
+{
+  "sample_id": 344,
+  "dataset": "math500",
+  "question": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous.",
+  "ground_truth": "5",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nFor the graph of the function to be continuous, the two pieces of the piecewise function must meet at \\(n=a\\). This means the value of \\(f(n)\\) from the first case must be equal to the value from the second case when \\(n=a\\). \n\nStep 1: Set up the equation:\n4a + 3 = 7a - 12\n\nStep 2: Solve for a:\nSubtract 4a from both sides:\n3 = 3a - 12\n\nAdd 12 to both sides:\n15 = 3a\n\nDivide by 3:\na = 5\n\nThe graph of the function will be continuous at \\(n=5\\).\n\nThe answer is \\boxed{5}\n\n\n",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.43088459968567,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 154,
+  "dataset": "math500",
+  "question": "A gecko is in a room that is 12 feet long, 10 feet wide and 8 feet tall. The gecko is currently on a side wall ($10^{\\prime}$ by $8^{\\prime}$), one foot from the ceiling and one foot from the back wall ($12^{\\prime}$ by $8^{\\prime}$). The gecko spots a fly on the opposite side wall, one foot from the floor and one foot from the front wall. What is the length of the shortest path the gecko can take to reach the fly assuming that it does not jump and can only walk across the ceiling and the walls? Express your answer in simplest radical form.",
+  "ground_truth": "2\\sqrt{113}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The room is 12 feet long, 10 feet wide, and 8 feet tall. We will break this problem into steps.\n\nStep 1: Find the length of the shortest path the gecko can take to reach the fly across the ceiling.\nThe gecko can walk 8 feet across the ceiling to reach the fly.\n\nStep 2: Find the length of the shortest path the gecko can take to reach the fly across the walls.\nTo do this, we will draw a diagram and identify a right triangle with one leg of length 8 feet (the distance between the gecko's initial and final positions on the ceiling) and the hypotenuse of length x (the shortest path the gecko can take to reach the fly).\nWe will also draw the height of the room, which is 8 feet. We will also draw the distance between the gecko's initial and final positions on the wall, which is 12 - 1 - 1 = 10 feet.\nLet's call the distance between the gecko's initial and final positions on the wall 'y'. Using the Pythagorean theorem, we have $y^2=x^2+(8)^2$.\n\nStep 3: Find the distance 'y'.\nWe will also draw a right triangle with one leg of length 10 feet and the hypotenuse of length 12 feet. The other leg of this right triangle will have the length of 'y'. Using the Pythagorean theorem, we have $y^2=10^2+12^2 = 100 + 144 = 244$.\n$y=\\sqrt{244} = 2\\sqrt{61}$.\n\nStep 4: Now we can solve for 'x'. \nWe have $y^2=x^2+8^2 = (2\\sqrt{61})^2+x^2= 244+x^2$.\n$x^2= 244- 244 = 0$. Thus, $x = \\sqrt{0}$, which simplifies to $x = 0$. \n\nHowever, we know that x cannot be 0, so this is an error in our solution. \n\nWe can try a different approach.\n\nStep 1: Find the distance the gecko needs to walk to reach the other side of the ceiling.\nThis distance is 8 feet.\n\nStep 2: Find the distance the gecko needs to walk to reach the other side of the wall.\nThis distance is 10 feet.\n\nStep 3: Find the length of the shortest path the gecko can take to reach the fly.\nTo do this, we will draw a right triangle with one leg of length 8 feet (the distance the gecko needs to walk to reach the other side of the ceiling) and the hypotenuse of length x (the shortest path the gecko can take to reach the fly).\nWe will also draw the distance between the gecko's initial and final positions on the wall, which is 12 feet.\nLet's call the distance between the gecko's initial and final positions on the ceiling 'z'. Using the Pythagorean theorem, we have $z^2=8^2+10^2=64+100=164$.\n$z = \\sqrt{164} = 2\\sqrt{41}$.\n\nStep 4: Now we can solve for x. \nWe have $x^2=(8+2\\sqrt{41})^2$. This is an expression we can evaluate.\n\nStep 5: Solve for x.\nUsing the binomial expansion, we have $x^2 = 64+16\\sqrt{41}+4\\cdot 41=64+16\\sqrt{41}+164= 64+16\\sqrt{41}+164$.\n\nStep 6: Solve for x.\n$x = \\sqrt{64+16\\sqrt{41}+164} = \\sqrt{228 + 16\\sqrt{41}}$\n\nThis is the answer.\n\nThe answer is \\boxed{\\sqrt{228 + 16\\sqrt{41}}}\nWait, let me double check this.--- ",
+  "boxed_answers": [
+    "\\sqrt{228 + 16\\sqrt{41}}",
+    "\\sqrt{244}",
+    "\\sqrt{145}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 54.09324049949646,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{228 + 16\\sqrt{41}}",
+    "predicted_normalized": "\\sqrt{228 + 16\\sqrt{41}}",
+    "gt_normalized": "2\\sqrt{113}"
+  },
+  "error": null
+}

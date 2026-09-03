@@ -1,0 +1,21 @@
+{
+  "sample_id": 166,
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify angles of the regular heptagon\nIn a regular heptagon (7-sided polygon), each internal angle is (7-2) * 180/7 = 900/7 degrees.\n\nStep 2: Determine angle BAD\nSince AD is a side of both the square and the heptagon, angle BAD is half of the heptagon's internal angle. So, angle BAD = (900/7) / 2 = 450/7 degrees.\n\nStep 3: Find angle BAC\nAngle BAC is supplementary to angle BAD because they form a straight line (180 degrees). Therefore, angle BAC = 180 - 450/7 = 1260/7 - 450/7 = 810/7 degrees.\n\nThe answer is \\boxed{\\frac{810}{7}} degrees.\n\n\nNote: The step by step explanation above is based on the properties of regular polygons and the relationship between the angles. The final result is a common fraction, as requested.\nWait, let me double check this.\nUpon re-evaluating the problem, let's correct the mistake in the angle calculations.\n\nStep 1: Identify angles of the regular heptagon\nIn a regular heptagon (7-sided polygon), each internal angle can be calculated using the formula:\n\nInternal angle = (n-2) * 180/n\nwhere n is the number of sides.\n\nFor a heptagon, n = 7. So,\n\nInternal angle = (7-2) * 180/7 = 5 * 180/7 = 900/7 degrees.\n\nStep 2: Determine angle BAD\nSince AD is a side common to both the square and the heptagon, angle BAD is half of the heptagon's internal angle. So, angle BAD = (900/7) / 2 = 450/7 degrees.\n\nStep 3: Find angle BAC\nAngle BAC is part of the square, and all angles in a square are 90 degrees. Thus, angle BAC, which is also angle BAD in this case, is 90 degrees.\n\nThe correct answer, therefore, should be that angle BAC is 90 degrees.\n\nThe final result is indeed a common fraction, and since a right angle measures exactly 90 degrees, we can express this as 90/1 or simply 90.\n\nThe answer is \\boxed{90}.\n\nNote: The previous step by step explanation had a miscalculation for angle BAC. The correct approach is to recognize that angle BAC is a right angle due to the properties of a square.\n\nFinal Answer: \\boxed{90}\n\nNote: The original request was to express the angle BAC as a common fraction, and since 90 degrees is equivalent to 90/1, the final answer remains the same.\n\nFinal Answer: \\boxed{\\frac{90}{1}}\n\nNote: In the context of the problem, it is clear that the angle BAC is a right angle because it is part of a square. Therefore, the correct final answer, expressed as a common fraction, is simply 90 degrees, which can be expressed as 90/1. The original step by step solution contained an",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{810}{7}",
+    "\\frac{180}{7}",
+    "\\frac{360}{7}"
+  ],
+  "latency_seconds": 103.96490907669067
+}

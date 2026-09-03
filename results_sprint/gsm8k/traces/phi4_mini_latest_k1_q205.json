@@ -1,0 +1,24 @@
+{
+  "sample_id": 205,
+  "dataset": "gsm8k",
+  "question": "Brinley is in Mr. Bert's math class. Mr. Bert gives six tests each semester. He allows the students to remove the lowest score from the average each semester. If Brinley has scores of 89, 71, 92, 100 and 86 on the first five tests, what score does she need on the sixth test to get an average of 93?",
+  "ground_truth": "98",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out what score Brinley needs on the sixth test to achieve an average of 93, we can follow these steps:\n\n1. First, we need to calculate the total score Brinley needs after removing the lowest score from the first five tests.\n2. Then, we will determine the score she needs on the sixth test to achieve this total.\n\nLet's start by removing the lowest score from the first five tests. The scores are 89, 71, 92, 100, and 86. The lowest score is 71.\n\nAfter removing 71, the remaining scores are 89, 92, 100, and 86.\n\nNext, we calculate the total score needed for an average of 93 over six tests:\n\\[ \\text{Total score needed} = 93 \\times 6 = 558 \\]\n\nNow, we sum the remaining scores:\n\\[ 89 + 92 + 100 + 86 = 367 \\]\n\nWe need to find the score Brinley needs on the sixth test (let's call it \\( x \\)) to achieve a total score of 558:\n\\[ 367 + x = 558 \\]\n\nSolving for \\( x \\):\n\\[ x = 558 - 367 = 191 \\]\n\nTherefore, Brinley needs to score \\(\\boxed{191}\\) on the sixth test to achieve an average of 93.",
+  "boxed_answers": [
+    "191"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.348257541656494,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "191",
+    "ground_truth_clean": "98"
+  },
+  "error": null
+}

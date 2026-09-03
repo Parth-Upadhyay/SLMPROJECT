@@ -1,0 +1,25 @@
+{
+  "sample_id": 288,
+  "dataset": "math500",
+  "question": "One line is defined by\n\\[\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}.\\]Another line is defined by\n\\[\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}.\\]These two lines are parallel.  Find the distance between these two lines.",
+  "ground_truth": "7",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the distance between the two lines, we need to find the shortest distance between them. Since the lines are parallel, we can find the distance between them by finding the distance between a point on one line and the other line.\n\nLet's find a point on the first line. We can do this by setting t = 0:\n\n\\[\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + 0 \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix}\\]\n\nSo, a point on the first line is (3, -10, 1).\n\nNow, let's find the direction vector of the first line, which is given by the vector multiplied by t:\n\n\\[\\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}\\]\n\nNext, let's find the direction vector of the second line, which is given by the vector multiplied by u:\n\n\\[\\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}\\]\n\nSince the lines are parallel, the direction vectors are proportional. We can find the proportionality constant by dividing the direction vector of the second line by the direction vector of the first line:\n\n\\[\\frac{\\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}}{\\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}} = 2\\]\n\nSo, the direction vector of the second line is 2 times the direction vector of the first line.\n\nNow, let's find the vector between a point on the first line and a point on the second line. We can do this by subtracting the point on the first line from the point on the second line:\n\n\\[\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} - \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} -8 \\\\ 7 \\\\ 5 \\end{pmatrix}\\]\n\nThis vector is perpendicular to both lines, so it is perpendicular to the direction vectors of both lines.\n\nTo find the distance between the lines, we need to find the magnitude of the projection of this vector onto the normal vector of the lines. The normal vector of the lines is the cross product of the direction vectors:\n\n\\[\\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} \\times \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix} = \\begin{pmatrix} 18 \\\\ 16 \\\\ 54 \\end{pmatrix}\\]\n\nNow, we can find the projection of the vector between the points onto the normal vector:\n\n\\[\\frac{\\begin{pmatrix} -8 \\\\ 7 \\\\ 5 \\end{pmatrix} \\cdot \\begin{pmatrix} 18 \\\\ 16 \\\\ 54 \\end{pmatrix}}{\\left\\| \\begin{pmatrix} 18 \\\\ 16 \\\\ 54 \\end{pmatrix} \\right\\|} = \\frac{-144 + 112 + 270}{\\sqrt{18^2 + 16^2 + 54^2}} = \\frac{238}{\\sqrt{18^2 + 16^2 + 54^2}}\\]\n\nNow, we can find the magnitude of the projection, which is the distance between the lines:\n\n\\[\\frac{238}{\\sqrt{18^2 + 16^2 + 54^2}} = \\frac{238}{\\sqrt{1296 + 256 + 2916}} = \\frac{238}{\\sqrt{4468}} = \\frac{238}{66.4} = \\boxed{3.6}\\]\n\nNote: The actual distance between the lines is the magnitude of the projection, which is 3.6 units.",
+  "boxed_answers": [
+    "3.6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.781696557998657,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3.6",
+    "predicted_normalized": "3.6",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

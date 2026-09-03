@@ -1,0 +1,26 @@
+{
+  "sample_id": 187,
+  "dataset": "math500",
+  "question": "Hillary has eleven coins, all dimes and nickels. In total, the coins are worth 75 cents. How many nickels does she have?",
+  "ground_truth": "7",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: Let's denote the number of nickels as n and the number of dimes as d. We know that Hillary has a total of 11 coins, so n + d = 11. We also know that the total value of the coins is 75 cents, and since each nickel is worth 5 cents and each dime is worth 10 cents, we can express this as 5n + 10d = 75.\n\nStep 1: We can rewrite the two equations as follows:\n\nn + d = 11\n5n + 10d = 75\n\nStep 2: Multiply the first equation by 5 to make the coefficients of d in both equations the same:\n\n5n + 5d = 55\n5n + 10d = 75\n\nStep 3: Subtsract the first equation from the second to find the value of d:\n\n5d = 20\nd = 4\n\nStep 4: Substitute d = 4 into the first equation to find n:\n\nn + 4 = 11\nn = 7\n\nThe answer is \\boxed{7}\n\nSo, Hillary has 7 nickels.\n\nThe answer is \\boxed{7}\n\n\n",
+  "boxed_answers": [
+    "7",
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 37.76067614555359,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

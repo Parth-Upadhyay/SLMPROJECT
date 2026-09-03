@@ -1,0 +1,25 @@
+{
+  "sample_id": 8,
+  "dataset": "math500",
+  "question": "What is the distance, in units, between the points $(2, -6)$ and $(-4, 3)$? Express your answer in simplest radical form.",
+  "ground_truth": "3\\sqrt{13}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$ in a coordinate plane, we use the distance formula, which is derived from the Pythagorean theorem:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nGiven the points $(2, -6)$ and $(-4, 3)$, we can plug these values into the formula:\n\nStep 1: Calculate the difference in x-coordinates: $x_2 - x_1 = -4 - 2 = -6$\nStep 2: Calculate the difference in y-coordinates: $y_2 - y_1 = 3 - (-6) = 3 + 6 = 9$\nStep 3: Square the differences: $(-6)^2 = 36$ and $9^2 = 81$\nStep 4: Add the squares: $36 + 81 = 117$\nStep 5: Take the square root of the sum: $\\sqrt{117} = \\sqrt{9 \\cdot 13} = \\sqrt{9} \\cdot \\sqrt{13} = 3\\sqrt{13}$\n\nThe distance between the points is $\\boxed{3\\sqrt{13}}$ units.",
+  "boxed_answers": [
+    "3\\sqrt{13}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.147122859954834,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "3\\sqrt{13}",
+    "predicted_normalized": "3\\sqrt{13}",
+    "gt_normalized": "3\\sqrt{13}"
+  },
+  "error": null
+}

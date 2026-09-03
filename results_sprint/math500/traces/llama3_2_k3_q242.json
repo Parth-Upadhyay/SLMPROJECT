@@ -1,0 +1,27 @@
+{
+  "sample_id": 242,
+  "dataset": "math500",
+  "question": "An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nExpress your answer to the nearest whole number.",
+  "ground_truth": "\\$32,\\!348",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: We can use the formula for compound interest to solve this problem: A = P(1 + r/n)^(nt), where A is the amount of money accumulated after n years, including interest, P is the principal amount, r is the annual interest rate (in decimal), n is the number of times that interest is compounded per year, and t is the time the money is invested for in years.\n\nWe are given: P = $\\$24,\\!000$, r = 0.01, n = 2, and t = 5\n\nStep 2: Plugging in these values into the formula, we get:\nA = 24000(1 + 0.01/2)^(2*5) \nA = 24000(1 + 0.005)^10\nA = 24000(1.005)^10\n\nStep 3: Calculate (1.005)^10\n(1.005)^10 \u2248 1.061678\n\nStep 4: Multiply the result by the principal amount\nA = 24000 * 1.061678 \u2248 25618.232\n\nStep 5: Round the result to the nearest whole number\nA \u2248 25618\n\nThe answer is \\boxed{25618}\nWait, let me double check this.Question: An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nSolution: We can use the formula for compound interest to solve this problem: A = P(1 + r/n)^(nt), where A is the amount of money accumulated after n years, including interest, P is the principal amount, r is the annual interest rate (in decimal), n is the number of times that interest is compounded per year, and t is the time the money is invested for in years.\n\nWe are given: P = $\\$24,\\!000$, r = 0.01, n = 2, and t = 5\n\nStep 1: Plugging in these values into the formula, we get:\nA = 24000(1 + 0.01/2)^(2*5) \nA = 24000(1 + 0.005)^10\nA = 24000(1.005)^10\n\nStep 2: Calculate (1.005)^10\n(1.005)^10 \u2248 1.061678\n\nStep 3: Multiply the result by the principal amount\nA = 24000 * 1.061678 \u2248 25618.232\n\nStep 4: Round the result to the nearest whole number\nA \u2248 25618\n\nThe answer is \\boxed{25618}",
+  "boxed_answers": [
+    "25618",
+    "27566",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 34.70301365852356,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "25618",
+    "predicted_normalized": "25618",
+    "gt_normalized": "\\$32,\\!348"
+  },
+  "error": null
+}

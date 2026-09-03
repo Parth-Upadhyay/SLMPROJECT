@@ -1,0 +1,27 @@
+{
+  "sample_id": 109,
+  "dataset": "math500",
+  "question": "Find the degree measure of the least positive angle $\\theta$ for which\n\\[\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}.\\]",
+  "ground_truth": "120^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Apply the angle sum and difference identities for tangent to the given expression.\n\n\\[\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}\\]\n\n\\[= \\frac{\\cos(5^\\circ-20^\\circ) + \\cos(35^\\circ-50^\\circ) - \\sin(5^\\circ+20^\\circ) - \\sin(35^\\circ+50^\\circ)}{\\sin(5^\\circ+20^\\circ) - \\sin(35^\\circ+50^\\circ) + \\cos(5^\\circ-20^\\circ) - \\cos(35^\\circ-50^\\circ)}\\]\n\n\\[= \\frac{\\cos(-15^\\circ) + \\cos(-15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + \\cos(-15^\\circ) - \\cos(-15^\\circ)}\\]\n\n\\[= \\frac{2\\cos(-15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + 2\\cos(-15^\\circ)}\\]\n\nStep 2: Using the identity $\\cos(-x)=\\cos(x)$ and $\\sin(x)=\\sin(x)$, we can simplify the expression.\n\n\\[= \\frac{2\\cos(15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + 2\\cos(15^\\circ)}\\]\n\nStep 3: Since $\\sin(85^\\circ)=\\cos(5^\\circ)$ and $\\sin(25^\\circ)=\\cos(65^\\circ)$, we can simplify the expression.\n\n\\[= \\frac{2\\cos(15^\\circ) - \\cos(65^\\circ) - \\cos(5^\\circ)}{\\cos(65^\\circ) - \\cos(5^\\circ) + 2\\cos(15^\\circ)}\\]\n\nStep 4: Using the identity $\\cos(x)+\\cos(y)=2\\cos\\left(\\frac{x+y}{2}\\right)\\cos\\left(\\frac{x-y}{2}\\right)$, we can simplify the expression.\n\n\\[= \\frac{2\\cos(15^\\circ) - \\cos(65^\\circ) - \\cos(5^\\circ)}{\\cos(65^\\circ) - \\cos(5^\\circ) + 2\\cos(15^\\circ)}\\]\n\n\\[= \\frac{2\\cos(15^\\circ) - \\cos(70^\\circ)}{\\cos(60^\\circ) + \\cos(70^\\circ)}\\]\n\nStep 5: Using the identity $\\cos(x)=\\sin(90^\\circ-x)$, we can simplify the expression.\n\n\\[= \\frac{2\\cos(15^\\circ) - \\sin(20^\\circ)}{\\sin(30^\\circ) + \\sin(20^\\circ)}\\]\n\n\\[= \\frac{2\\cos(15^\\circ) - \\sin(20^\\circ)}{\\frac{1}{2} + \\sin(20^\\circ)}\\]\n\nStep 6: Using the identity $\\cos(x)-\\cos(y)=2\\sin\\left(\\frac{x+y}{2}\\right)\\sin\\left(\\frac{x-y}{2}\\right)$, we can simplify the expression.\n\n\\[= \\frac{2\\cos(15^\\circ) - \\sin(20^\\circ)}{\\frac{1}{2} + \\sin(20^\\circ)}\\]\n\n\\[= \\frac{2\\sin(22.5^\\circ)}{\\frac{1}{2} + \\sin(20^\\circ)}\\]\n\nStep 7: Since the expression is in the form of $\\frac{2\\sin(x)}{1+2\\sin(y)}$, it can be simplified to $\\tan(22.5^\\circ)$.\n\nStep 8: Therefore, the solution is $\\theta=22.5^\\circ$.\n\n\\boxed{22.5}\nWait, let me double check this.Let's reevaluate the steps:\n\nStep 1:\n\\[ \\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ} \\]\n\n\\[ = \\frac{\\cos(5^\\circ-20^\\circ) + \\cos(35^\\circ-50^\\circ) - \\sin(5^\\circ+20^\\circ) - \\sin(35^\\circ+50^\\circ)}{\\sin(5^\\circ+20^\\circ) - \\sin(35^\\circ+50^\\circ) + \\cos(5^\\circ-20^\\circ) - \\cos(35^\\circ-50^\\circ)} \\]\n\n\\[ = \\frac{\\cos(-15^\\circ) + \\cos(-15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + \\cos(-15^\\circ) - \\cos(-15^\\circ)} \\]\n\n\\[ = \\frac{2\\cos(-15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + 2\\cos(-15^\\circ)} \\]\n\nStep 2:\n\\[ = \\frac{2\\cos(15^\\circ) - \\sin(25^\\circ) - \\sin(85^\\circ)}{\\sin(25^\\circ) - \\sin(85^\\circ) + 2\\cos(15^\\circ)} \\]\n\nStep 3:\n\\[ = \\frac{2\\cos(15^\\circ) - \\cos(65^\\circ) - \\cos(5^\\circ)}{\\cos(65^\\circ) - \\cos(5^\\circ) + 2\\cos(15^\\circ)} \\]\n\nStep 4:\n\\[ = \\frac{2\\cos(15^\\circ) - \\cos(70^\\circ)}{\\cos(60^\\circ) + \\cos(70^\\circ)} \\]\n\nStep",
+  "boxed_answers": [
+    "22.5",
+    "Step 14: Since \\[\\tan\\theta = \\frac{\\cos(15^\\circ)+\\cos(25^\\",
+    "45"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 182.93742489814758,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "22.5",
+    "predicted_normalized": "22.5",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 448,
+  "dataset": "gsm8k",
+  "question": "A salesman bought a case of 48 sneakers for $576. He sold 17 of them for $20 at a flash sale on Monday, and the rest were sold to a department store for $25 each throughout the rest of the week. How much money, in dollars, was the salesman's profit?",
+  "ground_truth": "539",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Calculate the cost per sneaker:\n\\[ \\text{Cost per sneaker} = \\frac{\\$576}{48 \\text{ sneakers}} = \\$12 \\text{ per sneaker} \\]\n\n2. Calculate the revenue from the flash sale:\n\\[ \\text{Revenue from flash sale} = 17 \\text{ sneakers} \\times \\$20 \\text{ per sneaker} = \\$340 \\]\n\n3. Calculate the number of sneakers sold to the department store:\n\\[ \\text{Number of sneakers sold to department store} = 48 - 17 = 31 \\]\n\n4. Calculate the revenue from the department store:\n\\[ \\text{Revenue from department store} = 31 \\text{ sneakers} \\times \\$25 \\text{ per sneaker} = \\$775 \\]\n\n5. Calculate the total revenue:\n\\[ \\text{Total revenue} = \\$340 + \\$775 = \\$1115 \\]\n\n6. Calculate the total cost:\n\\[ \\text{Total cost} = \\$576 \\]\n\n7. Calculate the profit:\n\\[ \\text{Profit} = \\text{Total revenue} - \\text{Total cost} = \\$1115 - \\$576 = \\$539 \\]\n\nThe salesman's profit is \\boxed{539}.",
+  "boxed_answers": [
+    "539",
+    "539"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.752772331237793,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "539",
+    "ground_truth_clean": "539"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 244,
+  "dataset": "gsm8k",
+  "question": "Griffin had 24 french fries, but Kyle took 5 of them.  Billy took twice as many as Kyle.  Ginger gave Griffin a handful of her fries, and then Colby took from Griffin 3 less than the number of fries that Kyle had taken.  If in the end Griffin had 27 fries, how many fries did Ginger give Griffin?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\nGriffin starts with 24 french fries.\n\nKyle takes 5 fries, so now Griffin has \\( 24 - 5 = 19 \\) fries.\n\nBilly takes twice as many as Kyle, so Billy takes \\( 2 \\times 5 = 10 \\) fries. Now Griffin has \\( 19 - 10 = 9 \\) fries.\n\nColby takes 3 less than Kyle took, which is \\( 5 - 3 = 2 \\) fries. Now Griffin has \\( 9 - 2 = 7 \\) fries.\n\nIn the end, Griffin has 27 fries. This means Ginger gave Griffin \\( 27 - 7 = 20 \\) fries.\n\nSo, Ginger gave Griffin \\boxed{20} fries.",
+  "boxed_answers": [
+    "20",
+    "6",
+    "20"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 40.31497263908386,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

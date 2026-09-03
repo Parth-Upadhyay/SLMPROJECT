@@ -1,0 +1,21 @@
+{
+  "sample_id": 22,
+  "question": "Denali and Nate work for a dog walking business and are paid for each dog they walk. Denali is responsible for $16$ dogs and Nate is responsible for $12$ dogs. Under the company's new policy, they will be assigned or unassigned new dogs in groups of $x$ dogs. The ratio of Denali's pay to Nate's pay would be the same if Denali started walking $4x$ more dogs and Nate stayed at $12$ dogs or if $x$ of Nate's dogs were reassigned to Denali. Find $x$ if $x\\neq0$.",
+  "predicted_answer": "\nLet D represent Denali's pay and N represent Nate's pay. We know that Denali is responsible for $16$ dogs and Nate is responsible for $12$ dogs.\n\nInitially, we have:\nD = k * 16 (where k is the payment per dog for Denali)\nN = k * 12 (where k is the payment per dog for Nate)\n\nAccording to the problem, Denali walking $4x$ more dogs would result in the same pay-ratio as if $x$ of Nate's dogs were reassigned to Denali:\n\n(D + 4x) / N = D / (N - x)\n\nSubstitute D and N's expressions:\n\n(k * 16 + 4x) / (k * 12 - x) = (k * 16) / (k * 12 - 12)\n\nTo solve this, cross-multiply:\n\n(k * 16 + 4x)(k * 12 - 12) = (k * 16)(k * 12 - x)\n\nExpand and simplify:\n\n192k - 192x + 48kx - 4x^2 = 192k - 16x\n\nCombine like terms:\n\n48kx - 4x^2 - 16x = 0\n\nFactor out 4x:\n\n4x(12k - x - 4) = 0\n\nWe can disregard the solution x = 0 (as given, x \u2260 0), so we set the remaining factor equal to zero:\n\n12k - x - 4 = 0\n\nSolve for x:\n\nx = 12k - 4\n\nSince we want to find x in terms of k, we can't simplify further without knowing the value of k. However, we can express the solution as:\n\nThe answer is \\boxed{x = 12k - 4}\n\nNote: Without knowing the exact pay per dog, we cannot determine a numerical value for x. If we had the pay per dog, we could substitute it into the equation and solve for x.",
+  "ground_truth": "5",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "x = 12k - 4",
+    "2",
+    "4"
+  ],
+  "latency_seconds": 90.76975202560425
+}

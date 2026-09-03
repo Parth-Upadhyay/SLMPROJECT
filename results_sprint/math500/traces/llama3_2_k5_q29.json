@@ -1,0 +1,29 @@
+{
+  "sample_id": 29,
+  "dataset": "math500",
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "ground_truth": "225",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find the number of ways to choose the required number of upper class soldiers and lower class soldiers from the given total number of soldiers.\n\nWe have 5 upper class soldiers and need to choose 4 for the battle, so we can choose 4 out of 5 in 1 way.\n\nStep 1: The number of ways to choose 4 upper class soldiers out of 5 is C(5, 4) = 5! / (4! * (5-4)!) = 5 / 1 = 5\n\nWe have 10 lower class soldiers and need to choose 8 for the battle, so we can choose 8 out of 10 in 1 way.\n\nStep 2: The number of ways to choose 8 lower class soldiers out of 10 is C(10, 8) = 10! / (8! * (10-8)!) = 10 * 9 / (2 * 1) = 45\n\nTo find the total number of different battalions that can be sent, we multiply the number of ways to choose the upper class soldiers by the number of ways to choose the lower class soldiers.\n\nStep 3: The total number of different battalions that can be sent is 5 * 45 = 225\n\nThe answer is \\boxed{225}",
+  "boxed_answers": [
+    "Here's the solution to the problem:",
+    "225",
+    "225",
+    "225",
+    "9"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 56.297147274017334,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "225",
+    "predicted_normalized": "225",
+    "gt_normalized": "225"
+  },
+  "error": null
+}

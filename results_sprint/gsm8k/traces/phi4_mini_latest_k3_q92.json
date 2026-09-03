@@ -1,0 +1,25 @@
+{
+  "sample_id": 92,
+  "dataset": "gsm8k",
+  "question": "Emily has 4 kids named Amy, Jackson, Corey, and James. Amy is 5 years older than Jackson and 2 years younger than Corey. If James is 10 and is 1 year younger than Corey, how old is Jackson?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the ages as follows:\n- Amy's age = A\n- Jackson's age = J\n- Corey's age = C\n- James's age = 10\n\nFrom the problem, we have the following relationships:\n1. Amy is 5 years older than Jackson: A = J + 5\n2. Amy is 2 years younger than Corey: A = C - 2\n3. James is 1 year younger than Corey: 10 = C - 1\n4. James is 10 years old: C = 10 + 1 = 11 (from the third relationship)\n\nNow substitute Corey\u2019s age into Amy\u2019s age equation:\nA = C - 2 = 11 - 2 = 9 (Amy's age)\n\nNext, substitute Amy's age into Jackson's age equation:\nA = J + 5 = 9\nJ = A - 5 = 9 - 5 = 4\n\nTherefore, Jackson is 4 years old.\n\nThe answer is \\boxed{4}",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.935283184051514,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

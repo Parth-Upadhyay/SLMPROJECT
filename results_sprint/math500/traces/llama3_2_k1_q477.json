@@ -1,0 +1,25 @@
+{
+  "sample_id": 477,
+  "dataset": "math500",
+  "question": "The two-digit number $``B6,''$ where $B$ is the tens digit, is the square of a positive integer. How many distinct possible values are there for $B$?",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given a two-digit number $B6$, where $B$ is the tens digit. This number is the square of a positive integer, so we can write it as $B6 = x^2$, where $x$ is a positive integer.\n\nSince $B6$ is a two-digit number, we know that $10 \\leq B6 \\leq 99$. Therefore, we can write $10 \\leq x^2 \\leq 99$.\n\nStep 1: Take the square root of all sides: $\\sqrt{10} \\leq x \\leq \\sqrt{99}$\n\nStep 2: Simplify the square roots: $3.16 \\leq x \\leq 9.95$\n\nStep 3: Since $x$ is a positive integer, we can round the lower bound up to the nearest integer: $4 \\leq x \\leq 9$\n\nStep 4: Count the number of integers in this range: There are 6 possible values for $x$: 4, 5, 6, 7, 8, and 9.\n\nStep 5: Since $B$ is the tens digit of $B6$, we can find the possible values of $B$ by subtracting 6 from each possible value of $x$: $B = 4-6 = -2$, $B = 5-6 = -1$, $B = 6-6 = 0$, $B = 7-6 = 1$, $B = 8-6 = 2$, and $B = 9-6 = 3$.\n\nStep 6: Count the number of distinct possible values of $B$: There are 4 distinct possible values of $B$: -2, -1, 0, 1, 2, and 3. No, there are only 4 distinct values: 0, 1, 2, and 3.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.987210750579834,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

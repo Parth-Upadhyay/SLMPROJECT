@@ -1,0 +1,25 @@
+{
+  "sample_id": 426,
+  "dataset": "math500",
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "ground_truth": "6\\sqrt{2}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to first find the side length of the equilateral triangle. We know that the area of the triangle is $16\\sqrt{3}$ square centimeters. The formula for the area of an equilateral triangle is $\\frac{s^2\\sqrt{3}}{4}$, where $s$ is the side length.\n\nStep 1: Set up the equation for the area of the triangle: $\\frac{s^2\\sqrt{3}}{4} = 16\\sqrt{3}$\n\nStep 2: Multiply both sides by 4 to eliminate the fraction: $s^2\\sqrt{3} = 64\\sqrt{3}$\n\nStep 3: Divide both sides by $\\sqrt{3}$ to isolate $s^2$: $s^2 = 64$\n\nStep 4: Take the square root of both sides to find the side length: $s = 8$\n\nNow that we know the side length of the equilateral triangle, we can find the perimeter of the triangle. The perimeter of an equilateral triangle is $3s$, where $s$ is the side length.\n\nStep 1: Calculate the perimeter of the triangle: $3s = 3(8) = 24$\n\nSince the square and the equilateral triangle have equal perimeters, the perimeter of the square is also 24. The formula for the perimeter of a square is $4s$, where $s$ is the side length.\n\nStep 1: Set up the equation for the perimeter of the square: $4s = 24$\n\nStep 2: Divide both sides by 4 to isolate $s$: $s = 6$\n\nNow that we know the side length of the square, we can find the length of the diagonal. The formula for the diagonal of a square is $s\\sqrt{2}$, where $s$ is the side length.\n\nStep 1: Calculate the length of the diagonal: $s\\sqrt{2} = 6\\sqrt{2}$\n\nThe answer is $\\boxed{6\\sqrt{2}}$",
+  "boxed_answers": [
+    "6\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.80222201347351,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6\\sqrt{2}",
+    "predicted_normalized": "6\\sqrt{2}",
+    "gt_normalized": "6\\sqrt{2}"
+  },
+  "error": null
+}

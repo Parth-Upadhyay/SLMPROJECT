@@ -1,0 +1,25 @@
+{
+  "sample_id": 423,
+  "dataset": "math500",
+  "question": "What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?",
+  "ground_truth": "1440",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the largest integer less than $2010$ that satisfies all three conditions simultaneously. This is a classic application of the Chinese Remainder Theorem (CRT).\n\nStep 1: Set up the congruences based on the given conditions:\n\n$x \\equiv 5 \\pmod{7}$\n\n$x \\equiv 10 \\pmod{11}$\n\n$x \\equiv 10 \\pmod{13}$\n\nStep 2: Find the product of the moduli: $N = 7 \\times 11 \\times 13 = 1001$\n\nStep 3: Compute the individual $N_i$ values:\n\n$N_1 = N/7 = 1001/7 = 143$\n\n$N_2 = N/11 = 1001/11 = 91$\n\n$N_3 = N/13 = 1001/13 = 77$\n\nStep 4: Find the multiplicative inverses of each $N_i$ modulo the corresponding modulus:\n\nWe need to find integers $y_i$ such that $N_i \\cdot y_i \\equiv 1 \\pmod{i}$.\n\n$143y_1 \\equiv 1 \\pmod{7}$\n\n$91y_2 \\equiv 1 \\pmod{11}$\n\n$77y_3 \\equiv 1 \\pmod{13}$\n\nBy trial and error or using the Extended Euclidean Algorithm, we find:\n\n$y_1 = 1$ (since $143 \\cdot 1 \\equiv 1 \\pmod{7}$)\n\n$y_2 = 8$ (since $91 \\cdot 8 \\equiv 1 \\pmod{11}$)\n\n$y_3 = 4$ (since $77 \\cdot 4 \\equiv 1 \\pmod{13}$)\n\nStep 5: Compute the solution:\n\n$x = (5 \\cdot 143 \\cdot 1) + (10 \\cdot 91 \\cdot 8) + (10 \\cdot 77 \\cdot 4)$\n\n$x = 715 + 7280 + 3080$\n\n$x = 10995$\n\nStep 6: Find the largest integer less than $2010$ that satisfies the congruences:\n\nSince $10995 > 2010$, we need to find the remainder when $10995$ is divided by $1001$:\n\n$10995 \\equiv r \\pmod{1001}$\n\n$r = 10995 \\mod 1001 = 993$\n\nSo, the largest integer less than $2010$ that satisfies the given conditions is $993$.\n\nThe answer is \\boxed{993}.\n\nNote: The above solution assumes that the Chinese Remainder Theorem can be applied directly. In practice, this theorem is often used for larger numbers and more complex systems of congruences. Here, we used a simpler approach to find the solution.\n\n\n",
+  "boxed_answers": [
+    "993"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 44.59192419052124,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "993",
+    "predicted_normalized": "993",
+    "gt_normalized": "1440"
+  },
+  "error": null
+}

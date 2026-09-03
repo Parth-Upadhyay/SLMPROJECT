@@ -1,0 +1,29 @@
+{
+  "sample_id": 62,
+  "dataset": "math500",
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---Step 1:  The given inequality involves the norm of a matrix multiplied by the norm of a vector, so the goal is to find the smallest positive real number $C$ such that the given inequality holds for all two-dimensional vectors $\\bold{v}$.\n\nStep 2:  To begin, we can express the given inequality as $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|.$ Since the norm of a product of a matrix and a vector is equal to the norm of the matrix multiplied by the norm of the vector, we can rewrite this inequality as $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\right\\| \\|\\bold{v}\\| \\le C \\|\\bold{v}\\|.$\n\nStep 3:  The norm of a matrix $\\mathbf{A}$ is defined as $\\left\\| \\mathbf{A} \\right\\| = \\sup_{\\| \\bold{x} \\| = 1} \\| \\mathbf{Ax} \\|,$ where $\\bold{x}$ is a column vector. In this case, the norm of the matrix $\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix}$ is given by $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\right\\| = \\sup_{\\| \\bold{x} \\| = 1} \\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{x} \\right\\|.$\n\nStep 4:  Substituting $\\bold{x} = \\begin{pmatrix} x \\\\ y \\end{pmatrix},$ we have $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{x} \\right\\| = \\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\|.$\n\nStep 5:  To find the maximum value of $\\| \\bold{x} \\| = 1,$ we can use the Cauchy-Schwarz inequality. This inequality states that $\\| \\bold{u} + \\bold{v} \\|^2 \\leq \\| \\bold{u} \\|^2 + \\| \\bold{v} \\|^2.$ \n\nStep 6:  By the Cauchy-Schwarz inequality, we have $\\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\|^2 \\leq (2^2 + 3^2)\\| \\bold{x} \\|^2 = 13\\| \\bold{x} \\|^2.$ Taking the square root of both sides and rearranging, we find that $\\| \\bold{x} \\| \\leq \\sqrt{13}.$\n\nStep 7:  Therefore, the norm of the matrix $\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix}$ is $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\right\\| = \\sqrt{13}.$ This gives us the final inequality $\\sqrt{13} \\|\\bold{v}\\| \\le C \\|\\bold{v}\\|.$\n\nStep 8:  In order for the inequality to hold for all $\\bold{v},$ we can divide both sides by $\\|\\bold{v}\\|,$ which gives us $\\sqrt{13} \\le C.$ Thus, the smallest possible value of $C$ that satisfies the given inequality is $C = \\boxed{\\sqrt{13}}.$\n\nThe final answer is: $\\boxed{\\sqrt{13}}$\nWait, let me double check this.Step 1: To find the smallest positive real number $C$ for which the given inequality holds for all two-dimensional vectors $\\bold{v},$ we can express the given inequality as $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|.$\n\nStep 2: Since the norm of a product of a matrix and a vector is equal to the norm of the matrix multiplied by the norm of the vector, we can rewrite this inequality as $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\right\\| \\|\\bold{v}\\| \\le C \\|\\bold{v}\\|.$\n\nStep 3: The norm of a matrix $\\mathbf{A}$ is defined as $\\left\\| \\mathbf{A} \\right\\| = \\sup_{\\| \\bold{x} \\| = 1} \\| \\mathbf{Ax} \\|,$ where $\\bold{x}$ is a column vector. In this case, the norm of the matrix $\\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix}$ is given by $\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\right\\| = \\sup_{\\| \\bold{x} \\| = 1} \\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\|.$\n\nStep 4: To find the maximum value of $\\| \\bold{x} \\| = 1,$ we can use the Cauchy-Schwarz inequality. This inequality states that $\\| \\bold{u} + \\bold{v} \\|^2 \\leq \\| \\bold{u} \\|^2 + \\| \\bold{v} \\|^2.$ \n\nStep 5: By the Cauchy-Schwarz inequality, we have $\\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\|^2 \\leq (2^2 + 3^2)\\| \\bold{x} \\|^2 = 13\\| \\bold{x} \\|^2",
+  "boxed_answers": [
+    "\\sqrt{\\frac{16}{13}}",
+    "\\sqrt{13}",
+    "Step 7: Subtract",
+    "\\sqrt{5}",
+    " \\sqrt{13}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 197.24102973937988,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{13}",
+    "predicted_normalized": "\\sqrt{13}",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

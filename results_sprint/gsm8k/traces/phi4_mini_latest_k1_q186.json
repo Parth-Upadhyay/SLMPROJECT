@@ -1,0 +1,24 @@
+{
+  "sample_id": 186,
+  "dataset": "gsm8k",
+  "question": "Russell works at a pet store and is distributing straw among the rodents. The rats are kept in 3 cages in equal groups and each rat is given 6 pieces of straw. There are 10 cages of hamsters that are kept alone and each hamster is given 5 pieces of straw. There is also a pen of rabbits where 20 pieces of straw are distributed among the rabbits. No straw is used anywhere else in the store. If 160 pieces of straw have been distributed among the small rodents, how many rats are in each cage?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. **Determine the total straw given to the hamsters:**\n   - There are 10 cages of hamsters.\n   - Each hamster receives 5 pieces of straw.\n   - Total straw for hamsters = 10 cages * 5 pieces of straw per hamster = 50 pieces of straw.\n\n2. **Determine the total straw given to the rabbits:**\n   - There are 20 pieces of straw given to the rabbits.\n\n3. **Calculate the total straw distributed to all small rodents:**\n   - Total straw distributed = Straw for hamsters + Straw for rabbits\n   - Total straw distributed = 50 pieces + 20 pieces = 70 pieces of straw.\n\n4. **Determine the total straw given to the rats:**\n   - Total straw distributed among all small rodents = 160 pieces.\n   - Straw given to rats = Total straw distributed - Straw given to hamsters and rabbits\n   - Straw given to rats = 160 pieces - 70 pieces = 90 pieces of straw.\n\n5. **Determine the number of rats:**\n   - Each rat receives 6 pieces of straw.\n   - Number of rats = Total straw given to rats / Straw per rat\n   - Number of rats = 90 pieces / 6 pieces per rat = 15 rats.\n\n6. **Determine the number of rats per cage:**\n   - There are 3 cages with equal groups of rats.\n   - Number of rats per cage = Total number of rats / Number of cages\n   - Number of rats per cage = 15 rats / 3 cages = 5 rats per cage.\n\nThe final answer is \\boxed{5}. There are 5 rats in each cage.",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.806559324264526,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

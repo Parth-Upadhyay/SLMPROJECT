@@ -1,0 +1,21 @@
+{
+  "sample_id": 194,
+  "question": "Find the maximum value of\n\\[\\frac{x - y}{x^4 + y^4 + 6}\\]over all real numbers $x$ and $y.$",
+  "predicted_answer": "To find the maximum value of the given expression, we can use the method of calculus. Let's denote the expression as:\n\n\\[f(x, y) = \\frac{x - y}{x^4 + y^4 + 6}\\]\n\nTo find the critical points, we will calculate the partial derivatives with respect to both $x$ and $y$ and set them to zero.\n\nFirst, we find the partial derivative with respect to $x$:\n\n\\[\\frac{\\partial f}{\\partial x} = \\frac{-(4x^3(x-y) + (x-y)(4x^3))}{(x^4 + y^4 + 6)^2}\\]\n\nSimplifying the expression, we get:\n\n\\[\\frac{\\partial f}{\\partial x} = \\frac{-8x^3(x-y)}{(x^4 + y^4 + 6)^2}\\]\n\nNow, we set it to zero and solve for $x$:\n\n\\[-8x^3(x-y) = 0\\]\n\nThis gives us two possibilities:\n\n1) $x = 0$\n2) $x = y$\n\nNext, we find the partial derivative with respect to $y$:\n\n\\[\\frac{\\partial f}{\\partial y} = \\frac{-(4y^3(y-x) + (y-x)(4y^3))}{(x^4 + y^4 + 6)^2}\\]\n\nSimplifying the expression, we get:\n\n\\[\\frac{\\partial f}{\\partial y} = \\frac{-8y^3(y-x)}{(x^4 + y^4 + 6)^2}\\]\n\nNow, we set it to zero and solve for $y$:\n\n1) $y = 0$\n2) $y = x$\n\nFrom the above, we have four possible cases:\n\n1) $x = 0, y = 0$\n2) $x = 0, y \\neq 0$\n3) $x \\neq 0, y = 0$\n4) $x = y$\n\nNow, we need to test these cases to find the maximum value.\n\nCase 1: $x = 0, y = 0$\n\nSubstituting into the original expression, we get:\n\n\\[f(0, 0) = \\frac{0 - 0}{0^4 + 0^4 + 6} = 0\\]\n\nCase 2: $x = 0, y \\neq 0$\n\nSubstituting into the original expression, we get:\n\n\\[f(0, y) = \\frac{0 - y}{0 + y^4 + 6} = -\\frac{y}{y^4 + 6}\\]\n\nFor $y \\neq 0$, the value of this expression will always be negative, so there's no maximum here.\n\nCase 3: $x \\neq 0, y = 0$\n\nSubstituting into the original expression, we get:\n\n\\[f(x, 0) = \\frac{x - 0}{x^4 + 0 + 6} = \\frac{x}{x^4 + 6}\\]\n\nFor $x \\neq 0$, the value of this expression will always be positive, and as $x$ approaches infinity, the value approaches 0.\n\nCase 4: $x = y$\n\nSubstituting into the original expression, we get:\n\n\\[f(x, x) = \\frac{x - x}{x^4 + x^4 + 6} = 0\\]\n\nComparing the results from each case, we see that the maximum value is $0$.\n\nThe answer is \\boxed{0}\n\nThe answer is: 0",
+  "ground_truth": "\\frac{1}{4}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0",
+    "\\frac{\\sqrt{2}}{\\sqrt{14}}",
+    "0"
+  ],
+  "latency_seconds": 133.7175920009613
+}

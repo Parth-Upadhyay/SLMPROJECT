@@ -1,0 +1,24 @@
+{
+  "sample_id": 344,
+  "dataset": "gsm8k",
+  "question": "At a restaurant, Juice Box A is 4 dollars. Juice Box B is 5 dollars more than Juice Box A. Juice Box C is 7 dollars more than Juice Box A. How much more is Juice box C than Juice Box B?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, we need to determine the prices of Juice Box B and Juice Box C.\n\n1. Juice Box A costs $4.\n2. Juice Box B costs $5 more than Juice Box A.\n   - Juice Box B = Juice Box A + $5\n   - Juice Box B = $4 + $5 = $9\n3. Juice Box C costs $7 more than Juice Box A.\n   - Juice Box C = Juice Box A + $7\n   - Juice Box C = $4 + $7 = $11\n\nNow, we need to find out how much more Juice Box C costs compared to Juice Box B.\n\n4. Difference = Juice Box C - Juice Box B\n   - Difference = $11 - $9 = $2\n\nThe answer is \\boxed{2}. Juice Box C is $2 more than Juice Box B.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.14584755897522,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

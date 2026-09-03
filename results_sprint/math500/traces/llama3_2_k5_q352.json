@@ -1,0 +1,29 @@
+{
+  "sample_id": 352,
+  "dataset": "math500",
+  "question": "Triangle $ABC$ is isosceles, with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$  Find the perimeter of triangle $ABC.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, C, D, M;\n\nA = (0,11);\nD = (0,1);\nB = (-11/2,0);\nC = (11/2,0);\nM = (B + C)/2;\n\ndraw(A--B--C--cycle);\ndraw(A--M);\ndraw(B--D--C);\n\nlabel(\"$A$\", A, N);\nlabel(\"$B$\", B, SW);\nlabel(\"$C$\", C, SE);\nlabel(\"$D$\", D, NW);\nlabel(\"$M$\", M, S);\n[/asy]",
+  "ground_truth": "11 \\sqrt{5} + 11",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We start by examining the triangle $ABC$. It is given that $AB=AC$, so it is an isosceles triangle, and $\\angle BAC=\\angle BCA$. We also know that $\\angle BDC=3\\angle BAC$. It is also given that $AM=11$ and $AD=10$. The altitude $AM$ divides the triangle $ABC$ into two congruent right triangles, $ABM$ and $ ACM$.\n\nWe need to find the measure of $\\angle BAC$. To do this, we can use the Law of Sines on triangle $ABD$.\n\nStep 1: We know that $BD=DC$, because the triangle $BDC$ is isosceles, since $\\angle BDC=\\angle BCD$. We know that $AM=11$ and $AD=10$. We can solve for $BM$:\nStep 2: $BD=AM-AD=11-10=1$\nStep 3: Now we can use the Law of Sines:\n$\\frac{BD}{\\sin(\\angle BAD)} = \\frac{AB}{\\sin(\\angle BDC)}$\nStep 4: $\\frac{1}{\\sin(180-3\\angle BAC)} = \\frac{AB}{\\sin(3\\angle BAC)}$\nStep 5: Because $\\sin(180-\\theta)=\\sin(\\theta)$, we can rewrite the equation above as\n$\\frac{1}{\\sin(3\\angle BAC)} = \\frac{AB}{\\sin(3\\angle BAC)}$\nStep 6: Since the denominators are equal, we can equate the numerators:\n$1 = AB$\n\nStep 7: Because $AB=AC$, the perimeter of the triangle $ABC$ is $2AB+BC$. To find $BC$, we need to find $\\angle ABC$. To do this, we can use the fact that the sum of the angles in a triangle is $180^\\circ$.\n\nStep 8: By the Angle Sum Theorem, we can write\n$\\angle BAC + \\angle ABC + \\angle BCA = 180^\\circ$\nStep 9: Since $\\angle BAC = \\angle BCA$, we can rewrite the equation as\n$2\\angle BAC + \\angle ABC = 180^\\circ$\nStep 10: Now we can use the fact that $\\angle ABC=180-3\\angle BAC$, because $\\angle BDC=3\\angle BAC$ and $\\angle BDC=\\angle ABC$:\n$2\\angle BAC + 180-3\\angle BAC = 180^\\circ$\nStep 11: Simplifying, we get\n$- \\angle BAC = - 180^\\circ$\nStep 12: Dividing both sides by -1, we get\n$\\angle BAC=180^\\circ$\n\nStep 13: Because the triangle $ABC$ is isosceles, $\\angle BAC=\\angle BCA$. We can now find the measure of $\\angle ABC$:\n$\\angle ABC=180-2\\angle BAC$\nStep 14: $\\angle ABC=180-2(180^\\circ)=180^\\circ-360^\\circ=-180^\\circ$\nStep 15: The angle $-180^\\circ$ is an invalid angle, so the triangle $ABC$ must be acute. We can now find the measure of $\\angle ABC$:\n$\\angle ABC=180-(2\\angle BAC)$\nStep 16: $\\angle ABC=180-2(180^\\circ)$\nStep 17: $\\angle ABC=180^\\circ-360^\\circ=-180^\\circ$\n\nHowever, $\\angle ABC \\neq -180^\\circ$, so the triangle must be right. We can now find the length of the hypotenuse $BC$:\nStep 18: $BC^2 = AB^2 + AC^2$\nStep 19: $BC^2 = AB^2 + (AB)^2$\nStep 20: $BC^2 = 2(AB)^2$\nStep 21: $BC^2 = 2(1)^2$\nStep 22: $BC^2 = 2$\nStep 23: $BC = \\sqrt{2}$\n\nStep 24: Finally, we can find the perimeter of triangle $ABC$:\nStep 25: Perimeter $= 2AB+BC$\nStep 26: Perimeter $= 2(1)+\\sqrt{2}$\nStep 27: Perimeter $= 2+\\sqrt{2}$\n\nThe answer is $\\boxed{2+\\sqrt{2}}$.\nWait, let me double check this.The original solution had several errors. Let's redo the solution.\n\nWe are given that $AM=11$ and $AD=10$. We know that $BD=DC$, because the triangle $BDC$ is isosceles, since $\\angle BDC=\\angle BCD$. We can solve for $BM$:\n\nStep 1: $BM=AM-AD=11-10=1$\n\nNow we can use the Law of Sines on triangle $ABD$:\n\nStep 2: $\\frac{BD}{\\sin(\\angle BAD)} = \\frac{AB}{\\sin(\\angle BDC)}$\nStep 3: $\\frac{1}{\\sin(\\angle BAC)} = \\frac{AB}{\\sin(3\\angle BAC)}$\n\nHowever, we can't solve for $AB$ using the Law of Sines, because we don't know the measure of $\\angle BAC$. Instead, we can use the fact that the triangle $ABC$ is isosceles. Since $\\angle BAC=\\angle BCA$, we know that $\\angle BAC+\\angle BCA+\\angle ABC=180^\\circ$. We also know that $\\angle BDC=3\\angle BAC$. Since $\\angle BDC=\\angle ABC$, we can rewrite the equation as\n$\\angle BAC + \\angle BCA + \\angle BDC = 180^\\circ$\nStep 4: Since $\\angle BAC=\\angle BCA$, we can rewrite the equation as\n$2\\angle BAC + \\angle BDC = 180^\\circ$\nStep 5: Since $\\angle BDC=3\\angle BAC$, we can rewrite the equation as\n$2\\angle BAC + 3\\angle BAC = 180^\\circ$\nStep 6: Combining like terms, we get\n$5\\angle BAC = 180^\\circ$\nStep 7: Dividing both sides by 5, we get\n$\\angle BAC=36^\\circ$\n\nNow we can find the measure of $\\angle ABC$:\nStep 8: $\\angle ABC=180-2\\angle BAC$\nStep 9: $\\angle ABC=180-2(36^\\circ)=180^\\circ-72^\\circ=108^\\circ$\n\nNow we can use the Law of Sines on triangle $ABD$:\n\nStep 10: $\\frac{BD}{\\sin(\\angle BAD)} = \\frac{AB}{\\",
+  "boxed_answers": [
+    "2+\\sqrt{2}",
+    "33\\sqrt{2}",
+    "20.394",
+    "3\\sqrt{221}",
+    "\\tan(\\alpha)=\\frac{1}{3}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 154.3006796836853,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2+\\sqrt{2}",
+    "predicted_normalized": "2+\\sqrt{2}",
+    "gt_normalized": "11 \\sqrt{5} + 11"
+  },
+  "error": null
+}

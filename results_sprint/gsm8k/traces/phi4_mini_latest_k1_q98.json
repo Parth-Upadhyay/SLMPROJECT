@@ -1,0 +1,24 @@
+{
+  "sample_id": 98,
+  "dataset": "gsm8k",
+  "question": "Cars have lined up on the motorway. Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. 5 cars from the line take an exit so they don't have to drive through the traffic jam. If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of cars that drove through the traffic jam in the first 15 minutes as \\( x \\).\n\nWe know the following:\n- There were originally 30 cars on the motorway.\n- 5 cars took an exit and didn't have to drive through the traffic jam.\n- 20 cars drove through in the remaining 15 minutes of the jam.\n\nFirst, we need to determine how many cars were left in the traffic jam after accounting for the cars that took an exit and the cars that drove through in the remaining 15 minutes.\n\n1. Subtract the 5 cars that took an exit from the original 30 cars:\n   \\[\n   30 - 5 = 25 \\text{ cars}\n   \\]\n\n2. Subtract the 20 cars that drove through in the remaining 15 minutes from the 25 cars left:\n   \\[\n   25 - 20 = 5 \\text{ cars}\n   \\]\n\nSo, there were 5 cars left in the traffic jam after accounting for the cars that took an exit and the cars that drove through in the remaining 15 minutes.\n\nSince these 5 cars represent the cars that drove through in the first 15 minutes, we have:\n\\[\nx = 5\n\\]\n\nThe number of cars that drove through the traffic jam in the first 15 minutes is \\(\\boxed{5}\\).",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.404919385910034,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

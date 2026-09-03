@@ -1,0 +1,27 @@
+{
+  "sample_id": 447,
+  "dataset": "math500",
+  "question": "Thirty-five students attend a math club meeting. The number of girls at the meeting is a multiple of 13, and there are more girls than boys attending the meeting. How many boys are at the meeting?",
+  "ground_truth": "9",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Thirty-five students attend a math club meeting. The number of girls at the meeting is a multiple of 13, and there are more girls than boys attending the meeting. How many boys are at the meeting?\n\nSolution: We know that the total number of students is 35, and the number of girls is a multiple of 13. We can list the multiples of 13: 13, 26, 39.\nStep 1: Since there are more girls than boys, we need to find the multiple of 13 that is less than 35. 26 is the only option.\nStep 2: Since the number of girls is 26, we can subtract this from the total number of students to find the number of boys. boys = total - girls = 35 - 26 = 9\n\nThe answer is \\boxed{9}.",
+  "boxed_answers": [
+    "---",
+    "9",
+    "9"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 16.72316026687622,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "9"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 427,
+  "dataset": "gsm8k",
+  "question": "Kenny is selling his Pokemon cards to buy a ticket to an amusement park, which costs $100. He has a collection of cards and plans to sell them for $1.5 each. He keeps 1/3 of them and gets to go to the amusement park with $50 in spending cash. How many cards did he start with?",
+  "ground_truth": "150",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the total number of cards Kenny initially had as \\( x \\).\n\nAccording to the problem, Kenny sells \\( \\frac{2}{3} \\) of his cards because he keeps \\( \\frac{1}{3} \\) of them.\n\nIf he sells \\( \\frac{2}{3} \\) of his cards for $1.5 each, he earns \\( \\frac{2}{3} \\times x \\times 1.5 \\).\n\nHe needs to have $100 to buy the ticket to the amusement park. He already has $50, so he needs an additional $50 from selling the cards.\n\nThe equation representing the situation is:\n\\[ \\frac{2}{3} \\times x \\times 1.5 = 100 - 50 \\]\n\nLet's solve for \\( x \\):\n\n\\[ \\frac{2}{3} \\times x \\times 1.5 = 50 \\]\n\nTo solve for \\( x \\), we need to isolate it on one side of the equation:\n\n\\[ x \\times 1.5 \\times \\frac{2}{3} = 50 \\]\n\n\\[ x \\times 1 = 50 \\times \\frac{3}{2} \\]\n\n\\[ x = 50 \\times \\frac{3}{2} \\]\n\n\\[ x = 75 \\]\n\nSo, Kenny started with \\( \\boxed{75} \\) Pokemon cards.\nWait, let me double check this.Let's double-check the solution step by step.\n\nWe need to solve for \\( x \\) in the equation:\n\\[ \\frac{2}{3} \\times x \\times 1.5 = 50 \\]\n\nFirst, simplify \\( \\frac{2}{3} \\times 1.5 \\):\n\\[ \\frac{2}{3} \\times 1.5 = \\frac{2}{3} \\times \\frac{3}{2} = 1 \\]\n\nSo the equation simplifies to:\n\\[ x = 50 \\]\n\nTherefore, Kenny started with \\( \\boxed{50} \\) Pokemon cards.",
+  "boxed_answers": [
+    "75",
+    "50",
+    "150"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 51.61594295501709,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "150"
+  },
+  "error": null
+}

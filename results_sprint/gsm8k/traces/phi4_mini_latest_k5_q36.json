@@ -1,0 +1,25 @@
+{
+  "sample_id": 36,
+  "dataset": "gsm8k",
+  "question": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00.  How much does he spend on yogurt over 30 days?",
+  "ground_truth": "75",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To find out how much Terry spends on yogurt over 30 days, we need to follow these steps:\n\n1. Determine how many yogurts Terry eats in 30 days.\n2. Calculate how many sets of 4 yogurts Terry needs to buy.\n3. Calculate the total cost for those sets.\n\nStep 1: Determine how many yogurts Terry eats in 30 days.\nTerry eats 2 yogurts per day.\nNumber of days = 30\nTotal number of yogurts = 2 yogurts/day * 30 days = 60 yogurts\n\nStep 2: Calculate how many sets of 4 yogurts Terry needs to buy.\nEach set contains 4 yogurts.\nNumber of sets needed = Total number of yogurts / Yogurts per set = 60 yogurts / 4 yogurts per set = 15 sets\n\nStep 3: Calculate the total cost for those sets.\nEach set of 4 yogurts costs $5.00.\nTotal cost = Number of sets * Cost per set = 15 sets * $5.00 per set = $75.00\n\nThe answer is \\boxed{75.00}",
+  "boxed_answers": [
+    "75.00",
+    "75.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.645305395126343,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "75.00",
+    "ground_truth_clean": "75"
+  },
+  "error": null
+}

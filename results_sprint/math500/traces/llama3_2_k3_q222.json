@@ -1,0 +1,27 @@
+{
+  "sample_id": 222,
+  "dataset": "math500",
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "ground_truth": "54",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The area of $\\triangle ABC$ is 6 square centimeters. We are given that $\\overline{AB}\\|\\overline{DE}$ and $BD=4BC$.\n\nStep 1: Since $\\overline{AB}\\|\\overline{DE}$, we know that $\\triangle ABC$ and $\\triangle ECD$ are similar triangles.\n\nStep 2: By the property of similar triangles, the ratio of their corresponding side lengths is equal to the ratio of their corresponding altitudes.\n\nStep 3: Since $BD=4BC$, we know that the ratio of the corresponding side lengths of $\\triangle ABC$ and $\\triangle ECD$ is 4:1.\n\nStep 4: We can use this ratio to find the ratio of the corresponding altitudes.\n\nStep 5: Let the height of $\\triangle ABC$ be denoted by $h$. Then the height of $\\triangle ECD$ is $h/4$.\n\nStep 6: We can use the ratio of the corresponding altitudes to find the ratio of the corresponding areas of $\\triangle ABC$ and $\\triangle ECD$.\n\nStep 7: The ratio of the corresponding areas of $\\triangle ABC$ and $\\triangle ECD$ is $(h) / (h/4) = 4$.\n\nStep 8: Since we know that the area of $\\triangle ABC$ is 6 square centimeters, we can use the ratio to find the area of $\\triangle ECD$.\n\nStep 9: The area of $\\triangle ECD$ is $\\frac{1}{4}$ of the area of $\\triangle ABC$, which is $\\frac{1}{4} * 6 = \\frac{3}{2}$ square centimeters.\n\nThe final answer is $\\boxed{\\frac{3}{2}}$",
+  "boxed_answers": [
+    "96",
+    "\\frac{3}{2}",
+    "\\frac{3}{2}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 30.537264347076416,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{3}{2}",
+    "predicted_normalized": "\\frac{3}{2}",
+    "gt_normalized": "54"
+  },
+  "error": null
+}

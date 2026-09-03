@@ -1,0 +1,24 @@
+{
+  "sample_id": 174,
+  "dataset": "gsm8k",
+  "question": "Billy is peeling and cutting potatoes in preparation for making potato salad for his big family reunion barbecue. It's a big event, so he has 60 potatoes to get through. The potatoes are roughly the same size, so it takes about the same amount of time to peel and cut each one. It takes Billy about a minute and a half to peel a potato, but only about 5 seconds to cut it up. How long will it take Billy to finish prepping the potatoes?",
+  "ground_truth": "95",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how long it will take Billy to finish prepping the potatoes, we need to calculate the total time for peeling and cutting all 60 potatoes.\n\nFirst, let's calculate the time it takes to peel one potato:\n- Time to peel one potato = 1.5 minutes = 1.5 * 60 seconds = 90 seconds\n\nNext, let's calculate the time it takes to cut one potato:\n- Time to cut one potato = 5 seconds\n\nNow, let's calculate the total time for one potato (peeling + cutting):\n- Total time for one potato = 90 seconds (peeling) + 5 seconds (cutting) = 95 seconds\n\nBilly has 60 potatoes to prep. So, the total time to prep all 60 potatoes is:\n- Total time for 60 potatoes = 60 potatoes * 95 seconds/potato = 5700 seconds\n\nTo convert this into minutes:\n- Total time in minutes = 5700 seconds / 60 seconds/minute = 95 minutes\n\nThe answer is \\boxed{95} minutes.",
+  "boxed_answers": [
+    "95"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.272389888763428,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "95",
+    "ground_truth_clean": "95"
+  },
+  "error": null
+}

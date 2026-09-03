@@ -1,0 +1,25 @@
+{
+  "sample_id": 487,
+  "dataset": "math500",
+  "question": "Determine the modulo 4 remainder of the following sum: $$ 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12. $$",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: Determine the modulo 4 remainder of the following sum: $$ 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12. $$\n\nSolution: We can group the numbers into sets of 4, since we want the modulo 4 remainder.\nStep 1: Group the numbers into sets of 4: (1 + 2 + 3 + 4) + (5 + 6 + 7 + 8) + (9 + 10 + 11 + 12)\nStep 2: Calculate the sum of each group: 10 + 26 + 42\nStep 3: Calculate the total sum: 10 + 26 + 42 = 78\nStep 4: Calculate the modulo 4 remainder: 78 mod 4 = 2\n\nThe answer is \\boxed{2}",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.681293725967407,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

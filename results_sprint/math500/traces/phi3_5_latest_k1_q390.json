@@ -1,0 +1,25 @@
+{
+  "sample_id": 390,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$ can be expressed as $\\sqrt{a}/b$, where $a$ and $b$ are positive integers such that $a$ is not divisible by the square of any integer greater than one.  Find $a+b$.",
+  "ground_truth": "12",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$, we need to find the vertex of the parabola. The vertex form of a parabola is $y=a(x-h)^2+k$, where $(h,k)$ is the vertex.\n\nStep 1: Rewrite the equation in vertex form.\nThe given equation is $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$. We can rewrite it as $y=\\frac{1}{\\sqrt{2}}x^2-\\frac{3}{\\sqrt{2}}$.\n\nStep 2: Identify the vertex.\nIn this case, the vertex is at $(0, -\\frac{3}{\\sqrt{2}})$.\n\nStep 3: Calculate the distance between the origin and the vertex.\nThe distance between the origin (0,0) and the vertex (0, -3/\u221a2) is given by the formula:\n\nDistance = \u221a((x2-x1)^2 + (y2-y1)^2)\n\nPlugging in the values, we get:\n\nDistance = \u221a((0-0)^2 + (-3/\u221a2-0)^2)\nDistance = \u221a(9/2)\n\nStep 4: Simplify the expression.\nThe distance can be simplified as:\n\nDistance = \u221a(9/2) = \u221a9 / \u221a2 = 3 / \u221a2\n\nStep 5: Rationalize the denominator.\nTo rationalize the denominator, we multiply the numerator and denominator by \u221a2:\n\nDistance = (3\u221a2) / 2\n\nSo, the smallest distance between the origin and a point on the graph can be expressed as $\\sqrt{6}/2$.\n\nThe answer is \\boxed{6/2} or \\boxed{3}.\n\nThe answer is: 3",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.429147720336914,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

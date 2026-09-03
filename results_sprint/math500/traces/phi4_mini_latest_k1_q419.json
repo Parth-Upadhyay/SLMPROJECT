@@ -1,0 +1,25 @@
+{
+  "sample_id": 419,
+  "dataset": "math500",
+  "question": "There are an infinite number of vectors $\\mathbf{v}$ such that\n\\[\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]Find the vector $\\mathbf{v}$ that has the smallest magnitude.",
+  "ground_truth": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve for the vector \\(\\mathbf{v}\\) that satisfies the given cross product equation, we start by recalling the properties of the cross product. Given vectors \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\), the cross product \\(\\mathbf{a} \\times \\mathbf{b}\\) results in a vector that is orthogonal to both \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).\n\nGiven:\n\\[\n\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix}, \\quad \\mathbf{b} = \\mathbf{v}, \\quad \\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\n\\]\n\nWe need to find \\(\\mathbf{v}\\) such that:\n\\[\n\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\n\\]\n\nLet \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix}\\). The cross product \\(\\mathbf{a} \\times \\mathbf{v}\\) is computed as follows:\n\\[\n\\mathbf{a} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 2 & -5 \\\\ v_1 & v_2 & v_3 \\end{vmatrix}\n= \\mathbf{i}(2v_3 - (-5v_2)) - \\mathbf{j}(v_3 - (-5v_1)) + \\mathbf{k}(v_2 - 2v_1)\n\\]\n\\[\n= \\mathbf{i}(2v_3 + 5v_2) - \\mathbf{j}(v_3 + 5v_1) + \\mathbf{k}(v_2 - 2v_1)\n\\]\n\nEquating this to \\(\\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\\), we get:\n\\[\n\\begin{pmatrix} 2v_3 + 5v_2 \\\\ -(v_3 + 5v_1) \\\\ v_2 - 2v_1 \\end{pmatrix} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\n\\]\n\nThis results in the following system of equations:\n1. \\(2v_3 + 5v_2 = 90\\)\n2. \\(-(v_3 + 5v_1) = 30\\) or \\(v_3 + 5v_1 = -30\\)\n3. \\(v_2 - 2v_1 = 30\\)\n\nWe solve this system step by step.\n\nFrom equation (3):\n\\[\nv_2 = 30 + 2v_1\n\\]\n\nSubstitute \\(v_2\\) into equation (1):\n\\[\n2v_3 + 5(30 + 2v_1) = 90\n\\]\n\\[\n2v_3 + 150 + 10v_1 = 90\n\\]\n\\[\n2v_3 + 10v_1 = -60\n\\]\n\\[\nv_3 + 5v_1 = -30\n\\]\n\nThis matches equation (2), confirming consistency.\n\nNow we have:\n\\[\nv_3 + 5v_1 = -30\n\\]\n\\[\nv_2 = 30 + 2v_1\n\\]\n\nWe need to minimize the magnitude of \\(\\mathbf{v}\\):\n\\[\n\\|\\mathbf{v}\\| = \\sqrt{v_1^2 + v_2^2 + v_3^2}\n\\]\n\nSubstitute \\(v_2\\) and \\(v_3\\):\n\\[\nv_3 = -30 - 5v_1\n\\]\n\\[\nv_2 = 30 + 2v_1\n\\]\n\nThus:\n\\[\n\\|\\mathbf{v}\\| = \\sqrt{v_1^2 + (30 + 2v_1)^2 + (-30 - 5v_1)^2}\n\\]\n\nSimplify:\n\\[\n\\|\\mathbf{v}\\| = \\sqrt{v_1^2 + (30 + 2v_1)^2 + (-30 - 5v_1)^2}\n\\]\n\\[\n= \\sqrt{v_1^2 + (900 + 120v_1 + 4v_1^2) + (900 + 300v_1 + 25v_1^2)}\n\\]\n\\[\n= \\sqrt{v_1^2 + 4v_1^2 + 25v_1^2 + 120v_1 + 300v_1 + 900 + 900}\n\\]\n\\[\n= \\sqrt{30v_1^2 + 420v_1 + 2700}\n\\]\n\nTo minimize this, we take the derivative with respect to \\(v_1\\) and set it to zero:\n\\[\n\\frac{d}{dv_1}(30v_1^2 + 420v_1 + 2700) = 60v_1 + 420 = 0\n\\]\n\\[\n60v_1 = -420\n\\]\n\\[\nv_1 = -7\n\\]\n\nSubstitute \\(v_1 = -7\\) back into the equations for \\(v_2\\) and \\(v_3\\):\n\\[\nv_2 = 30 + 2(-7) = 30 - 14 = 16\n\\]\n\\[\nv_3 = -30 - 5(-7) = -30 + 35 = 5\n\\]\n\nThus, the vector \\(\\mathbf{v}\\) with the smallest magnitude is:\n\\[\n\\mathbf{v} = \\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}\n\\]\n\nThe magnitude is:\n\\[\n\\|\\mathbf{v}\\| = \\sqrt{(-7)^2 + 16^2 + 5^2} = \\sqrt{49 + 256 + 25} = \\sqrt{330}\n\\]\n\nThe answer is \\(\\boxed{\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}}\\).",
+  "boxed_answers": [
+    "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 80.76191449165344,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}"
+  },
+  "error": null
+}

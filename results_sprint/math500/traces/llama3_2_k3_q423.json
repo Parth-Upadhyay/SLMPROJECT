@@ -1,0 +1,27 @@
+{
+  "sample_id": 423,
+  "dataset": "math500",
+  "question": "What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?",
+  "ground_truth": "1440",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.Question: What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?\n\n\n\nSolution: \nWe can use the Chinese Remainder Theorem to solve this problem. First, let's find the solution to the system of congruences:\n7x \u2261 5 (mod 7)\n11x \u2261 10 (mod 11)\n13x \u2261 10 (mod 13)\n\nStep 1: Solve the first congruence.\nSince 7 and 7 are relatively prime, we can find the modular inverse of 7 modulo 7, which is 1. Multiply both sides of the congruence by 1:\nx \u2261 5 (mod 7)\n\nStep 2: Solve the second congruence.\nSince 11 and 11 are relatively prime, we can find the modular inverse of 11 modulo 11, which is 1. Multiply both sides of the congruence by 1:\nx \u2261 10 (mod 11)\n\nStep 3: Solve the third congruence.\nSince 13 and 13 are relatively prime, we can find the modular inverse of 13 modulo 13, which is 12. Multiply both sides of the congruence by 12:\nx \u2261 120 (mod 13)\nx \u2261 9 (mod 13)\n\nStep 4: Use the Chinese Remainder Theorem to find the solution to the system of congruences.\nLet M = 7 * 11 * 13 = 1001. Then M_7 = 1001/7 = 143, M_11 = 1001/11 = 91, and M_13 = 1001/13 = 77. We can find the modular inverses of M_7, M_11, and M_13 modulo 7, 11, and 13, respectively.\n\nStep 5: Use the extended Euclidean algorithm to find the modular inverses.\nWe can use the extended Euclidean algorithm to find the modular inverses:\n143 = 1 * 7 + 0\n7 = 1 * 7 + 0\nSo, M_7^-1 = 1.\n\n91 = 8 * 11 + 1\n11 = 11 * 1 + 0\nSo",
+  "boxed_answers": [
+    "---",
+    "2005",
+    "x"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 117.57606530189514,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "So",
+    "predicted_normalized": "So",
+    "gt_normalized": "1440"
+  },
+  "error": null
+}

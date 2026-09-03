@@ -1,0 +1,25 @@
+{
+  "sample_id": 123,
+  "dataset": "gsm8k",
+  "question": "Rosie can run 10 miles per hour for 3 hours. After that, she runs 5 miles per hour. How many miles can she run in 7 hours?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we'll break it down into two parts: the distance Rosie runs at 10 miles per hour for the first 3 hours and the distance she runs at 5 miles per hour for the remaining time.\n\n**Step 1: Calculate the distance run at 10 miles per hour for 3 hours.**\n\nThe formula to use is:\n\\[ \\text{Distance} = \\text{Rate} \\times \\text{Time} \\]\n\\[ \\text{Distance}_1 = 10 \\, \\text{miles per hour} \\times 3 \\, \\text{hours} \\]\n\\[ \\text{Distance}_1 = 30 \\, \\text{miles} \\]\n\n**Step 2: Determine the remaining time Rosie has to run at 5 miles per hour.**\n\nRosie has run for 3 hours at 10 miles per hour and she has a total of 7 hours to run. So, the remaining time is:\n\\[ \\text{Remaining time} = 7 \\, \\text{hours} - 3 \\, \\text{hours} = 4 \\, \\text{hours} \\]\n\n**Step 3: Calculate the distance run at 5 miles per hour for the remaining 4 hours.**\n\nAgain, use the formula:\n\\[ \\text{Distance} = \\text{Rate} \\times \\text{Time} \\]\n\\[ \\text{Distance}_2 = 5 \\, \\text{miles per hour} \\times 4 \\, \\text{hours} \\]\n\\[ \\text{Distance}_2 = 20 \\, \\text{miles} \\]\n\n**Step 4: Add the distances from both parts to get the total distance.**\n\n\\[ \\text{Total distance} = \\text{Distance}_1 + \\text{Distance}_2 \\]\n\\[ \\text{Total distance} = 30 \\, \\text{miles} + 20 \\, \\text{miles} \\]\n\\[ \\text{Total distance} = 50 \\, \\text{miles} \\]\n\nThe total number of miles Rosie can run in 7 hours is \\(\\boxed{50}\\) miles.",
+  "boxed_answers": [
+    "50",
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.95978593826294,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

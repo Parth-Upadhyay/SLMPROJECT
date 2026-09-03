@@ -1,0 +1,25 @@
+{
+  "sample_id": 418,
+  "dataset": "math500",
+  "question": "What is the shortest distance from the point $(6, 0)$ to the line $y = 2x-2$? Express your answer in simplest radical form.",
+  "ground_truth": "2\\sqrt{5}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the shortest distance from a point to a line, we can use the formula for the distance from a point $(x_0, y_0)$ to a line $Ax + By + C = 0$:\n\n\\[ d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}} \\]\n\nFirst, we need to rewrite the equation of the line $y = 2x - 2$ in the standard form $Ax + By + C = 0$. We can do this by subtracting $y$ from both sides:\n\n\\[ 0 = 2x - y - 2 \\]\n\nSo, $A = 2$, $B = -1$, and $C = -2$.\n\nNow, we can plug in the values for the point $(6, 0)$ and the coefficients $A$, $B$, and $C$ into the distance formula:\n\n\\[ d = \\frac{|2 \\cdot 6 + (-1) \\cdot 0 - 2|}{\\sqrt{2^2 + (-1)^2}} \\]\n\n\\[ d = \\frac{|12 - 2|}{\\sqrt{4 + 1}} \\]\n\n\\[ d = \\frac{10}{\\sqrt{5}} \\]\n\nTo express the answer in simplest radical form, we rationalize the denominator:\n\n\\[ d = \\frac{10}{\\sqrt{5}} \\cdot \\frac{\\sqrt{5}}{\\sqrt{5}} \\]\n\n\\[ d = \\frac{10\\sqrt{5}}{5} \\]\n\n\\[ d = 2\\sqrt{5} \\]\n\nThe shortest distance from the point $(6, 0)$ to the line $y = 2x - 2$ is $\\boxed{2\\sqrt{5}}$.",
+  "boxed_answers": [
+    "2\\sqrt{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.820008516311646,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2\\sqrt{5}",
+    "predicted_normalized": "2\\sqrt{5}",
+    "gt_normalized": "2\\sqrt{5}"
+  },
+  "error": null
+}

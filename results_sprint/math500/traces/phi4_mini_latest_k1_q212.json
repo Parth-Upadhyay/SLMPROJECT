@@ -1,0 +1,15 @@
+{
+  "sample_id": 212,
+  "question": "Recently, Frank took a one-hundred question aptitude test where each correct answer scored $5$ points, each incorrect answer scored $-2$ points, and each question not answered scored zero points. Frank answered $80$ questions and scored $232$ points. How many questions did he answer correctly?",
+  "predicted_answer": "To solve this problem, let us denote:\n- \\( x \\) as the number of questions Frank answered correctly,\n- \\( y \\) as the number of questions Frank answered incorrectly,\n- \\( z \\) as the number of questions Frank did not answer.\n\nFrom the problem statement, we have two key pieces of information:\n1. Frank answered a total of 80 questions:\n   \\[\n   x + y + z = 80\n   \\]\n\n2. Frank scored a total of 232 points. Correct answers contribute positively, while incorrect answers contribute negatively. Therefore, we can write the score equation as:\n   \\[\n   5x - 2y = 232\n   \\]\n\nWe need to determine the value of \\( x \\), the number of questions answered correctly.\n\nFirst, we use the equation for the total number of questions:\n\\[\nx + y + z = 80\n\\]\nWe can rearrange this equation to express \\( z \\) in terms of \\( x \\) and \\( y \\):\n\\[\nz = 80 - x - y\n\\]\n\nHowever, since \\( z \\) does not affect the total points directly, we will focus on solving for \\( x \\) and \\( y \\) using the second equation:\n\\[\n5x - 2y = 232\n\\]\n\nNext, we solve for \\( y \\) in terms of \\( x \\):\n\\[\ny = \\frac{5x - 232}{2}\n\\]\n\nSubstituting this expression for \\( y \\) into the equation for the total number of questions:\n\\[\nx + \\frac{5x - 232}{2} + z = 80\n\\]\nSince we know \\( z = 80 - x - y \\), but it simplifies directly as we don't need \\( z \\) for finding \\( x \\) and \\( y \\) directly:\n\\[\nx + \\frac{5x - 232}{2} = 80\n\\]\n\nMultiplying through by 2 to clear the fraction:\n\\[\n2x + 5x - 232 = 160\n\\]\n\\[\n7x - 232 = 160\n\\]\n\\[\n7x = 392\n\\]\n\\[\nx = 56\n\\]\n\nTherefore, Frank answered \\( \\boxed{56} \\) questions correctly.",
+  "boxed_answer": "56",
+  "ground_truth": "56",
+  "correct": true,
+  "latency_seconds": 23.92090892791748,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 194,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[\\frac{x - y}{x^4 + y^4 + 6}\\]over all real numbers $x$ and $y.$",
+  "ground_truth": "\\frac{1}{4}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: We can start by trying to simplify the expression. We can rewrite the denominator as a sum of squares: $x^4 + y^4 + 6 = (x^2 + y^2)^2 - 2x^2y^2 + 6$.\n\nStep 2: However, this doesn't seem to help much. Let's try a different approach. We can try to find a way to bound the expression.\n\nStep 3: Notice that the numerator is a difference of two terms, while the denominator is a sum of two terms. We can try to use this to our advantage.\n\nStep 4: We can rewrite the expression as follows: $\\frac{x - y}{x^4 + y^4 + 6} = \\frac{x - y}{(x^2 + y^2)^2 - 2x^2y^2 + 6}$.\n\nStep 5: Now, we can try to find a way to bound the denominator. We can use the fact that $(x^2 + y^2)^2 \\geq 2x^2y^2$.\n\nStep 6: Therefore, we can bound the denominator as follows: $(x^2 + y^2)^2 - 2x^2y^2 + 6 \\geq 2x^2y^2 + 6$.\n\nStep 7: Now, we can try to find a way to bound the numerator. We can use the fact that $|x - y| \\leq x^2 + y^2$.\n\nStep 8: Therefore, we can bound the numerator as follows: $|x - y| \\leq x^2 + y^2$.\n\nStep 9: Now, we can combine the bounds for the numerator and denominator to get a bound for the entire expression.\n\nStep 10: Therefore, we have $\\frac{|x - y|}{(x^2 + y^2)^2 - 2x^2y^2 + 6} \\leq \\frac{x^2 + y^2}{2x^2y^2 + 6}$.\n\nStep 11: Now, we can try to find a way to maximize the expression on the right-hand side.\n\nStep 12: We can use the AM-GM inequality to bound the expression: $\\frac{x^2 + y^2}{2x^2y^2 + 6} \\leq \\frac{1}{2} \\cdot \\frac{1}{x^2 + y^2} + \\frac{1}{2x^2y^2 + 6}$.\n\nStep 13: Now, we can try to find a way to maximize the expression on the right-hand side.\n\nStep 14: We can use the fact that $\\frac{1}{x^2 + y^2} \\geq 0$ and $\\frac{1}{2x^2y^2 + 6} \\geq 0$.\n\nStep 15: Therefore, we have $\\frac{x^2 + y^2}{2x^2y^2 + 6} \\leq \\frac{1}{2} \\cdot \\frac{1}{x^2 + y^2} + \\frac{1}{2x^2y^2 + 6} \\leq \\frac{1}{2} \\cdot 0 + \\frac{1}{6} = \\frac{1}{6}$.\n\nStep 16: Therefore, we have $\\frac{x - y}{x^4 + y^4 + 6} \\leq \\frac{1}{6}$.\n\nStep 17: Now, we need to find when equality occurs.\n\nStep 18: Equality occurs when $x = y$.\n\nStep 19: Therefore, the maximum value of the expression is $\\frac{1}{6}$.\n\nThe answer is \\boxed{\\frac{1}{6}}.",
+  "boxed_answers": [
+    "\\frac{1}{6}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.695587396621704,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{6}",
+    "predicted_normalized": "\\frac{1}{6}",
+    "gt_normalized": "\\frac{1}{4}"
+  },
+  "error": null
+}

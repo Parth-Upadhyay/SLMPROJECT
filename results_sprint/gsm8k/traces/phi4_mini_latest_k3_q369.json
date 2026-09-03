@@ -1,0 +1,26 @@
+{
+  "sample_id": 369,
+  "dataset": "gsm8k",
+  "question": "44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  How much will be spent on the senior gifts?",
+  "ground_truth": "1198",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "We need to break down the cost of each component and sum them up to find the total amount spent on the senior gifts.\n\nStep 1: Calculate the cost for the picture frames.\nEach senior receives a picture frame that costs $20. There are 44 seniors.\nTotal cost for picture frames = 44 * $20 = $880\n\nStep 2: Calculate the cost for etching each picture frame.\nEtching each picture frame costs an additional 20% of the frame's price.\nAdditional cost per frame = 20% of $20 = 0.20 * $20 = $4\n\nTotal etching cost for all frames = 44 * $4 = $176\n\nStep 3: Calculate the cost for the pins.\n2 seniors will receive pins that cost $5 each.\nTotal cost for pins = 2 * $5 = $10\n\nStep 4: Calculate the cost for the cords for the officers.\n1/4 of the seniors are officers, so there are 44 * (1/4) = 11 officers.\nCords for each officer cost $12.\nTotal cost for cords = 11 * $12 = $132\n\nStep 5: Sum up all the costs.\nTotal cost = cost for picture frames + cost for etching + cost for pins + cost for cords\nTotal cost = $880 + $176 + $10 + $132 = $1248\n\nThe total amount spent on the senior gifts is \\boxed{1248} dollars.",
+  "boxed_answers": [
+    "1198",
+    "1248",
+    "1248"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 50.562262773513794,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1248",
+    "ground_truth_clean": "1198"
+  },
+  "error": null
+}

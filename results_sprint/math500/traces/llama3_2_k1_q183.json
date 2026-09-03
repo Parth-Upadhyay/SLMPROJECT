@@ -1,0 +1,25 @@
+{
+  "sample_id": 183,
+  "dataset": "math500",
+  "question": "If we write $\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}}$ in the form $\\dfrac{a\\sqrt{2} + b\\sqrt{3}}{c}$ such that $a$, $b$, and $c$ are positive integers and $c$ is as small as possible, then what is $a+b+c$?",
+  "ground_truth": "23",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to rationalize the given expression and then simplify it to the desired form.\n\nStep 1: Rationalize the expression $\\sqrt{2}+\\frac{1}{\\sqrt{2}}$:\nWe can multiply the numerator and denominator of $\\frac{1}{\\sqrt{2}}$ by $\\sqrt{2}$ to get $\\frac{\\sqrt{2}}{2}$.\n\nStep 2: Rationalize the expression $\\sqrt{3} + \\frac{1}{\\sqrt{3}}$:\nWe can multiply the numerator and denominator of $\\frac{1}{\\sqrt{3}}$ by $\\sqrt{3}$ to get $\\frac{\\sqrt{3}}{3}$.\n\nStep 3: Combine the rationalized expressions:\n$\\sqrt{2}+\\frac{1}{\\sqrt{2}} + \\sqrt{3} + \\frac{1}{\\sqrt{3}} = \\sqrt{2} + \\frac{\\sqrt{2}}{2} + \\sqrt{3} + \\frac{\\sqrt{3}}{3}$\n\nStep 4: Find a common denominator for the fractions:\nThe least common multiple of 2 and 3 is 6. So, we can rewrite the expression as:\n\n$\\sqrt{2} + \\frac{\\sqrt{2}}{2} + \\sqrt{3} + \\frac{\\sqrt{3}}{3} = \\frac{2\\sqrt{2} + \\sqrt{2}}{2} + \\frac{3\\sqrt{3} + \\sqrt{3}}{3}$\n\nStep 5: Simplify the expression:\n$\\frac{2\\sqrt{2} + \\sqrt{2}}{2} + \\frac{3\\sqrt{3} + \\sqrt{3}}{3} = \\frac{3\\sqrt{2}}{2} + \\frac{4\\sqrt{3}}{3}$\n\nStep 6: Find a common denominator for the fractions:\nThe least common multiple of 2 and 3 is 6. So, we can rewrite the expression as:\n\n$\\frac{3\\sqrt{2}}{2} + \\frac{4\\sqrt{3}}{3} = \\frac{9\\sqrt{2} + 8\\sqrt{3}}{6}$\n\nStep 7: Identify the values of a, b, and c:\n$a = 9$, $b = 8$, and $c = 6$\n\nStep 8: Calculate the sum of a, b, and c:\n$a + b + c = 9 + 8 + 6 = 23$\n\nThe answer is \\boxed{23}",
+  "boxed_answers": [
+    "23"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.088912963867188,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "23",
+    "predicted_normalized": "23",
+    "gt_normalized": "23"
+  },
+  "error": null
+}

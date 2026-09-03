@@ -1,0 +1,26 @@
+{
+  "sample_id": 467,
+  "dataset": "math500",
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nWait, let me double check this.To solve this problem, we need to calculate the area of the shaded triangle.\n\nThe triangle is a right triangle with legs of length 3 cm and 10 cm. We can use the formula for the area of a triangle: A = (base \u00d7 height) / 2.\n\nStep 1: Identify the base and height of the triangle. The base is 10 cm and the height is 3 cm.\n\nStep 2: Plug the values into the formula: A = (10 \u00d7 3) / 2 = 30 / 2 = 15\n\nThe answer is \\boxed{15}.",
+  "boxed_answers": [
+    "---",
+    "---"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 10.711466312408447,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "15",
+    "predicted_normalized": "15",
+    "gt_normalized": "15\\mbox{ cm}^2"
+  },
+  "error": null
+}

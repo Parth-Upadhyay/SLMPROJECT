@@ -1,0 +1,26 @@
+{
+  "sample_id": 358,
+  "dataset": "math500",
+  "question": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n$\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$",
+  "ground_truth": "\\text{ellipse}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To determine the type of graph represented by the given equation, let's analyze its structure and compare it to the standard forms of conic sections.\n\nThe given equation is:\n\n$\\left(\\frac{x}{2} - 3\\right)^2 + y^2 = 10$\n\nNotice that both the x-term and the y-term are squared and the coefficients of these squares are positive.\n\nThis resembles the standard form of an ellipse:\n\n$\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1$\n\nHere, $h = 0$, $k = 0$, $a^2 = \\left(\\frac{2}{\\sqrt{10}}\\right)^2$, and $b^2 = 1$.\n\nSo, we have an ellipse centered at the origin with semi-major axis $\\sqrt{\\frac{2}{\\sqrt{10}}}$ and semi-minor axis 1.\n\nThe answer is \\boxed{ellipse}\n\nThe answer is: ellipse",
+  "boxed_answers": [
+    "ellipse",
+    "ellipse"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.408801317214966,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_normalized",
+    "predicted_extracted": "ellipse",
+    "predicted_normalized": "ellipse",
+    "gt_normalized": "ellipse"
+  },
+  "error": null
+}

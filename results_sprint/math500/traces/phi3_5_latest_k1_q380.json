@@ -1,0 +1,25 @@
+{
+  "sample_id": 380,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this inequality, we need to consider the critical points and the intervals they create.\n\nStep 1: Identify the critical points.\nThe critical points are the values of x that make the numerator zero and the denominator undefined.\n\nFor the numerator |x^2 - 81| = 0, we have x^2 = 81, so x = \u00b19.\n\nFor the denominator x^2 - 36x = 0, we factor out x to get x(x - 36) = 0, so x = 0 and x = 36.\n\nSo, the critical points are x = -9, 0, and 36.\n\nStep 2: Determine the intervals.\nThe intervals are (-\u221e, -9), (-9, 0), (0, 36), and (36, \u221e).\n\nStep 3: Test each interval.\nWe choose a test point from each interval and substitute it into the inequality.\n\nFor (-\u221e, -9), choose x = -10:\n\\[\\frac{|(-10)^2 - 81|}{(-10)^2 - 36(-10)} = \\frac{19}{160} > 0\\]\n\nFor (-9, 0), choose x = -5:\n\\[\\frac{|(-5)^2 - 81|}{(-5)^2 - 36(-5)} = \\frac{76}{105} > 0\\]\n\nFor (0, 36), choose x = 10:\n\\[\\frac{|10^2 - 81|}{10^2 - 36(10)} = \\frac{19}{-260} < 0\\]\n\nFor (36, \u221e), choose x = 40:\n\\[\\frac{|40^2 - 81|}{40^2 - 36(40)} = \\frac{299}{240} > 0\\]\n\nStep 4: Identify the solution.\nThe inequality is true only for the interval (0, 36). However, we must exclude the critical points themselves, as they make the denominator zero.\n\nThe solution is (0, 36).\n\nThe answer is \\boxed{(0, 36)}.",
+  "boxed_answers": [
+    "(0, 36)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 29.835472345352173,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(0, 36)",
+    "predicted_normalized": "(0, 36)",
+    "gt_normalized": "(0,9) \\cup (9,36)"
+  },
+  "error": null
+}

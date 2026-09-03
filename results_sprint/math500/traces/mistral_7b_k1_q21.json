@@ -1,0 +1,25 @@
+{
+  "sample_id": 21,
+  "dataset": "math500",
+  "question": "Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)",
+  "ground_truth": "13535",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To solve this problem, we'll use the following steps:\n\n1. First, let's simplify the expression inside the root. Since $\\sqrt{7}$ and $\\sqrt{5}$ are positive, we can add their squares:\n\n   $(\\sqrt{7} + \\sqrt{5})^2 = (\\sqrt{7})^2 + 2\\sqrt{35} + (\\sqrt{5})^2 = 7 + 2\\sqrt{35} + 5 = 12 + 2\\sqrt{35}$\n\n2. Now, let's cube both sides:\n\n   $(\\sqrt{7} + \\sqrt{5})^6 = (12 + 2\\sqrt{35})^3$\n\n3. We can expand the cube using the binomial theorem:\n\n   $(12 + 2\\sqrt{35})^3 = 1728 + 10368\\sqrt{35} + 25920\\times 35$\n\n   (Note that the terms with $\\sqrt{35}$ are odd, so they will not contribute to the greatest integer less than the final result.)\n\n4. Now, we can find the greatest integer less than the result by ignoring the terms with $\\sqrt{35}$ and taking the integer part of the remaining term:\n\n   The greatest integer less than $(1728 + 25920\\times 35)$ is $1728 + 25920\\times 35 - 1 = 94304$\n\nThe answer is \\boxed{94304}",
+  "boxed_answers": [
+    "94304"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 51.93958783149719,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "94304",
+    "predicted_normalized": "94304",
+    "gt_normalized": "13535"
+  },
+  "error": null
+}

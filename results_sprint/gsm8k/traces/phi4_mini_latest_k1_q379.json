@@ -1,0 +1,24 @@
+{
+  "sample_id": 379,
+  "dataset": "gsm8k",
+  "question": "Rachel bought 23 cookies and Janet gave her 42 cookies. The other day her brother ate 44 of those cookies. How many cookies are left for Rachel?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step:\n\n1. Rachel initially bought 23 cookies.\n2. Janet gave Rachel 42 more cookies.\n3. Rachel's brother ate 44 cookies.\n\nFirst, we need to find the total number of cookies Rachel had before her brother ate any:\n\\[ 23 + 42 = 65 \\]\n\nNext, we subtract the number of cookies her brother ate:\n\\[ 65 - 44 = 21 \\]\n\nSo, Rachel has \\(\\boxed{21}\\) cookies left.",
+  "boxed_answers": [
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.672339916229248,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

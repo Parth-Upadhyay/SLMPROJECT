@@ -1,0 +1,24 @@
+{
+  "sample_id": 110,
+  "dataset": "gsm8k",
+  "question": "Marcell and Beatrice are having a contest to see who can eat the most fruit roll-ups, so they unroll as many as they can find. Unfortunately, someone makes a mistake and Beatrice's was two roll-ups wide and 24 rolls up long while Marcell's was 3 roll-ups wide and 14 roll-ups long. If they both ate their entire amount, how many did they eat on average?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how many fruit roll-ups Marcell and Beatrice ate, we first need to calculate the total number of roll-ups each of them had.\n\nFor Beatrice:\n- Beatrice's roll-ups are 2 roll-ups wide and 24 rolls up long.\n- The total number of roll-ups Beatrice had is calculated by multiplying the width by the length: \\( 2 \\times 24 = 48 \\) roll-ups.\n\nFor Marcell:\n- Marcell's roll-ups are 3 roll-ups wide and 14 rolls up long.\n- The total number of roll-ups Marcell had is calculated by multiplying the width by the length: \\( 3 \\times 14 = 42 \\) roll-ups.\n\nNext, we find the average number of roll-ups eaten by both Marcell and Beatrice. To do this, we add the total number of roll-ups they each had and then divide by 2 (since there are 2 people).\n\nTotal roll-ups eaten by both = Beatrice's roll-ups + Marcell's roll-ups\n= 48 + 42\n= 90 roll-ups\n\nAverage number of roll-ups eaten = Total roll-ups eaten / Number of people\n= 90 / 2\n= 45 roll-ups\n\nThe average number of fruit roll-ups eaten by Marcell and Beatrice is \\(\\boxed{45}\\).",
+  "boxed_answers": [
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.519233226776123,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

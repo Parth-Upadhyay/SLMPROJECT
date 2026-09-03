@@ -1,0 +1,25 @@
+{
+  "sample_id": 146,
+  "dataset": "math500",
+  "question": "Simplify the following:$$\\frac{3}{\\sqrt{27}}$$",
+  "ground_truth": "\\frac{\\sqrt{3}}{3}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To simplify the expression, we need to rationalize the denominator.\n\nStep 1: Factor the denominator: $\\sqrt{27} = \\sqrt{9 \\cdot 3} = 3\\sqrt{3}$\n\nStep 2: Rewrite the expression with the simplified denominator: $\\frac{3}{3\\sqrt{3}}$\n\nStep 3: Cancel out the common factor of 3: $\\frac{1}{\\sqrt{3}}$\n\nStep 4: Rationalize the denominator by multiplying both the numerator and denominator by $\\sqrt{3}$: $\\frac{1}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$\n\nThe answer is \\boxed{\\frac{\\sqrt{3}}{3}}",
+  "boxed_answers": [
+    "\\frac{\\sqrt{3}}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 6.599383354187012,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{3}}{3}",
+    "predicted_normalized": "\\frac{\\sqrt{3}}{3}",
+    "gt_normalized": "\\frac{\\sqrt{3}}{3}"
+  },
+  "error": null
+}

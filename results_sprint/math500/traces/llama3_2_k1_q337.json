@@ -1,0 +1,25 @@
+{
+  "sample_id": 337,
+  "dataset": "math500",
+  "question": "The product of three consecutive integers is 120. That product divided by the mean of the three integers is 24. What is the largest of the three consecutive integers?",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: The product of three consecutive integers is 120. That product divided by the mean of the three integers is 24. What is the largest of the three consecutive integers?\n\nSolution: Let's denote the three consecutive integers as x, x+1, and x+2. The product of these integers is 120, so we can write:\n\nx(x+1)(x+2) = 120\n\nWe also know that the mean of these integers is (x + x+1 + x+2)/3 = (3x+3)/3 = x+1. The product of the three integers divided by the mean is 24, so we can write:\n\nx(x+1)(x+2) / (x+1) = 24\nx(x+2) = 24\nx^2 + 2x = 24\n\nStep 1: Rearrange the equation to form a quadratic equation: x^2 + 2x - 24 = 0\n\nStep 2: Factor the quadratic equation: (x + 6)(x - 4) = 0\n\nStep 3: Solve for x: x + 6 = 0 or x - 4 = 0\nx = -6 or x = 4\n\nSince we are dealing with consecutive integers, x cannot be negative. Therefore, x = 4.\n\nStep 4: Find the largest of the three consecutive integers: x+2 = 4+2 = 6\n\nThe answer is \\boxed{6}",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.079190015792847,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

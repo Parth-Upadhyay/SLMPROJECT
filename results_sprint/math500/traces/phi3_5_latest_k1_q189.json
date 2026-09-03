@@ -1,0 +1,25 @@
+{
+  "sample_id": 189,
+  "dataset": "math500",
+  "question": "Five points $A$, $B$, $C$, $D$, and $O$ lie on a flat field.  $A$ is directly north of $O$, $B$ is directly west of $O$, $C$ is directly south of $O$, and $D$ is directly east of $O$. The  distance between $C$ and $D$ is 140 m.  A hot-air balloon is positioned in the air at $H$ directly above $O$. The balloon is held in place by four ropes $HA$, $HB$, $HC$, and $HD$.  Rope $HC$ has length 150 m and rope $HD$ has length 130 m. [asy]\nsize(250);\npair A, B, C, D, O, H, W, X, Y, Z;\nO=(0,0);\nA=(1,1);\nD=(1.5,-.3);\nB=(-1.5,.3);\nC=(-1,-1);\nH=(0,2.5);\nW=(5/3)*(A+D);\nX=(5/3)*(A+B);\nY=(-1)*(W);\nZ=(-1)*(X);\ndraw(W--X--Y--Z--W);\ndraw(A--C);\ndraw(B--D);\ndraw(O--H, linewidth(1));\ndraw(A--H, dashed);\ndraw(B--H, dashed);\ndraw(C--H, dashed);\ndraw(D--H, dashed);\ndot(A);\ndot(B);\ndot(C);\ndot(D);\ndot(O);\ndot(H);\nlabel(\"A\", A, NE);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\nlabel(\"D\", D, NE);\nlabel(\"O\", O, SE);\nlabel(\"H\", H, NW);\n[/asy]\n\nTo reduce the total length of rope used, rope $HC$ and rope $HD$ are to be replaced by a single rope $HP$ where $P$ is a point on the straight line between $C$ and $D$. (The balloon remains at the same position $H$ above $O$ as described above.)  Determine the greatest length of rope that can be saved.",
+  "ground_truth": "160",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Understand the problem\n\nWe need to find the greatest length of rope that can be saved by replacing ropes $HC$ and $HD$ with a single rope $HP$. The balloon remains at the same position $H$ above $O$.\n\nStep 2: Analyze the given information\n\nWe know that $HC$ has a length of 150 m and $HD$ has a length of 130 m. The distance between $C$ and $D$ is 140 m.\n\nStep 3: Determine the length of rope $HP$\n\nSince $P$ is a point on the straight line between $C$ and $D$, the length of rope $HP$ will be the difference between the lengths of $HC$ and $HD$.\n\nLength of $HP$ = Length of $HC$ - Length of $HD$ = 150 m - 130 m = 20 m\n\nStep 4: Calculate the total length of rope saved\n\nThe total length of rope saved is the sum of the lengths of $HC$ and $HD$ minus the length of $HP$.\n\nTotal length saved = (Length of $HC$ + Length of $HD$) - Length of $HP$ = (150 m + 130 m) - 20 m = 280 m - 20 m = 260 m\n\nStep 5: Write the final answer\n\nThe greatest length of rope that can be saved is 260 m.\n\nThe answer is \\boxed{260}.\n\n",
+  "boxed_answers": [
+    "260"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 30.057106971740723,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "260",
+    "predicted_normalized": "260",
+    "gt_normalized": "160"
+  },
+  "error": null
+}

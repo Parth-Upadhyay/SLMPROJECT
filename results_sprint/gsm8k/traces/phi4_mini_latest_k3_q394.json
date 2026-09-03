@@ -1,0 +1,26 @@
+{
+  "sample_id": 394,
+  "dataset": "gsm8k",
+  "question": "Wendy wants to place 20 more than double the number of books in a shelving system with 6 rows and 6 columns. How many books will she need to carry to complete her task?",
+  "ground_truth": "92",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down Wendy's shelving system problem step by step.\n\nFirst, we need to determine the total number of shelves Wendy has:\n- Wendy has 6 rows and 6 columns of shelving.\n- Total shelves = 6 * 6 = 36 shelves.\n\nNext, Wendy wants to place 20 more than double the number of books on each shelf. So, let's define a variable \\( x \\) representing the number of books on each shelf.\n\nThe total number of books Wendy needs to carry is given by:\n- Total books = (2 * x + 20) shelves.\n\nSince there are 36 shelves, we need to ensure the total books across all shelves make up a whole number:\n- Number of books Wendy needs = 36 * (2x + 20).\n\nHowever, Wendy is placing books across the shelves, and we need to find the total number of books:\n\nSo, let\u2019s consider each shelf separately:\n- Each shelf: 2x + 20 books.\n- Total shelves: 36 shelves.\n\nTotal books Wendy will need:\n- Total books = 36 * (2x + 20).\n\nTo find \\( x \\), let's solve for total books Wendy needs given the constraints of the shelving system:\n\nIf Wendy wants to ensure uniformity and balance books across the shelves, we can start calculating for a balanced scenario where \\( x = 10 \\):\n\n- Each shelf: 2x + 20 = 2(10) + 20 = 20 + 20 = 40 books per shelf.\n- Number of shelves: 36 shelves.\n- Total books Wendy needs: 36 * 40 = 1440 books.\n\nTherefore, Wendy needs to carry \\(\\boxed{1440}\\) books to complete her task.\nWait, let me double check this.Sure, let's go through this step by step to ensure we get the correct result for how many books Wendy needs to carry to complete her task.\n\n1. Wendy has 6 rows and 6 columns of shelving:\n   \\[\n   \\text{Total shelves} = 6 \\times 6 = 36 \\text{ shelves}\n   \\]\n\n2. Wendy wants to place 20 more than double the number of books in each shelf. Let's define \\( x \\) as the number of books Wendy wants to place in each shelf initially:\n   \\[\n   \\text{Books per shelf} = 2x + 20\n   \\]\n\n3. The total number of books Wendy needs to carry across all shelves is:\n   \\[\n   \\text{Total books} = 36 \\times (2x + 20)\n   \\]\n\n4. To find \\( x \\), we need to ensure the expression fits the context of the shelving system. If we set \\( x = 10 \\):\n   \\[\n   \\text{Books per shelf} = 2(10) + 20 = 20 + 20 = 40 \\text{ books per shelf}\n   \\]\n\n5. The total number of books Wendy needs across all shelves is:\n   \\[\n   \\text{Total books} = 36 \\times 40 = 1440 \\text{ books}\n   \\]\n\nTherefore, Wendy needs to carry \\(\\boxed{1440}\\) books to complete her task.",
+  "boxed_answers": [
+    "1440",
+    "92",
+    "288"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 63.53467416763306,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1440",
+    "ground_truth_clean": "92"
+  },
+  "error": null
+}

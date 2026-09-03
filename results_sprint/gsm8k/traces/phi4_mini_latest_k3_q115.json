@@ -1,0 +1,25 @@
+{
+  "sample_id": 115,
+  "dataset": "gsm8k",
+  "question": "Sasha notices that prices for lumber have gone up 50% in the last few months after she bought some lumber. Since she has leftovers, she decides to sell them. She has leftover ten 2 x 4 x 10 boards that cost her $10 each. She also has five 4 x 4 x 10 boards she bought for $16 each. If she sells them all, how much profit does she make?",
+  "ground_truth": "90",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how much profit Sasha makes by selling her leftover lumber, we need to calculate both the selling price and the cost price of the lumber. Here are the steps:\n\n1. **Calculate the cost price for each type of lumber:**\n   - Sasha bought 10 boards at $10 each.\n   - Sasha bought 5 boards at $16 each.\n\n2. **Calculate the selling price for each type of lumber (considering the 50% price increase):**\n   - The original price of the 10 boards is $10 each.\n   - The original price of the 4 x 4 x 10 boards is $16 each.\n   - After a 50% increase, the new selling price would be 1.5 times the original price.\n\n3. **Find the total cost price:**\n   - Total cost for 10 boards: 10 boards * $10 = $100.\n   - Total cost for 5 boards: 5 boards * $16 = $80.\n   - Total cost price = $100 + $80 = $180.\n\n4. **Find the total selling price:**\n   - New selling price for 10 boards: 10 boards * ($10 * 1.5) = 10 * $15 = $150.\n   - New selling price for 5 boards: 5 boards * ($16 * 1.5) = 5 * $24 = $120.\n   - Total selling price = $150 + $120 = $270.\n\n5. **Calculate the profit:**\n   - Profit = Total selling price - Total cost price.\n   - Profit = $270 - $180 = $90.\n\nSo, Sasha makes a profit of \\boxed{90} by selling her leftover lumber.",
+  "boxed_answers": [
+    "90",
+    "90"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 39.47418451309204,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "90",
+    "ground_truth_clean": "90"
+  },
+  "error": null
+}

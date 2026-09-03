@@ -1,0 +1,26 @@
+{
+  "sample_id": 213,
+  "dataset": "math500",
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to find the sum\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}.\\]\n\nStep 1: Use the definition of Fibonacci numbers $F_0 = 0$ and $F_1 = 1$, and the recursive relation $F_{n+1} = F_n + F_{n-1}$ to manipulate the summand to get\n\n\\begin{align*}\n\\frac{F_{n+1}}{F_n F_{n+2}} &= \\frac{1}{F_n F_{n+1} + F_n F_{n}} \\\\\n&= \\frac{1}{F_n F_{n+1} + F_n F_{n-1}} \\\\\n&= \\frac{1}{F_n \\left(F_{n+1} + F_{n-1} \\right)} \\\\\n&= \\frac{1}{F_n F_{n+1}} - \\frac{1}{F_n F_{n-1}}.\n\\end{align*}\n\nStep 2: Now, write the sum as a telescoping series.\n\n\\begin{align*}\n\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} &= \\left(\\frac{1}{F_1 F_2} - \\frac{1}{F_1 F_0}\\right) + \\left(\\frac{1}{F_2 F_3} - \\frac{1}{F_2 F_1}\\right) + \\left(\\frac{1}{F_3 F_4} - \\frac{1}{F_3 F_2}\\right) + \\dotsb \\\\\n&= \\left(\\frac{1}{F_1 F_2} - \\frac{1}{F_1 F_0}\\right) + \\left(\\frac{1}{F_2 F_3} - \\frac{1}{F_2 F_1}\\right) + \\left(\\frac{1}{F_3 F_4} - \\frac{1}{F_3 F_2}\\right) + \\dotsb \\\\\n&= \\frac{1}{F_1 F_2} + \\left(\\frac{1}{F_2 F_3} - \\frac{1}{F_2 F_1}\\right) + \\left(\\frac{1}{F_3 F_4} - \\frac{1}{F_3 F_2}\\right) + \\dotsb \\\\\n&= \\frac{1}{F_1 F_2} + \\left(\\frac{1}{F_3 F_4} - \\frac{1}{F_3 F_2}\\right) + \\left(\\frac{1}{F_5 F_6} - \\frac{1}{F_5 F_3}\\right) + \\dotsb \\\\\n&= \\frac{1}{F_1 F_2} + \\lim_{N\\to \\infty} \\sum_{n=3}^N \\left(\\frac{1}{F_n F_{n+2}} - \\frac{1}{F_n F_{n-1}}\\right) \\\\\n&= \\frac{1}{F_1 F_2} + \\lim_{N\\to \\infty} \\left(\\frac{1}{F_3 F_4} - \\frac{1}{F_3 F_2}\\right) + \\left(\\frac{1}{F_5 F_6} - \\frac{1}{F_5 F_3}\\right) + \\dotsb \\\\\n&= \\frac{1}{F_1 F_2} + \\lim_{N\\to \\infty} \\left(\\frac{1}{F_N F_{N+2}} - \\frac{1}{F_N F_{N-1}}\\right) \\\\\n&= \\frac{1}{F_1 F_2} + \\lim_{N\\to \\infty} \\left(\\frac{1}{F_N F_{N+2}}\\right) - \\lim_{N\\to \\infty} \\left(\\frac{1}{F_N F_{N-1}}\\right)\n\\end{align*}\n\nStep 3: Consider the two limits separately.\n\n\\begin{align*}\n\\lim_{N\\to \\infty} \\left(\\frac{1}{F_N F_{N+2}}\\right) &= \\frac{1}{F_1 F_2} \\\\\n\\lim_{N\\to \\infty} \\left(\\frac{1}{F_N F_{N-1}}\\right) &= 0\n\\end{align*}\n\nStep 4: So the sum telescopes, and we have\n\n\\begin{align*}\n\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{1}{F_1 F_2} + 0 = \\frac{1}{F_1 F_2}.\n\\end{align*}\n\nStep 5: Since $F_0 = 0$ and $F_1 = 1$, we have\n\n\\begin{align*}\nF_1 F_2 = 1 \\cdot 1 = 1.\n\\end{align*}\n\nStep 6: So\n\n\\begin{align*}\n\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{1}{F_1 F_2} = \\frac{1}{1} = \\boxed{1}.\n\\end{align*}",
+  "boxed_answers": [
+    "1",
+    "So, the sum simplifies to \\frac{1}{F_1} + \\sum_{n = 1}^\\infty \\frac{1}{F_n} \\left( \\frac{1}{F_{n"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 111.3684093952179,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

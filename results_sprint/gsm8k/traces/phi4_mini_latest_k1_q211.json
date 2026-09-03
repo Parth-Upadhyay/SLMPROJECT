@@ -1,0 +1,24 @@
+{
+  "sample_id": 211,
+  "dataset": "gsm8k",
+  "question": "Jerry has a flock of chickens. The red chickens produce 3 eggs a day, and the white chickens produce 5 eggs a day. Every day Jerry collects 42 eggs. If he has two more white chickens than red chickens, how many red chickens does he have?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of red chickens as R and the number of white chickens as W. According to the problem, we have two equations:\n\n1. The total number of eggs produced by the red and white chickens is 42:\n   3R + 5W = 42\n\n2. There are two more white chickens than red chickens:\n   W = R + 2\n\nNow we can substitute the second equation into the first to solve for R:\n\n3R + 5(R + 2) = 42\n3R + 5R + 10 = 42\n8R + 10 = 42\n8R = 42 - 10\n8R = 32\nR = 32 / 8\nR = 4\n\nJerry has 4 red chickens. Let's check if this satisfies the second equation:\n\nW = R + 2\nW = 4 + 2\nW = 6\n\nSo Jerry has 4 red chickens and 6 white chickens. Let's check if the total number of eggs is indeed 42:\n\n3R + 5W = 3(4) + 5(6) = 12 + 30 = 42\n\nThe total number of eggs is 42, which confirms our solution. Therefore, Jerry has \\boxed{4} red chickens.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.703545093536377,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

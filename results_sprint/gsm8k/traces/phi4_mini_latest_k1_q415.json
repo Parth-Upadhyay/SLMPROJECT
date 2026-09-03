@@ -1,0 +1,24 @@
+{
+  "sample_id": 415,
+  "dataset": "gsm8k",
+  "question": "While Joanne is gathering apples from her family\u2019s orchard, her sister comes outside to help her. Joanne gathers 30 apples from the tallest trees, half this amount from the shortest trees, and more apples from the average trees. Compared with Joanne, her sister gathers twice as many apples from the tallest trees and 3 times as many apples from the shortest trees. She doesn't take any from the average trees. If the sisters have gathered a combined total of 500 apples, how many apples did Joanne gather from the average trees?",
+  "ground_truth": "350",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of apples Joanne gathers from the average trees as \\( A \\).\n\nFrom the problem, we know the following:\n\n1. Joanne gathers 30 apples from the tallest trees.\n2. Joanne gathers half this amount from the shortest trees, which is \\( \\frac{30}{2} = 15 \\) apples.\n3. Joanne gathers \\( A \\) apples from the average trees.\n4. Joanne's sister gathers twice as many apples from the tallest trees, which is \\( 2 \\times 30 = 60 \\) apples.\n5. Joanne's sister gathers three times as many apples from the shortest trees, which is \\( 3 \\times 15 = 45 \\) apples.\n6. Joanne's sister doesn't take any apples from the average trees.\n\nThe total number of apples gathered by both sisters is 500. We can set up an equation to represent this:\n\nJoanne's total + Sister's total = 500\n\nJoanne's total is the sum of apples from the tallest trees, shortest trees, and average trees, which is \\( 30 + 15 + A \\).\n\nSister's total is the sum of apples from the tallest trees and shortest trees, which is \\( 60 + 45 \\).\n\nSo the equation becomes:\n\n\\( 30 + 15 + A + 60 + 45 = 500 \\)\n\nNow, let's solve for \\( A \\):\n\n\\( 30 + 15 + A + 60 + 45 = 500 \\)\n\nCombine like terms:\n\n\\( 150 + A = 500 \\)\n\nSubtract 150 from both sides:\n\n\\( A = 500 - 150 \\)\n\n\\( A = 350 \\)\n\nTherefore, Joanne gathered \\( \\boxed{350} \\) apples from the average trees.",
+  "boxed_answers": [
+    "350"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.803568840026855,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "350",
+    "ground_truth_clean": "350"
+  },
+  "error": null
+}

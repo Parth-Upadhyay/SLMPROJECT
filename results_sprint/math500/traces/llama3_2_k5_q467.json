@@ -1,0 +1,29 @@
+{
+  "sample_id": 467,
+  "dataset": "math500",
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find the area of the shaded triangle. The shaded triangle is a right triangle with legs of length 3 cm and 10 cm.\n\nStep 1: By the formula for the area of a triangle, A = 1/2bh, where b is the base and h is the height. In this case, the base is 10 cm and the height is 3 cm.\n\nStep 2: Plug in the values into the formula: A = 1/2(10)(3) = 15.\n\nThe answer is \\boxed{15}.\nWait, let me double check this.---Question: In the diagram, what is the area of the shaded triangle?\n\nSolution: To solve this problem, we need to find the area of the shaded triangle. The shaded triangle is a right triangle with legs of length 3 cm and 10 cm.\n\nStep 1: By the formula for the area of a triangle, A = 1/2bh, where b is the base and h is the height. In this case, the base is 10 cm and the height is 3 cm.\n\nStep 2: However, the base and height are not exactly 10 cm and 3 cm. The height is 3 cm, and the base is 10 cm, but there is a rectangle with a height of 3 cm and a width of 10 cm that overlaps the triangle. We need to subtract the area of the rectangle from the area of the triangle.\n\nStep 3: The area of the triangle is A = 1/2(10)(3) = 15. The area of the rectangle is A = (3)(10) = 30.\n\nStep 4: Subtract the area of the rectangle from the area of the triangle: A = 15 - 30 = -15. However, we can't have a negative area, so we need to rethink our strategy.\n\nStep 5: The area of the triangle is A = 1/2(10)(3) = 15. The area of the rectangle is A = (3)(10) = 30, but we only need to subtract the area of the rectangle that overlaps the triangle, not the entire rectangle. Let's try to find the area of the overlap.\n\nStep 6: The height of the overlap is 3 cm, and the width of the overlap is 3 cm (the same as the height of the rectangle, not the base of the triangle). The area of the overlap is A = (3)(3) = 9.\n\nStep 7: Subtract the area of the overlap from the area of the rectangle: A = 30 - 9 = 21.\n\nStep 8: Subtract the area of the overlap from the area of the triangle: A = 15 - 21 = -6.\n\nStep 9: The area of the triangle should be greater than the area of the rectangle, so let's rethink our strategy.\n\nStep 10: The area of the triangle is A = 1/2(10)(3) = 15. The area of the rectangle",
+  "boxed_answers": [
+    "15",
+    "---",
+    "10.5",
+    "7.5",
+    "0.76"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 60.03465151786804,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "15",
+    "predicted_normalized": "15",
+    "gt_normalized": "15\\mbox{ cm}^2"
+  },
+  "error": null
+}

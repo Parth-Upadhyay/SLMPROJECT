@@ -1,0 +1,15 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "To find the probability that exactly 4 of the 7 islands have treasure, we will use the binomial probability formula. The binomial probability formula is given by:\n\n\\[\nP(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}\n\\]\n\nwhere:\n- \\( n \\) is the number of trials (islands),\n- \\( k \\) is the number of successes (islands with treasure),\n- \\( p \\) is the probability of success on a single trial,\n- \\( \\binom{n}{k} \\) is the binomial coefficient, calculated as \\(\\binom{n}{k} = \\frac{n!}{k!(n - k)!}\\).\n\nGiven:\n- \\( n = 7 \\) (total number of islands),\n- \\( k = 4 \\) (number of islands with treasure),\n- \\( p = \\frac{1}{5} \\) (probability of treasure on a single island).\n\nFirst, we compute the binomial coefficient \\(\\binom{7}{4}\\):\n\n\\[\n\\binom{7}{4} = \\frac{7!}{4!(7 - 4)!} = \\frac{7!}{4!3!} = \\frac{7 \\times 6 \\times 5 \\times 4!}{4! \\times 3 \\times 2 \\times 1} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35\n\\]\n\nNext, we compute \\( p^k \\) and \\( (1 - p)^{n - k} \\):\n\n\\[\np^k = \\left(\\frac{1}{5}\\right)^4 = \\frac{1}{625}\n\\]\n\n\\[\n(1 - p)^{n - k} = \\left(1 - \\frac{1}{5}\\right)^{7 - 4} = \\left(\\frac{4}{5}\\right)^3 = \\left(\\frac{4}{5}\\right) \\times \\left(\\frac{4}{5}\\right) \\times \\left(\\frac{4}{5}\\right) = \\frac{64}{125}\n\\]\n\nNow, we multiply these values together with the binomial coefficient:\n\n\\[\nP(X = 4) = \\binom{7}{4} p^4 (1 - p)^{7 - 4} = 35 \\times \\frac{1}{625} \\times \\frac{64}{125}\n\\]\n\nWe simplify this expression step by step:\n\n\\[\n35 \\times \\frac{1}{625} = \\frac{35}{625} = \\frac{7}{125}\n\\]\n\n\\[\n\\frac{7}{125} \\times \\frac{64}{125} = \\frac{7 \\times 64}{125 \\times 125} = \\frac{448}{15625}\n\\]\n\nTherefore, the probability that exactly 4 of the 7 islands have treasure is:\n\n\\[\n\\boxed{\\frac{448}{15625}}\n\\]",
+  "boxed_answer": "\\frac{448}{15625}",
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": true,
+  "latency_seconds": 31.917962312698364,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

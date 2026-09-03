@@ -1,0 +1,20 @@
+{
+  "sample_id": 459,
+  "question": "Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?",
+  "predicted_answer": "To solve this problem, let's establish the relationship between the cost of making the cubes, the surface area, and the volume.\n\n1. Let \\(C_v\\) be the cost per cubic inch of concrete.\n2. Let \\(C_s\\) be the cost per square inch of gold paint.\n\nWe know that:\n- The volume \\(V\\) of a cube with side length \\(a\\) is \\(a^3\\).\n- The surface area \\(S\\) of a cube with side length \\(a\\) is \\(6a^2\\).\n\nGiven a 1 inch cube costs \\$1.30:\n\\[ V_1 = 1^3 = 1 \\]\n\\[ S_1 = 6 \\cdot 1^2 = 6 \\]\n\\[ \\text{Total cost for 1 inch cube} = C_v \\cdot 1 + C_s \\cdot 6 = \\$1.30 \\]\n\nGiven a 2 inch cube costs \\$6.80:\n\\[ V_2 = 2^3 = 8 \\]\n\\[ S_2 = 6 \\cdot 2^2 = 24 \\]\n\\[ \\text{Total cost for 2 inch cube} = C_v \\cdot 8 + C_s \\cdot 24 = \\$6.80 \\]\n\nWe now have the following system of linear equations:\n1. \\( C_v + 6C_s = 1.30 \\)\n2. \\( 8C_v + 24C_s = 6.80 \\)\n\nLet's solve this system step-by-step.\n\nStep 1: Multiply the first equation by 4 to align the coefficients of \\(C_v\\):\n\\[ 4(C_v + 6C_s) = 4 \\times 1.30 \\]\n\\[ 4C_v + 24C_s = 5.20 \\]\n\nStep 2: Subtract this new equation from the second original equation:\n\\[ (8C_v + 24C_s) - (4C_v + 24C_s) = 6.80 - 5.20 \\]\n\\[ 4C_v = 1.60 \\]\n\\[ C_v = \\frac{1.60}{4} = 0.40 \\]\n\nStep 3: Substitute \\(C_v = 0.40\\) back into the first equation:\n\\[ 0.40 + 6C_s = 1.30 \\]\n\\[ 6C_s = 1.30 - 0.40 \\]\n\\[ 6C_s = 0.90 \\]\n\\[ C_s = \\frac{0.90}{6} = 0.15 \\]\n\nNow we have \\( C_v = 0.40 \\) and \\( C_s = 0.15 \\).\n\nNext, we calculate the cost of a 3 inch cube.\n\n\\[ V_3 = 3^3 = 27 \\]\n\\[ S_3 = 6 \\cdot 3^2 = 54 \\]\n\nThe total cost for a 3 inch cube is:\n\\[ \\text{Total cost for 3 inch cube} = C_v \\cdot V_3 + C_s \\cdot S_3 \\]\n\\[ = 0.40 \\cdot 27 + 0.15 \\cdot 54 \\]\n\\[ = 10.80 + 8.10 \\]\n\\[ = 18.90 \\]\n\nThe cost of a 3 inch cube is \\$18.90.\n\nTherefore, the final answer is \\boxed{18.90}.",
+  "ground_truth": "\\$18.90",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "18.90",
+    "18.90"
+  ],
+  "latency_seconds": 82.46679091453552
+}

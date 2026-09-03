@@ -1,0 +1,20 @@
+{
+  "sample_id": 306,
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "predicted_answer": "\nWe are given that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation. The roots of the quadratic equation $x^2 + ax + b = 0$ are given by Vieta's formulas:\n\n$c + d = -a$ and $cd = b$\n\nwhere $c$ and $d$ are the roots of the equation.\n\nSince $c^2 - 2$ is also a root, we have:\n\n$c + (c^2 - 2) = -a$\n$c(c^2 - 2) = b$\n\nLet's solve these equations step by step:\n\nStep 1: Simplify the first equation:\n\n$c + c^2 - 2 = -a$\n$c^2 + c - 2 = -a$\n\nStep 2: Write the second equation in terms of $c$:\n\n$c(c^2 - 2) = b$\n\nWe can substitute $c^2 + c - 2$ from the first equation into the second equation:\n\n$c(-a) = b$\n$-ac = b$\n\nNow we have $b = -ac$ and $-a = c + c^2 - 2$.\n\nStep 3: Express $a$ in terms of $c$:\n\n$a = -c - c^2 + 2$\n\nWe can substitute this expression for $a$ into $b = -ac$:\n\n$b = -c(-c - c^2 + 2)$\n$b = c^2 + c^2 - 2c$\n$b = 2c^2 - 2c$\n\nNow we have $b$ in terms of $c$. The quadratic equation becomes:\n\n$x^2 + (2c^2 - 2c)x + (2c^2 - 2c) = 0$\n\nThis simplifies to:\n\n$x^2 + 2cx - 2c = 0$\n\nStep 4: Analyze the possible values of $c$:\n\nSince $c$ and $c^2 - 2$ are roots of the equation, the discriminant must be zero:\n\n$\\Delta = b^2 - 4ac = 0$\n\n$(2c - 2)^2 - 4(1)(2c^2 - 2c) = 0$\n\n$4c^2 - 8c + 4 - 8c^2 + 8c = 0$\n\n$-4c^2 + 4 = 0$\n\n$c^2 = 1$\n\n$c = \\pm 1$\n\nSince $c$ and $c^2 - 2$ are roots, for $c = 1$, we get the root $1^2 - 2 = -1$. For $c = -1$, we get the root $(-1)^2 - 2 = 1 - 2 = -1$.\n\nBoth values of $c$ satisfy the original condition, so there are two quadratic equations of the form $x^2 + ax + b = 0$ that satisfy the given condition:\n\n1. $x^2 - 2x - 2 = 0$ (when $c = 1$)\n2. $x^2 + 2x - 2 = 0$ (when $c = -1$)\n\nThe answer is \\boxed{2}.\n\nThe answer is: 2",
+  "ground_truth": "6",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "latency_seconds": 86.89895462989807
+}

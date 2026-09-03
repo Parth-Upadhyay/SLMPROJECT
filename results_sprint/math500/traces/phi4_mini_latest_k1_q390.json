@@ -1,0 +1,25 @@
+{
+  "sample_id": 390,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$ can be expressed as $\\sqrt{a}/b$, where $a$ and $b$ are positive integers such that $a$ is not divisible by the square of any integer greater than one.  Find $a+b$.",
+  "ground_truth": "12",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of \\( y = \\frac{1}{\\sqrt{2}}(x^2 - 3) \\), we need to minimize the distance function \\( D \\) from the origin to a point \\((x, y)\\) on the graph. The distance function is given by:\n\n\\[\nD = \\sqrt{x^2 + y^2}\n\\]\n\nSubstitute \\( y = \\frac{1}{\\sqrt{2}}(x^2 - 3) \\) into the distance function:\n\n\\[\nD = \\sqrt{x^2 + \\left( \\frac{1}{\\sqrt{2}}(x^2 - 3) \\right)^2}\n\\]\n\nSimplify the expression inside the square root:\n\n\\[\nD = \\sqrt{x^2 + \\frac{1}{2}(x^2 - 3)^2}\n\\]\n\nExpand and simplify the squared term:\n\n\\[\n(x^2 - 3)^2 = x^4 - 6x^2 + 9\n\\]\n\nThus,\n\n\\[\nD = \\sqrt{x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)}\n\\]\n\nCombine the terms inside the square root:\n\n\\[\nD = \\sqrt{x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}}\n\\]\n\n\\[\nD = \\sqrt{\\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}}\n\\]\n\nTo minimize \\( D \\), we minimize the expression inside the square root:\n\n\\[\nf(x) = \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\nFind the critical points by taking the derivative and setting it to zero:\n\n\\[\nf'(x) = 2x^3 - 4x\n\\]\n\nSet the derivative equal to zero:\n\n\\[\n2x^3 - 4x = 0\n\\]\n\nFactor out \\( 2x \\):\n\n\\[\n2x(x^2 - 2) = 0\n\\]\n\nSolve for \\( x \\):\n\n\\[\nx = 0 \\quad \\text{or} \\quad x^2 = 2 \\quad \\Rightarrow \\quad x = \\pm \\sqrt{2}\n\\]\n\nEvaluate \\( f(x) \\) at these critical points:\n\n\\[\nf(0) = \\frac{1}{2}(0)^4 - 2(0)^2 + \\frac{9}{2} = \\frac{9}{2}\n\\]\n\n\\[\nf(\\sqrt{2}) = \\frac{1}{2}(\\sqrt{2})^4 - 2(\\sqrt{2})^2 + \\frac{9}{2} = \\frac{1}{2}(4) - 2(2) + \\frac{9}{2} = 2 - 4 + \\frac{9}{2} = -2 + \\frac{9}{2} = \\frac{5}{2}\n\\]\n\n\\[\nf(-\\sqrt{2}) = f(\\sqrt{2}) = \\frac{5}{2}\n\\]\n\nThe minimum value of \\( f(x) \\) is \\( \\frac{5}{2} \\). Therefore, the minimum distance \\( D \\) is:\n\n\\[\nD = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\n\\]\n\nThus, \\( a = 10 \\) and \\( b = 2 \\). Therefore, \\( a + b = 10 + 2 = 12 \\).\n\nThe final answer is:\n\n\\[\n\\boxed{12}\n\\]",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 43.860069274902344,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

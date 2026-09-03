@@ -1,0 +1,25 @@
+{
+  "sample_id": 229,
+  "dataset": "gsm8k",
+  "question": "A watermelon farm produced 120 baby watermelons. Ashlyn went to the farm after two months and found out that 30% of the watermelons were ready for harvest, so she took them home. When she came back two weeks later, 3/4 of the remaining melons were ready, so she harvested them. How many melons were not ready to be harvested after the two weeks?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Given that the watermelon farm produced 120 baby watermelons initially, and Ashlyn went to the farm after two months when 30% of the watermelons were ready for harvest, let's first calculate how many watermelons Ashlyn took home initially.\n\n1. Calculate 30% of 120 watermelons:\n   \\[\n   0.30 \\times 120 = 36\n   \\]\n   So, 36 watermelons were ready for harvest initially.\n\n2. Subtract the harvested watermelons from the total watermelons:\n   \\[\n   120 - 36 = 84\n   \\]\n   So, 84 watermelons remained.\n\n3. Ashlyn came back two weeks later and 3/4 of the remaining watermelons were ready for harvest. Calculate 3/4 of the remaining watermelons:\n   \\[\n   \\frac{3}{4} \\times 84 = 63\n   \\]\n   So, 63 watermelons were ready for harvest after two weeks.\n\n4. Subtract the watermelons ready for harvest after two weeks from the remaining watermelons:\n   \\[\n   84 - 63 = 21\n   \\]\n   So, 21 watermelons were not ready to be harvested after the two weeks.\n\nThe final answer is \\boxed{21}.",
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.03426694869995,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

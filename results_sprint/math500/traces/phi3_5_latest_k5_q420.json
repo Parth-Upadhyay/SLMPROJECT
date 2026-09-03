@@ -1,0 +1,26 @@
+{
+  "sample_id": 420,
+  "dataset": "math500",
+  "question": "Find the projection of $\\mathbf{a}$ onto $\\mathbf{b} = \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$ if $\\mathbf{a} \\cdot \\mathbf{b} = 8.$",
+  "ground_truth": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the projection of vector $\\mathbf{a}$ onto vector $\\mathbf{b}$, we can use the formula for the projection of $\\mathbf{a}$ onto $\\mathbf{b}$:\n\n$$\\text{proj}_{\\mathbf{b}}(\\mathbf{a}) = \\left( \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\|\\mathbf{b}\\|^2} \\right) \\mathbf{b}$$\n\nFirst, we need to find the magnitude of vector $\\mathbf{b}$:\n\n$$\\|\\mathbf{b}\\| = \\sqrt{2^2 + 6^2 + 3^2} = \\sqrt{4 + 36 + 9} = \\sqrt{49} = 7$$\n\nNow we have:\n\n$$\\text{proj}_{\\mathbf{b}}(\\mathbf{a}) = \\left( \\frac{8}{7^2} \\right) \\mathbf{b} = \\left( \\frac{8}{49} \\right) \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$$\n\nMultiply the scalar $\\frac{8}{49}$ by each component of vector $\\mathbf{b}$:\n\n$$\\text{proj}_{\\mathbf{b}}(\\mathbf{a}) = \\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}$$\n\nThe projection of $\\mathbf{a}$ onto $\\mathbf{b}$ is:\n\n$$\\boxed{\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}}$$\n\nThe answer is: \\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+  "boxed_answers": [
+    "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+    "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 56.58188796043396,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}"
+  },
+  "error": null
+}

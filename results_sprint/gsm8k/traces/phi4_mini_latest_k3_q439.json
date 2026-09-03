@@ -1,0 +1,26 @@
+{
+  "sample_id": 439,
+  "dataset": "gsm8k",
+  "question": "Wayne and Bernadette are movie stars heading to the premiere of their latest film. Bernadette wants to arrive 5 minutes before Wayne. Wayne is staying at a hotel close to the premiere theater, and Bernadette is staying at her high-rise apartment in the same city. The drive from Bernadette\u2019s apartment takes four times as long as the drive from Wayne\u2019s hotel. If it takes Wayne four minutes to be driven to the theater, how much earlier should Bernadette leave than Wayne to get to the theater first?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Wayne's drive to the theater takes 4 minutes.\n2. Bernadette's drive to the theater takes 4 times as long as Wayne's drive, so it takes Bernadette \\(4 \\times 4 = 16\\) minutes.\n3. Bernadette wants to arrive 5 minutes before Wayne.\n\nTo find out how many minutes earlier Bernadette should leave than Wayne:\n\n- Bernadette needs 16 minutes to get to the theater.\n- Wayne needs 4 minutes to get to the theater.\n- Since Bernadette wants to arrive 5 minutes before Wayne, we need to calculate the difference in time that accounts for this 5-minute gap.\n\nSince Wayne's drive time is 4 minutes and Bernadette's drive time is 16 minutes, the difference in their arrival times is \\(16 - 4 = 12\\) minutes.\n\nSince we need Bernadette to arrive 5 minutes before Wayne, we must check if this fits into the 12-minute difference:\n\n- Wayne arrives in 4 minutes.\n- If Bernadette arrives 5 minutes earlier, she would need to arrive in \\(4 - 5 = -1\\) minutes before Wayne starts his drive (which isn't practical since we can't have negative time here), so we need to reconsider how to interpret the arrival gap.\n\nInstead, we must see how much earlier Bernadette should leave:\n\n- Wayne needs 4 minutes.\n- Bernadette arrives 5 minutes earlier, so she needs to leave \\(4 + 5 = 9\\) minutes before Wayne starts his drive.\n\nSo, Bernadette should leave 9 minutes earlier than Wayne. \n\nThe answer is \\(\\boxed{9}\\).\nWait, let me double check this.Let's double-check the calculation step by step to ensure accuracy.\n\n1. Wayne's drive to the theater takes 4 minutes.\n2. Bernadette's drive to the theater takes 4 times as long as Wayne's drive, so it takes Bernadette \\(4 \\times 4 = 16\\) minutes.\n3. Bernadette wants to arrive 5 minutes before Wayne.\n\nWe need to find out how many minutes earlier Bernadette should leave than Wayne:\n\n- Wayne arrives in 4 minutes.\n- Bernadette arrives 5 minutes earlier than Wayne.\n\nIf Wayne takes 4 minutes to get to the theater, and Bernadette arrives 5 minutes earlier, we need to account for this difference in their arrival times.\n\nBernadette needs 16 minutes to get to the theater. If she arrives 5 minutes before Wayne, we must calculate how many minutes earlier she needs to start her drive relative to Wayne's starting time.\n\nSince Wayne takes 4 minutes, Bernadette, who takes 16 minutes, would need to leave:\n\n\\(16 - 4 = 12\\) minutes earlier than Wayne.\n\nHowever, since Bernadette wants to arrive 5 minutes earlier than Wayne, we need to add this 5-minute gap to Wayne's travel time. So we need to find out how much earlier Bernadette should leave:\n\nWayne's travel time = 4 minutes\nBernadette's travel time = 16 minutes\nGap = 5 minutes earlier than Wayne\n\nBernadette should leave \\(4 + 5 = 9\\) minutes earlier than Wayne.\n\nThe correct answer is \\(\\boxed{9}\\).",
+  "boxed_answers": [
+    "9",
+    "17",
+    "7"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 65.29850387573242,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

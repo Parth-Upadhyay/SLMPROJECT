@@ -1,0 +1,15 @@
+{
+  "sample_id": 59,
+  "question": "In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?",
+  "predicted_answer": "To solve this problem, we can use the principle of inclusion-exclusion. We want to find the number of students who participate in both MATHCOUNTS and the science club, which we'll call X.\n\nFirst, let's calculate the number of students who participate in either MATHCOUNTS or the science club or both. We start with the total number of students and subtract those who participate in neither:\n\n50 (total students) - 6 (neither) = 44 (either MATHCOUNTS or science club or both)\n\nNow, let's use the principle of inclusion-exclusion. We add the number of students who participate in MATHCOUNTS and the number of students who participate in the science club, and then subtract the number of students who participate in both (which we are trying to find):\n\nTotal participating in either or both = Number in MATHCOUNTS + Number in science club - Number in both\n\nWe know the total participating in either or both is 44, the number in MATHCOUNTS is 28, and the number in the science club is 21. Now we can plug these numbers into the equation and solve for X (the number of students who participate in both):\n\n44 = 28 + 21 - X\n\nCombine the known numbers:\n\n44 = 49 - X\n\nNow, solve for X:\n\nX = 49 - 44\nX = 5\n\nTherefore, there are 5 students who participate in both MATHCOUNTS and the science club.\n\n\\boxed{5}",
+  "boxed_answer": "5",
+  "ground_truth": "5",
+  "correct": true,
+  "latency_seconds": 15.940649032592773,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

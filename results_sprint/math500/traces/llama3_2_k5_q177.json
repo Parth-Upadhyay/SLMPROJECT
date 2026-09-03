@@ -1,0 +1,29 @@
+{
+  "sample_id": 177,
+  "dataset": "math500",
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to find the measure of the smallest angle in triangle PQS.\n\nStep 1: First, we can use the property of tangents to circles that the radius of a circle is perpendicular to the tangent line at the point of tangency. Since the radius of the circle centered at P is perpendicular to the line AB, and the radius of the circle centered at Q is perpendicular to the line PQ, we know that the line AB is perpendicular to the line PQ.\n\n\nStep 2: Since the line AB is perpendicular to the line PQ, we know that the angle APQ is a right angle.\n\n\nStep 3: Now, let's look at triangle PQS. Since the line PS is tangent to the circle centered at P, and the line QS is tangent to the circle centered at Q, we know that the line PS is perpendicular to the line PQ, and the line QS is perpendicular to the line PQ. Therefore, the line PS is parallel to the line QS.\n\n\nStep 4: Since the line PS is parallel to the line QS, we know that the corresponding angles in the two triangles are congruent. Therefore, the angle PSQ is congruent to the angle QSP.\n\n\nStep 5: Since the angle APQ is a right angle, and the angle APQ is congruent to the angle QSP (by vertical angles), we know that the angle QSP is a right angle.\n\n\nStep 6: Now, let's look at triangle PQS. Since the angle QSP is a right angle, we know that the sum of the measures of the remaining two angles in the triangle is 180 - 90 = 90 degrees.\n\n\nStep 7: To find the measure of the smallest angle in triangle PQS, we can use the fact that the angles of a triangle add up to 180 degrees. Let's call the measure of the smallest angle x. Then, the measure of the other two angles is 90 - x. Since the angles of a triangle add up to 180 degrees, we know that x + (90 - x) + (90 - x) = 180. Solving for x, we get x = 90.\n\n\nThe answer is \\boxed{90}.\nWait, let me double check this.Question: In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\nWe need to find the measure of the smallest angle in triangle PQS.\n\nStep 1: First, we can use the property of tangents to circles that the radius of a circle is perpendicular to the tangent line at the point of tangency. Since the radius of the circle centered at P is perpendicular to the line AB, and the radius of the circle centered at Q is perpendicular to the line PQ, we know that the line AB is perpendicular to the line PQ.\n\n\nStep 2: Since the line AB is perpendicular to the line PQ, we know that the angle APQ is a right angle.\n\n\nStep 3: Now, let's look at triangle PQS. Since the line PS is tangent to the circle centered at P, and the line QS is tangent to the circle centered at Q, we know that the line PS is perpendicular to the line PQ, and the line QS is perpendicular to the line PQ. Therefore, the line PS is parallel to the line QS.\n\n\nStep 4: Since the line PS is parallel to the line QS, we know that the corresponding angles in the two triangles are congruent. Therefore, the angle PSQ is congruent to the angle QSP.\n\n\nStep 5: Since the angle APQ is a right angle, and the angle APQ is congruent to the angle QSP (by vertical angles), we know that the angle QSP is a right angle",
+  "boxed_answers": [
+    "90",
+    "60",
+    "90",
+    "30",
+    "angle SP"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 140.27677464485168,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "90",
+    "predicted_normalized": "90",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 193,
+  "dataset": "gsm8k",
+  "question": "Sue lives in a fun neighborhood.  One weekend, the neighbors decided to play a prank on Sue.  On Friday morning, the neighbors placed 18 pink plastic flamingos out on Sue's front yard.  On Saturday morning, the neighbors took back one third of the flamingos, painted them white, and put these newly painted white flamingos back out on Sue's front yard.  Then, on Sunday morning, they added another 18 pink plastic flamingos to the collection. At noon on Sunday, how many more pink plastic flamingos were out than white plastic flamingos?",
+  "ground_truth": "24",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. On Friday morning, there were 18 pink plastic flamingos out on Sue's front yard.\n2. On Saturday morning, the neighbors took back one third of the flamingos. One third of 18 is:\n   \\[\n   \\frac{18}{3} = 6\n   \\]\n   So, they took back 6 pink flamingos and painted them white. Now, there are 12 pink flamingos left (18 - 6) and 6 white flamingos.\n3. On Sunday morning, they added another 18 pink plastic flamingos to the collection. So, the total number of pink flamingos now is:\n   \\[\n   12 + 18 = 30\n   \\]\n4. At noon on Sunday, we need to find how many more pink plastic flamingos there are than white plastic flamingos. We have 30 pink flamingos and 6 white flamingos. The difference is:\n   \\[\n   30 - 6 = 24\n   \\]\n\nThe answer is \\boxed{24}.",
+  "boxed_answers": [
+    "24"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.21020793914795,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "24",
+    "ground_truth_clean": "24"
+  },
+  "error": null
+}

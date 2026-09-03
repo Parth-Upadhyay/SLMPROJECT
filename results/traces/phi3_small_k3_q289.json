@@ -1,0 +1,21 @@
+{
+  "sample_id": 289,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "predicted_answer": "To find the minimum value of the given expression, we can use the AM-GM inequality, which states that for any set of positive real numbers, the arithmetic mean (AM) is greater than or equal to the geometric mean (GM). The equality holds when all the numbers are equal.\n\nLet's apply the AM-GM inequality to the given expression:\n\n\\[\\begin{split} \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\ge 4 \\sqrt[4]{\\frac{1}{a^3b^3c^3d^3}}.\\end{split}\\]\n\nNow, let's find the arithmetic mean:\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} = \\frac{4}{a} + \\frac{4}{b} + \\frac{4}{c} + \\frac{4}{d} = 4 \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]\n\nSo, we have:\n\n\\[\\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\ge 4 \\sqrt[4]{\\frac{1}{a^3b^3c^3d^3}} = 4 \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\ge 4.\\]\n\nNow, multiply both sides by $(a + b + c + d)$:\n\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\ge 4(a + b + c + d).\\]\n\nNotice that since $a, b, c, d$ are positive real numbers, the minimum value of $(a + b + c + d)$ is 4 (by the AM-GM inequality for $a, b, c, d$). Therefore, the minimum value of the given expression is:\n\n\\[\\boxed{16}.\\]\n\nThe answer is: 16",
+  "ground_truth": "16",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "4",
+    "16",
+    "The answer is: 16."
+  ],
+  "latency_seconds": 88.13544797897339
+}

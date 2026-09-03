@@ -1,0 +1,25 @@
+{
+  "sample_id": 356,
+  "dataset": "gsm8k",
+  "question": "Dean's mother gave him $28 to go to the toy store. Dean bought 6 toy cars and 5 teddy bears. Each toy car cost $2 and each teddy bear cost $1. His mother then feels generous and decides to give him an extra $10. How much money does Dean have left?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Dean started with $28.\n2. He bought 6 toy cars at $2 each.\n3. He bought 5 teddy bears at $1 each.\n4. After purchasing the toys, his mother gave him an extra $10.\n\nFirst, we need to calculate the total cost of the toy cars and teddy bears.\n\nStep 1: Calculate the cost of the toy cars.\nCost of one toy car = $2\nNumber of toy cars = 6\nTotal cost of toy cars = 2 * 6 = $12\n\nStep 2: Calculate the cost of the teddy bears.\nCost of one teddy bear = $1\nNumber of teddy bears = 5\nTotal cost of teddy bears = 1 * 5 = $5\n\nStep 3: Calculate the total cost of all the toys.\nTotal cost = Cost of toy cars + Cost of teddy bears\nTotal cost = $12 + $5 = $17\n\nStep 4: Calculate how much money Dean has left after buying the toys.\nInitial amount = $28\nTotal cost of toys = $17\nMoney left after buying toys = $28 - $17 = $11\n\nStep 5: Dean's mother gives him an extra $10.\nFinal amount after receiving the extra money = $11 + $10 = $21\n\nThe final amount of money Dean has left is \\boxed{21}.",
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.64949917793274,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

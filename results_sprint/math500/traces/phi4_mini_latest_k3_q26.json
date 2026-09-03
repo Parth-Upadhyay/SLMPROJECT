@@ -1,0 +1,21 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "To solve this problem, we need to first count the total number of ways to arrange 7 people around a round table without any restrictions. Then, we'll exclude the arrangements where Pierre, Rosa, and Thomas sit next to each other.\n\n1. **Total arrangements of 7 people around a table (considering rotations):**\n   - For \\( n \\) people seated around a table, there are \\( (n-1)! \\) ways to arrange them (since rotations are considered identical).\n   - Here, \\( n = 7 \\).\n   - Total arrangements = \\( (7-1)! = 6! = 720 \\).\n\n2. **Arrangements where Pierre, Rosa, and Thomas sit next to each other:**\n   - Consider Pierre, Rosa, and Thomas as a single \"block\" or \"super person\" which reduces the problem to arranging 5 units (the block and the 4 other people).\n   - The number of ways to arrange these 5 units around the table = \\( (5-1)! = 4! = 24 \\).\n   - Within the block, Pierre, Rosa, and Thomas can be arranged in \\( 3! = 6 \\) ways.\n\n   So, the total arrangements where Pierre, Rosa, and Thomas are together = \\( 4! \\times 3! = 24 \\times 6 = 144 \\).\n\n3. **Arrangements where Pierre, Rosa, and Thomas are not next to each other:**\n   - Total unrestricted arrangements = 720\n   - Subtract the arrangements where Pierre, Rosa, and Thomas are next to each other: 720 - 144 = 576.\n\nTherefore, the number of ways to seat 7 people around a table such that Pierre, Rosa, and Thomas are not sitting next to each other is \\(\\boxed{576}\\).",
+  "ground_truth": "144",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "576",
+    "720",
+    "576"
+  ],
+  "latency_seconds": 63.66413450241089
+}

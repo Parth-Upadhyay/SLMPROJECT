@@ -1,0 +1,25 @@
+{
+  "sample_id": 426,
+  "dataset": "math500",
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "ground_truth": "6\\sqrt{2}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the side length of the equilateral triangle using its given area.\n2. Find the perimeter of the equilateral triangle.\n3. Use the perimeter to find the side length of the square.\n4. Calculate the diagonal of the square.\n\nLet's start with the given area of the equilateral triangle:\n\n\\[\n\\text{Area of the triangle} = 16\\sqrt{3} \\text{ square centimeters}\n\\]\n\nThe formula for the area of an equilateral triangle with side length \\( s \\) is:\n\n\\[\n\\text{Area} = \\frac{\\sqrt{3}}{4} s^2\n\\]\n\nSet this equal to the given area and solve for \\( s \\):\n\n\\[\n\\frac{\\sqrt{3}}{4} s^2 = 16\\sqrt{3}\n\\]\n\nMultiply both sides by 4 to clear the fraction:\n\n\\[\n\\sqrt{3} s^2 = 64\\sqrt{3}\n\\]\n\nDivide both sides by \\( \\sqrt{3} \\):\n\n\\[\ns^2 = 64\n\\]\n\nTake the square root of both sides:\n\n\\[\ns = 8\n\\]\n\nThe side length of the equilateral triangle is 8 cm. Now, calculate the perimeter of the equilateral triangle:\n\n\\[\n\\text{Perimeter of the triangle} = 3s = 3 \\times 8 = 24 \\text{ cm}\n\\]\n\nSince the square and the equilateral triangle have equal perimeters, the perimeter of the square is also 24 cm. The perimeter of a square is given by \\( 4 \\times \\text{side length} \\):\n\n\\[\n4 \\times \\text{side length of the square} = 24\n\\]\n\nSolve for the side length of the square:\n\n\\[\n\\text{side length of the square} = \\frac{24}{4} = 6 \\text{ cm}\n\\]\n\nNow, calculate the diagonal of the square. The diagonal \\( d \\) of a square with side length \\( a \\) is given by:\n\n\\[\nd = a\\sqrt{2}\n\\]\n\nSubstitute \\( a = 6 \\):\n\n\\[\nd = 6\\sqrt{2}\n\\]\n\nThus, the length of the diagonal of the square is:\n\n\\[\n\\boxed{6\\sqrt{2}}\n\\]",
+  "boxed_answers": [
+    "6\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.591250896453857,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6\\sqrt{2}",
+    "predicted_normalized": "6\\sqrt{2}",
+    "gt_normalized": "6\\sqrt{2}"
+  },
+  "error": null
+}

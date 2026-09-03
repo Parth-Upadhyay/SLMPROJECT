@@ -1,0 +1,25 @@
+{
+  "sample_id": 219,
+  "dataset": "gsm8k",
+  "question": "Four students scored a total of 251 points in a board game. Naomi scored 68 of the points. Yuri scored 10 more than half as many points as Naomi and Brianna scored 17 points more than Naomi. How many points did Jojo score?",
+  "ground_truth": "54",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step.\n\nGiven:\n- Total points scored by four students = 251\n- Naomi scored 68 points\n- Yuri scored 10 more than half as many points as Naomi\n- Brianna scored 17 points more than Naomi\n- Jojo's points are unknown\n\nStep 1: Calculate Yuri's points.\nYuri scored 10 more than half as many points as Naomi.\nHalf of Naomi's points = 68 / 2 = 34\nYuri's points = 34 + 10 = 44\n\nStep 2: Calculate Brianna's points.\nBrianna scored 17 points more than Naomi.\nBrianna's points = 68 + 17 = 85\n\nStep 3: Let Jojo's points be J. We know the total points scored by all four students is 251.\nSo, Naomi's + Yuri's + Brianna's + Jojo's = 251\n68 + 44 + 85 + J = 251\n\nStep 4: Solve for Jojo's points.\nCombine the known scores:\n68 + 44 + 85 = 197\n\nSo, 197 + J = 251\nSubtract 197 from both sides to find J:\nJ = 251 - 197\nJ = 54\n\nThe answer is \\boxed{54}. Jojo scored 54 points.",
+  "boxed_answers": [
+    "54",
+    "54"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.425954580307007,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "54",
+    "ground_truth_clean": "54"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 412,
+  "dataset": "math500",
+  "question": "Let $P(x)$ be a quadratic polynomial with real coefficients satisfying $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real  numbers $x$, and suppose $P(11) = 181$. Find $P(16)$.",
+  "ground_truth": "406",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Let $P(x)$ be a quadratic polynomial with real coefficients satisfying $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real numbers $x$, and suppose $P(11) = 181$. Find $P(16)$.\n\nSolution: We first write down the general form of a quadratic polynomial: $P(x) = ax^2 + bx + c.$\n\nSince $P(x)$ is a quadratic polynomial with real coefficients, its discriminant $\\Delta = b^2 - 4ac$ must be nonnegative.\n\nStep 1: Set the two given quadratic functions equal to $P(x)$ to find constraints on the coefficients.\nStep 2: $(x^2 - 2x + 2) \\le ax^2 + bx + c \\le 2x^2 - 4x + 3.$\nStep 3:  $x^2 - 2x + 2$ and $2x^2 - 4x + 3$ are both quadratic, so we can equate the coefficients of like powers of $x$ to get constraints on $a,$ $b,$ and $c.$\nStep 4:  We have $-2 \\le b \\le -4.$\nStep 5:  We have $a \\le 2.$\nStep 6:  We have $2 \\le c \\le 3.$\n\nWe now write down an expression for $P(x)$ that satisfies the above constraints: $P(x) = ax^2 + bx + c,$ where $a \\le 2,$ $-2 \\le b \\le -4,$ and $2 \\le c \\le 3.$\nStep 7:  From the expression we have derived, we see that $P(x)$ must be between the two given parabolas, so $P(11)$ must be between $x^2 - 2x + 2$ and $2x^2 - 4x + 3.$\nStep 8:  We have $P(11) = a(11)^2 + b(11) + c = 121a + 11b + c.$\nStep 9:  By plugging in the possible values for $b$ and the given value of $P(11),$ we can solve for the values of $a$ and $c.$\nStep 10:  Plugging in $b = -2,$ we get $121a -22 + c = 181,$ so $121a + c = 203.$\nStep 11:  Plugging in $b = -4,$ we get $121a -44 + c = 181,$ so $121a + c = 225.$\nStep 12:  Solving this, we find $a = 2$ and $c = 3.$\nStep 13:  Since we have found that $a = 2,$ $b = -2,$ and $c = 3,$ we can now plug these values into our expression for $P(x)$ to find $P(16).$\nStep 14:  We have $P(16) = 2(16)^2 + (-2)(16) + 3 = 512 - 32 + 3.$\n\nThe answer is \\boxed{483}\nWait, let me double check this.We first write down the general form of a quadratic polynomial: $P(x) = ax^2 + bx + c.$\n\nSince $P(x)$ is a quadratic polynomial with real coefficients, its discriminant $\\Delta = b^2 - 4ac$ must be nonnegative.\n\nStep 1: Set the two given quadratic functions equal to $P(x)$ to find constraints on the coefficients.\nStep 2: $(x^2 - 2x + 2) \\le ax^2 + bx + c \\le 2x^2 - 4x + 3.$\nStep 3:  $x^2 - 2x + 2$ and $2x^2 - 4x + 3$ are both quadratic, so we can equate the coefficients of like powers of $x$ to get constraints on $a,$ $b,$ and $c.$\nStep 4:  We have $-2 \\le b \\le -4.$\nStep 5:  We have $a \\le 2.$\nStep 6:  We have $2 \\le c \\le 3.$\n\nWe now write down an expression for $P(x)$ that satisfies the above constraints: $P(x) = ax^2 + bx + c,$ where $a \\le 2,$ $-2 \\le b \\le -4,$ and $2 \\le c \\le 3.$\nStep 7:  From the expression we have derived, we see that $P(x)$ must be between the two given parabolas, so $P(11)$ must be between $x^2 - 2x + 2$ and $2x^2 - 4x + 3.$\nStep 8:  We have $P(11) = a(11)^2 + b(11) + c = 121a + 11b + c.$\nStep 9:  By plugging in the possible values for $b$ and the given value of $P(11),$ we can solve for the values of $a$ and $c.$\nStep 10:  Plugging in $b = -2,$ we get $121a -22 + c = 181,$ so $121a + c = 203.$\nStep 11:  Plugging in $b = -4,$ we get $121a -44 + c = 181,$ so $121a +",
+  "boxed_answers": [
+    "483",
+    "400",
+    "207"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 96.92731308937073,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "483",
+    "predicted_normalized": "483",
+    "gt_normalized": "406"
+  },
+  "error": null
+}

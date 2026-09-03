@@ -1,0 +1,25 @@
+{
+  "sample_id": 495,
+  "dataset": "gsm8k",
+  "question": "Charisma works for 8 hours every day.  She has a timer to remind her to get up and walk for 5 minutes every hour she\u2019s at work.  After 5 days at the office, how many minutes has she walked?",
+  "ground_truth": "200",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine how many minutes Charisma walks in 5 days.\n\nStep 1: Calculate the total number of hours Charisma works in 5 days.\nCharisma works 8 hours per day.\nTotal hours in 5 days = 8 hours/day * 5 days = 40 hours\n\nStep 2: Determine how many 5-minute intervals there are in 40 hours.\nSince there are 60 minutes in an hour, Charisma walks for 5 minutes every hour.\nNumber of 5-minute intervals = Total hours = 40 intervals\n\nStep 3: Calculate the total number of minutes Charisma walks.\nTotal minutes walked = Number of intervals * 5 minutes/interval\nTotal minutes walked = 40 intervals * 5 minutes/interval = 200 minutes\n\nThe answer is \\boxed{200}",
+  "boxed_answers": [
+    "200",
+    "200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.58271813392639,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "200",
+    "ground_truth_clean": "200"
+  },
+  "error": null
+}

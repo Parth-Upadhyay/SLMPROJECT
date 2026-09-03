@@ -1,0 +1,24 @@
+{
+  "sample_id": 149,
+  "dataset": "gsm8k",
+  "question": "Charlie has three times as many Facebook friends as Dorothy. James has four times as many friends on Facebook as Dorothy. If Charlie has 12 friends on Facebook, how many Facebook friends does James have?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of Facebook friends Dorothy has as \\( D \\).\n\nAccording to the problem:\n- Charlie has three times as many Facebook friends as Dorothy.\n- Charlie has 12 friends on Facebook.\n\nSo, we can write the equation for Charlie's friends as:\n\\[ 3D = 12 \\]\n\nTo find \\( D \\), we divide both sides by 3:\n\\[ D = \\frac{12}{3} = 4 \\]\n\nNow, we know Dorothy has 4 Facebook friends. \n\nJames has four times as many friends on Facebook as Dorothy. So, we can write the equation for James's friends as:\n\\[ J = 4D \\]\n\nSubstituting \\( D = 4 \\) into the equation:\n\\[ J = 4 \\times 4 = 16 \\]\n\nTherefore, James has \\(\\boxed{16}\\) Facebook friends.",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.520103454589844,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

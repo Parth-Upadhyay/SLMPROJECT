@@ -1,0 +1,20 @@
+{
+  "sample_id": 448,
+  "question": "Compute $17^{-1}\\pmod{83}$. Express your answer as a residue from $0$ to $82$, inclusive.\n\n(You may find it helpful to consider the fact that $17\\cdot 5=85$.)",
+  "predicted_answer": "To find the modular inverse of \\(17\\) modulo \\(83\\), we need to find an integer \\(x\\) such that:\n\n\\[ 17x \\equiv 1 \\pmod{83} \\]\n\nA useful way to solve this is to find the multiplicative inverse using the Extended Euclidean Algorithm.\n\nWe start by applying the Euclidean Algorithm to find the greatest common divisor (gcd) of \\(17\\) and \\(83\\):\n\n1. \\(83 = 4 \\cdot 17 + 15\\)\n2. \\(17 = 1 \\cdot 15 + 2\\)\n3. \\(15 = 7 \\cdot 2 + 1\\)\n4. \\(2 = 2 \\cdot 1 + 0\\)\n\nThe gcd is \\(1\\), confirming that \\(17\\) and \\(83\\) are coprime. Now, we backtrack to express \\(1\\) as a linear combination of \\(17\\) and \\(83\\):\n\n1. \\(1 = 15 - 7 \\cdot 2\\)\n2. Substitute \\(2\\) from \\(17 = 1 \\cdot 15 + 2\\): \\(1 = 15 - 7 \\cdot (17 - 1 \\cdot 15)\\)\n3. Simplify: \\(1 = 15 - 7 \\cdot 17 + 7 \\cdot 15\\)\n4. Combine like terms: \\(1 = 8 \\cdot 15 - 7 \\cdot 17\\)\n5. Substitute \\(15\\) from \\(83 = 4 \\cdot 17 + 15\\): \\(1 = 8 \\cdot (83 - 4 \\cdot 17) - 7 \\cdot 17\\)\n6. Distribute and combine: \\(1 = 8 \\cdot 83 - 32 \\cdot 17 - 7 \\cdot 17\\)\n7. Combine like terms: \\(1 = 8 \\cdot 83 - 39 \\cdot 17\\)\n\nThus, we have:\n\n\\[ 1 = -39 \\cdot 17 + 8 \\cdot 83 \\]\n\nThis tells us that \\( -39 \\cdot 17 \\equiv 1 \\pmod{83} \\).\n\nTherefore, the multiplicative inverse of \\(17\\) modulo \\(83\\) is \\(-39\\). However, we need a positive residue between \\(0\\) and \\(82\\):\n\n\\[ -39 \\equiv 83 - 39 = 44 \\pmod{83} \\]\n\nSo, the modular inverse of \\(17\\) modulo \\(83\\) is:\n\n\\[ \\boxed{44} \\]",
+  "ground_truth": "44",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "44",
+    "44"
+  ],
+  "latency_seconds": 65.5755684375763
+}

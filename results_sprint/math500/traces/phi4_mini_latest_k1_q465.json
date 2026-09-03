@@ -1,0 +1,25 @@
+{
+  "sample_id": 465,
+  "dataset": "math500",
+  "question": "When the positive integers with exactly three positive divisors are listed in ascending order, what is the fifth number listed?",
+  "ground_truth": "121",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to understand the properties of numbers with exactly three positive divisors. A number with exactly three positive divisors must be of the form \\( p^2 \\), where \\( p \\) is a prime number. This is because the divisors of \\( p^2 \\) are \\( 1, p, \\) and \\( p^2 \\).\n\nLet's list the first few numbers of this form:\n\n1. \\( 2^2 = 4 \\)\n2. \\( 3^2 = 9 \\)\n3. \\( 5^2 = 25 \\)\n4. \\( 7^2 = 49 \\)\n5. \\( 11^2 = 121 \\)\n\nThe fifth number listed is \\( 11^2 = 121 \\).\n\nThe answer is \\boxed{121}.",
+  "boxed_answers": [
+    "121"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.39812421798706,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "121",
+    "predicted_normalized": "121",
+    "gt_normalized": "121"
+  },
+  "error": null
+}

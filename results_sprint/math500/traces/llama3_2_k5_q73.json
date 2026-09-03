@@ -1,0 +1,29 @@
+{
+  "sample_id": 73,
+  "dataset": "math500",
+  "question": "The operation $\\&$ is defined for positive integers $a$ and $b$ as $a \\& b = \\displaystyle\\frac{\\sqrt{a b + a}}{\\sqrt{a b - b}}$. What is the value of $9 \\& 2$? Express your answer as a common fraction in simplest radical form.",
+  "ground_truth": "\\frac{3\\sqrt{3}}{4}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Substitute a = 9 and b = 2 into the given formula: $9 \\& 2 = \\displaystyle\\frac{\\sqrt{9 \\cdot 2 + 9}}{\\sqrt{9 \\cdot 2 - 2}}$\n\nStep 2: Simplify the expression under the square roots: $9 \\& 2 = \\displaystyle\\frac{\\sqrt{18 + 9}}{\\sqrt{18 - 2}} = \\displaystyle\\frac{\\sqrt{27}}{\\sqrt{16}}$\n\nStep 3: Simplify the radicals: $9 \\& 2 = \\displaystyle\\frac{\\sqrt{3 \\cdot 9}}{\\sqrt{16}} = \\displaystyle\\frac{3\\sqrt{3}}{4}$\n\nThe answer is $\\boxed{\\frac{3\\sqrt{3}}{4}}$",
+  "boxed_answers": [
+    "\\frac{9}{4}",
+    "\\frac{3\\sqrt{3}}{4}",
+    "\\frac{3\\sqrt{3}}{4}",
+    "\\frac{3\\sqrt{3}}{4}",
+    "\\frac{3 \\sqrt{3}}{4}"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 43.03197002410889,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{3\\sqrt{3}}{4}",
+    "predicted_normalized": "\\frac{3\\sqrt{3}}{4}",
+    "gt_normalized": "\\frac{3\\sqrt{3}}{4}"
+  },
+  "error": null
+}

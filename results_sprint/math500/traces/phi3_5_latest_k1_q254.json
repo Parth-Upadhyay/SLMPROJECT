@@ -1,0 +1,25 @@
+{
+  "sample_id": 254,
+  "dataset": "math500",
+  "question": "Pat is to select six cookies from a tray containing only chocolate chip, oatmeal, and peanut butter cookies. There are at least six of each of these three kinds of cookies on the tray. How many different assortments of six cookies can be selected? (Note that cookies of the same type are not distinguishable.)",
+  "ground_truth": "28",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis problem can be solved using the concept of combinations with repetition, also known as \"stars and bars\" method.\n\nStep 1: Understand the problem\nWe have three types of cookies (chocolate chip, oatmeal, and peanut butter) and Pat needs to select six cookies. Since the cookies of the same type are indistinguishable, we are dealing with combinations with repetition.\n\nStep 2: Set up the formula\nThe formula for combinations with repetition is C(n + r - 1, r), where n is the number of types of items (in this case, types of cookies), and r is the number of items to select (in this case, six cookies).\n\nStep 3: Plug in the values\nHere, n = 3 (types of cookies) and r = 6 (cookies to select).\n\nC(3 + 6 - 1, 6) = C(8, 6)\n\nStep 4: Calculate the combinations\nC(8, 6) = 8! / (6!(8-6)!)\n\nStep 5: Simplify the expression\n= 8! / (6! * 2!)\n= (8 * 7 * 6!)/(6! * 2 * 1)\n= (8 * 7)/(2 * 1)\n= 56 / 2\n= 28\n\nThe answer is \\boxed{28}.\n\nSo, Pat can select 28 different assortments of six cookies from the tray.",
+  "boxed_answers": [
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.43367028236389,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 156,
+  "dataset": "gsm8k",
+  "question": "The zookeeper feeds all the apes in the zoo. He orders all the bananas from a local farm every 2 months. If the monkeys need 200 bananas, the gorillas need 400 bananas, and the baboons need 100 bananas every month, how many bananas does he need to order to last for 2 months?",
+  "ground_truth": "1400",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. **Calculate the total number of bananas needed per month for all the apes:**\n   - Monkeys: 200 bananas per month\n   - Gorillas: 400 bananas per month\n   - Baboons: 100 bananas per month\n\n   Total bananas needed per month:\n   \\[\n   200 + 400 + 100 = 700 \\text{ bananas}\n   \\]\n\n2. **Determine the total number of bananas needed for 2 months:**\n   \\[\n   700 \\text{ bananas/month} \\times 2 \\text{ months} = 1400 \\text{ bananas}\n   \\]\n\nTherefore, the zookeeper needs to order \\boxed{1400} bananas to last for 2 months.",
+  "boxed_answers": [
+    "1400",
+    "1400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.697718858718872,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1400",
+    "ground_truth_clean": "1400"
+  },
+  "error": null
+}

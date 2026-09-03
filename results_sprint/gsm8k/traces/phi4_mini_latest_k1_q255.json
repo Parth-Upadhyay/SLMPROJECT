@@ -1,0 +1,24 @@
+{
+  "sample_id": 255,
+  "dataset": "gsm8k",
+  "question": "Ten stalls have 20 cows each. Mr. Sylas buys 40 cows and divides them equally, putting an equal number of the new cows into each of the twenty stalls. How many cows are in 8 of the stalls?",
+  "ground_truth": "192",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, calculate the total number of cows initially in the ten stalls:\n   \\[\n   10 \\text{ stalls} \\times 20 \\text{ cows per stall} = 200 \\text{ cows}\n   \\]\n\n2. Mr. Sylas buys 40 cows and divides them equally among the 20 stalls:\n   \\[\n   40 \\text{ cows} \\div 20 \\text{ stalls} = 2 \\text{ cows per stall}\n   \\]\n\n3. Now, calculate the total number of cows in each stall after adding the new cows:\n   \\[\n   20 \\text{ cows per stall} + 2 \\text{ new cows per stall} = 22 \\text{ cows per stall}\n   \\]\n\n4. Finally, calculate the total number of cows in 8 of the stalls:\n   \\[\n   8 \\text{ stalls} \\times 22 \\text{ cows per stall} = 176 \\text{ cows}\n   \\]\n\nThe answer is \\boxed{176}.",
+  "boxed_answers": [
+    "176"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.920329093933105,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "176",
+    "ground_truth_clean": "192"
+  },
+  "error": null
+}

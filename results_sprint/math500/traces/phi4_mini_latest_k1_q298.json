@@ -1,0 +1,15 @@
+{
+  "sample_id": 298,
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "predicted_answer": "To solve \\((2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a})\\), we can use properties of the cross product and linearity. We start by expanding the expression using the distributive property of the cross product:\n\n\\[\n(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 \\mathbf{b} \\times 3 \\mathbf{c} + 2 \\mathbf{b} \\times \\mathbf{a} - \\mathbf{a} \\times 3 \\mathbf{c} - \\mathbf{a} \\times \\mathbf{a}.\n\\]\n\nWe can further simplify this expression by using the properties of the cross product and noting that \\(\\mathbf{a} \\times \\mathbf{a} = \\mathbf{0}\\) because the cross product of any vector with itself is zero.\n\n\\[\n2 \\mathbf{b} \\times 3 \\mathbf{c} + 2 \\mathbf{b} \\times \\mathbf{a} - \\mathbf{a} \\times 3 \\mathbf{c} - \\mathbf{a} \\times \\mathbf{a} = 6 \\mathbf{b} \\times \\mathbf{c} + 2 \\mathbf{b} \\times \\mathbf{a} - 3 \\mathbf{a} \\times \\mathbf{c}.\n\\]\n\nNext, we substitute the given values for the cross products:\n\n\\[\n\\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}.\n\\]\n\nUsing these, we compute the following:\n\n\\[\n6 \\mathbf{b} \\times \\mathbf{c} = 6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ -42 \\\\ 108 \\end{pmatrix},\n\\]\n\n\\[\n2 \\mathbf{b} \\times \\mathbf{a} = 2 \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 12 \\\\ -14 \\\\ 6 \\end{pmatrix},\n\\]\n\n\\[\n-3 \\mathbf{a} \\times \\mathbf{c} = -3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} -12 \\\\ -21 \\\\ -6 \\end{pmatrix}.\n\\]\n\nNow, we add these results together:\n\n\\[\n\\begin{pmatrix} 6 \\\\ -42 \\\\ 108 \\end{pmatrix} + \\begin{pmatrix} 12 \\\\ -14 \\\\ 6 \\end{pmatrix} + \\begin{pmatrix} -12 \\\\ -21 \\\\ -6 \\end{pmatrix} = \\begin{pmatrix} 6 + 12 - 12 \\\\ -42 - 14 - 21 \\\\ 108 + 6 - 6 \\end{pmatrix}.\n\\]\n\nSimplifying this, we get:\n\n\\[\n\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}.\n\\]\n\nThus, the final answer is:\n\n\\[\n\\boxed{\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}}.\n\\]",
+  "boxed_answer": "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "correct": false,
+  "latency_seconds": 40.32047367095947,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

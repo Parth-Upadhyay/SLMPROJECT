@@ -1,0 +1,29 @@
+{
+  "sample_id": 242,
+  "dataset": "math500",
+  "question": "An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nExpress your answer to the nearest whole number.",
+  "ground_truth": "\\$32,\\!348",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nThis is a compound interest problem, but with a unique compounding period (every two months). Here's how to solve it:\n\nStep 1: Determine the total number of compounding periods.\nThere are 6 months in a half-year, so there will be 5/2 = 2.5 or 2.5*2 = 5 half-years in five years.\n\nStep 2: Determine the monthly interest rate and the number of compounding periods per year.\nThe bi-monthly interest rate is 1%, so the monthly interest rate is 1%/2 = 0.5% per month. There are 12 months in a year, so there will be 12/2 = 6 compounding periods per year.\n\nStep 3: Determine the effective annual rate (EAR).\nEAR = (1 + nominal rate / number of compounding periods) ^ (number of compounding periods) - 1\nEAR = (1 + 0.005 / 6) ^ 6 - 1 = 0.01 or 1%\n\nStep 4: Use the compound interest formula to find the future value (FV) of the investment.\nFV = P * (1 + r/n) ^ (nt)\nWhere P is the principal amount (initial investment), r is the annual interest rate (decimal), n is the number of times that interest is compounded per year, and t is the time the money is invested for in years.\nFV = 24000 * (1 + 0.01) ^ (5*6)\n\nStep 5: Calculate the future value.\nFV = 24000 * (1.01) ^ 30 \u2248 33110.47\n\nThe answer is \\boxed{33110} when rounded to the nearest whole dollar.\n\nSo, at the end of five years, the investment will be worth approximately $\\boxed{33110}$.\n\nNote: The initial question asked for the number of dollars, so I assumed that the interest was compounded on the principal amount only (no additional contributions or withdrawals). If there were any additional contributions or withdrawals, the calculation would be different.\nWait, let me double check this.\nLet's reevaluate the solution step by0.01 (or 1/100 as a decimal) per bi-monthly period and 5 compounding periods in five years:\n\nStep 1: Determine the total number of compounding periods.\nThere are 2 compounding periods in a month, so there will be 5*2 = 10 compounding periods in five years.\n\nStep 2: Determine the monthly interest rate and the number of compounding periods per year.\nThe bi-monthly interest rate is 1%, so the monthly interest rate is 1%/2 = 0.005 (or 0.5% as a decimal). There are 12 months in a year, so there will be 12/2 = 6 compounding periods per year.\n\nStep 3: Determine the effective annual rate (EAR).\nEAR = (1 + nominal rate / number of compounding periods) ^ (number of compounding periods) - 1\nEAR = (1 + 0.005) ^ 6 - 1 \u2248 0.0303 or 3.03%\n\nStep 4: Use the compound interest formula to find the future value (FV) of the investment.\nFV = P * (1 + r/n) ^ (nt)\nWhere P is the principal amount (initial investment), r is the annual interest rate (decimal), n is the number of times that interest is compounded per year, and t is the time the money is invested for in years.\nFV = 24000 * (1 + 0.0303/6) ^ (5*6)\n\nStep 5: Calculate the future value.\nFV = 24000 * (1 + 0.0303/6) ^ 30 \u2248 24000 * (1.00505) ^ 30 \u2248 24000 * 1.1597 \u2248 27832.8\n\nThe answer is \\boxed{27833} when rounded to the nearest whole dollar.\n\nSo, at the end of five years, the investment",
+  "boxed_answers": [
+    "33110",
+    "24120",
+    "25231",
+    "32,309 (rounded to the nearest whole number)",
+    "25,\\!680"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 195.9876046180725,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "27833",
+    "predicted_normalized": "27833",
+    "gt_normalized": "\\$32,\\!348"
+  },
+  "error": null
+}

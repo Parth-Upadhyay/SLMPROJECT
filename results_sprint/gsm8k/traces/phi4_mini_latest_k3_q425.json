@@ -1,0 +1,25 @@
+{
+  "sample_id": 425,
+  "dataset": "gsm8k",
+  "question": "Lillian's garden doesn't have any bird feeders in it so she wants to add some. She builds 3 and buys 3 others. Each bird feeder seems to attract 20 birds throughout the day until Lillian notices that the birds seem to prefer the feeders she made herself which attract 10 more birds each than the store-bought ones. How many birds can Lillian expect to see in her garden each day if the same amount keep coming to her bird feeders?",
+  "ground_truth": "150",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break this down step by step to find how many birds Lillian can expect to see in her garden each day.\n\n1. Lillian builds 3 bird feeders herself and buys 3 others.\n2. Each store-bought bird feeder attracts 20 birds throughout the day.\n3. Each bird feeder that Lillian built herself attracts 10 more birds than the store-bought ones.\n\nFirst, calculate the number of birds attracted by each type of bird feeder:\n- Store-bought feeder attracts 20 birds.\n- Lillian-built feeder attracts \\( 20 + 10 = 30 \\) birds.\n\nNext, calculate the total number of birds attracted by the bird feeders Lillian built herself:\n- She built 3 bird feeders.\n- Each feeder attracts 30 birds.\n- Total birds attracted by Lillian-built feeders: \\( 3 \\times 30 = 90 \\) birds.\n\nThen, calculate the total number of birds attracted by the store-bought bird feeders:\n- She bought 3 store-bought bird feeders.\n- Each feeder attracts 20 birds.\n- Total birds attracted by store-bought feeders: \\( 3 \\times 20 = 60 \\) birds.\n\nFinally, add the total number of birds attracted by both types of feeders:\n- Total birds attracted: \\( 90 + 60 = 150 \\) birds.\n\nThe answer is \\boxed{150}. Lillian can expect to see 150 birds in her garden each day.",
+  "boxed_answers": [
+    "150",
+    "150"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.054407119750977,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "150",
+    "ground_truth_clean": "150"
+  },
+  "error": null
+}

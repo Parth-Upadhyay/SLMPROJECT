@@ -1,0 +1,20 @@
+{
+  "sample_id": 29,
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "predicted_answer": "\nThis problem is a combination problem, as we're choosing a subset of soldiers to form different battalions. We'll be calculating the number of combinations for both the upper class and the lower class separately.\n\nStep 1: Calculate the combinations for the upper class soldiers.\nWe know there are 5 upper class soldiers and we need to select 4 of them. The formula for combinations is C(n, k) = n! / (k!(n-k)!)\n\nC(5, 4) = 5! / (4!(5-4)!)\n         = (5 * 4 * 3 * 2 * 1) / ((4 * 3 * 2 * 1) * (1))\n         = 5\n\nSo, there are 5 different combinations of battalions we can form from the upper class soldiers.\n\nStep 2: Calculate the combinations for the lower class soldiers.\nWe know there are 10 lower class soldiers and we need to select 8 of them. Using the combinations formula again:\n\nC(10, 8) = 10! / (8!(10-8)!)\n          = (10 * 9 * 8 * 7 * 6 * 5) / ((8 * 7 * 6 * 5 * 4 * 3 * 2 * 1))\n          = (10 * 9) / (2 * 1)\n          = 45\n\nSo, there are 45 different combinations of battalions we can form from the lower class soldiers.\n\nStep 3: Since these are independent events, we multiply these two results to get the total number of different battalions.\n\nTotal combinations = Combinations of upper class * Combinations of lower class\n                  = 5 * 45\n                  = 225\n\nThe answer is \\boxed{225}. \n\nThis means there are 225 different ways to form a battalion from 4 upper class soldiers and 8 lower class soldiers in the given context.",
+  "ground_truth": "225",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "225",
+    "225"
+  ],
+  "latency_seconds": 63.26973795890808
+}

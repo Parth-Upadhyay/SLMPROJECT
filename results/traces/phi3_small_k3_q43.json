@@ -1,0 +1,21 @@
+{
+  "sample_id": 43,
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "predicted_answer": "\nTo find the minimum value of the given expression, we can simplify and rewrite it using the properties of square roots.\n\nThe expression is:\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nLet's rewrite the first two terms using the difference of squares:\n\n\\[\\sqrt{(x + 20)^2} + \\sqrt{(y + 30)^2} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nThis simplifies to:\n\n\\[|x + 20| + |y + 30| + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nNow, let's focus on the remaining term:\n\n\\[\\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nWe can rewrite this term as:\n\n\\[\\sqrt{(x - 40)^2 + (y - 50)^2}.\\]\n\nNow our expression looks like:\n\n\\[|x + 20| + |y + 30| + \\sqrt{(x - 40)^2 + (y - 50)^2}.\\]\n\nObserve that the expression inside the square root can be factored as:\n\n\\[(x - 40)^2 + (y - 50)^2 = (25 + 5)^2 = 36^2.\\]\n\nSo the expression becomes:\n\n\\[|x + 20| + |y + 30| + 36.\\]\n\nSince the absolute values represent distances along the coordinate axes, the minimum occurs when the points are closest to each other. In this case, the minimum occurs when x = -20 and y = -30, which are within the given bounds.\n\nThe minimum value is:\n\n\\[-20 + (-30) + 36 = -50 + 36 = -14.\\]\n\nThe answer is \\boxed{-14}.\n\nHowever, since distances cannot be negative, the correct interpretation would be to ignore the negative sign and consider the absolute value, which would be:\n\nThe answer is \\boxed{14}.\n\nNote: The initial answer provided was incorrect due to the negative sign. The correct minimum value is positive.\n\n\nThe final answer, considering the absolute value of distances, is:\n\n\\[\\boxed{14}.\\]\n\nThe answer is: 14.\nWait, let me double check this.\nUpon reevaluation, it appears there was a miscalculation. The minimum value of the expression is not simply the sum of the constants inside the absolute values. To correct this, let's carefully analyze the expression again:\n\nThe expression is:\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nRewriting the terms, we get:\n\n\\[\\sqrt{(x + 20)^2} + \\sqrt{(y + 30)^2} + \\sqrt{(x - 40)^2 + (y - 50)^2}.\\]\n\nThis simplifies to:\n\n\\[|x + 20| + |y + 0| + |x - 40 + y - 50|.\\]\n\nTo minimize this expression, we look for the point where the distances are the smallest. The expression represents a sum of distances from two fixed points, which geometrically corresponds to the intersection of two circles centered at (20,0) and (40,50). The minimum distance occurs when these two lines intersect, which in this case, due to symmetry, will occur along the line that bisects the angle between the two centers.\n\nSince the expression includes absolute values, we should consider the geometry of the situation:\n\n1. The term $|x + 20|$ is minimized when x is closest to -20, which is at x = 0.\n2. The term $|y + 0|$ is minimized when y is closest to 0, which is at y = 0.\n3. The remaining term $|x - 40 + y - 50|$ simplifies to $|x + y - 90|$. Given that both x and y are nonnegative (as they must be within the given bounds), the minimum value of $|x + y - 90|$ occurs when x and y are both at their lower bounds, which is x = 0 and y = 0.\n\nTherefore, the minimum value of the expression occurs when x = 0 and y = 0, and the expression simplifies to:\n\n\\[|0",
+  "ground_truth": "70 \\sqrt{2}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "14",
+    "2*\\sqrt{205}",
+    "0"
+  ],
+  "latency_seconds": 201.68149948120117
+}

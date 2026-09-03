@@ -1,0 +1,23 @@
+{
+  "sample_id": 425,
+  "question": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively.   Let $F$ be the midpoint of $\\overline{GH}.$  Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+  "predicted_answer": "To solve this problem, we will use some facts about the centroid \\( G \\), the orthocenter \\( H \\), and the circumcenter \\( O \\) of a triangle \\( ABC \\).\n\n1. **Centroid \\( G \\)**: The centroid \\( G \\) of \\( \\triangle ABC \\) divides each median in the ratio \\( 2:1 \\), with the longer segment being closer to the vertex.\n\n2. **Orthocenter \\( H \\)**: The orthocenter \\( H \\) is the intersection point of the altitudes of the triangle.\n\n3. **Circumcenter \\( O \\)**: The circumcenter \\( O \\) is the center of the circumcircle passing through the vertices \\( A, B, \\) and \\( C \\).\n\n4. **Euler Line**: \\( G, H, \\) and \\( O \\) are collinear on the Euler line, and \\( HG = 2GO \\). \n\n5. **Distance between Centroid and Orthocenter**: Given that the centroid \\( G \\) divides the Euler line in a \\( 2:1 \\) ratio, we have:\n   \\[\n   GH = 2GO\n   \\]\n   Let the distance between the centroid \\( G \\) and the circumcenter \\( O \\) be \\( x \\). Then:\n   \\[\n   GH = 2x\n   \\]\n\n6. **Formula for Distances**: We know:\n   \\[\n   OG = R\n   \\]\n   and since \\( GH = 2OG \\), it follows:\n   \\[\n   GH = 2R\n   \\]\n\n7. **Distance \\( AF^2 + BF^2 + CF^2 \\)**: We need to express the sum of the squares of distances from the vertices \\( A, B, \\) and \\( C \\) to the midpoint \\( F \\) of \\( \\overline{GH} \\).\n\n   Using the fact that the centroid \\( G \\) divides the segment \\( \\overline{GH} \\) in the ratio \\( 2:1 \\), we know:\n   \\[\n   F = \\frac{G + H}{2}\n   \\]\n\n   Thus, the squared distance from any vertex \\( A \\) to the midpoint \\( F \\) of \\( \\overline{GH} \\) can be written as:\n   \\[\n   AF^2 = \\left( \\frac{2R + 2R}{2} \\right)^2 = R^2 + R^2 = 2R^2\n   \\]\n   By symmetry, this result holds for all three vertices \\( A, B, \\) and \\( C \\).\n\n8. **Summing Up Distances**:\n   \\[\n   AF^2 + BF^2 + CF^2 = 3 \\times 2R^2 = 6R^2\n   \\]\n\nTherefore, the final expression for \\( AF^2 + BF^2 + CF^2 \\) in terms of the circumradius \\( R \\) of triangle \\( ABC \\) is:\n\\[\n\\boxed{6R^2}\n\\]\nWait, let me double check this.Your approach to the problem is close, but let's verify the solution with a more systematic approach.\n\n1. **Centroid \\( G \\)**: The centroid \\( G \\) divides each median in the ratio \\( 2:1 \\), with the longer segment being closer to the vertex.\n   \n2. **Orthocenter \\( H \\)**: The orthocenter \\( H \\) is the intersection point of the altitudes of the triangle.\n\n3. **Midpoint \\( F \\)**: The midpoint \\( F \\) of the segment \\( \\overline{GH} \\) divides \\( \\overline{GH} \\) into two equal parts.\n\n4. **Distance between \\( G \\) and \\( H \\)**: We know that \\( GH = 2GO \\) where \\( O \\) is the circumcenter, and \\( GO = R \\). Therefore, \\( GH = 2R \\).\n\n5. **Distance from Centroid to Midpoint**: Point \\( F \\) is the midpoint of \\( \\overline{GH} \\), so \\( F \\) divides \\( GH \\) into two equal parts. Hence, \\( GF = HF = R \\).\n\n6. **Distance from Vertices to Midpoint \\( F \\)**: We need to find the squared distance from each vertex \\( A, B, C \\) to the midpoint \\( F \\).\n\n   Using the property of medians and centroids, we have:\n   \\[\n   AG^2 + BG^2 + CG^2 = \\frac{a^2 + b^2 + c^2}{3}\n   \\]\n   where \\( AG, BG, \\) and \\( CG \\) are the distances from the centroid \\( G \\) to the vertices.\n\n   Since \\( F \\) is the midpoint of \\( GH \\), we know that \\( GF = R \\).\n\n7. **Squared Distance from Vertices to \\( F \\)**: The squared distance from vertex \\( A \\) to \\( F \\) can be expressed as:\n   \\[\n   AF^2 = AG^2 + GF^2 = AG^2 + R^2\n   \\]\n   Therefore, summing up for all vertices:\n   \\[\n   AF^2 + BF^2 + CF^2 = (AG^2 + R^2) + (BG^2 + R^2) + (CG^2 + R^2)\n   \\]\n   \\[\n   = AG^2 + BG^2",
+  "ground_truth": "3R^2",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "6R^2",
+    "AF^2 + BF^2 + CF^2 = \\frac{9R^2}{4} - \\frac{a^2 + b^2 + c^2}{4}",
+    "10R^2 - \\frac{2}{3}(a^2 + b^2 + c^2)",
+    "\\frac{27R^2}{2} - \\frac{a^2 + b^2 + c^2}{3}",
+    "3R^2"
+  ],
+  "latency_seconds": 259.2709918022156
+}

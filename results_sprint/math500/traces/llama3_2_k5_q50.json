@@ -1,0 +1,29 @@
+{
+  "sample_id": 50,
+  "dataset": "math500",
+  "question": "You have seven bags of gold coins. Each bag has the same number of gold coins. One day, you find a bag of 53 coins. You decide to redistribute the number of coins you have so that all eight bags you hold have the same number of coins. You successfully manage to redistribute all the coins, and you also note that you have more than 200 coins. What is the smallest number of coins you could have had before finding the bag of 53 coins?",
+  "ground_truth": "203",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Question: You have seven bags of gold coins. Each bag has the same number of gold coins. One day, you find a bag of 53 coins. You decide to redistribute the number of coins you have so that all eight bags you hold have the same number of coins. You successfully manage to redistribute all the coins, and you also note that you have more than 200 coins. What is the smallest number of coins you could have had before finding the bag of 53 coins?\n\nSolution: Let's call the number of coins in each bag x. Since there are 7 bags, the total number of coins before finding the bag of 53 coins is 7x.\n\nAfter finding the bag of 53 coins, you have 7x + 53 coins.\n\nSince you redistribute the coins, each bag now has the same number of coins. Let's call this number y. Then, the total number of coins is 8y.\n\nWe know that 7x + 53 = 8y.\n\nWe also know that the number of coins you have is more than 200. So, we can set up an inequality: 7x + 53 > 200.\n\nStep 1: Subtract 53 from both sides: 7x > 200 - 53\nStep 2: Simplify the right side: 7x > 147\n\nStep 3: Divide both sides by 7: x > 147/7\nStep 4: Simplify the right side: x > 21\n\nStep 5: Since x must be an integer, we know that x \u2265 22.\n\nStep 6: Substitute x = 22 into the equation 7x + 53 = 8y:\nStep 7: 7(22) + 53 = 8y\nStep 8: 154 + 53 = 8y\nStep 9: 207 = 8y\nStep 10: Divide both sides by 8: y = 207/8\nStep 11: Simplify the right side: y = 25.875\n\nSince y must be an integer, we can try x = 23:\nStep 12: 7(23) + 53 = 8y\nStep 13: 161 + 53 = 8y\nStep 14: 214 = 8y\nStep 15: Divide both sides by 8: y = 214/8\nStep 16: Simplify the",
+  "boxed_answers": [
+    "203",
+    "53",
+    "---",
+    "---",
+    "154"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 64.21940684318542,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Step 16: Simplify the",
+    "predicted_normalized": "Step 16: Simplify the",
+    "gt_normalized": "203"
+  },
+  "error": null
+}

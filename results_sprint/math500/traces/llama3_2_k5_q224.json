@@ -1,0 +1,26 @@
+{
+  "sample_id": 224,
+  "dataset": "math500",
+  "question": "Find $\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ.$",
+  "ground_truth": "\\frac{9}{256}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to find a way to simplify the expression $\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ$.\n\nStep 1: Use the identity $\\sin (x) \\sin (180^\\circ - x) = \\frac{1}{2}$.\n\nStep 2: Using this identity, we can rewrite the expression as:\n\n$\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\sin 60^\\circ \\sin 80^\\circ \\cdot \\sin 100^\\circ \\sin 120^\\circ \\cdot \\sin 140^\\circ \\sin 160^\\circ$\n\nStep 3: Apply the same identity to pairs of terms: $\\sin 60^\\circ \\sin 120^\\circ = \\frac{1}{2}$ and $\\sin 80^\\circ \\sin 140^\\circ = \\frac{1}{2}$ and $\\sin 100^\\circ \\sin 160^\\circ = \\frac{1}{2}$.\n\nStep 4: Now the expression simplifies to:\n\n$\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2}$\n\nStep 5: Multiply all the constants together:\n\n$\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{16}$\n\nThe answer is \\boxed{\\frac{1}{16}}.",
+  "boxed_answers": [
+    "\\frac{1}{16}",
+    "\\frac{1}{16}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 74.61585402488708,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{16}",
+    "predicted_normalized": "\\frac{1}{16}",
+    "gt_normalized": "\\frac{9}{256}"
+  },
+  "error": null
+}

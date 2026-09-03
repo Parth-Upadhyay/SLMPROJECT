@@ -1,0 +1,25 @@
+{
+  "sample_id": 417,
+  "dataset": "gsm8k",
+  "question": "Tom went on a two-week-long trip through Europe. In the first 4 days, he traveled 200 kilometers every day, and over the next two days, he totaled only 30% of the distance traveled over the first four days. On the next day, he wasn't traveling at all. During the second week, he made 300 kilometers every day. How many kilometers in total did Tom make during his two-week-long trip?",
+  "ground_truth": "3140",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step and calculate the total distance traveled by Tom during his two-week-long trip through Europe.\n\n**First Week:**\n\n1. **First 4 days:**\n   Tom traveled 200 kilometers every day for 4 days.\n   Total distance for the first 4 days = 4 days * 200 km/day = 800 km\n\n2. **Next 2 days:**\n   Over the next 2 days, he traveled only 30% of the distance traveled over the first 4 days.\n   Total distance for next 2 days = 30% of 800 km = 0.3 * 800 km = 240 km\n\n3. **Next day:**\n   Tom wasn't traveling at all on the next day.\n   Total distance for the next day = 0 km\n\n**Second Week:**\n\n4. **Second week (7 days):**\n   Tom traveled 300 kilometers every day for 7 days.\n   Total distance for the second week = 7 days * 300 km/day = 2100 km\n\n**Total Distance Traveled:**\n\nNow, we sum up all the distances traveled during the trip.\nTotal distance = Distance for first 4 days + Distance for next 2 days + Distance for next day + Distance for second week\nTotal distance = 800 km + 240 km + 0 km + 2100 km = 3140 km\n\nThe total distance Tom traveled during his two-week-long trip is \\boxed{3140} kilometers.",
+  "boxed_answers": [
+    "3140",
+    "3140"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.95109939575195,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3140",
+    "ground_truth_clean": "3140"
+  },
+  "error": null
+}

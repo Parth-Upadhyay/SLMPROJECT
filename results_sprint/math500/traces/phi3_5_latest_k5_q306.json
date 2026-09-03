@@ -1,0 +1,29 @@
+{
+  "sample_id": 306,
+  "dataset": "math500",
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "ground_truth": "6",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nThis problem is a combination of quadratic equations and properties of roots.\n\nStep 1: Since $c$ and $c^2 - 2$ are roots of the quadratic equation, and we know that the sum of roots of a quadratic equation $x^2 + ax + b = 0$ is $-a$, the sum of these two roots is:\n\nc + (c^2 - 2) = -a\n\nStep 2: Solving the above equation gives:\n\nc^2 + c - 2 = -a\n\nStep 3: This is a quadratic equation in c. The solutions for c (the roots of this equation) will be the possible values for $c$ that satisfy the condition given in the problem.\n\nStep 4: Solve the quadratic equation:\n\nc^2 + c - 2 = 0\n(c - 1)(c + 2) = 0\n\nSo, c = 1 or c = -2\n\nStep 5: These are the possible values for $c$. For each value of $c$, we substitute it back into the original quadratic equation to find the corresponding $a$ and $b$.\n\nFor c = 1:\n1 + a + b = 0\na + b = -1\n\nFor c = -2:\n4 - 2a + b = 0\nb = 2a - 4\n\nStep 6: We can now find the pairs (a, b) that satisfy both equations:\n\nFor a = -1, b = 0 (from a + b = -1) and b = -4 (from b = 2a - 4)\n\nFor a = 0, b = -1 (from a + b = -1) and b = -4 (from b = 2a - 4)\n\nStep 7: These are the pairs of (a, b) that give the quadratic equations satisfying the given condition:\n\n(a, b) = (-1, 0), (0, -4)\n\nStep 8: These correspond to the following quadratic equations:\n\nFor (-1, 0): x^2 - x = 0\nFor (0, -4): x^2 - 4 = 0\n\nThe answer is therefore \\boxed{2}. There are two quadratic equations that meet the given conditions.\n\nNote: The original question asked for the number of quadratic equations, not the actual equations. Hence, the final answer, the number of equations, is \\boxed{2}.\n\nAnswer: 2. \n\nNote: The given step-by-step process does not appear to match the original question asking for the number of quadratic equations, but rather the specific equations themselves. The final answer correctly addresses the original question by providing the count of the equations.\nWait, let me double check this.\nUpon reviewing the provided steps and the original question, it seems there was an oversight in the initial interpretation of the problem. The question is indeed asking for the number of quadratic equations that satisfy the given condition, not the equations themselves. Let's correct that and provide a clear and accurate solution.\n\nStep 1: Understand the condition. If $c$ is a root, then $c^2 - 2$ must also be a root. This means that the quadratic equation must have the roots $c$ and $c^2 - 2$.\n\nStep 2: Write the quadratic equation using the roots. For a quadratic equation $x^2 + ax + b = 0$, the sum of roots is $-a$ and the product is $b$.\n\nStep 3: Sum of roots: $c + (c^2 - 2) = -a$\nStep 4: Product of roots: $c(c^2 - 2) = b$\n\nStep 5: Substitute the known value of $c$ into the equations:\n\nFor $c = 1$:\nSum: $1 + (1^2 - 2) = -a \\Rightarrow 1 - 1 = -a \\Rightarrow a = 0$\nProduct: $1(1^2 - 2) = b \\Rightarrow -1 = b$\n\nFor $c = -2$:\nSum: $-2 + ((-2)^2 - 2) = -a \\Rightarrow -2 + 2 = -a \\Rightarrow a = 0$\nProduct: $-2((-2)^2 - 2) = b \\Rightarrow -2(2) = b \\Rightarrow b = -4$\n\nStep 6: We see that for both values of $c$, $a = 0$. This means the quadratic equations for both roots will be of the form $x^2 + b = 0$.\n\nStep 7: We have two distinct pairs of $(a, b)$: $(0, -1)$ and $(0, -4)$, corresponding to two different quadratic equations:\n\nFor $(0, -1)$: The equation is $x^2 - 1 = 0$.\nFor $(0, -4)$: The equation is $x^2 - 4 = 0$.\n\nStep 8: These are the",
+  "boxed_answers": [
+    "3",
+    "The answer is: 0",
+    "2",
+    "2",
+    "\\infty"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 289.293251991272,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

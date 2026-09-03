@@ -1,0 +1,26 @@
+{
+  "sample_id": 214,
+  "dataset": "math500",
+  "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+  "ground_truth": "110",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.Question: There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus. \n\nSolution: Let's start by using the Inclusion-Exclusion Principle.\nStep 1: We know that |A \u222a B \u222a C| = |A| + |B| + |C| - |A \u2229 B| - |B \u2229 C| - |A \u2229 C| + |A \u2229 B \u2229 C|.\nLet A be the set of students taking calculus, B be the set of students taking physics, and C be the set of students taking chemistry.\nStep 2: We are given that |A \u222a B \u222a C| = 360 - 15 = 345 (since 15 students take none of the subjects), |A| = 180, |A \u2229 C| = 75, |A \u2229 B| = 30, |B \u2229 C| = 75.\nStep 3: We also know that |B| = 2 * |C|.\nStep 4: Since |A \u222a B \u222a C| = |A| + |B| + |C| - |A \u2229 B| - |B \u2229 C| - |A \u2229 C| + |A \u2229 B \u2229 C|, \nwe can plug in the values we know: 345 = 180 + |B| + |C| - 30 - 75 - 75 + 15.\nStep 5: Simplifying the equation gives us: 345 = 180 + |B| + |C| - 180.\nStep 6: This simplifies to: 345 = |B| + |C|.\nStep 7: We also know that |B| = 2 * |C|.\nStep 8: Substituting |B| = 2 * |C| into the equation from step 6, we get 345 = 2|C| + |C|.\nStep 9: Combining like terms, we get 345 = 3|C|.\nStep 10: Dividing both sides by 3, we get |C| = 115.\nStep",
+  "boxed_answers": [
+    "---",
+    "---"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.616786003112793,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Step",
+    "predicted_normalized": "Step",
+    "gt_normalized": "110"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 173,
+  "dataset": "gsm8k",
+  "question": "Jessica is trying to figure out how much to pay on all her debts each month. Her student loans have a minimum payment of $300/month, her credit card's minimum is $200/month, and her mortgage's minimum is $500/month. If Jessica wants to pay 50% more than the minimum, how much does she pay in a year?",
+  "ground_truth": "18000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how much Jessica pays in a year, we first need to calculate her monthly payments by adding 50% more than the minimum payments for each of her debts.\n\n1. Calculate 50% more than the minimum payment for each debt:\n   - Student loans: $300 + 0.5 * $300 = $300 + $150 = $450\n   - Credit card: $200 + 0.5 * $200 = $200 + $100 = $300\n   - Mortgage: $500 + 0.5 * $500 = $500 + $250 = $750\n\n2. Sum the monthly payments for all debts:\n   - Total monthly payment = $450 + $300 + $750 = $1500\n\n3. Calculate the total annual payment by multiplying the monthly payment by 12:\n   - Total annual payment = $1500 * 12 = $18000\n\nThe answer is \\boxed{18000}.",
+  "boxed_answers": [
+    "18000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.626429080963135,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "18000",
+    "ground_truth_clean": "18000"
+  },
+  "error": null
+}

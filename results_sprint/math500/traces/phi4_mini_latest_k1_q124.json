@@ -1,0 +1,15 @@
+{
+  "sample_id": 124,
+  "question": "If $|x+5|-|3x-6|=0$, find the largest possible value of $x$. Express your answer as an improper fraction.",
+  "predicted_answer": "Let's start by solving the given equation step by step:\n\n\\[ |x+5| - |3x-6| = 0 \\]\n\nFirst, let's break this equation into two cases based on the properties of absolute values.\n\n**Case 1: \\( x + 5 \\geq 0 \\) and \\( 3x - 6 \\geq 0 \\)**\n\nFor \\( x + 5 \\geq 0 \\):\n\n\\[ x + 5 \\geq 0 \\implies x \\geq -5 \\]\n\nFor \\( 3x - 6 \\geq 0 \\):\n\n\\[ 3x - 6 \\geq 0 \\implies 3x \\geq 6 \\implies x \\geq 2 \\]\n\nIn this case, since \\( x \\geq 2 \\) is more restrictive, we will use \\( x \\geq 2 \\).\n\nThus, we rewrite the equation \\( |x+5| = |3x-6| \\) as:\n\n\\[ x + 5 = 3x - 6 \\]\n\nSolving for \\( x \\):\n\n\\[ x + 5 = 3x - 6 \\]\n\\[ 5 + 6 = 3x - x \\]\n\\[ 11 = 2x \\]\n\\[ x = \\frac{11}{2} \\]\n\n**Case 2: \\( x + 5 \\geq 0 \\) and \\( 3x - 6 < 0 \\)**\n\nFor \\( x + 5 \\geq 0 \\):\n\n\\[ x + 5 \\geq 0 \\implies x \\geq -5 \\]\n\nFor \\( 3x - 6 < 0 \\):\n\n\\[ 3x - 6 < 0 \\implies 3x < 6 \\implies x < 2 \\]\n\nHere we have \\( -5 \\leq x < 2 \\).\n\nThus, we rewrite the equation \\( |x+5| = -(3x-6) \\):\n\n\\[ x + 5 = -3x + 6 \\]\n\nSolving for \\( x \\):\n\n\\[ x + 5 = -3x + 6 \\]\n\\[ x + 3x = 6 - 5 \\]\n\\[ 4x = 1 \\]\n\\[ x = \\frac{1}{4} \\]\n\n**Case 3: \\( x + 5 < 0 \\) and \\( 3x - 6 \\geq 0 \\)**\n\nFor \\( x + 5 < 0 \\):\n\n\\[ x + 5 < 0 \\implies x < -5 \\]\n\nFor \\( 3x - 6 \\geq 0 \\):\n\n\\[ 3x - 6 \\geq 0 \\implies 3x \\geq 6 \\implies x \\geq 2 \\]\n\nThere is no overlap between \\( x < -5 \\) and \\( x \\geq 2 \\), so this case does not provide any solutions.\n\n**Case 4: \\( x + 5 < 0 \\) and \\( 3x - 6 < 0 \\)**\n\nFor \\( x + 5 < 0 \\):\n\n\\[ x + 5 < 0 \\implies x < -5 \\]\n\nFor \\( 3x - 6 < 0 \\):\n\n\\[ 3x - 6 < 0 \\implies 3x < 6 \\implies x < 2 \\]\n\nHere we have \\( x < -5 \\).\n\nThus, we rewrite the equation \\( |x+5| = -(3x-6) \\):\n\n\\[ -(x+5) = -3x + 6 \\]\n\\[ -x - 5 = -3x + 6 \\]\n\\[ -x + 3x = 6 + 5 \\]\n\\[ 2x = 11 \\]\n\\[ x = \\frac{11}{2} \\]\n\nHowever, since \\( x = \\frac{11}{2} \\) does not satisfy the condition \\( x < -5 \\), this is not a valid solution.\n\nTo summarize the valid solutions from the above cases:\n\n1. From Case 1: \\( x = \\frac{11}{2} \\)\n2. From Case 2: \\( x = \\frac{1}{4} \\)\n\nComparing the two solutions, the largest possible value of \\( x \\) is:\n\n\\[ \\boxed{\\frac{11}{2}} \\]",
+  "boxed_answer": "\\frac{11}{2}",
+  "ground_truth": "\\frac{11}{2}",
+  "correct": true,
+  "latency_seconds": 42.32456159591675,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 279,
+  "dataset": "math500",
+  "question": "In the diagram, the three concentric circles have radii of $4,$ $6,$ and $7.$ Three regions are labeled $X,$ $Y,$ or $Z$ below. Of these three regions, what is the difference between the area of the region with the greatest area and the area of the region with the smallest area? Express your answer in exact form.\n\n[asy]\nimport graph;\nfilldraw(circle((0,0),7), lightgray, black+linewidth(1));\nfilldraw(circle((0,0),6), gray, black+linewidth(1));\nfilldraw(circle((0,0),4), white, black+linewidth(1));\ndot((0,0));\nlabel(\"$X$\",(2,0));\nlabel(\"$Y$\",(5,0));\nlabel(\"$Z$\",(6.5,0));\n[/asy]",
+  "ground_truth": "7\\pi",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Calculate the area of each region.\n\nThe area of a circle is given by the formula A = \u03c0r^2, where r is the radius.\n\nFor region X, the radius is 4, so its area is:\nA_X = \u03c0(4^2) = 16\u03c0\n\nFor region Y, the radius is 6, so its area is:\nA_Y = \u03c0(6^2) = 36\u03c0\n\nFor region Z, the radius is 7, so its area is:\nA_Z = \u03c0(7^2) = 49\u03c0\n\nStep 2: Identify the regions with the greatest and smallest areas.\n\nRegion Z has the greatest area (49\u03c0), and region X has the smallest area (16\u03c0).\n\nStep 3: Calculate the difference between the greatest and smallest areas.\n\nDifference = A_Z - A_X = 49\u03c0 - 16\u03c0 = 33\u03c0\n\nThe answer is \\boxed{33\u03c0}.\n\n\n",
+  "boxed_answers": [
+    "33\u03c0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.098750352859497,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "33\u03c0",
+    "predicted_normalized": "33\\pi",
+    "gt_normalized": "7\\pi"
+  },
+  "error": null
+}

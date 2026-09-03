@@ -1,0 +1,24 @@
+{
+  "sample_id": 323,
+  "dataset": "gsm8k",
+  "question": "Shannon makes herself iced coffee by brewing hot coffee and adding ice cubes. Each ice cube cools the coffee by 13 degrees but makes the coffee 12 milliliters weaker. Any added liquid also weakens the coffee. How many milliliters weaker is Shannon\u2019s iced coffee when it is cooled by 65 degrees and she adds 15 milliliters of cream?",
+  "ground_truth": "75",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many milliliters weaker Shannon's iced coffee is after cooling by 65 degrees and adding 15 milliliters of cream.\n\nFirst, let's break down the problem into parts:\n\n1. **Cooling by 65 degrees:**\n   - Each ice cube cools the coffee by 13 degrees.\n   - To cool the coffee by 65 degrees, we need to determine how many ice cubes are required.\n   - Number of ice cubes = 65 degrees / 13 degrees per ice cube = 5 ice cubes.\n\n2. **Weakening effect of ice cubes:**\n   - Each ice cube makes the coffee 12 milliliters weaker.\n   - Total weakening from ice cubes = 5 ice cubes * 12 milliliters per ice cube = 60 milliliters weaker.\n\n3. **Adding 15 milliliters of cream:**\n   - Adding 15 milliliters of cream makes the coffee weaker by 15 milliliters.\n\nNow, we sum up the weakening effects:\n- Weakening from ice cubes: 60 milliliters\n- Weakening from cream: 15 milliliters\n\nTotal weakening = 60 milliliters + 15 milliliters = 75 milliliters\n\nTherefore, Shannon\u2019s iced coffee is \\boxed{75} milliliters weaker.",
+  "boxed_answers": [
+    "75"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.374576568603516,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "75",
+    "ground_truth_clean": "75"
+  },
+  "error": null
+}

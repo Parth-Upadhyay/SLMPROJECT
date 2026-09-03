@@ -1,0 +1,20 @@
+{
+  "sample_id": 431,
+  "question": "Let\n\\[f(x) = (\\arccos x)^2 + (\\arcsin x)^2.\\]Find the range of $f(x).$  All functions are in radians.",
+  "predicted_answer": "To find the range of the function\n\\[ f(x) = (\\arccos x)^2 + (\\arcsin x)^2, \\]\nwe start by recalling the fundamental identity involving the arcsine and arccosine functions:\n\\[ \\arcsin x + \\arccos x = \\frac{\\pi}{2}. \\]\n\nLet \\( \\theta = \\arcsin x \\). Then, we have \\( \\arccos x = \\frac{\\pi}{2} - \\theta \\).\n\nSubstitute these into the function \\( f(x) \\):\n\\[ f(x) = (\\arccos x)^2 + (\\arcsin x)^2 = \\left(\\frac{\\pi}{2} - \\theta\\right)^2 + \\theta^2. \\]\n\nExpand the squared term:\n\\[ f(x) = \\left(\\frac{\\pi}{2} - \\theta\\right)^2 + \\theta^2 = \\left(\\frac{\\pi}{2}\\right)^2 - 2 \\cdot \\frac{\\pi}{2} \\cdot \\theta + \\theta^2 + \\theta^2. \\]\n\nSimplify the expression:\n\\[ f(x) = \\frac{\\pi^2}{4} - \\pi \\theta + \\theta^2 + \\theta^2 = \\frac{\\pi^2}{4} - \\pi \\theta + 2\\theta^2. \\]\n\nSince \\( \\theta = \\arcsin x \\) and \\( x \\) ranges from -1 to 1, \\( \\theta \\) ranges from \\( -\\frac{\\pi}{2} \\) to \\( \\frac{\\pi}{2} \\).\n\nTo find the range of \\( f(x) \\), consider the function:\n\\[ g(\\theta) = 2\\theta^2 - \\pi \\theta + \\frac{\\pi^2}{4}. \\]\n\nWe need to find the minimum and maximum values of \\( g(\\theta) \\) on the interval \\( \\theta \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\).\n\nFirst, we find the derivative of \\( g(\\theta) \\):\n\\[ g'(\\theta) = 4\\theta - \\pi. \\]\n\nSet the derivative equal to zero to find critical points:\n\\[ 4\\theta - \\pi = 0 \\implies \\theta = \\frac{\\pi}{4}. \\]\n\nEvaluate \\( g(\\theta) \\) at the critical point and endpoints:\n\\[ g\\left(\\frac{\\pi}{4}\\right) = 2\\left(\\frac{\\pi}{4}\\right)^2 - \\pi \\left(\\frac{\\pi}{4}\\right) + \\frac{\\pi^2}{4} = 2 \\cdot \\frac{\\pi^2}{16} - \\frac{\\pi^2}{4} + \\frac{\\pi^2}{4} = \\frac{\\pi^2}{8}. \\]\n\nEvaluate \\( g(\\theta) \\) at the endpoints:\n\\[ g\\left(-\\frac{\\pi}{2}\\right) = 2\\left(-\\frac{\\pi}{2}\\right)^2 - \\pi \\left(-\\frac{\\pi}{2}\\right) + \\frac{\\pi^2}{4} = 2 \\cdot \\frac{\\pi^2}{4} + \\frac{\\pi^2}{2} + \\frac{\\pi^2}{4} = \\frac{\\pi^2}{2} + \\frac{\\pi^2}{2} + \\frac{\\pi^2}{4} = \\frac{5\\pi^2}{4}. \\]\n\n\\[ g\\left(\\frac{\\pi}{2}\\right) = 2\\left(\\frac{\\pi}{2}\\right)^2 - \\pi \\left(\\frac{\\pi}{2}\\right) + \\frac{\\pi^2}{4} = 2 \\cdot \\frac{\\pi^2}{4} - \\frac{\\pi^2}{2} + \\frac{\\pi^2}{4} = \\frac{\\pi^2}{2} - \\frac{\\pi^2}{2} + \\frac{\\pi^2}{4} = \\frac{\\pi^2}{4}. \\]\n\nSo, the minimum value of \\( g(\\theta) \\) is:\n\\[ \\frac{\\pi^2}{4} \\]\nand the maximum value is:\n\\[ \\frac{5\\pi^2}{4}. \\]\n\nThus, the range of \\( f(x) \\) is:\n\\[ \\boxed{\\left[\\frac{\\pi^2}{4}, \\frac{5\\pi^2}{4}\\right]}. \\]",
+  "ground_truth": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\left[\\frac{\\pi^2}{4}, \\frac{5\\pi^2}{4}\\right]",
+    "\\left[ \\frac{\\pi^2}{4}, \\frac{5\\pi^2}{4} \\right]"
+  ],
+  "latency_seconds": 93.89995837211609
+}

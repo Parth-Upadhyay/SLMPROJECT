@@ -1,0 +1,26 @@
+{
+  "sample_id": 464,
+  "dataset": "math500",
+  "question": "If $\\log_6 (x-y) + \\log_6 (x+y) = 2$ and $\\log_y 5x = 2$, then find $x$.",
+  "ground_truth": "9",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we will follow these steps:\n\nStep 1: Use the property of logarithms that states $\\log_a (m) + \\log_a (n) = \\log_a (m*n)$.\nWe can rewrite the equation as:\n$\\log_6 (x-y) * \\log_6 (x+y) = 2$\n\nStep 2: Rewrite the logarithmic equation in exponential form:\n$(x-y)*(x+y) = 6^2$\nStep 3: Expand the left side of the equation:\n$x^2 - y^2 = 36$\n\nStep 4: Now, we have a second equation: $\\log_y 5x = 2$.\nRewrite the logarithmic equation in exponential form:\n$5x = y^2$\nStep 5: Rearrange the equation to isolate $y^2$:\n$y^2 = 5x$\n\nStep 6: Substitute $y^2$ from the second equation into the first equation:\n$x^2 - 5x = 36$\nStep 7: Rearrange the equation to form a quadratic equation:\n$x^2 - 5x - 36 = 0$\n\nStep 8: Factor the quadratic equation:\n$(x-9)(x+4) = 0$\nStep 9: Solve for $x$:\n$x - 9 = 0$ or $x + 4 = 0$\n$x = 9$ or $x = -4$\n\nSince the logarithmic function requires a positive argument, $y$ must be positive. Therefore, we discard the negative solution $x = -4$.\n\nThe final answer is \\boxed{9}.",
+  "boxed_answers": [
+    "9",
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.462178230285645,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "9"
+  },
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 298,
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "predicted_answer": "Given three vectors \\(\\mathbf{a}\\), \\(\\mathbf{b}\\), and \\(\\mathbf{c}\\) with the following properties:\n\\[\n\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\n\\]\n\nWe need to compute \\((2\\mathbf{b} - \\mathbf{a}) \\times (3\\mathbf{c} + \\mathbf{a})\\).\n\nFirst, we'll use the distributive property of the cross product:\n\\[\n(2\\mathbf{b} - \\mathbf{a}) \\times (3\\mathbf{c} + \\mathbf{a}) = 2\\mathbf{b} \\times (3\\mathbf{c} + \\mathbf{a}) - \\mathbf{a} \\times (3\\mathbf{c} + \\mathbf{a}).\n\\]\n\nWe'll distribute each term separately:\n\\[\n2\\mathbf{b} \\times (3\\mathbf{c} + \\mathbf{a}) = 2\\mathbf{b} \\times 3\\mathbf{c} + 2\\mathbf{b} \\times \\mathbf{a}.\n\\]\n\\[\n\\mathbf{a} \\times (3\\mathbf{c} + \\mathbf{a}) = \\mathbf{a} \\times 3\\mathbf{c} + \\mathbf{a} \\times \\mathbf{a}.\n\\]\n\nNote that \\(\\mathbf{a} \\times \\mathbf{a} = \\mathbf{0}\\) because the cross product of any vector with itself is zero. Therefore, \\(\\mathbf{a} \\times (3\\mathbf{c} + \\mathbf{a}) = 3\\mathbf{a} \\times \\mathbf{c}\\).\n\nWe can now rewrite the expression as:\n\\[\n(2\\mathbf{b} - \\mathbf{a}) \\times (3\\mathbf{c} + \\mathbf{a}) = 2\\mathbf{b} \\times (3\\mathbf{c} + \\mathbf{a}) - \\mathbf{a} \\times (3\\mathbf{c} + \\mathbf{a}) = 2\\mathbf{b} \\times 3\\mathbf{c} + 2\\mathbf{b} \\times \\mathbf{a} - 3\\mathbf{a} \\times \\mathbf{c}.\n\\]\n\nNext, use the scalar multiplication property of the cross product:\n\\[\n2\\mathbf{b} \\times 3\\mathbf{c} = 6(\\mathbf{b} \\times \\mathbf{c}),\n\\]\n\\[\n2\\mathbf{b} \\times \\mathbf{a} = 2(\\mathbf{b} \\times \\mathbf{a}),\n\\]\n\\[\n3\\mathbf{a} \\times \\mathbf{c} = 3(\\mathbf{a} \\times \\mathbf{c}).\n\\]\n\nTherefore, we have:\n\\[\n(2\\mathbf{b} - \\mathbf{a}) \\times (3\\mathbf{c} + \\mathbf{a}) = 6(\\mathbf{b} \\times \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}).\n\\]\n\nSubstitute the given cross products:\n\\[\n6(\\mathbf{b} \\times \\mathbf{c}) = 6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ -42 \\\\ 108 \\end{pmatrix},\n\\]\n\\[\n2(\\mathbf{b} \\times \\mathbf{a}) = 2 \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 12 \\\\ -14 \\\\ 6 \\end{pmatrix},\n\\]\n\\[\n-3(\\mathbf{a} \\times \\mathbf{c}) = -3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} -12 \\\\ -21 \\\\ -6 \\end{pmatrix}.\n\\]\n\nCombine these results:\n\\[\n\\begin{pmatrix} 6 \\\\ -42 \\\\ 108 \\end{pmatrix} + \\begin{pmatrix} 12 \\\\ -14 \\\\ 6 \\end{pmatrix} + \\begin{pmatrix} -12 \\\\ -21 \\\\ -6 \\end{pmatrix} = \\begin{pmatrix} 6 + 12 - 12 \\\\ -42 - 14 - 21 \\\\ 108 + 6 - 6 \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}.\n\\]\n\nThus, the final result is:\n\\[\n\\boxed{\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}}.\n\\]",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\begin{pmatrix} 18 \\\\ -21 \\\\ 24 \\end{pmatrix}",
+    "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}",
+    "\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}"
+  ],
+  "latency_seconds": 147.874018907547
+}

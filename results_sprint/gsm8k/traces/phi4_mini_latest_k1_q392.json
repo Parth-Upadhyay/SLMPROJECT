@@ -1,0 +1,24 @@
+{
+  "sample_id": 392,
+  "dataset": "gsm8k",
+  "question": "Tim decides to cancel his cable subscription and get streaming services.  He gets Netflix for $10 a month.  Hulu and Disney Plus normally cost $10 a month each but he saves 20% for bundling.  How much money does he save by cancelling his $60 cable package?",
+  "ground_truth": "34",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how much money Tim saves by cancelling his $60 cable package and switching to streaming services, we need to calculate the total cost of the streaming services and then compare it to the cost of the cable package.\n\n1. Calculate the cost of Netflix:\n   - Netflix costs $10 per month.\n   - Total cost for Netflix for one year (12 months) = $10 * 12 = $120.\n\n2. Calculate the cost of Hulu and Disney Plus with the 20% discount for bundling:\n   - Normal cost of Hulu = $10 per month.\n   - Normal cost of Disney Plus = $10 per month.\n   - Total normal cost for Hulu and Disney Plus for one year = ($10 + $10) * 12 = $20 * 12 = $240.\n   - Discount for bundling = 20% of $240 = 0.20 * $240 = $48.\n   - Total cost for Hulu and Disney Plus with discount for one year = $240 - $48 = $192.\n\n3. Calculate the total cost of all streaming services for one year:\n   - Total cost = Cost of Netflix + Cost of Hulu and Disney Plus with discount\n   - Total cost = $120 + $192 = $312.\n\n4. Compare the total cost of streaming services to the cost of the cable package:\n   - Cost of cable package = $60 per month.\n   - Total cost for cable package for one year = $60 * 12 = $720.\n\n5. Calculate the savings:\n   - Savings = Cost of cable package - Total cost of streaming services\n   - Savings = $720 - $312 = $408.\n\nTherefore, Tim saves \\boxed{408} dollars by cancelling his $60 cable package and switching to streaming services.",
+  "boxed_answers": [
+    "408"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.970470428466797,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "408",
+    "ground_truth_clean": "34"
+  },
+  "error": null
+}

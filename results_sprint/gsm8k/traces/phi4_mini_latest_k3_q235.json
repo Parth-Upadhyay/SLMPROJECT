@@ -1,0 +1,25 @@
+{
+  "sample_id": 235,
+  "dataset": "gsm8k",
+  "question": "John orders some pizzas to share with his friends.  There are 20 friends in total, and John wants to make sure each can have 4 slices.  Pizzas are only sold sliced into 8 portions.  How many Pizzas does John need to order?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve how many pizzas John needs to order, we can follow these steps:\n\n1. Determine the total number of pizza slices needed.\n2. Calculate how many 8-slice pizzas are required.\n\nStep 1: Calculate total slices needed.\n- John has 20 friends and each friend should have 4 slices.\n- Total slices needed = 20 friends * 4 slices/friend = 80 slices.\n\nStep 2: Calculate number of pizzas needed.\n- Each pizza is sliced into 8 portions.\n- Number of pizzas needed = Total slices needed / Slices per pizza = 80 slices / 8 slices/pizza = 10 pizzas.\n\nTherefore, John needs to order \\boxed{10} pizzas.",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.919856071472168,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

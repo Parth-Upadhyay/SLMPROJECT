@@ -1,0 +1,25 @@
+{
+  "sample_id": 382,
+  "dataset": "math500",
+  "question": "A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\n[asy]\nunitsize(1 cm);\n\nfilldraw((0,0)--(3,0)--(3,2)--(0,2)--cycle,lightgreen);\ndraw((0,0)--(3,0),linewidth(2*bp));\ndraw((0,2)--(3,2),linewidth(2*bp));\ndraw(arc((3,1),1,-90,90),linewidth(2*bp));\ndraw(arc((0,1),1,90,270),linewidth(2*bp));\n[/asy]",
+  "ground_truth": "\\frac{20000}{\\pi}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the largest possible area of the rectangular field enclosed in the athletic track.\n\nLet's denote the length of the field as L and the width as W. The area of the field is A = L * W.\n\nThe track consists of two edges of the field, and two semicircles. The length of the track is 400 meters, which means that the sum of the lengths of the two edges and the two semicircles is equal to 400.\n\nStep 1: The length of the two edges is 2L, and the length of the two semicircles is equal to the circumference of one semicircle, which is pi * r, where r is the radius of the semicircle.\n\nStep 2: Since the length of the track is 400 meters, we can set up the equation: 2L + pi * r = 400.\n\nStep 3: The radius of the semicircle is half the width of the field, so r = W/2.\n\nStep 4: Substitute r = W/2 into the equation: 2L + pi * (W/2) = 400.\n\nStep 5: Simplify the equation: 2L + pi * W/2 = 400.\n\nStep 6: Multiply both sides by 2 to eliminate the fraction: 4L + pi * W = 800.\n\nStep 7: Now we have two variables, L and W. We need to express one variable in terms of the other. Let's express L in terms of W.\n\nStep 8: Rearrange the equation to isolate L: 4L = 800 - pi * W.\n\nStep 9: Divide both sides by 4: L = (800 - pi * W) / 4.\n\nStep 10: Now we can substitute L into the area equation A = L * W.\n\nStep 11: Substitute L = (800 - pi * W) / 4 into the area equation: A = ((800 - pi * W) / 4) * W.\n\nStep 12: Simplify the area equation: A = (800 * W - pi * W^2) / 4.\n\nStep 13: To find the maximum area, we need to find the critical points of the area function. Take the derivative of A with respect to W and set it equal to 0.\n\nStep 14: The derivative of A with respect to W is dA/dW = (800 - 2 * pi * W) / 4.\n\nStep 15: Set the derivative equal to 0: (800 - 2 * pi * W) / 4 = 0.\n\nStep 16: Multiply both sides by 4: 800 - 2 * pi * W = 0.\n\nStep 17: Add 2 * pi * W to both sides: 800 = 2 * pi * W.\n\nStep 18: Divide both sides by 2 * pi: W = 800 / (2 * pi).\n\nStep 19: Simplify W: W = 400 / pi.\n\nStep 20: Now that we have the value of W, we can find the corresponding value of L.\n\nStep 21: Substitute W = 400 / pi into the equation L = (800 - pi * W) / 4.\n\nStep 22: Simplify L: L = (800 - pi * (400 / pi)) / 4.\n\nStep 23: Simplify L: L = (800 - 400) / 4.\n\nStep 24: Simplify L: L = 400 / 4.\n\nStep 25: Simplify L: L = 100.\n\nStep 26: Now that we have the values of L and W, we can find the maximum area.\n\nStep 27: Substitute L = 100 and W = 400 / pi into the area equation A = L * W.\n\nStep 28: Simplify A: A = 100 * (400 / pi).\n\nStep 29: Simplify A: A = 40000 / pi.\n\nStep 30: Simplify A: A = 12703.18 (approximately).\n\nThe answer is \\boxed{12703.18}",
+  "boxed_answers": [
+    "12703.18"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.04039740562439,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12703.18",
+    "predicted_normalized": "12703.18",
+    "gt_normalized": "\\frac{20000}{\\pi}"
+  },
+  "error": null
+}

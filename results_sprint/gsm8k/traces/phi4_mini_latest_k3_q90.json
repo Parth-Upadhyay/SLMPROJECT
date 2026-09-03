@@ -1,0 +1,25 @@
+{
+  "sample_id": 90,
+  "dataset": "gsm8k",
+  "question": "Ted the T-Rex was planning to bring potato salad to the dinosaur picnic.  He knows that an adult dinosaur will eat 10 lbs of potato salad, and a child will eat half as much as an adult.  If there will be 20 adults and 5 children at the picnic, how many pounds of potato salad does Ted need to bring to the picnic if he hopes to have enough to feed everyone?",
+  "ground_truth": "225",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many pounds of potato salad Ted needs to bring to the picnic, we can break down the problem into smaller steps and calculate accordingly.\n\n1. First, find the amount of potato salad an adult eats:\n   An adult eats 10 lbs of potato salad.\n\n2. Next, find the amount of potato salad a child eats:\n   A child eats half as much as an adult, so:\n   A child eats 10 lbs / 2 = 5 lbs of potato salad.\n\n3. Determine the total amount of potato salad needed for the adults:\n   There are 20 adults, and each eats 10 lbs of potato salad, so:\n   Total for adults = 20 adults * 10 lbs/adult = 200 lbs.\n\n4. Determine the total amount of potato salad needed for the children:\n   There are 5 children, and each eats 5 lbs of potato salad, so:\n   Total for children = 5 children * 5 lbs/child = 25 lbs.\n\n5. Add the total amount of potato salad needed for the adults and children to find the overall total:\n   Total potato salad needed = 200 lbs (adults) + 25 lbs (children) = 225 lbs.\n\nTed needs to bring 225 lbs of potato salad to the picnic.\n\nThe answer is \\boxed{225}.",
+  "boxed_answers": [
+    "225",
+    "225"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.301756381988525,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "225",
+    "ground_truth_clean": "225"
+  },
+  "error": null
+}

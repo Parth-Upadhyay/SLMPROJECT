@@ -1,0 +1,25 @@
+{
+  "sample_id": 0,
+  "dataset": "gsm8k",
+  "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+  "ground_truth": "18",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine Janet's earnings at the farmers' market each day, we need to follow these steps:\n\n1. Find the total number of eggs laid by Janet's ducks each day.\n2. Subtract the number of eggs Janet eats for breakfast.\n3. Subtract the number of eggs Janet uses to bake muffins.\n4. Calculate the remaining number of eggs sold at the farmers' market.\n5. Determine Janet's earnings from selling the remaining eggs.\n\nLet's start with the first step:\n1. Janet's ducks lay 16 eggs per day.\n\nNext, subtract the number of eggs Janet eats for breakfast:\n2. Janet eats 3 eggs for breakfast.\n   So, the remaining eggs after breakfast: 16 - 3 = 13 eggs.\n\nNext, subtract the number of eggs Janet uses to bake muffins:\n3. Janet bakes muffins with 4 eggs.\n   So, the remaining eggs after baking muffins: 13 - 4 = 9 eggs.\n\nNow, calculate Janet's earnings from selling the remaining eggs:\n4. Janet sells the remaining eggs at $2 per egg.\n   So, her daily earnings = 9 eggs * $2 per egg = $18.\n\nTherefore, Janet makes \\boxed{18} dollars every day at the farmers' market.",
+  "boxed_answers": [
+    "18",
+    "18 \\text{ dollars}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.82353687286377,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "18",
+    "ground_truth_clean": "18"
+  },
+  "error": null
+}

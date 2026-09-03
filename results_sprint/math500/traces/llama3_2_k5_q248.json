@@ -1,0 +1,26 @@
+{
+  "sample_id": 248,
+  "dataset": "math500",
+  "question": "Given\n\\[\\mathbf{A} = \\begin{pmatrix} 3 & 7 \\\\ -1 & -2 \\end{pmatrix},\\]compute $\\mathbf{A}^{27} + \\mathbf{A}^{31} + \\mathbf{A}^{40}.$",
+  "ground_truth": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To compute $\\mathbf{A}^{27} + \\mathbf{A}^{31} + \\mathbf{A}^{40},$ we will first find the eigenvalues and eigenvectors of $\\mathbf{A}.$\n\nThe characteristic polynomial of $\\mathbf{A}$ is $\\det(\\mathbf{A} - \\lambda \\mathbf{I}) = \\begin{vmatrix} 3-\\lambda & 7 \\\\ -1 & -2-\\lambda \\end{vmatrix} = (3-\\lambda)(-2-\\lambda)+7 = \\lambda^2+ \\lambda - 11.$\n\nTherefore, the eigenvalues of $\\mathbf{A}$ are $\\lambda_1 = -3$ and $\\lambda_2 = 4.$\n\nNow, we can write $\\mathbf{A}$ as $\\mathbf{A} = \\mathbf{PDP}^{-1} = \\begin{pmatrix} -3 & 4 \\\\ 1 & 1 \\end{pmatrix},$ where $\\mathbf{P}$ is the matrix whose columns are the corresponding eigenvectors of $\\mathbf{A},$ and $\\mathbf{D}$ is the diagonal matrix with the eigenvalues of $\\mathbf{A}$ on its diagonal.\n\nWe can use the Binomial Theorem to expand the powers of $\\mathbf{A}$:\n\n$$\\mathbf{A}^{27} + \\mathbf{A}^{31} + \\mathbf{A}^{40} = \\mathbf{PDP}^{-1}{}^{27} + \\mathbf{PDP}^{-1}{}^{31} + \\mathbf{PDP}^{-1}{}^{40} = \\mathbf{P}\\begin{pmatrix} (-3)^{27} & 4(-3)^{27} \\\\ 1(-3)^{27} & (-3)^{27} + (-3)^{26} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{27} & 4^{31} \\\\ 4^{27} & 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\mathbf{P}\\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}$$\n\n$$= \\begin{pmatrix} -3 & 4 \\\\ 1 & 1 \\end{pmatrix}\\begin{pmatrix} (-3)^{27} & 4(-3)^{27} \\\\ 1(-3)^{27} & (-3)^{27} + (-3)^{26} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{27} & 4^{31} \\\\ 4^{27} & 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}$$\n\n$$= \\begin{pmatrix} (-3)^{27} + 4(-3)^{27} + 4^{27} & 4(-3)^{27} + 4^{31} \\\\ 1(-3)^{27} + (-3)^{27} + (-3)^{26} + \\dots + 1 + 4^{27} & 4(-3)^{27} + (-3)^{27} + (-3)^{26} + \\dots + 1 + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}$$\n\n$$= \\begin{pmatrix} 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} \\\\ 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}$$\n\n$$= \\boxed{\\begin{pmatrix} 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} \\\\ 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}}$$",
+  "boxed_answers": [
+    "\\begin{pmatrix} 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} \\\\ 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}",
+    "\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 93.2558388710022,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} \\\\ 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} \\\\ 4^{27} - 3(-3)^{27} & 4(-3)^{27} + 4^{31} + 4^{30} + \\dots + 1 \\end{pmatrix} + \\begin{pmatrix} 4^{40} & 4^{40} \\\\ 4^{40} & 4^{40} + 4^{39} + \\dots + 1 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}"
+  },
+  "error": null
+}

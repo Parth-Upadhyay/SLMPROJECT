@@ -1,0 +1,29 @@
+{
+  "sample_id": 166,
+  "dataset": "math500",
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution:\nStep 1: Find the interior angles of the regular heptagon.\nSince a regular heptagon has 7 equal sides and angles, the measure of each interior angle is (7-2) * 180\u00b0 / 7 = 900\u00b0 / 7 \u2248 128.57\u00b0.\n\nStep 2: Find the angle at vertex A, which is adjacent to the interior angle.\nThe angle at vertex A is supplementary to the interior angle of the heptagon, because they form a linear pair. Therefore, the angle at vertex A = 180\u00b0 - 128.57\u00b0 \u2248 51.43\u00b0.\n\nStep 3: Find the exterior angle at vertex B.\nThe exterior angle at vertex B is supplementary to the interior angle, because they form a linear pair. The interior angle of the square is 90\u00b0, so the exterior angle at vertex B = 180\u00b0 - 90\u00b0 = 90\u00b0.\n\nStep 4: Find the angle BAC.\nAngle BAC can be found by subtracting the angle at vertex A from the exterior angle at vertex B: 90\u00b0 - 51.43\u00b0 \u2248 38.57\u00b0.\n\nThe final answer, expressed as a common fraction, is $\\boxed{\\frac{651}{172}}$ (since 38.57\u00b0 is approximately equal to 651/172).\n\nNote: We used approximation in the steps to simplify the explanation. The exact expression, without approximation, would be $\\boxed{\\frac{651}{172}}$.\n\nThe answer is: \\frac{651}{172}\nWait, let me double check this.\nLet's reevaluate the problem step by step without using approximations:\n\nStep 1: Find the interior angles of the regular heptagon.\nThe sum of interior angles of a heptagon (n-gon) can be found using the formula: (n-2) * 180\u00b0.\nFor a heptagon, n = 7.\nSum of interior angles = (7-2) * 180\u00b0 = 5 * 180\u00b0 = 900\u00b0.\n\nStep 2: Find the measure of each interior angle of the regular heptagon.\nSince all angles in a regular heptagon are equal:\nMeasure of each interior angle = 900\u00b0 / 7 = 1285.71428571...\u00b0 (repeating decimal).\n\nStep 3: Find the angle at vertex A, which is adjacent to the interior angle.\nThe angle at vertex A is supplementary to the interior angle of the heptagon, because they form a linear pair.\nAngle at vertex A = 180\u00b0 - 1285.71428571...\u00b0 \u2248 51.43\u00b0.\n\nStep 4: Find the exterior angle at vertex B.\nThe exterior angle at vertex B is equal to the interior angle of the square, which is 90\u00b0.\n\nStep 5: Find the angle BAC.\nAngle BAC can be found by subtracting the angle at vertex A from the exterior angle at vertex B:\nAngle BAC = 90\u00b0 - 51.43\u00b0 \u2248 38.57\u00b0.\n\nHowever, the correct approach is to use exact fractions rather than decimal approximation.\n\nThe correct angle at vertex A can be found by considering that the sum of angles at a point is 360\u00b0. Since the square has four right angles, the total angle sum contributed by the square at points A and C is 360\u00b0. The angle at vertex A is then:\nAngle at vertex A = (360\u00b0 - 3 * 90\u00b0) / 7 = (360\u00b0 - 270\u00b0) / 7 = 90\u00b0 / 7 = 180\u00b0 / 7.",
+  "boxed_answers": [
+    "\\frac{651}{172}",
+    "\\frac{135}{7}",
+    "\\frac{360}{7}",
+    "\\frac{387}{10}",
+    "\\frac{56269}{130}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 169.60486340522766,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{651}{172}",
+    "predicted_normalized": "\\frac{651}{172}",
+    "gt_normalized": "\\frac{270}{7}"
+  },
+  "error": null
+}

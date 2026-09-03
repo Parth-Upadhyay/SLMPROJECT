@@ -1,0 +1,25 @@
+{
+  "sample_id": 483,
+  "dataset": "math500",
+  "question": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$",
+  "ground_truth": "\\frac{8}{15}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the given information about the area of triangle \\(ABC\\) and relate it to the sides \\(a\\), \\(b\\), and \\(c\\). We are given that the area of triangle \\(ABC\\) is equal to \\(a^2 - (b - c)^2\\).\n\nFirst, let's recall the formula for the area of a triangle using its sides \\(a\\), \\(b\\), and \\(c\\) and the angle \\(A\\) opposite side \\(a\\):\n\\[\n\\text{Area} = \\frac{1}{2}bc \\sin A\n\\]\n\nWe are also given that the area is equal to \\(a^2 - (b - c)^2\\). Let's rewrite this expression:\n\\[\na^2 - (b - c)^2 = a^2 - (b^2 - 2bc + c^2) = a^2 - b^2 + 2bc - c^2\n\\]\n\nEquating this to the area formula, we have:\n\\[\n\\frac{1}{2}bc \\sin A = a^2 - b^2 + 2bc - c^2\n\\]\n\nTo find \\(\\tan A\\), we need to express \\(\\sin A\\) in terms of \\(\\tan A\\). Recall the identity:\n\\[\n\\sin A = \\frac{\\tan A}{\\sqrt{1 + \\tan^2 A}}\n\\]\n\nSubstitute \\(\\sin A\\) into the area equation:\n\\[\n\\frac{1}{2}bc \\cdot \\frac{\\tan A}{\\sqrt{1 + \\tan^2 A}} = a^2 - b^2 + 2bc - c^2\n\\]\n\nMultiply both sides by \\(2\\sqrt{1 + \\tan^2 A}\\) to clear the fraction:\n\\[\nbc \\tan A = 2\\sqrt{1 + \\tan^2 A} (a^2 - b^2 + 2bc - c^2)\n\\]\n\nSquare both sides to eliminate the square root:\n\\[\n(bc \\tan A)^2 = 4(1 + \\tan^2 A)(a^2 - b^2 + 2bc - c^2)^2\n\\]\n\nSimplify the left-hand side:\n\\[\nb^2 c^2 \\tan^2 A = 4(1 + \\tan^2 A)(a^2 - b^2 + 2bc - c^2)^2\n\\]\n\nThis equation is quite complex, but we can simplify our approach by considering the geometric interpretation. Notice that the given expression \\(a^2 - (b - c)^2\\) can be simplified further. Let's rewrite it:\n\\[\na^2 - (b - c)^2 = a^2 - (b^2 - 2bc + c^2) = a^2 - b^2 + 2bc - c^2\n\\]\n\nWe can see that this expression simplifies to:\n\\[\na^2 - b^2 + 2bc - c^2 = (a^2 - b^2 - c^2) + 2bc\n\\]\n\nGiven that this is the area of the triangle, we can conclude that:\n\\[\n\\frac{1}{2}bc \\sin A = (a^2 - b^2 - c^2) + 2bc\n\\]\n\nSince this equation must hold for any triangle, we can deduce that:\n\\[\n\\tan A = 1\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{1}\n\\]",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 39.40996694564819,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "\\frac{8}{15}"
+  },
+  "error": null
+}

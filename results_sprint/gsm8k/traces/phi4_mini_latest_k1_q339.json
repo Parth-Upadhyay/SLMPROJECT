@@ -1,0 +1,24 @@
+{
+  "sample_id": 339,
+  "dataset": "gsm8k",
+  "question": "Farmer Brown has 60 animals on his farm, all either chickens or cows. He has twice as many chickens as cows. How many legs do the animals have, all together?",
+  "ground_truth": "160",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of cows as \\( c \\) and the number of chickens as \\( 2c \\) (since there are twice as many chickens as cows).\n\nWe know the total number of animals is 60:\n\\[ c + 2c = 60 \\]\n\\[ 3c = 60 \\]\n\\[ c = 20 \\]\n\nSo, there are 20 cows and \\( 2c = 2 \\times 20 = 40 \\) chickens.\n\nNext, we calculate the total number of legs. Cows have 4 legs each and chickens have 2 legs each.\n\nNumber of legs from cows:\n\\[ 20 \\text{ cows} \\times 4 \\text{ legs per cow} = 80 \\text{ legs} \\]\n\nNumber of legs from chickens:\n\\[ 40 \\text{ chickens} \\times 2 \\text{ legs per chicken} = 80 \\text{ legs} \\]\n\nTotal number of legs:\n\\[ 80 \\text{ legs from cows} + 80 \\text{ legs from chickens} = 160 \\text{ legs} \\]\n\nThe answer is \\boxed{160}.",
+  "boxed_answers": [
+    "160"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.083317518234253,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "160",
+    "ground_truth_clean": "160"
+  },
+  "error": null
+}

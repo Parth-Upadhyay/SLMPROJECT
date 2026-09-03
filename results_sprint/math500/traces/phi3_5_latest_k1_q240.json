@@ -1,0 +1,25 @@
+{
+  "sample_id": 240,
+  "dataset": "math500",
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "ground_truth": "116",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the given information.\nWe know that $PT$ is parallel to $QR$, and the measure of $\\angle PQR$ is $128^{\\circ}$.\n\nStep 2: Understand the relationship between the angles.\nSince $PT$ is parallel to $QR$, $\\angle PTQ$ and $\\angle PQR$ are corresponding angles. Corresponding angles are equal when two lines are parallel and cut by a transversal.\n\nStep 3: Set up the equation.\nSince $\\angle PTQ$ and $\\angle PQR$ are corresponding angles, we can set up the equation:\n\n$x^{\\circ} + 2x^{\\circ} = 128^{\\circ}$\n\nStep 4: Simplify the equation.\nCombine the terms on the left side of the equation:\n\n$3x^{\\circ} = 128^{\\circ}$\n\nStep 5: Solve for $x$.\nDivide both sides of the equation by 3:\n\n$x^{\\circ} = \\frac{128^{\\circ}}{3}$\n\nStep 6: Calculate the value of $x$.\n$x^{\\circ} \\approx 42.67^{\\circ}$\n\nStep 7: Find the measure of $\\angle PQR$.\nSince $\\angle PQR = 2x^{\\circ}$, we multiply the value of $x$ by 2:\n\n$\\angle PQR \\approx 2 * 42.67^{\\circ} \\approx 85.33^{\\circ}$\n\nThe answer is \\boxed{85.33^{\\circ}}\n\nNote: The given diagram and information suggest that the angles are in a straight line, which means they should add up to $180^{\\circ}$. However, the provided information leads to a sum of $128^{\\circ} + 42.67^{\\circ} \\approx 170.67^{\\circ}$, which is less than $180^{\\circ}$. There might be a mistake in the problem statement or the diagram. If $\\angle PQR$ is indeed $128^{\\circ}$, then $\\angle PTQ$ should be $52^{\\circ}$ (since $180^{\\circ} - 128^{\\circ} = 52^{\\circ}$), and $x$ would be $26^{\\circ}$. In this case, the measure of $\\angle PQR$ would be $2 * 26^{\\circ} = 52^{\\circ}$.\n\nThe corrected answer is \\boxed{52^{\\circ}}.\n\n",
+  "boxed_answers": [
+    "52^{\\circ}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.61034893989563,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "52^{\\circ}",
+    "predicted_normalized": "52^{\\circ}",
+    "gt_normalized": "116"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 162,
+  "dataset": "math500",
+  "question": "What is the probability that a randomly selected integer in the set $$\\{1,2,3,\\ldots,100\\}$$  is divisible by 2 and not divisible by 3? Express your answer as a common fraction.",
+  "ground_truth": "\\dfrac{17}{50}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to find the number of integers in the set {1, 2, 3, ..., 100} that are divisible by 2 and not divisible by 3.\n\nStep 1: Find the number of integers divisible by 2. This includes all even integers from 1 to 100, which is 50.\n\nStep 2: Find the number of integers divisible by both 2 and 3, which are multiples of 6. These are 16 and 42, 66, 90. There are 16 numbers that are multiples of 6 between 1 and 100.\n\nStep 3: Subtract the number of integers divisible by 6 from the number of integers divisible by 2 to find the number of integers that meet the criteria.\n\n50 - 16 = 34\n\nStep 4: Calculate the probability by dividing the number of successful outcomes by the total number of outcomes.\n\nThe total number of outcomes is 100. The number of successful outcomes is 34.\n\nProbability = 34/100 = 17/50\n\nThe answer is \\boxed{17/50}.",
+  "boxed_answers": [
+    "17/50",
+    "17/50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.367704153060913,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "17/50",
+    "predicted_normalized": "17/50",
+    "gt_normalized": "\\dfrac{17}{50}"
+  },
+  "error": null
+}

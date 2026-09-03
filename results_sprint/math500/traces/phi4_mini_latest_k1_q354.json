@@ -1,0 +1,15 @@
+{
+  "sample_id": 354,
+  "question": "The sum of 27 consecutive positive integers is $3^7$. What is their median?",
+  "predicted_answer": "Let's denote the 27 consecutive positive integers as follows:\n\\[ a, a+1, a+2, \\ldots, a+26 \\]\nwhere \\( a \\) is the first integer in this sequence. \n\nFirst, we need to find the sum of these 27 consecutive integers. The sum of an arithmetic series can be computed using the formula:\n\\[ S = \\frac{n}{2} (2a + (n-1)d) \\]\nwhere \\( n \\) is the number of terms, \\( a \\) is the first term, and \\( d \\) is the common difference (which is 1 in this case).\n\nSubstituting \\( n = 27 \\) and \\( d = 1 \\) into the formula, we get:\n\\[ S = \\frac{27}{2} (2a + 26) \\]\n\nGiven that the sum of these 27 integers is \\( 3^7 = 2187 \\), we have:\n\\[ \\frac{27}{2} (2a + 26) = 2187 \\]\n\nFirst, multiply both sides by 2 to eliminate the fraction:\n\\[ 27 (2a + 26) = 4374 \\]\n\nNext, divide both sides by 27:\n\\[ 2a + 26 = 162 \\]\n\nNow, solve for \\( a \\):\n\\[ 2a + 26 = 162 \\]\n\\[ 2a = 136 \\]\n\\[ a = 68 \\]\n\nThe sequence of integers starts from 68:\n\\[ 68, 69, 70, \\ldots, 94 \\]\n\nTo find the median of this sequence, we need the middle term of the 27 integers. The median is the 14th term (since there are 27 terms and the median for an odd number of terms is the middle one):\n\\[ \\text{Median} = a + 13 = 68 + 13 = 81 \\]\n\nThus, the median of the 27 consecutive positive integers is:\n\\[ \\boxed{81} \\]",
+  "boxed_answer": "81",
+  "ground_truth": "81",
+  "correct": true,
+  "latency_seconds": 23.028424978256226,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 366,
+  "dataset": "gsm8k",
+  "question": "To be promoted to the next school year, Jane takes 3 tests that together must total at least 42 points. On her first test, Jane scored 15 points, on the second test she scored 18 points. What is the minimum number of points she must score on the third test to pass?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine the minimum number of points Jane must score on the third test to pass, we can follow these steps:\n\n1. Calculate the total points Jane has scored on the first two tests.\n2. Subtract this total from the required total points to find out how many more points she needs on the third test.\n\nStep 1: Calculate the total points scored on the first two tests.\n- First test: 15 points\n- Second test: 18 points\n- Total points scored so far: 15 + 18 = 33 points\n\nStep 2: Determine how many more points Jane needs on the third test.\n- Required total points: 42 points\n- Points needed on the third test: 42 - 33 = 9 points\n\nTherefore, Jane must score at least \\boxed{9} points on the third test to pass.",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.624729871749878,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

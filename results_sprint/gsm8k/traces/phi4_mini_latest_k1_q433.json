@@ -1,0 +1,24 @@
+{
+  "sample_id": 433,
+  "dataset": "gsm8k",
+  "question": "15 gallons of gas were equally divided into 5 different containers. Josey needed 1/4 of a container to run her lawnmower. How many pints of gasoline did Josey need?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine how many gallons of gas are in each container.\n2. Convert the amount of gas Josey needs from gallons to pints.\n\nStep 1: Divide the total gallons of gas by the number of containers.\n\\[ \\text{Gallons per container} = \\frac{15 \\text{ gallons}}{5 \\text{ containers}} = 3 \\text{ gallons per container} \\]\n\nStep 2: Calculate how many gallons Josey needs.\n\\[ \\text{Gallons Josey needs} = \\frac{1}{4} \\text{ of a container} = \\frac{1}{4} \\times 3 \\text{ gallons} = \\frac{3}{4} \\text{ gallons} \\]\n\nStep 3: Convert gallons to pints. There are 8 pints in a gallon.\n\\[ \\text{Pints Josey needs} = \\frac{3}{4} \\text{ gallons} \\times 8 \\text{ pints per gallon} = \\frac{3 \\times 8}{4} \\text{ pints} = \\frac{24}{4} \\text{ pints} = 6 \\text{ pints} \\]\n\nThe answer is \\boxed{6} pints.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.48890733718872,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

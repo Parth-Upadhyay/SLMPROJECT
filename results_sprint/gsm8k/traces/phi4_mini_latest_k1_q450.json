@@ -1,0 +1,24 @@
+{
+  "sample_id": 450,
+  "dataset": "gsm8k",
+  "question": "You can buy a movie super ticket for $20 that includes rights to watch any movie and you get one popcorn with a soda for only $1 extra. Or you can buy a movie ticket for $12 and buy one popcorn and a soda at regular price. What's the regular price of popcorn if the soda costs $3 and you didn't buy the super ticket and ended up saving $2?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. **Identify the costs involved:**\n   - Super ticket: $20 (includes movie and one popcorn with soda)\n   - Regular movie ticket: $12\n   - Soda: $3\n   - Popcorn: Let's denote the regular price of popcorn as \\( P \\).\n\n2. **Calculate the total cost if you bought the regular ticket and items separately:**\n   - Total cost = Regular movie ticket + Popcorn + Soda\n   - Total cost = $12 + \\( P \\) + $3\n\n3. **Given that you saved $2 compared to buying the super ticket:**\n   - Cost of super ticket - Total cost = $2\n   - $20 - ($12 + \\( P \\) + $3) = $2\n\n4. **Simplify the equation:**\n   - $20 - ($15 + \\( P \\)) = $2\n   - $20 - $15 - \\( P \\) = $2\n   - $5 - \\( P \\) = $2\n\n5. **Solve for \\( P \\):**\n   - \\( P \\) = $5 - $2\n   - \\( P \\) = $3\n\nTherefore, the regular price of popcorn is \\boxed{3}.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.159539937973022,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

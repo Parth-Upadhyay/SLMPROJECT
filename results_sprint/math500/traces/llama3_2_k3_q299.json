@@ -1,0 +1,27 @@
+{
+  "sample_id": 299,
+  "dataset": "math500",
+  "question": "Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?",
+  "ground_truth": "63",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the number of integer coordinates strictly inside the rectangular region, we can first find the number of integer coordinates in the rectangle and then subtract the number of coordinates on the edges.\n\nThe rectangle has vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ and $(-5,-4)$, which means the width is 10 units and the height is 8 units.\n\nThe number of integer coordinates in the rectangle is the product of the number of units in the width and the height, which is 10 x 8 = 80.\n\nNow, we need to subtract the number of coordinates on the edges. The edges have the following coordinates: $(5,4),$ $(5,-4),$ $(-5,4),$ and $(-5,-4)$. There are 8 coordinates on the edges.\n\nHowever, we need to subtract 4 from the total, one for each corner, since they are not strictly inside the rectangle.\n\nSo, the number of integer coordinates strictly inside the rectangular region is 80 - 8 - 4 = 68.\n\nThe answer is \\boxed{68}.\nWait, let me double check this.Question: Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?\n\nSolution: We can first find the number of integer coordinates in the rectangle and then subtract the number of coordinates on the edges.\n\nThe rectangle has vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ and $(-5,-4)$, which means the width is 10 units and the height is 8 units.\n\nThe number of integer coordinates in the rectangle is the product of the number of units in the width and the height, which is 10 x 8 = 80.\n\nNow, we need to subtract the number of coordinates on the edges. The edges have the following coordinates: $(5,4),$ $(5,-4),$ $(-5,4),$ and $(-5,-4)$. There are 8 coordinates on the edges.\n\nHowever, we need to subtract 4 from the total, one for each corner, since they are not strictly inside the rectangle.\n\nSo, the number of integer coordinates strictly inside the rectangular region is 80 - 8 - 4 = 68.\n\nBut wait, there is another edge that was not considered, the top and bottom edges. There are 10 coordinates on the top edge and 10 coordinates on the bottom edge, for a total of 20. \n\nSo, the correct number of coordinates on the edges is 8 + 20 = 28.\n\nNow, we can subtract the correct number of coordinates on the edges from the total number of coordinates. The correct answer is 80 - 28 = 52.\n\nThe answer is \\boxed{52}.",
+  "boxed_answers": [
+    "68",
+    "20",
+    "42"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 41.97891569137573,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "52",
+    "predicted_normalized": "52",
+    "gt_normalized": "63"
+  },
+  "error": null
+}

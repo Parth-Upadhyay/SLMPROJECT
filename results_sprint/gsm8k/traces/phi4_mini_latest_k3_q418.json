@@ -1,0 +1,25 @@
+{
+  "sample_id": 418,
+  "dataset": "gsm8k",
+  "question": "Zack's locker is half as big as Timothy's locker. Peter's locker is 1/4 as big as Zack's locker. If Peter's locker is 5 cubic inches, how big is Timothy's locker in cubic inches?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the size of Timothy's locker as T cubic inches.\n\nGiven:\n- Zack's locker is half the size of Timothy's locker, so Zack's locker = T/2 cubic inches.\n- Peter's locker is 1/4 the size of Zack's locker, and Peter's locker is 5 cubic inches.\n\nFirst, let's find the size of Zack's locker using Peter's locker size:\nPeter's locker = 1/4 * Zack's locker\n5 = 1/4 * Zack's locker\nZack's locker = 5 * 4\nZack's locker = 20 cubic inches.\n\nNow we know Zack's locker is 20 cubic inches. Since Zack's locker is half the size of Timothy's locker:\nZack's locker = T/2\n20 = T/2\nMultiply both sides by 2 to find T:\nT = 20 * 2\nT = 40 cubic inches.\n\nSo, Timothy's locker is \\boxed{40} cubic inches.",
+  "boxed_answers": [
+    "40",
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.37971568107605,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 484,
+  "question": "Solve\n\\[\\sqrt{x + \\sqrt{3x + 6}} + \\sqrt{x - \\sqrt{3x + 6}} = 6.\\]",
+  "predicted_answer": "To solve the equation \\(\\sqrt{x + \\sqrt{3x + 6}} + \\sqrt{x - \\sqrt{3x + 6}} = 6\\), we can start by simplifying the expression inside the radicals.\n\nLet:\n\\[ y = \\sqrt{3x + 6} \\]\n\nThen the equation becomes:\n\\[\\sqrt{x + y} + \\sqrt{x - y} = 6.\\]\n\nWe aim to find \\( x \\) such that this equation holds true. Let\u2019s square both sides of the equation to eliminate the square roots. Let:\n\\[ a = \\sqrt{x + y} \\]\n\\[ b = \\sqrt{x - y} \\]\n\nThus:\n\\[ a + b = 6 \\]\n\nNow square both sides:\n\\[ (a + b)^2 = 36 \\]\n\\[ a^2 + 2ab + b^2 = 36 \\]\n\nRecall that:\n\\[ a^2 = x + y \\]\n\\[ b^2 = x - y \\]\n\nSubstitute back into the equation:\n\\[ (x + y) + 2ab + (x - y) = 36 \\]\n\nSimplify:\n\\[ 2x + 2ab = 36 \\]\n\\[ 2(x + ab) = 36 \\]\n\\[ x + ab = 18 \\]\n\nWe now need to determine \\( ab \\). Using the identities above, we have:\n\\[ ab = \\sqrt{(x + y)(x - y)} = \\sqrt{x^2 - y^2} \\]\n\nGiven \\( y = \\sqrt{3x + 6} \\), we get:\n\\[ y^2 = 3x + 6 \\]\n\\[ x^2 - y^2 = x^2 - (3x + 6) = x^2 - 3x - 6 \\]\n\nTherefore:\n\\[ ab = \\sqrt{x^2 - 3x - 6} \\]\n\nSubstitute back into the equation:\n\\[ x + \\sqrt{x^2 - 3x - 6} = 18 \\]\n\nIsolate the square root term:\n\\[ \\sqrt{x^2 - 3x - 6} = 18 - x \\]\n\nSquare both sides again to eliminate the square root:\n\\[ x^2 - 3x - 6 = (18 - x)^2 \\]\n\\[ x^2 - 3x - 6 = 324 - 36x + x^2 \\]\n\nSubtract \\( x^2 \\) from both sides:\n\\[ -3x - 6 = 324 - 36x \\]\n\nAdd \\( 36x \\) to both sides:\n\\[ 33x - 6 = 324 \\]\n\nAdd 6 to both sides:\n\\[ 33x = 330 \\]\n\nDivide by 33:\n\\[ x = 10 \\]\n\nThus, the solution to the equation is:\n\\[\n\\boxed{10}\n\\]",
+  "ground_truth": "10",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "latency_seconds": 73.9766685962677
+}

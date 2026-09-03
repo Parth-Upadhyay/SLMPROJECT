@@ -1,0 +1,25 @@
+{
+  "sample_id": 79,
+  "dataset": "gsm8k",
+  "question": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?",
+  "ground_truth": "70",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution: To find the discounted price, we first need to calculate the 30% discount on the original price of $100.\n\nStep 1: Calculate 30% of $100.\n\\( \\text{Discount} = 0.30 \\times 100 = 30 \\)\n\nStep 2: Subtract the discount from the original price.\n\\( \\text{Discounted Price} = 100 - 30 = 70 \\)\n\nThe cost of the grooming after the discount is \\boxed{70}.",
+  "boxed_answers": [
+    "70",
+    "70"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.286027193069458,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "70",
+    "ground_truth_clean": "70"
+  },
+  "error": null
+}

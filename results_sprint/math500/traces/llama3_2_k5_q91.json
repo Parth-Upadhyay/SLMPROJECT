@@ -1,0 +1,26 @@
+{
+  "sample_id": 91,
+  "dataset": "math500",
+  "question": "Given $f(x) = \\frac{\\sqrt{x-1}}{x-2}$, what is the smallest possible integer value for $x$ such that $f(x)$ has a real number value?",
+  "ground_truth": "1",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the smallest possible integer value for x such that f(x) has a real number value, we need to find the values of x that make the function defined and non-zero.\n\nThe function is defined as long as the expression inside the square root is non-negative and the denominator is not zero. Therefore, we have:\n\n\u221a(x-1) \u2265 0 and x-2 \u2260 0\n\nThe first condition implies that x-1 \u2265 0, so x \u2265 1. The second condition implies that x \u2260 2.\n\nHowever, if x = 2, the denominator is zero, and the function is undefined. Therefore, x must be strictly greater than 2 for the function to be defined.\n\nSince x \u2265 1 and x \u2260 2, the smallest possible integer value of x is 3.\n\nThe final answer is: $\\boxed{3}$",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.533409595489502,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

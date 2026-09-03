@@ -1,0 +1,25 @@
+{
+  "sample_id": 290,
+  "dataset": "math500",
+  "question": "Find the value of $r$ such that $$\\frac{6r^2 -19r - 7}{2r-7} = 4r-3.$$",
+  "ground_truth": "4",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to clear the denominator by multiplying both sides of the equation by $(2r-7)$:\n\nStep 1: Multiply both sides by $(2r-7)$:\n\n$$(6r^2 -19r - 7) = (4r-3)(2r-7)$$\n\nStep 2: Expand the right side:\n\n$$6r^2 -19r - 7 = 8r^2 - 28r - 21r + 21$$\n\nStep 3: Simplify the right side:\n\n$$6r^2 -19r - 7 = 8r^2 - 57r + 21$$\n\nStep 4: Move all terms to one side to form a quadratic equation:\n\n$$2r^2 - 38r + 28 = 0$$\n\nStep 5: Divide the entire equation by 2 to simplify:\n\n$$r^2 - 19r + 14 = 0$$\n\nNow, we can solve this quadratic equation by factoring or using the quadratic formula. The equation factors as:\n\n$$(r - 14)(r - 1) = 0$$\n\nSo, the solutions are $r = 14$ and $r = 1$.\n\nThe answer is \\boxed{\\{14, 1\\}}\n\nThe answer is: \\{14, 1\\}",
+  "boxed_answers": [
+    "\\{14, 1\\}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.233965158462524,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\{14, 1\\}",
+    "predicted_normalized": "\\{14, 1\\}",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

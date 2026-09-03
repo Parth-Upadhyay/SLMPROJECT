@@ -1,0 +1,20 @@
+{
+  "sample_id": 78,
+  "question": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$",
+  "predicted_answer": "To solve for the values of \\(a\\) and \\(b\\) that satisfy the given condition, we start with the function:\n\\[ f(x) = x^3 + 3x^2 + 1. \\]\n\nWe are given that:\n\\[ f(x) - f(a) = (x - a)^2 (x - b). \\]\n\nFirst, let's compute \\( f(a) \\):\n\\[ f(a) = a^3 + 3a^2 + 1. \\]\n\nNext, we need to find \\( f(x) - f(a) \\):\n\\[ f(x) - f(a) = (x^3 + 3x^2 + 1) - (a^3 + 3a^2 + 1). \\]\nSimplifying this expression, we get:\n\\[ f(x) - f(a) = x^3 + 3x^2 + 1 - a^3 - 3a^2 - 1. \\]\n\\[ f(x) - f(a) = x^3 + 3x^2 - a^3 - 3a^2. \\]\n\\[ f(x) - f(a) = (x^3 - a^3) + 3(x^2 - a^2). \\]\n\nWe know that \\( x^3 - a^3 \\) can be factored using the difference of cubes:\n\\[ x^3 - a^3 = (x - a)(x^2 + ax + a^2). \\]\n\nSimilarly, we can factor \\( 3(x^2 - a^2) \\) using the difference of squares:\n\\[ x^2 - a^2 = (x - a)(x + a). \\]\n\\[ 3(x^2 - a^2) = 3(x - a)(x + a). \\]\n\nTherefore,\n\\[ f(x) - f(a) = (x - a)(x^2 + ax + a^2) + 3(x - a)(x + a). \\]\nFactor out \\( (x - a) \\):\n\\[ f(x) - f(a) = (x - a)[(x^2 + ax + a^2) + 3(x + a)]. \\]\nSimplify the expression in the brackets:\n\\[ (x^2 + ax + a^2) + 3(x + a) = x^2 + ax + a^2 + 3x + 3a. \\]\nCombine like terms:\n\\[ f(x) - f(a) = (x - a)(x^2 + (a + 3)x + (a^2 + 3a)). \\]\n\nWe are given that this expression equals \\((x - a)^2 (x - b)\\). Therefore, we must have:\n\\[ (x - a)^2 (x - b) = (x - a)(x^2 + (a + 3)x + (a^2 + 3a)). \\]\n\nBy comparing coefficients, we see:\n\\[ (x - a)(x - b) = (x - a)(x - b). \\]\n\nTherefore, it must be that:\n\\[ x^2 + (a + 3)x + (a^2 + 3a) = (x - a)(x - b). \\]\nExpanding the right-hand side:\n\\[ (x - a)(x - b) = x^2 - (a + b)x + ab. \\]\n\nComparing coefficients of \\( x \\) and constants:\n1. Coefficient of \\(x\\): \\( a + 3 = -(a + b) \\)\n2. Coefficient of constant: \\( a^2 + 3a = ab \\)\n\nFrom the first equation:\n\\[ a + 3 = -a - b \\]\n\\[ 2a + b = -3 \\]\n\nFrom the second equation:\n\\[ a^2 + 3a = ab \\]\n\\[ a(a + 3) = ab \\]\nIf \\( a \\neq 0 \\):\n\\[ a + 3 = b \\]\n\nSubstitute \\( b = a + 3 \\) into \\( 2a + b = -3 \\):\n\\[ 2a + (a + 3) = -3 \\]\n\\[ 3a + 3 = -3 \\]\n\\[ 3a = -6 \\]\n\\[ a = -2 \\]\n\nIf \\( a = -2 \\):\n\\[ b = a + 3 = -2 + 3 = 1 \\]\n\nThus, the ordered pair \\((a, b)\\) is:\n\\[ \\boxed{(-2, 1)} \\]",
+  "ground_truth": "(-2,1)",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-2, 1)",
+    "(-2, 1)"
+  ],
+  "latency_seconds": 92.6548388004303
+}

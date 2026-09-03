@@ -1,0 +1,26 @@
+{
+  "sample_id": 235,
+  "dataset": "math500",
+  "question": "Compute: $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$. Express your answer as a common fraction.",
+  "ground_truth": "\\frac 59",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Convert the repeating decimal 0.\\overline{7} to a fraction. Since the decimal repeats after the decimal point, let x = 0.\\overline{7}. Then, 10x = 7.\\overline{7}. Subtracting x from 10x gives us:\n\n9x = 7\nx = 7/9\n\nStep 2: Convert the repeating decimal 0.\\overline{4} to a fraction. Using the same method, let y = 0.\\overline{4}. Then, 10y = 4.\\overline{4}. Subtracting y from 10y gives us:\n\n9y = 4\ny = 4/9\n\nStep 3: Convert the repeating decimal 0.\\overline{2} to a fraction. Using the same method, let z = 0.\\overline{2}. Then, 10z = 2.\\overline{2}. Subtracting z from 10z gives us:\n\n9z = 2\nz = 2/9\n\nStep 4: Now, we can subtract and add these fractions.\n\n0.\\overline{7}-0.\\overline{4}+0.\\overline{2} = (7/9) - (4/9) + (2/9)\n\nStep 5: Find a common denominator to add and subtract the fractions. The common denominator is 9.\n\n(7/9) - (4/9) + (2/9) = (7 - 4 + 2)/9 = 5/9\n\nThe answer is \\boxed{5/9}.",
+  "boxed_answers": [
+    "5/9",
+    "\\frac{5}{9}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.33922266960144,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5/9",
+    "predicted_normalized": "5/9",
+    "gt_normalized": "\\frac{5}{9}"
+  },
+  "error": null
+}

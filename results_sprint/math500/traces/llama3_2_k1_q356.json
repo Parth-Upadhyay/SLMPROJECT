@@ -1,0 +1,25 @@
+{
+  "sample_id": 356,
+  "dataset": "math500",
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve the inequality, we can start by factoring the left-hand side:\n\n$-4 < x^4 + 4x^2 < 21$\n\n$-4 < x^2(x^2 + 4) < 21$\n\nNow, we can consider two cases:\n\nCase 1: $x^2(x^2 + 4) < 0$\n\nThis is true when $x^2 < 0$ or $x^2 + 4 < 0$. Since $x^2 \\geq 0$ for all real $x$, we have $x^2 + 4 > 0$ for all real $x$. Therefore, this case has no solutions.\n\nCase 2: $x^2(x^2 + 4) > -4$\n\nThis is true when $x^2 > 0$ and $x^2 + 4 > -4$. Since $x^2 \\geq 0$ for all real $x$, we have $x^2 + 4 > 0$ for all real $x$. Therefore, this case is true for all real $x$.\n\nNow, we can consider the right-hand side of the inequality:\n\n$-4 < x^4 + 4x^2 < 21$\n\n$-4 < x^2(x^2 + 4) < 21$\n\nSince $x^2(x^2 + 4) > -4$ for all real $x$, we can focus on the left-hand side of the inequality:\n\n$-4 < x^4 + 4x^2$\n\n$-4 < (x^2 + 2)^2 - 4$\n\n$-4 + 4 < (x^2 + 2)^2$\n\n$0 < (x^2 + 2)^2$\n\nThis is true for all real $x$, since $(x^2 + 2)^2 \\geq 0$ for all real $x$.\n\nNow, we can consider the right-hand side of the inequality:\n\n$x^4 + 4x^2 < 21$\n\n$(x^2 + 2)^2 < 21$\n\n$x^2 + 2 < \\sqrt{21}$\n\n$x^2 < \\sqrt{21} - 2$\n\n$x < \\sqrt{\\sqrt{21} - 2}$\n\n$x < \\sqrt{4.58}$\n\n$x < 2.14$\n\n$x < \\sqrt{21} - 2$\n\n$x < 2.95$\n\nNow, we can combine the results:\n\n$-4 < x^4 + 4x^2 < 21$\n\n$-4 < x^2(x^2 + 4) < 21$\n\n$-4 < x^2 < \\sqrt{21} - 2$\n\n$-2 < x < \\sqrt{\\sqrt{21} - 2}$\n\n$-2 < x < 2.14$\n\nThe final answer is: $\\boxed{(-2, 2.14)}$",
+  "boxed_answers": [
+    "(-2, 2.14)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.07840895652771,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(-2, 2.14)",
+    "predicted_normalized": "(-2, 2.14)",
+    "gt_normalized": "(-\\sqrt{3}, \\sqrt{3})"
+  },
+  "error": null
+}

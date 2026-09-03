@@ -1,0 +1,25 @@
+{
+  "sample_id": 434,
+  "dataset": "math500",
+  "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+  "ground_truth": "32",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: In an isosceles right triangle, the altitude to the hypotenuse divides the triangle into two smaller 45-45-90 right triangles. Let's denote the length of the hypotenuse as $h$ and the length of the legs as $l$.\n\nSince the altitude divides the hypotenuse into two equal parts, each part will have a length of $h/2$. The altitude itself is the height of the triangle, which is $4\\sqrt{2}$.\n\nIn a 45-45-90 triangle, the legs are equal in length, and the hypotenuse is $\\sqrt{2}$ times the length of a leg. Therefore, we can write the following equation for the hypotenuse:\n\n\\[ h = l\\sqrt{2} \\]\n\nSince the altitude is also the height of the triangle, we can use the Pythagorean theorem for one of the smaller 45-45-90 triangles:\n\n\\[ (h/2)^2 + (4\\sqrt{2})^2 = l^2 \\]\n\nSubstituting $h = l\\sqrt{2}$ into the equation, we get:\n\n\\[ (l\\sqrt{2}/2)^2 + (4\\sqrt{2})^2 = l^2 \\]\n\n\\[ (l^2/2) + 32 = l^2 \\]\n\n\\[ 32 = l^2 - l^2/2 \\]\n\n\\[ 32 = l^2/2 \\]\n\n\\[ l^2 = 64 \\]\n\n\\[ l = 8 \\]\n\nNow that we have the length of the legs, we can find the area of the triangle:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\n\\[ \\text{Area} = \\frac{1}{2} \\times l \\times (4\\sqrt{2}) \\]\n\n\\[ \\text{Area} = \\frac{1}{2} \\times 8 \\times 4\\sqrt{2} \\]\n\n\\[ \\text{Area} = 4 \\times 4\\sqrt{2} \\]\n\n\\[ \\text{Area} = 16\\sqrt{2} \\]\n\nThe answer is \\boxed{16\\sqrt{2}}.",
+  "boxed_answers": [
+    "16\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.215301513671875,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16\\sqrt{2}",
+    "predicted_normalized": "16\\sqrt{2}",
+    "gt_normalized": "32"
+  },
+  "error": null
+}

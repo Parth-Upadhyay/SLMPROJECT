@@ -1,0 +1,20 @@
+{
+  "sample_id": 59,
+  "question": "In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?",
+  "predicted_answer": "To solve this problem, let's use the principle of inclusion-exclusion for sets.\n\nLet:\n- \\( M \\) represent the set of students who participate in MATHCOUNTS.\n- \\( S \\) represent the set of students who participate in the science club.\n\nWe are given the following information:\n- Total number of students, \\( |U| = 50 \\).\n- Number of students participating in MATHCOUNTS, \\( |M| = 28 \\).\n- Number of students participating in the science club, \\( |S| = 21 \\).\n- Number of students participating in neither MATHCOUNTS nor the science club, \\( |U - (M \\cup S)| = 6 \\).\n\nFirst, let's find the number of students who participate in either MATHCOUNTS or the science club or both. This can be determined by subtracting the number of students participating in neither from the total number of students:\n\n\\[\n|M \\cup S| = |U| - |U - (M \\cup S)| = 50 - 6 = 44\n\\]\n\nAccording to the principle of inclusion-exclusion for two sets:\n\n\\[\n|M \\cup S| = |M| + |S| - |M \\cap S|\n\\]\n\nSubstituting the known values:\n\n\\[\n44 = 28 + 21 - |M \\cap S|\n\\]\n\nSolving for \\( |M \\cap S| \\):\n\n\\[\n44 = 49 - |M \\cap S|\n\\]\n\n\\[\n|M \\cap S| = 49 - 44 = 5\n\\]\n\nTherefore, the number of students who participate in both MATHCOUNTS and the science club is:\n\n\\[\n\\boxed{5}\n\\]",
+  "ground_truth": "5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "latency_seconds": 33.75222659111023
+}

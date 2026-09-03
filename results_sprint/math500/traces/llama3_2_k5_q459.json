@@ -1,0 +1,29 @@
+{
+  "sample_id": 459,
+  "dataset": "math500",
+  "question": "Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?",
+  "ground_truth": "\\$18.90",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can start by setting up two equations based on the cost and volume of the cubes.\n\nLet's say the cost of the paint is \\(P\\) dollars per square inch and the cost of the concrete is \\(V\\) dollars per cubic inch.\n\nFor a 1-inch cube, the total cost is \\(\\$$1.30\\). The surface area of the cube is \\(6\\) square inches, and the volume is \\(1\\) cubic inch. We can set up the equation:\n\n\\[1.3 = 6P + V\\]\n\nFor a 2-inch cube, the total cost is \\(\\$\\$6.80\\). The surface area of the cube is \\(24\\) square inches, and the volume is \\(8\\) cubic inches. We can set up the equation:\n\n\\[6.8 = 24P + 8V\\]\n\nNow we have a system of two equations with two variables. We can solve for \\(P\\) and \\(V\\) using substitution or elimination.\n\nWe can multiply the first equation by 8 and the second equation by 1 to make the coefficients of \\(V\\) the same:\n\n\\[10.4 = 48P + 8V\\]\n\\[6.8 = 24P + 8V\\]\n\nNow, subtract the second equation from the first to eliminate \\(V\\):\n\n\\[10.4 - 6.8 = 48P - 24P\\]\n\\[3.6 = 24P\\]\n\nNow, we can solve for \\(P\\):\n\n\\[P = \\frac{3.6}{24} = 0.15\\]\n\nNow that we have \\(P\\), we can substitute it back into one of the original equations to solve for \\(V\\). Using the first equation:\n\n\\[1.3 = 6P + V\\]\n\\[1.3 = 6(0.15) + V\\]\n\\[1.3 = 0.9 + V\\]\n\\[V = 1.3 - 0.9\\]\n\\[V = 0.4\\]\n\nNow that we have the values of \\(P\\) and \\(V\\), we can calculate the cost of the paint and the cost of the concrete for a 3-inch cube.\n\nThe surface area of a 3-inch cube is \\(54\\) square inches. The volume of a 3-inch cube is \\(27\\) cubic inches.\n\nCost of the paint = surface area \\(\\times\\) cost per square inch\n= \\(54 \\times 0.15\\)\n= \\(8.1\\) dollars\n\nCost of the concrete = volume \\(\\times\\) cost per cubic inch\n= \\(27 \\times 0.4\\)\n= \\(10.8\\) dollars\n\nNow, let's calculate the total cost of the 3-inch cube:\n\nTotal cost = cost of paint + cost of concrete\n= $8.1 + $10.8\n= $18.9\n\n\\boxed{$18.90}\nWait, let me double check this.Question: Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?\n\nSolution: Let's say the cost of the paint is \\(P\\) dollars per square inch and the cost of the concrete is \\(V\\) dollars per cubic inch.\n\nFor a 1-inch cube, the total cost is \\(\\$\\$1.30\\). The surface area of the cube is \\(6\\) square inches, and the volume is \\(1\\) cubic inch. We can set up the equation:\n\n\\[1.3 = 6P + V\\]\n\nFor a 2-inch cube, the total cost is \\(\\$\\$6.80\\). The surface area of the cube is \\(24\\) square inches, and the volume is \\(8\\) cubic inches. We can set up the equation:\n\n\\[6.8 = 24P + 8V\\]\n\nNow we have a system of two equations with two variables. We can solve for \\(P\\) and \\(V\\) using substitution or elimination.\n\nWe can multiply the first equation by 8 and the second equation by 1 to make the coefficients of \\(V\\) the same:\n\n\\[10.4 = 48P + 8V\\]\n\\[6.8 = 24P + 8V\\]\n\nNow, subtract the second equation from the first to eliminate \\(V\\):\n\n\\[10.4 - 6.8 = 48P - 24P\\]\n\\[3.6 = 24P\\]\n\nNow, we can solve for \\(P\\):\n\n\\[P = \\frac{3.6}{24} = 0.15\\]\n\nNow that we have \\(P\\), we can substitute it back into one of the original equations to solve for \\(V\\). Using the first equation:\n\n\\[1.3 = 6P + V\\]\n\\[1.3 = 6(0.15) + V\\]\n\\[1.3 = 0.9 + V\\]\n\\[V = 1.3 - 0.9\\]\n\\[V = 0.4\\]\n\nNow that we have the values of \\(P\\) and \\(V\\), we can calculate the cost of the paint",
+  "boxed_answers": [
+    "$18.90",
+    "\\$18.90",
+    "\\$3.60",
+    "---",
+    "47.70"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 92.21359848976135,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "$18.90",
+    "predicted_normalized": "$18.90",
+    "gt_normalized": "\\$18.90"
+  },
+  "error": null
+}

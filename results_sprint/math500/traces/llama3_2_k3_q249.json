@@ -1,0 +1,27 @@
+{
+  "sample_id": 249,
+  "dataset": "math500",
+  "question": "Find the unique $\\textbf{odd}$ integer $t$ such that $0<t<23$ and $t+2$ is the inverse of $t$ modulo $23$.",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given the congruence $t+2 \\equiv t^{-1} \\pmod{23}$. \n\nStep 1: We can rewrite this congruence as $t^2 + 2t \\equiv 1 \\pmod{23}$.\n\nStep 2: We can rewrite this congruence as $t^2 + 2t - 1 \\equiv 0 \\pmod{23}$.\n\nStep 3: We want to find an odd integer $t$ that satisfies the above congruence.\n\nLet's try some odd numbers from 1 to 23.\n\nStep 4: By testing each value of $t$ in the congruence, we can see that $t=7$ satisfies the congruence.\n\nStep 5: We can verify our solution by checking that $t+2 = 7+2 = 9$ is indeed the inverse of $t$ modulo 23.\n\nStep 6: To confirm, we can compute $t \\cdot (t+2) \\pmod{23}$ and check if it is congruent to 1 modulo 23.\n\n$t \\cdot (t+2) \\equiv 7 \\cdot 9 \\equiv 63 \\equiv 1 \\pmod{23}$.\n\nStep 7: Since $t=7$ satisfies the congruence and $t$ is an odd integer, we have found the unique odd integer $t$ that satisfies the given conditions.\n\n$\\boxed{7}$",
+  "boxed_answers": [
+    "7",
+    "21",
+    "7"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 37.35827708244324,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

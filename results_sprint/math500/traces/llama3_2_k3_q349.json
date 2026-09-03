@@ -1,0 +1,27 @@
+{
+  "sample_id": 349,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "ground_truth": "10080",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: In how many ways can 8 people be seated around a square table with 2 people on a side?\n\nSolution: This problem can be solved using the formula for circular permutations with indistinguishable objects. We first arrange the 8 people in a circle, which can be done in (8 - 1)! ways.\nStep 1: (8 - 1)! = 7! = 5040\n\nHowever, in this problem, two configurations are considered equivalent if one is a rotation of another. So we divide the result by the number of possible rotations, which is equal to the number of sides of the table. Since there are 4 sides, we divide by 4.\nStep 2: 5040 / 4 = 1260\n\nBut we still need to account for the fact that the two people on each side are indistinguishable. To do this, we divide by the number of ways to arrange the two people on each side, which is 2.\nStep 3: 1260 / 2 = 630\n\nThe answer is \\boxed{630}\nWait, let me double check this.Question: In how many ways can 8 people be seated around a square table with 2 people on a side?\n\nSolution: This problem can be solved using the formula for circular permutations with indistinguishable objects. We first arrange the 8 people in a circle, which can be done in (8 - 1)! ways.\nStep 1: (8 - 1)! = 7! = 5040\n\nHowever, in this problem, two configurations are considered equivalent if one is a rotation of another. So we divide the result by the number of possible rotations, which is equal to the number of sides of the table. Since there are 4 sides, we divide by 4.\nStep 2: 5040 / 4 = 1260\n\nBut we still need to account for the fact that the two people on each side are indistinguishable. To do this, we divide by the number of ways to arrange the two people on each side, which is 2.\nStep 3: 1260 / 2 = 630\n\nHowever, this initial answer does not account for the fact that the two groups on opposite sides are also indistinguishable. To correct this, we need to divide by the number of ways to arrange the 4 groups.\n\nStep 4: 630 / 2 = 315\n\nThe answer is \\boxed{315}",
+  "boxed_answers": [
+    "630",
+    "10080",
+    "360"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 36.39845275878906,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "315",
+    "predicted_normalized": "315",
+    "gt_normalized": "10080"
+  },
+  "error": null
+}

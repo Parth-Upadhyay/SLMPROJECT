@@ -1,0 +1,25 @@
+{
+  "sample_id": 24,
+  "dataset": "math500",
+  "question": "A worker receives an annual wage of $\\$20{,}000$, which he always deposits into a savings account at the end of the year. By the end of the third year (when he makes the third deposit), he wants to have at least $\\$66,200$ in the account to finance the purchase of a house. What is the minimal compound interest rate that the savings account must provide? Express your answer as a percentage, but do not include the percent sign.",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the minimal compound interest rate that will allow the worker's savings to grow to at least $66,200 by the end of the third year. Let's denote the annual interest rate as \\( r \\) (expressed as a decimal).\n\nThe worker deposits $20,000 at the end of each year. We need to calculate the future value of these deposits after 3 years, considering the compound interest.\n\nThe future value \\( FV \\) of a single deposit after \\( n \\) years with an annual interest rate \\( r \\) is given by:\n\\[ FV = P (1 + r)^n \\]\nwhere \\( P \\) is the principal amount (the initial deposit).\n\nSince the worker makes three deposits, we need to calculate the future value of each deposit separately and then sum them up.\n\n1. The first deposit of $20,000 is made at the end of the first year and will compound for 2 years:\n\\[ FV_1 = 20000 (1 + r)^2 \\]\n\n2. The second deposit of $20,000 is made at the end of the second year and will compound for 1 year:\n\\[ FV_2 = 20000 (1 + r)^1 \\]\n\n3. The third deposit of $20,000 is made at the end of the third year and will not compound (since it is made at the end of the third year):\n\\[ FV_3 = 20000 (1 + r)^0 = 20000 \\]\n\nThe total future value \\( FV \\) after 3 years is the sum of these future values:\n\\[ FV = FV_1 + FV_2 + FV_3 \\]\n\\[ FV = 20000 (1 + r)^2 + 20000 (1 + r) + 20000 \\]\n\nWe want this total future value to be at least $66,200:\n\\[ 20000 (1 + r)^2 + 20000 (1 + r) + 20000 \\geq 66200 \\]\n\nLet's simplify this inequality:\n\\[ 20000 [(1 + r)^2 + (1 + r) + 1] \\geq 66200 \\]\n\\[ (1 + r)^2 + (1 + r) + 1 \\geq \\frac{66200}{20000} \\]\n\\[ (1 + r)^2 + (1 + r) + 1 \\geq 3.31 \\]\n\nLet \\( x = 1 + r \\). Then the inequality becomes:\n\\[ x^2 + x + 1 \\geq 3.31 \\]\n\nSubtract 3.31 from both sides:\n\\[ x^2 + x + 1 - 3.31 \\geq 0 \\]\n\\[ x^2 + x - 2.31 \\geq 0 \\]\n\nWe need to find the roots of the quadratic equation \\( x^2 + x - 2.31 = 0 \\) to determine the values of \\( x \\) that satisfy this inequality. Using the quadratic formula \\( x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\), where \\( a = 1 \\), \\( b = 1 \\), and \\( c = -2.31 \\):\n\n\\[ x = \\frac{-1 \\pm \\sqrt{1^2 - 4 \\cdot 1 \\cdot (-2.31)}}{2 \\cdot 1} \\]\n\\[ x = \\frac{-1 \\pm \\sqrt{1 + 9.24}}{2} \\]\n\\[ x = \\frac{-1 \\pm \\sqrt{10.24}}{2} \\]\n\\[ x = \\frac{-1 \\pm 3.2}{2} \\]\n\nThis gives us two solutions:\n\\[ x = \\frac{-1 + 3.2}{2} = \\frac{2.2}{2} = 1.1 \\]\n\\[ x = \\frac{-1 - 3.2}{2} = \\frac{-4.2}{2} = -2.1 \\]\n\nSince \\( x = 1 + r \\) must be positive, we discard the negative solution. Therefore:\n\\[ x = 1.1 \\]\n\\[ 1 + r = 1.1 \\]\n\\[ r = 0.1 \\]\n\nThe minimal compound interest rate is 0.1, or 10%.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 49.563979625701904,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

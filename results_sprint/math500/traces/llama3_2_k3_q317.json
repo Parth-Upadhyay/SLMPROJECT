@@ -1,0 +1,26 @@
+{
+  "sample_id": 317,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "ground_truth": "0",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the degree of the polynomial $p(x)$, we need to determine the highest power of $x$ in the polynomial.\n\nThe polynomial $p(x)$ is a sum of three fractions. We can rewrite the fractions as:\n\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]\n\nWe can simplify each fraction by canceling out common factors in the numerator and denominator.\n\nStep 1: Simplify the first fraction:\n\n\\[\\frac{(x - b)(x - c)}{(a - b)(a - c)} = \\frac{(x^2 - (b+c)x + bc)}{(a^2 - (a+b)a + ab)} = \\frac{x^2 - (b+c)x + bc}{a^2 - ab - a^2 + ab + ac - bc} = \\frac{x^2 - (b+c)x + bc}{ac - bc} = \\frac{x^2}{ac} - \\frac{b+c}{ac}x + \\frac{bc}{ac}\\]\n\nStep 2: Simplify the second fraction:\n\n\\[\\frac{(x - a)(x - c)}{(b - a)(b - c)} = \\frac{(x^2 - (a+c)x + ac)}{(b^2 - (a+b)b + ab)} = \\frac{x^2 - (a+c)x + ac}{b^2 - ab - b^2 + ab + bc - ac} = \\frac{x^2 - (a+c)x + ac}{bc - ac} = \\frac{x^2}{bc} - \\frac{a+c}{bc}x + \\frac{ac}{bc}\\]\n\nStep 3: Simplify the third fraction:\n\n\\[\\frac{(x - a)(x - b)}{(c - a)(c - b)} = \\frac{(x^2 - (a+b)x + ab)}{(c^2 - (a+b)c + ac - bc)} = \\frac{x^2 - (a+b)x + ab}{c^2 - c(a+b) + ac - bc} = \\frac{x^2}{c^2} - \\frac{a+b}{c^2}x + \\frac{ab}{c^2}\\]\n\nNow, we can rewrite the polynomial $p(x)$ as:\n\n\\[p(x) = \\frac{x^2}{ac} - \\frac{b+c}{ac}x + \\frac{bc}{ac} + \\frac{x^2}{bc} - \\frac{a+c}{bc}x + \\frac{ac}{bc} + \\frac{x^2}{c^2} - \\frac{a+b}{c^2}x + \\frac{ab}{c^2}\\]\n\nStep 4: Combine like terms:\n\n\\[p(x) = x^2 \\left( \\frac{1}{ac} + \\frac{1}{bc} + \\frac{1}{c^2} \\right) - x \\left( \\frac{b+c}{ac} + \\frac{a+c}{bc} + \\frac{a+b}{c^2} \\right) + \\left( \\frac{bc}{ac} + \\frac{ac}{bc} + \\frac{ab}{c^2} \\right)\\]\n\nSince $a,$ $b,$ and $c$ are distinct real numbers, we can conclude that the polynomial $p(x)$ has no repeated roots. Therefore, the degree of the polynomial $p(x)$ is equal to the highest power of $x$ in the polynomial.\n\nSince the highest power of $x$ in the polynomial $p(x)$ is $2$, the degree of the polynomial $p(x)$ is $\\boxed{2}$.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 39.03410577774048,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "0"
+  },
+  "error": null
+}

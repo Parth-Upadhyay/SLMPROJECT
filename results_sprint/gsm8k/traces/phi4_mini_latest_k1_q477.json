@@ -1,0 +1,24 @@
+{
+  "sample_id": 477,
+  "dataset": "gsm8k",
+  "question": "Nine of the kids in Gina's class are allergic to dairy, 6 are allergic to peanuts and 3 are allergic to both. If there are 32 kids in her class, how many aren't allergic to anything?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the principle of inclusion-exclusion to find the number of kids who are allergic to either dairy or peanuts (or both), and then subtract that from the total number of kids to find how many aren't allergic to anything.\n\nLet's denote:\n- \\( A \\) as the set of kids allergic to dairy.\n- \\( B \\) as the set of kids allergic to peanuts.\n\nWe are given:\n- \\( |A| = 9 \\) (number of kids allergic to dairy)\n- \\( |B| = 6 \\) (number of kids allergic to peanuts)\n- \\( |A \\cap B| = 3 \\) (number of kids allergic to both dairy and peanuts)\n\nWe need to find the number of kids who are allergic to either dairy or peanuts (or both), which is given by the formula for the union of two sets:\n\\[ |A \\cup B| = |A| + |B| - |A \\cap B| \\]\n\nSubstituting the given values:\n\\[ |A \\cup B| = 9 + 6 - 3 = 12 \\]\n\nSo, 12 kids are allergic to either dairy or peanuts (or both).\n\nThe total number of kids in Gina's class is 32. Therefore, the number of kids who aren't allergic to anything is:\n\\[ 32 - |A \\cup B| = 32 - 12 = 20 \\]\n\nThe answer is \\boxed{20}.",
+  "boxed_answers": [
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.125558853149414,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

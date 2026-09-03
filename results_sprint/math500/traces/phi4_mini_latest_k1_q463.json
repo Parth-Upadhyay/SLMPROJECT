@@ -1,0 +1,25 @@
+{
+  "sample_id": 463,
+  "dataset": "math500",
+  "question": "For how many values of $x$ is the expression $\\frac{x-5}{x^2-9}$  not defined?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine for how many values of $x$ the expression $\\frac{x-5}{x^2-9}$ is not defined, we need to find the values of $x$ that make the denominator equal to zero, since division by zero is undefined.\n\nThe denominator is $x^2 - 9$. We can factor this as a difference of squares:\n\n$x^2 - 9 = (x - 3)(x + 3)$\n\nThe expression is not defined when the denominator is zero, so we set each factor equal to zero and solve for $x$:\n\n1. $x - 3 = 0$ gives $x = 3$\n2. $x + 3 = 0$ gives $x = -3$\n\nTherefore, the expression $\\frac{x-5}{x^2-9}$ is not defined for $x = 3$ and $x = -3$. There are $\\boxed{2}$ values of $x$ for which the expression is not defined.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.123453378677368,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

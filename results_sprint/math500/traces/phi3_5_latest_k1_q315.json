@@ -1,0 +1,25 @@
+{
+  "sample_id": 315,
+  "dataset": "math500",
+  "question": "Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?",
+  "ground_truth": "41",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find a geometric sequence with an integer ratio and positive integers $a$, $b$, and $2009$, where $a<b<2009$.\n\nStep 1: Let's denote the common ratio as $r$. Since $b = ar$, we can write $b = ar$ and $2009 = ar^2$.\n\nStep 2: We can express $b$ in terms of $a$ and $r$: $b = a \\cdot r$.\n\nStep 3: Substitute $b$ into the second equation: $2009 = a \\cdot r^2$.\n\nStep 4: We need to find an integer value for $r$ such that $a \\cdot r^2 = 2009$. Since $a$ and $b$ are positive integers, $r$ must also be a positive integer.\n\nStep 5: Factor 2009 to find its prime factors: $2009 = 3^2 \\cdot 223$.\n\nStep 6: We can now try different integer values for $r$ by dividing 2009 by perfect squares of integers. We are looking for a perfect square factor of 2009 that is greater than 1 (since $a$ and $b$ are positive integers and $a<b<2009$).\n\nStep 7: The only perfect square factor of 2009 is $3^2 = 9$. So, let's try $r = 9$.\n\nStep 8: Substitute $r = 9$ into the equation $2009 = a \\cdot r^2$: $2009 = a \\cdot 81$.\n\nStep 9: Solve for $a$: $a = 2009 / 81 = 25$.\n\nStep 10: Check if $a<b<2009$: $25<243<2009$ which is true.\n\nThe answer is \\boxed{25}.\n\nThe answer is: 25.",
+  "boxed_answers": [
+    "25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.73474407196045,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "25",
+    "predicted_normalized": "25",
+    "gt_normalized": "41"
+  },
+  "error": null
+}

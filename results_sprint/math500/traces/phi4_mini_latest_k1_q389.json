@@ -1,0 +1,25 @@
+{
+  "sample_id": 389,
+  "dataset": "math500",
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve for \\(\\sin{T}\\) in \\(\\triangle{RST}\\), we start by using the given information and the properties of a right triangle.\n\nGiven:\n\\[\n\\sin{R} = \\frac{2}{5}\n\\]\n\nIn a right triangle, the sine of an angle is defined as the ratio of the length of the opposite side to the hypotenuse. Therefore, we can write:\n\\[\n\\sin{R} = \\frac{RS}{RT} = \\frac{2}{5}\n\\]\n\nFrom this, we can deduce that:\n\\[\nRS = 2k \\quad \\text{and} \\quad RT = 5k\n\\]\nfor some positive constant \\(k\\).\n\nSince \\(\\triangle{RST}\\) is a right triangle, we can use the Pythagorean theorem to find \\(ST\\):\n\\[\nST^2 + RS^2 = RT^2\n\\]\nSubstituting the known values:\n\\[\nST^2 + (2k)^2 = (5k)^2\n\\]\n\\[\nST^2 + 4k^2 = 25k^2\n\\]\n\\[\nST^2 = 25k^2 - 4k^2\n\\]\n\\[\nST^2 = 21k^2\n\\]\n\\[\nST = \\sqrt{21k^2} = k\\sqrt{21}\n\\]\n\nNow, we need to find \\(\\sin{T}\\). By definition:\n\\[\n\\sin{T} = \\frac{ST}{RT}\n\\]\nSubstituting the values we found:\n\\[\n\\sin{T} = \\frac{k\\sqrt{21}}{5k} = \\frac{\\sqrt{21}}{5}\n\\]\n\nThus, the value of \\(\\sin{T}\\) is:\n\\[\n\\boxed{\\frac{\\sqrt{21}}{5}}\n\\]",
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.97245216369629,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{21}}{5}",
+    "predicted_normalized": "\\frac{\\sqrt{21}}{5}",
+    "gt_normalized": "\\frac{\\sqrt{21}}{5}"
+  },
+  "error": null
+}

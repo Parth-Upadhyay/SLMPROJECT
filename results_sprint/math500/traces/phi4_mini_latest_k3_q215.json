@@ -1,0 +1,20 @@
+{
+  "sample_id": 215,
+  "question": "If $x^2 - x - 1 = 0$, what is the value of $x^3 - 2x + 1$?",
+  "predicted_answer": "To solve this problem, we'll first need to find the roots of the quadratic equation $x^2 - x - 1 = 0$ and then use those roots to find the value of $x^3 - 2x + 1$.\n\nStep 1: Solve the quadratic equation $x^2 - x - 1 = 0$ for $x$.\n\nWe can use the quadratic formula $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, where $a = 1$, $b = -1$, and $c = -1$.\n\nStep 1.1: Calculate the discriminant: $b^2 - 4ac = (-1)^2 - 4(1)(-1) = 1 + 4 = 5$.\n\nStep 1.2: Find the roots: $x = \\frac{1 \\pm \\sqrt{5}}{2}$.\n\nSo the two roots are $x = \\frac{1 + \\sqrt{5}}{2}$ and $x = \\frac{1 - \\sqrt{5}}{2}$.\n\nStep 2: Calculate $x^3 - 2x + 1$ for each root.\n\nLet $x_1 = \\frac{1 + \\sqrt{5}}{2}$ and $x_2 = \\frac{1 - \\sqrt{5}}{2}$.\n\nStep 2.1: For $x_1$:\n\n$x_1^3 = \\left(\\frac{1 + \\sqrt{5}}{2}\\right)^3$.\n\nUsing the binomial theorem, we expand and simplify to find $x_1^3 = 2x_1 + 1$. (This result comes from the fact that $x_1$ is a root of the equation $x^2 - x - 1 = 0$, so $x_1^2 = x_1 + 1$ and $x_1^3 = x_1(x_1^2) = x_1(x_1 + 1) = x_1^2 + x_1 = 2x_1 + 1$.)\n\n$x_1^3 - 2x_1 + 1 = (2x_1 + 1) - 2x_1 + 1 = 1 + 1 = 2$.\n\nStep 2.2: For $x_2$:\n\n$x_2^3 = \\left(\\frac{1 - \\sqrt{5}}{2}\\right)^3$.\n\nSimilarly, we can show that $x_2^3 = 2x_2 + 1$ (using the fact that $x_2$ is also a root of the equation $x^2 - x - 1 = 0$).\n\n$x_2^3 - 2x_2 + 1 = (2x_2 + 1) - 2x_2 + 1 = 1 + 1 = 2$.\n\nSince both roots yield the same result, the value of $x^3 - 2x + 1$ for either root of the quadratic equation is $\\boxed{2}$.",
+  "ground_truth": "2",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "latency_seconds": 57.38712406158447
+}

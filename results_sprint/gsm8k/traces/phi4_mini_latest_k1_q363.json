@@ -1,0 +1,24 @@
+{
+  "sample_id": 363,
+  "dataset": "gsm8k",
+  "question": "John drives to his friend's house 200 miles away.  He drives at a speed of 70 mph.  He had to take a detour that added 10 miles to his trip.  After he gets there he takes a route home that is 240 miles but he goes 80 mph.  How long did the trip take?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the time it took for John to drive to his friend's house and then the time it took for him to drive back home. We'll use the formula:\n\nTime = Distance / Speed\n\nFirst, let's calculate the time it took for John to drive to his friend's house:\n\nDistance to friend's house = 200 miles + 10 miles (detour) = 210 miles\nSpeed to friend's house = 70 mph\n\nTime to friend's house = Distance to friend's house / Speed to friend's house\nTime to friend's house = 210 miles / 70 mph\nTime to friend's house = 3 hours\n\nNow, let's calculate the time it took for John to drive back home:\n\nDistance back home = 240 miles\nSpeed back home = 80 mph\n\nTime back home = Distance back home / Speed back home\nTime back home = 240 miles / 80 mph\nTime back home = 3 hours\n\nFinally, we'll add the time it took for both parts of the trip to find the total time:\n\nTotal time = Time to friend's house + Time back home\nTotal time = 3 hours + 3 hours\nTotal time = 6 hours\n\nThe trip took \\boxed{6} hours.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.77086043357849,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

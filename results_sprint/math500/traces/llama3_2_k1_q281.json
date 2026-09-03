@@ -1,0 +1,25 @@
+{
+  "sample_id": 281,
+  "dataset": "math500",
+  "question": "In regular pentagon $FGHIJ$, extending the sides of the pentagon, as shown, forms a star. What is the measure of angle $A$ in the figure?\n\n[asy]\ndraw((-42.4,30.8)--(-10,30.8)--(0,63.2)--(10,30.8)--(42.4,30.8)--(16.2,11.8)--(24.9,-18.1)--(0,0)--(-24.9,-18.1)--(-16.2,11.8)--cycle,linewidth(1));\ndraw((-10,30.8)--(10,30.8)--(16.2,11.8)--(0,0)--(-16.2,11.8)--cycle,linewidth(1));\nlabel(\"$A$\",(-42.4,30.8),W);\nlabel(\"$F$\",(-10,30.8),NW);\ndot((-10,30.8));\nlabel(\"$G$\",(10,30.8),NE);\ndot((10,30.8));\nlabel(\"$H$\",(16.2,11.8),E);\ndot((16.2,11.8));\nlabel(\"$I$\",(0,0),S);\ndot((0,0));\nlabel(\"$J$\",(-16.2,11.8),WSW);\ndot((-16.2,11.8));\n[/asy]",
+  "ground_truth": "36^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the measure of angle $A$ in the figure.\n\nStep 1: The figure is a regular pentagon, so all interior angles are equal. The sum of the interior angles of a pentagon is $(n-2) \\times 180^\\circ$, where $n$ is the number of sides. For a pentagon, this is $(5-2) \\times 180^\\circ = 3 \\times 180^\\circ = 540^\\circ$.\n\nStep 2: Since there are 5 equal interior angles, each interior angle is $540^\\circ / 5 = 108^\\circ$.\n\nStep 3: The angle $A$ is formed by extending two sides of the pentagon, so it is supplementary to the interior angle at vertex $F$. Therefore, the measure of angle $A$ is $180^\\circ - 108^\\circ = 72^\\circ$.\n\nThe answer is \\boxed{72}.",
+  "boxed_answers": [
+    "72"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.847939729690552,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "72",
+    "predicted_normalized": "72",
+    "gt_normalized": "36"
+  },
+  "error": null
+}

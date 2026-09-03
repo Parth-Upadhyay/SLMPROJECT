@@ -1,0 +1,29 @@
+{
+  "sample_id": 230,
+  "dataset": "math500",
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "ground_truth": "\\frac{16}{5}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to isolate e.\nStep 1:  (a + b + c + d)^2 = (8 - e)^2\nStep 2:  a^2 + b^2 + c^2 + d^2 + 2ab + 2bc + 2cd + 2de = 64 - 16e + e^2\nStep 3:  Since we also know that $a^2 + b^2 + c^2 + d^2 + e^2 = 16,$ we can rewrite the equation as\nStep 4:  16 + 2ab + 2bc + 2cd + 2de = 64 - 16e + e^2\nStep 5:  2(ab + bc + cd + de) = 48 - e^2 + 16\nStep 6:  e^2 - 2(ab + bc + cd + de) - 32 = 0\nStep 7:  This is a quadratic equation in e. We can solve for e using the quadratic formula.\n\nUsing the quadratic formula, we get:\n\n e = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a\n e = (2(ab + bc + cd + de) + 32 \u00b1 sqrt((2(ab + bc + cd + de))^2 - 4(1)(32))) / 2\n e = (2(ab + bc + cd + de) + 32 \u00b1 sqrt(4(ab + bc + cd + de)^2 - 128)) / 2\n\nSince we are maximizing e, we take the positive square root:\n\n e = (2(ab + bc + cd + de) + 32 + sqrt(4(ab + bc + cd + de)^2 - 128)) / 2\n\nNow we use the Cauchy-Schwarz inequality to simplify this equation.\n\n(1^2 + 1^2 + 1^2 + 1^2)(a^2 + b^2 + c^2 + d^2) \u2265 (a + b + c + d)^2\n4(a^2 + b^2 + c^2 + d^2) \u2265 (a + b + c + d)^2\n\n(a^2 + b^2 + c^2 + d^2) = 16 - e^2\n(a + b + c + d)^2 = (8 - e)^2\n\nSubstituting into the inequality, we get:\n\n4(16 - e^2) \u2265 (8 - e)^2\n64 - 4e^2 \u2265 64 - 16e + e^2\n5e^2 - 16e \u2264 0\n\nDividing both sides by e:\n\n5e - 16 \u2264 0\n5e \u2264 16\ne \u2264 16/5\ne \u2264 \\boxed{\\frac{16}{5}}\nWait, let me double check this.Question: Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$\n\nSolution: We need to isolate e.\nStep 1:  (a + b + c + d)^2 = (8 - e)^2\nStep 2:  a^2 + b^2 + c^2 + d^2 + 2ab + 2bc + 2cd + 2de = 64 - 16e + e^2\nStep 3:  Since we also know that $a^2 + b^2 + c^2 + d^2 + e^2 = 16,$ we can rewrite the equation as\nStep 4:  16 + 2ab + 2bc + 2cd + 2de = 64 - 16e + e^2\nStep 5:  2(ab + bc + cd + de) = 48 - e^2 + 16\nStep 6:  e^2 - 2(ab + bc + cd + de) - 32 = 0\nStep 7:  This is a quadratic equation in e. We can solve for e using the quadratic formula.\n\nUsing the quadratic formula, we get:\n\n e = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a\n e = (2(ab + bc + cd + de) + 32 \u00b1 sqrt((2(ab + bc + cd + de))^2 - 4(1)(32))) / 2\n e = (2(ab + bc + cd + de) + 32 \u00b1 sqrt(4(ab + bc + cd + de)^2 - 128)) / 2\n\nSince we are maximizing e, we take the positive square root:\n\n e = (2(ab + bc + cd + de) + 32 + sqrt(4(ab + bc + cd + de)^2 - 128)) / 2\n\nNow we use the Cauchy-Schwarz inequality to simplify this equation.\n\n(1^2 + 1^2 + 1^2 + 1^2)(a^2 + b^2 + c^",
+  "boxed_answers": [
+    "8",
+    "\\frac{16}{5}",
+    "0",
+    "0",
+    "\\frac{16}{5}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 87.37181377410889,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{16}{5}",
+    "predicted_normalized": "\\frac{16}{5}",
+    "gt_normalized": "\\frac{16}{5}"
+  },
+  "error": null
+}

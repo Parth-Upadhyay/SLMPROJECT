@@ -1,0 +1,25 @@
+{
+  "sample_id": 475,
+  "dataset": "math500",
+  "question": "When rolling a certain unfair six-sided die with faces numbered 1, 2, 3, 4, 5, and 6, the probability of obtaining face $F$ is greater than $1/6$, the probability of obtaining the face opposite face $F$ is less than $1/6$, the probability of obtaining each of the other faces is $1/6$, and the sum of the numbers on each pair of opposite faces is 7. When two such dice are rolled, the probability of obtaining a sum of 7 is $ \\frac{47}{288} $. Given that the probability of obtaining face $F$ is $m/n$, where $m$ and $n$ are relatively prime positive integers, find $m+n$.",
+  "ground_truth": "29",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that the probability of obtaining face $F$ is greater than $1/6$, the probability of obtaining the face opposite face $F$ is less than $1/6$, and the probability of obtaining each of the other faces is $1/6$. Let's call the face opposite face $F$ as $F'$. Since the sum of the numbers on each pair of opposite faces is 7, we have $F + F' = 7$.\n\nWe are also given that the probability of obtaining a sum of 7 when two such dice are rolled is $\\frac{47}{288}$. Let's call the probability of obtaining face $F$ as $p(F)$ and the probability of obtaining face $F'$ as $p(F')$. Then, the probability of obtaining a sum of 7 is given by:\n\n$$p(\\text{sum of 7}) = p(F) \\cdot p(F') + p(F') \\cdot p(F)$$\n\nSince the probability of obtaining each of the other faces is $1/6$, we have:\n\n$$p(\\text{other faces}) = \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} = \\frac{5}{6}$$\n\nNow, we can write the equation for the probability of obtaining a sum of 7:\n\n$$\\frac{47}{288} = p(F) \\cdot p(F') + p(F') \\cdot p(F)$$\n\nSubstituting $p(F') = 7 - F$, we get:\n\n$$\\frac{47}{288} = p(F) \\cdot (7 - F) + (7 - F) \\cdot p(F)$$\n\nSimplifying, we get:\n\n$$\\frac{47}{288} = 14p(F) - p(F)F$$\n\nNow, we are given that $p(F) > \\frac{1}{6}$ and $p(F') < \\frac{1}{6}$. Since $p(F) + p(F') = 1$, we have:\n\n$$p(F) < \\frac{1}{2}$$\n\nSubstituting this into the previous equation, we get:\n\n$$\\frac{47}{288} < 14p(F) - p(F)F < \\frac{47}{144}$$\n\nSince $p(F)F < \\frac{1}{2}$, we have:\n\n$$\\frac{47}{288} < 14p(F) - \\frac{1}{2} < \\frac{47}{144}$$\n\nSimplifying, we get:\n\n$$\\frac{47}{144} < 14p(F) < \\frac{47}{72}$$\n\nDividing by 14, we get:\n\n$$\\frac{47}{2016} < p(F) < \\frac{47}{1008}$$\n\nSince $p(F) > \\frac{1}{6}$, we have:\n\n$$\\frac{47}{2016} < p(F)$$\n\nNow, we can write the inequality for $p(F)$:\n\n$$\\frac{47}{2016} < p(F) < \\frac{47}{1008}$$\n\nSince $p(F)$ is a probability, we know that $0 \\leq p(F) \\leq 1$. Therefore, we can write:\n\n$$\\frac{47}{2016} \\leq p(F) \\leq \\frac{47}{1008}$$\n\nSince $p(F)$ is a rational number, we can write:\n\n$$\\frac{47}{2016} \\leq p(F) \\leq \\frac{47}{1008}$$\n\nNow, we can see that $p(F) = \\frac{47}{1008}$ satisfies the inequality. Therefore, we have:\n\n$$p(F) = \\frac{47}{1008}$$\n\nSince $p(F)$ is the probability of obtaining face $F$, we can write:\n\n$$p(F) = \\frac{m}{n}$$\n\nwhere $m$ and $n$ are relatively prime positive integers. Therefore, we have:\n\n$$\\frac{m}{n} = \\frac{47}{1008}$$\n\nSince $m$ and $n$ are relatively prime, we can write:\n\n$$m = 47$$\n\n$$n = 1008$$\n\nTherefore, the sum of $m$ and $n$ is:\n\n$$m + n = 47 + 1008 = \\boxed{1055}$$",
+  "boxed_answers": [
+    "1055"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 31.293797731399536,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1055",
+    "predicted_normalized": "1055",
+    "gt_normalized": "29"
+  },
+  "error": null
+}

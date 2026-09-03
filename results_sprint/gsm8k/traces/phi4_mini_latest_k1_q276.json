@@ -1,0 +1,24 @@
+{
+  "sample_id": 276,
+  "dataset": "gsm8k",
+  "question": "Carly had 80 cards, 2/5 of the cards had the letter A on them, 1/2 of the remaining had the letter B, 5/8 of the rest had the letter C on them, and the others had the letter D. How many of the cards had the letter D on them?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Carly had 80 cards.\n2. \\( \\frac{2}{5} \\) of the cards had the letter A on them.\n   \\[\n   \\frac{2}{5} \\times 80 = 32 \\text{ cards with the letter A}\n   \\]\n3. The remaining cards after removing the A cards:\n   \\[\n   80 - 32 = 48 \\text{ cards}\n   \\]\n4. \\( \\frac{1}{2} \\) of the remaining cards had the letter B on them.\n   \\[\n   \\frac{1}{2} \\times 48 = 24 \\text{ cards with the letter B}\n   \\]\n5. The remaining cards after removing the B cards:\n   \\[\n   48 - 24 = 24 \\text{ cards}\n   \\]\n6. \\( \\frac{5}{8} \\) of the remaining cards had the letter C on them.\n   \\[\n   \\frac{5}{8} \\times 24 = 15 \\text{ cards with the letter C}\n   \\]\n7. The remaining cards after removing the C cards:\n   \\[\n   24 - 15 = 9 \\text{ cards}\n   \\]\n8. The remaining cards have the letter D on them.\n\nTherefore, the number of cards with the letter D on them is:\n\\[\n\\boxed{9}\n\\]",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.984018564224243,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

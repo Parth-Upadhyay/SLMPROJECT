@@ -1,0 +1,24 @@
+{
+  "sample_id": 118,
+  "dataset": "gsm8k",
+  "question": "A customs officer at the main port of SeaSide clearances counted 2 containers of imported vehicles, each having 5 vehicles inside. The next day, more containers were brought in, and the total number of vehicles at the port became 30. Calculate the number of containers that were imported on the second day, assuming all the containers contain 5 vehicles.",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, we need to determine the total number of vehicles that were initially imported on the first day.\n\nStep 1: Calculate the total number of vehicles imported on the first day.\n- There are 2 containers.\n- Each container has 5 vehicles.\n- Total vehicles on the first day = 2 containers * 5 vehicles/container = 10 vehicles.\n\nNext, we know that the total number of vehicles at the port became 30 after the second day.\n\nStep 2: Calculate the total number of vehicles imported on the second day.\n- Total vehicles after the second day = 30 vehicles.\n- Vehicles already imported on the first day = 10 vehicles.\n- Vehicles imported on the second day = Total vehicles after the second day - Vehicles already imported on the first day = 30 vehicles - 10 vehicles = 20 vehicles.\n\nFinally, we need to determine the number of containers imported on the second day.\n\nStep 3: Calculate the number of containers imported on the second day.\n- Each container contains 5 vehicles.\n- Total vehicles imported on the second day = 20 vehicles.\n- Number of containers imported on the second day = Total vehicles imported on the second day / Vehicles per container = 20 vehicles / 5 vehicles/container = 4 containers.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.680307626724243,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

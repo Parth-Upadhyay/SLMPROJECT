@@ -1,0 +1,24 @@
+{
+  "sample_id": 337,
+  "dataset": "gsm8k",
+  "question": "Luke ate 2 hot dogs. Thomas ate three times more hot dogs than Luke. John ate half the amount Thomas ate. How many more hot dogs did John eat than Luke?",
+  "ground_truth": "1",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Luke ate 2 hot dogs.\n2. Thomas ate three times more hot dogs than Luke.\n   - Thomas ate 3 * 2 = 6 hot dogs.\n3. John ate half the amount Thomas ate.\n   - John ate 6 / 2 = 3 hot dogs.\n\nNow, we need to find out how many more hot dogs John ate than Luke:\n- John ate 3 hot dogs.\n- Luke ate 2 hot dogs.\n\nThe difference is 3 - 2 = 1.\n\nThe answer is \\boxed{1}.",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.271586656570435,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1",
+    "ground_truth_clean": "1"
+  },
+  "error": null
+}

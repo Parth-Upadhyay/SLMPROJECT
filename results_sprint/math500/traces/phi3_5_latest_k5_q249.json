@@ -1,0 +1,26 @@
+{
+  "sample_id": 249,
+  "dataset": "math500",
+  "question": "Find the unique $\\textbf{odd}$ integer $t$ such that $0<t<23$ and $t+2$ is the inverse of $t$ modulo $23$.",
+  "ground_truth": "17",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find a number $t$ such that $t + 2 \\equiv 1 \\pmod{23}$. This means that when we divide $t + 2$ by $23$, the remainder is $1$.\n\nStep 1: Set up the equation: $t + 2 \\equiv 1 \\pmod{23}$\n\nStep 2: Solve for $t$: Subt0tract $2$ from both sides: $t \\equiv -1 \\pmod{23}$\n\nSince $-1$ is not a positive integer, we need to find an equivalent positive value within the range $0<t<23$. We can do this by adding $23$ until we get a positive integer within the range.\n\n$(-1 + 23) = 22$\n\nThe answer is \\boxed{22}.\n\nThe answer is: 22.",
+  "boxed_answers": [
+    "22",
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.026057481765747,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

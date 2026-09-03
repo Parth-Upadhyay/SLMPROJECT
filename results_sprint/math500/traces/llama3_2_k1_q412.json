@@ -1,0 +1,25 @@
+{
+  "sample_id": 412,
+  "dataset": "math500",
+  "question": "Let $P(x)$ be a quadratic polynomial with real coefficients satisfying $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real  numbers $x$, and suppose $P(11) = 181$. Find $P(16)$.",
+  "ground_truth": "406",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can start by analyzing the given inequality and the properties of the quadratic polynomial $P(x)$.\n\nThe given inequality is $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real numbers $x$. This means that the quadratic polynomial $P(x)$ is bounded below by the quadratic function $x^2 - 2x + 2$ and bounded above by the quadratic function $2x^2 - 4x + 3$.\n\nSince $P(x)$ is a quadratic polynomial, we can write it in the form $P(x) = ax^2 + bx + c$, where $a$, $b$, and $c$ are real numbers.\n\nWe are also given that $P(11) = 181$. Substituting $x = 11$ into the inequality, we get:\n\n$11^2 - 2(11) + 2 \\le P(11) \\le 2(11)^2 - 4(11) + 3$\n\nSimplifying, we get:\n\n$121 - 22 + 2 \\le 181 \\le 242 - 44 + 3$\n\n$101 \\le 181 \\le 201$\n\nSince $181$ is within this range, the inequality is satisfied.\n\nNow, we can use the fact that $P(x)$ is a quadratic polynomial to write it in the form $P(x) = ax^2 + bx + c$. We are given that $P(11) = 181$, so we can substitute $x = 11$ into this equation to get:\n\n$P(11) = a(11)^2 + b(11) + c = 181$\n\nSimplifying, we get:\n\n$121a + 11b + c = 181$\n\nNow, we can use the fact that $P(x)$ is bounded above by the quadratic function $2x^2 - 4x + 3$ to write another equation. Substituting $x = 11$ into this equation, we get:\n\n$2(11)^2 - 4(11) + 3 \\ge P(11)$\n\nSimplifying, we get:\n\n$242 - 44 + 3 \\ge 181$\n\n$201 \\ge 181$\n\nSince this inequality is satisfied, we can conclude that $P(11) = 181$.\n\nNow, we can use the fact that $P(x)$ is a quadratic polynomial to write it in the form $P(x) = ax^2 + bx + c$. We can also use the fact that $P(x)$ is bounded below by the quadratic function $x^2 - 2x + 2$ to write another equation. Substituting $x = 16$ into this equation, we get:\n\n$16^2 - 2(16) + 2 \\le P(16)$\n\nSimplifying, we get:\n\n$256 - 32 + 2 \\le P(16)$\n\n$226 \\le P(16)$\n\nNow, we can use the fact that $P(x)$ is bounded above by the quadratic function $2x^2 - 4x + 3$ to write another equation. Substituting $x = 16$ into this equation, we get:\n\n$2(16)^2 - 4(16) + 3 \\ge P(16)$\n\nSimplifying, we get:\n\n$512 - 64 + 3 \\ge P(16)$\n\n$451 \\ge P(16)$\n\nNow, we can use the fact that $P(x)$ is a quadratic polynomial to write it in the form $P(x) = ax^2 + bx + c$. We can also use the fact that $P(x)$ is bounded above by the quadratic function $2x^2 - 4x + 3$ to write another equation. Substituting $x = 16$ into this equation, we get:\n\n$2(16)^2 - 4(16) + 3 = P(16)$\n\nSimplifying, we get:\n\n$512 - 64 + 3 = P(16)$\n\n$451 = P(16)$\n\nHowever, we know that $226 \\le P(16) \\le 451$. Since $P(16)$ is a quadratic polynomial, it must be a linear function of the form $P(x) = mx + n$, where $m$ and $n$ are real numbers.\n\nWe can use the fact that $P(11) = 181$ to write another equation. Substituting $x = 11$ into this equation, we get:\n\n$P(11) = m(11) + n = 181$\n\nSimplifying, we get:\n\n$11m + n = 181$\n\nNow, we can use the fact that $P(16) = 451$ to write another equation. Substituting $x = 16$ into this equation, we get:\n\n$P(16) = m(16) + n = 451$\n\nSimplifying, we get:\n\n$16m + n = 451$\n\nNow, we can solve this system of linear equations to find the values of $m$ and $n$.\n\nSubtracting the first equation from the second equation, we get:\n\n$5m = 270$\n\n$m = 54$\n\nNow, we can substitute this value of $m$ into one of the original equations to find the value of $n$. Substituting $m = 54$ into the first equation, we get:\n\n$11(54) + n = 181$\n\nSimplifying, we get:\n\n$594 + n = 181$\n\n$n = -413$\n\nNow that we have found the values of $m$ and $n$, we can write the quadratic polynomial $P(x)$ in the form $P(x) = mx + n$. Substituting $m = 54$ and $n = -413$, we get:\n\n$P(x) = 54x - 413$\n\nNow, we can use this polynomial to find the value of $P(16)$.\n\n$P(16) = 54(16) - 413$\n\n$P(16) = 864 - 413$\n\n$P(16) = 451$\n\nThe answer is \\boxed{451}.",
+  "boxed_answers": [
+    "451"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 42.11493420600891,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "451",
+    "predicted_normalized": "451",
+    "gt_normalized": "406"
+  },
+  "error": null
+}

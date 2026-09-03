@@ -1,0 +1,20 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of \\(\\left(10x^3 - \\frac{1}{2x^2}\\right)^{5}\\), we need to determine which terms contribute to the term where the power of \\(x\\) is zero after expanding the binomial expression.\n\nThe binomial expansion formula for \\((a + b)^n\\) is given by:\n\\[ (a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k \\]\n\nFor our problem:\n- \\(a = 10x^3\\)\n- \\(b = -\\frac{1}{2x^2}\\)\n- \\(n = 5\\)\n\nThe general term in the expansion is:\n\\[ T_k = \\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k \\]\n\nSimplify \\(T_k\\):\n\\[ T_k = \\binom{5}{k} 10^{5-k} x^{3(5-k)} \\left(-\\frac{1}{2}\\right)^k x^{-2k} \\]\n\\[ T_k = \\binom{5}{k} 10^{5-k} (-1)^k \\frac{1}{2^k} x^{15 - 3k - 2k} \\]\n\\[ T_k = \\binom{5}{k} 10^{5-k} (-1)^k \\frac{1}{2^k} x^{15 - 5k} \\]\n\nWe want the constant term, which means the exponent of \\(x\\) must be zero:\n\\[ 15 - 5k = 0 \\]\n\\[ 5k = 15 \\]\n\\[ k = 3 \\]\n\nSubstitute \\(k = 3\\) back into the general term to find the constant term:\n\\[ T_3 = \\binom{5}{3} 10^{5-3} (-1)^3 \\frac{1}{2^3} \\]\n\\[ T_3 = \\binom{5}{3} 10^2 (-1)^3 \\frac{1}{8} \\]\n\\[ T_3 = 10 \\cdot 10^2 \\cdot (-1)^3 \\cdot \\frac{1}{8} \\]\n\\[ T_3 = 10 \\cdot 100 \\cdot (-1) \\cdot \\frac{1}{8} \\]\n\\[ T_3 = -1000 \\cdot \\frac{1}{8} \\]\n\\[ T_3 = -125 \\]\n\nThe constant term is \\(\\boxed{-125}\\).",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-125",
+    "-125"
+  ],
+  "latency_seconds": 60.130799770355225
+}

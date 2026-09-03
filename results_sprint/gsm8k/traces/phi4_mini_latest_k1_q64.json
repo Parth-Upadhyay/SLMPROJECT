@@ -1,0 +1,24 @@
+{
+  "sample_id": 64,
+  "dataset": "gsm8k",
+  "question": "Sophia is thinking of taking a road trip in her car, and would like to know how far she can drive on a single tank of gas. She has traveled 100 miles since last filling her tank, and she needed to put in 4 gallons of gas to fill it up again. The owner's manual for her car says that her tank holds 12 gallons of gas. How many miles can Sophia drive on a single tank of gas?",
+  "ground_truth": "300",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how many miles Sophia can drive on a single tank of gas, we need to calculate her car's fuel efficiency in miles per gallon (mpg) and then use that to find the total distance she can drive on a full tank.\n\nStep 1: Calculate the car's fuel efficiency.\nSophia traveled 100 miles using 4 gallons of gas. Therefore, her car's fuel efficiency is:\n\\[ \\text{Fuel efficiency} = \\frac{\\text{Miles traveled}}{\\text{Gallons used}} = \\frac{100 \\text{ miles}}{4 \\text{ gallons}} = 25 \\text{ mpg} \\]\n\nStep 2: Calculate the total distance she can drive on a full tank.\nHer car's tank holds 12 gallons of gas. Using the fuel efficiency calculated above, we can find the total distance she can drive on a full tank:\n\\[ \\text{Total distance} = \\text{Fuel efficiency} \\times \\text{Tank capacity} = 25 \\text{ mpg} \\times 12 \\text{ gallons} = 300 \\text{ miles} \\]\n\nThe answer is \\boxed{300} miles.",
+  "boxed_answers": [
+    "300"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.137553930282593,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "300",
+    "ground_truth_clean": "300"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 201,
+  "dataset": "gsm8k",
+  "question": "John wins an award at work.  The award has a 1 time monetary reward of $5000 and a 5% raise in salary.  If he makes 2000 a week, every week of the year and he got the award on the first day of the year how much money did he make that year?",
+  "ground_truth": "114,200",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate two things: the total amount of money John earns from his salary over the year and the total amount of money he earns from the award.\n\nFirst, let's calculate the total amount of money John earns from his salary over the year without the raise:\n\nJohn earns $2000 per week. There are 52 weeks in a year. So, the total amount of money he earns from his salary over the year is:\n\n2000 * 52 = $104,000\n\nNow, let's calculate the total amount of money John earns from the award. The award is a 5% raise in salary. To find out how much the raise is, we calculate 5% of his current weekly salary:\n\n5% of 2000 = 0.05 * 2000 = $100\n\nSince this is a 5% raise, it means his new weekly salary will be:\n\n2000 + 100 = $2100\n\nNow, we calculate the total amount of money he earns from his new salary over the year:\n\n2100 * 52 = $109,200\n\nFinally, we add the monetary reward of the award to the total amount of money he earns from his new salary:\n\n$109,200 + $5000 = $114,200\n\nSo, the total amount of money John made that year is:\n\n\\boxed{114,200}",
+  "boxed_answers": [
+    "114,200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.54956078529358,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "114200",
+    "ground_truth_clean": "114200"
+  },
+  "error": null
+}

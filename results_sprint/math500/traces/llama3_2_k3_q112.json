@@ -1,0 +1,26 @@
+{
+  "sample_id": 112,
+  "dataset": "math500",
+  "question": "Simplify $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$. Your solution can be converted to the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$, where $A$, $B$, $C$, and $D$ are positive integers. What is $A+B+C+D$?",
+  "ground_truth": "13",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We want to rationalize the denominator of the given expression.\nStep 1: Multiply both numerator and denominator by the conjugate of the denominator: $\\frac{(1+\\sqrt{2})(2-\\sqrt{3})}{(2+\\sqrt{3})(2-\\sqrt{3})}$.\nStep 2: Expand the numerator: $1(2) + 1(-\\sqrt{3}) + \\sqrt{2}(2) + \\sqrt{2}(-\\sqrt{3}) = 2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}$.\nStep 3: Expand the denominator: $(2)^2 - (\\sqrt{3})^2 = 4 - 3 = 1$.\nStep 4: Write the result as a simplified fraction: $\\frac{2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}}{1}$.\nStep 5: Distribute and combine like terms: $2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6} = 2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6}$.\nStep 6: Write the expression in the desired form $A(1+\\sqrt{B}) - (\\sqrt{C}+\\sqrt{D})$: $2 + 2\\sqrt{2} - \\sqrt{3} - \\sqrt{6} = (2)(1+\\sqrt{2})-(\\sqrt{3}+\\sqrt{6})$.\n\nThe answer is $\\boxed{2+2+3+6=13}$.",
+  "boxed_answers": [
+    "2+2+3+6=13",
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.244158267974854,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2+2+3+6=13",
+    "predicted_normalized": "2+2+3+6=13",
+    "gt_normalized": "13"
+  },
+  "error": null
+}

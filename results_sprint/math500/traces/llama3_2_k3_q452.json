@@ -1,0 +1,27 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: The sum of the digits of a two-digit number is 13.\n\nSolution: We can represent the two-digit number as 10a + b, where a is the digit in the tens place and b is the digit in the ones place. Since the sum of the digits is 13, we have:\n\nStep 1: a + b = 13\n\nStep 2: The difference between the number and the number with its digits reversed is 27. \nSo we have: (10a + b) - (10b + a) = 27\nStep 3: 9a - 9b = 27\nStep 4: 9a - 9b = 27\nStep 5: a - b = 3\n\nStep 6: Solve the system of equations a + b = 13 and a - b = 3.\nStep 7: Add the two equations together to get 2a = 16. \nStep 8: Divide both sides by 2 to get a = 8.\nStep 9: Substitute a = 8 into a + b = 13 to solve for b. 8 + b = 13, so b = 5.\n\nStep 10: The original number is 10a + b, which is 10(8) + 5 = 85.\nStep 11: The number with its digits reversed is 10b + a, which is 10(5) + 8 = 58.\n\nStep 12: The sum of the original number and the number with its digits reversed is 85 + 58 = 143.\n\nThe answer is \\boxed{143}",
+  "boxed_answers": [
+    "143",
+    "---",
+    "143"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 24.938308477401733,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

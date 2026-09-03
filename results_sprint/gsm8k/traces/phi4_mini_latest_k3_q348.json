@@ -1,0 +1,25 @@
+{
+  "sample_id": 348,
+  "dataset": "gsm8k",
+  "question": "A factory used to make tractors, but now makes silos. When they made tractors, they sold 10 tractors a day and made $100 per tractor. Now, they sell 5 silos a day, and make $220 per silo. What percentage more are they making per day now?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out what percentage more the factory is making per day now compared to when it was making tractors, we'll follow these steps:\n\n1. Calculate the daily revenue from tractors.\n2. Calculate the current daily revenue from silos.\n3. Determine the increase in revenue.\n4. Calculate the percentage increase.\n\nStep 1: Calculate the daily revenue from tractors.\n- Number of tractors sold per day = 10\n- Revenue per tractor = $100\n- Daily revenue from tractors = 10 tractors/day * $100/tractor = $1000/day\n\nStep 2: Calculate the current daily revenue from silos.\n- Number of silos sold per day = 5\n- Revenue per silo = $220\n- Daily revenue from silos = 5 silos/day * $220/silo = $1100/day\n\nStep 3: Determine the increase in revenue.\n- Increase in revenue = Current revenue - Previous revenue\n- Increase in revenue = $1100/day - $1000/day = $100/day\n\nStep 4: Calculate the percentage increase.\n- Percentage increase = (Increase in revenue / Previous revenue) * 100\n- Percentage increase = ($100 / $1000) * 100 = 10%\n\nThe factory is now making 10% more per day compared to when it was making tractors. The final answer is \\boxed{10\\%}.",
+  "boxed_answers": [
+    "10\\%",
+    "10\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.112175703048706,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

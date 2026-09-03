@@ -1,0 +1,26 @@
+{
+  "sample_id": 271,
+  "dataset": "math500",
+  "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+  "ground_truth": "333",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To compute $997^{-1}$ modulo $1000$, we can use the Extended Euclidean Algorithm.\n\nStep 1: We need to find the modular multiplicative inverse of 997 modulo 1000. This means finding an integer x such that $997x \\equiv 1 \\mod 1000$.\n\nStep 2: To find the modular multiplicative inverse, we can use the Extended Euclidean Algorithm. We need to find integers x and y such that $997x + 1000y = 1$.\n\nStep 3: We can use the Extended Euclidean Algorithm to find the coefficients x and y. The steps are as follows:\n\nStep 3.1: $1000 = 997(1) + 3$\nStep 3.2: $997 = 3(332) + 1$\nStep 3.3: $3 = 1(3) + 0$\n\nStep 4: Now we can express 1 as a linear combination of 997 and 1000 using the steps from the Extended Euclidean Algorithm. Working backwards from the last equation:\n1 = 997 - 3(332)\n= 997 - (1000 - 997)(332)\n= 997(333) - 1000(332)\n\nStep 5: Now we can take the result from step 4 and find the modular inverse of 997 modulo 1000.\nx = 333\n\nStep 6: We can check that $997x \\equiv 1 \\mod 1000$ is true by computing $997(333) \\mod 1000$.\n\nStep 7: $997(333) = 333,331$\n$333,331 \\mod 1000 = 331$\n\nStep 8: However, the question asks for the result to be between 0 and 999. So we need to find a number that satisfies $997x \\equiv 1 \\mod 1000$.\n\nStep 9: We can use the fact that $997(1000) \\equiv 997 \\mod 1000$. We need to find a number that when multiplied by 997 gives a result that is 1 more than a multiple of 1000.\n\nStep 10: The modular inverse is -999 + 1000 = 1\n\nThe answer is \\boxed{1}",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.158482313156128,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "333"
+  },
+  "error": null
+}

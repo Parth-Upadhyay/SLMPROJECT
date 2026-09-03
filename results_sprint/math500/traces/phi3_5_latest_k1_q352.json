@@ -1,0 +1,25 @@
+{
+  "sample_id": 352,
+  "dataset": "math500",
+  "question": "Triangle $ABC$ is isosceles, with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$  Find the perimeter of triangle $ABC.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, C, D, M;\n\nA = (0,11);\nD = (0,1);\nB = (-11/2,0);\nC = (11/2,0);\nM = (B + C)/2;\n\ndraw(A--B--C--cycle);\ndraw(A--M);\ndraw(B--D--C);\n\nlabel(\"$A$\", A, N);\nlabel(\"$B$\", B, SW);\nlabel(\"$C$\", C, SE);\nlabel(\"$D$\", D, NW);\nlabel(\"$M$\", M, S);\n[/asy]",
+  "ground_truth": "11 \\sqrt{5} + 11",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Identify the given information.\nWe know that triangle $ABC$ is isosceles with $AB = AC$, and $AM = 11$. We also know that $AD = 10$ and $\\angle BDC = 3\\angle BAC$.\n\nStep 2: Use the properties of an isosceles triangle.\nIn an isosceles triangle, the altitude from the apex bisects the base. Therefore, $BD = DC$.\n\nStep 3: Use the given information about $AD$ and $DM$.\nSince $AD = 10$ and $AM = 11$, we can find $DM$ by subtracting $AD$ from $AM$: $DM = AM - AD = 11 - 10 = 1$.\n\nStep 4: Use the angle relationship.\nWe know that $\\angle BDC = 3\\angle BAC$. Since $BD = DC$, triangle $BDC$ is also isosceles, and thus $\\angle B = \\angle C$. Let $\\angle B = \\angle C = x$. Then, $\\angle BDC = 3x$.\n\nStep 5: Use the fact that the sum of angles in a triangle is 180 degrees.\nIn triangle $BDC$, we have $\\angle B + \\angle C + \\angle BDC = 180$. Substituting the expressions for the angles, we get $x + x + 3x = 180$, which simplifies to $5x = 180$. Solving for $x$, we find $x = 36$.\n\nStep 6: Find the length of $BC$.\nSince $\\angle B = \\angle C = 36$, and $BD = DC$, triangle $BDC$ is an isosceles right triangle. Therefore, $BC = BD\\sqrt{2} = 10\\sqrt{2}$.\n\nStep 7: Find the length of $AB$ and $AC$.\nSince $AB = AC$ and $BC = 10\\sqrt{2}$, we can use the Pythagorean theorem to find $AB$ and $AC$. Let $s$ be the length of $AB$ and $AC$. Then, $s^2 + s^2 = (10\\sqrt{2})^2$, which simplifies to $2s^2 = 200$. Solving for $s$, we find $s = 10\\sqrt{2}$.\n\nStep 8: Calculate the perimeter of triangle $ABC$.\nThe perimeter is the sum of the lengths of the sides: $AB + AC + BC = 10\\sqrt{2} + 10\\sqrt{2} + 10\\sqrt{2} = 30\\sqrt{2}$.\n\nThe answer is \\boxed{30\\sqrt{2}}.\n\nThe answer is: 30\\sqrt{2}",
+  "boxed_answers": [
+    "30\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 35.91945791244507,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "30\\sqrt{2}",
+    "predicted_normalized": "30\\sqrt{2}",
+    "gt_normalized": "11 \\sqrt{5} + 11"
+  },
+  "error": null
+}

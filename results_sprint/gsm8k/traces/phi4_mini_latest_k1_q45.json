@@ -1,0 +1,24 @@
+{
+  "sample_id": 45,
+  "dataset": "gsm8k",
+  "question": "Meredith is a freelance blogger who writes about health topics and submits to clients each day as her permanent job. A blog article takes an average of 4 hours to research and write about. Last week, she wrote 5 articles on Monday and  2/5 times more articles on Tuesday than on Monday. On Wednesday, she wrote twice the number of articles she wrote on Tuesday. Calculate the total number of hours she spent writing articles in the three days.",
+  "ground_truth": "104",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. **Number of articles written on Monday:**\n   Meredith wrote 5 articles on Monday.\n\n2. **Number of articles written on Tuesday:**\n   She wrote \\( \\frac{2}{5} \\) times more articles on Tuesday than on Monday.\n   \\[\n   \\text{Number of articles on Tuesday} = 5 + \\left(\\frac{2}{5} \\times 5\\right) = 5 + 2 = 7\n   \\]\n\n3. **Number of articles written on Wednesday:**\n   She wrote twice the number of articles she wrote on Tuesday.\n   \\[\n   \\text{Number of articles on Wednesday} = 2 \\times 7 = 14\n   \\]\n\n4. **Total number of articles written over the three days:**\n   \\[\n   \\text{Total articles} = 5 + 7 + 14 = 26\n   \\]\n\n5. **Total number of hours spent writing articles:**\n   Each article takes 4 hours to write.\n   \\[\n   \\text{Total hours} = 26 \\times 4 = 104\n   \\]\n\nThe total number of hours Meredith spent writing articles in the three days is \\(\\boxed{104}\\).",
+  "boxed_answers": [
+    "104"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.373970985412598,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "104",
+    "ground_truth_clean": "104"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 258,
+  "dataset": "gsm8k",
+  "question": "Nancy is returning her overdue books to the library. She owes $0.50 cents each on 8 books, plus a flat $2.00 fee for having at least one book that's over a week overdue. How much does she have to pay total?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how much Nancy has to pay total, we need to calculate both the cost of the overdue books and the flat fee for overdue books.\n\nFirst, calculate the cost of the overdue books:\n- Nancy owes $0.50 for each book.\n- She has 8 books overdue.\n\nSo, the total cost for the books is:\n\\[ 8 \\text{ books} \\times \\$0.50 \\text{ per book} = 8 \\times 0.50 = \\$4.00 \\]\n\nNext, add the flat $2.00 fee for having at least one book overdue:\n\\[ \\$4.00 + \\$2.00 = \\$6.00 \\]\n\nTherefore, Nancy has to pay a total of:\n\\[ \\boxed{6.00} \\]",
+  "boxed_answers": [
+    "6.00",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.070717334747314,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6.00",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

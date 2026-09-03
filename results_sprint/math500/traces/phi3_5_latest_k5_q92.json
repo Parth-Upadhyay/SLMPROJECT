@@ -1,0 +1,23 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "\nTo solve this problem, we'll use the binomial probability formula: P(X=k) = C(n, k) * (p^k) * ((1-p)^(n-k)), where n is the number of trials, k is the desired successful outcome, p is the probability of success, and C(n, k) is the combination of n items taken k at a time.\n\nStep 1: Identify the values. Here, n = 7, k = 4, and p = 1/5.\n\nStep 2: Calculate the combination C(7, 4). This represents the number of ways 4 successes can occur in 7 trials.\nC(7, 4) = 7! / (4!(7-4)!) = (7 * 6 * 5) / (3 * 2 * 1) = 35\n\nStep 3: Substitute these values into the binomial probability formula:\nP(X=4) = C(7, 4) * (1/5)^4 * ((1 - 1/5)^(7-4))\n= 35 * (1/625) * (4/5)^3\n\nStep 4: Simplify the above expression:\n= 35 * (1/625) * (64/125)\n= 35 * 64 / (625 * 125)\n= 2240 / 78125\n\nThe answer is \\boxed{\\frac{2240}{78125}}\n\nNote: This is the exact probability. For a decimal representation, the approximate value would be around 0.0285.\nWait, let me double check this.\nLet's re-evaluate step by step:\n\nStep 1: Identify the values for the binomial probability formula. Here, n = 7, k = 4, and p = 1/5.\n\nStep 2: Calculate the combination C(7, 4). This represents the number of ways 4 successes can occur in 7 trials.\nC(7, 4) = 7! / (4!(7-4)!) = (7 * 6 * 5) / (3 * 2 * 1) = 35\n\nStep 3: Substitute these values into the binomial probability formula:\nP(X=4) = C(7, 4) * (1/5)^4 * ((1 - 0.20)^(7-4))\n= 35 * (1/625) * (0.80)^3\n\nStep 4: Calculate the power of 0.80:\n(0.80)^3 = 0.512\n\nStep 5: Multiply all values together:\n= 35 * (1/625) * 0.512\n= 35 * 0.512 / 625\n= 17.92 / 625\n\nStep 6: Simplify the fraction:\n= 17.92 / 625\n\nThe exact probability is \\(\\boxed{\\frac{17.92}{625}}\\).\n\nTo present it in a more simplified form, we should note that 17.92 can be written as \\(\\frac{179.2}{10}\\) which is equivalent to \\(\\frac{896}{500}\\) or simplified further to \\(\\frac{448}{250}\\), and when divided by 500 we get \\(\\frac{448}{500 \\times 25}\\), which simplifies to \\(\\frac{1792}{125000}\\), or reduced one step further to \\(\\frac{448}{31250}\\).\n\nFinally, we simplify this fraction:\n\\(\\frac{448}{31250}\\) can be further reduced",
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{35*64}{125^2}",
+    "0.200784",
+    "\\frac{2240}{78125}",
+    "\\frac{2240}{78125}",
+    "\\frac{224}{8125}"
+  ],
+  "latency_seconds": 177.88937783241272
+}

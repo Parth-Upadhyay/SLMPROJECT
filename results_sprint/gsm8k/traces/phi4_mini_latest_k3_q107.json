@@ -1,0 +1,26 @@
+{
+  "sample_id": 107,
+  "dataset": "gsm8k",
+  "question": "Frankie watches TV after he finishes his homework every night. On Monday and Tuesday, he watched a 1-hour episode of his favorite show each night. On Wednesday, he watched a few episodes of a 30-minute show. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show. On Friday, he got to stay up late for the weekend, so he watched two 1-hour episodes. If he watched 7 hours of TV in all, how many 30-minute episodes did he watch on Wednesday?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we need to calculate the total hours Frankie watched TV on each day and then use that to find out how many 30-minute episodes he watched on Wednesday.\n\nLet's start by calculating the total hours Frankie watched TV on Monday, Tuesday, Thursday, and Friday.\n\nOn Monday, he watched 1 hour of TV.\nOn Tuesday, he also watched 1 hour of TV.\nOn Thursday, he watched 1 hour of TV for the 1-hour episode and 30 minutes (which is 0.5 hours) for the 30-minute show.\nOn Friday, he watched 2 hours of TV (2 x 1 hour episodes).\n\nNow let's add up the hours from these days:\nMonday (1 hour) + Tuesday (1 hour) + Thursday (1 hour + 0.5 hours) + Friday (2 hours) = 1 + 1 + (1 + 0.5) + 2 = 5.5 hours.\n\nFrankie watched TV for a total of 7 hours. So, to find out how many hours he watched on Wednesday, we subtract the hours we already know from the total hours:\n7 hours (total) - 5.5 hours (other days) = 1.5 hours.\n\nOn Wednesday, he watched a few 30-minute episodes. Since 30 minutes is 0.5 hours, we divide the hours he watched on Wednesday by 0.5 to find out how many 30-minute episodes he watched:\n1.5 hours \u00f7 0.5 hours per episode = 3 episodes.\n\nTherefore, Frankie watched \\boxed{3} 30-minute episodes on Wednesday.",
+  "boxed_answers": [
+    "1",
+    "3",
+    "3"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 58.67215394973755,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

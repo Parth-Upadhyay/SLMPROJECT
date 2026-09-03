@@ -1,0 +1,25 @@
+{
+  "sample_id": 493,
+  "dataset": "math500",
+  "question": "The number $(\\sqrt{2}+\\sqrt{3})^3$ can be written in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$, where $a$, $b$, and $c$ are integers.  What is $a+b+c$?",
+  "ground_truth": "20",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Expand $(\\sqrt{2}+\\sqrt{3})^3$ using the binomial theorem:\n\n$(\\sqrt{2}+\\sqrt{3})^3 = (\\sqrt{2})^3 + 3(\\sqrt{2})^2(\\sqrt{3}) + 3(\\sqrt{2})(\\sqrt{3})^2 + (\\sqrt{3})^3$\n\nStep 2: Simplify each term:\n\n$= 2\\sqrt{2} + 3(2)(\\sqrt{3}) + 3(\\sqrt{2})(3) + 3\\sqrt{3}$\n\n$= 2\\sqrt{2} + 6\\sqrt{3} + 9\\sqrt{2} + 3\\sqrt{3}$\n\nStep 3: Combine like terms:\n\n$= (2 + 9)\\sqrt{2} + (6 + 3)\\sqrt{3}$\n\n$= 11\\sqrt{2} + 9\\sqrt{3}$\n\nStep 4: Rewrite the expression in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$:\n\n$11\\sqrt{2} + 9\\sqrt{3} = 11\\sqrt{2} + 9\\sqrt{3} + 0\\sqrt{6}$\n\nHere, $a = 11$, $b = 9$, and $c = 0$.\n\nThe answer is \\boxed{11 + 9 + 0 = 20}\n\n\n",
+  "boxed_answers": [
+    "11 + 9 + 0 = 20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.4066960811615,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "11 + 9 + 0 = 20",
+    "predicted_normalized": "11 + 9 + 0 = 20",
+    "gt_normalized": "20"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 340,
+  "dataset": "gsm8k",
+  "question": "Josh decides to take up juggling to perform at the school talent show a month in the future.  He starts off practicing juggling 3 balls, and slowly gets better adding 1 ball to his juggling act each week.  After the end of the fourth week the talent show begins, but when Josh walks on stage he slips and drops three of his balls.  2 of them are caught by people in the crowd as they roll off the stage, but one gets lost completely since the auditorium is dark.  With a sigh, Josh starts to juggle on stage with how many balls?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's go through the problem step by step.\n\nJosh starts juggling 3 balls in the first week.\nIn the second week, he adds 1 ball, so he is juggling 4 balls.\nIn the third week, he adds another ball, so he is juggling 5 balls.\nIn the fourth week, he adds one more ball, so he is juggling 6 balls.\n\nBy the end of the fourth week, Josh is juggling 6 balls. However, when he walks on stage, he drops 3 balls. So we need to subtract 3 from the 6 balls he had:\n\n6 - 3 = 3 balls\n\nOut of the 3 balls he dropped, 2 balls are caught by people in the crowd. So he still has 2 balls with him. One ball got lost completely. Thus, the number of balls Josh has left to juggle on stage is:\n\n2 balls\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2",
+    "1",
+    "2"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 35.88679242134094,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

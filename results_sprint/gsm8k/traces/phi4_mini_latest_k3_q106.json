@@ -1,0 +1,25 @@
+{
+  "sample_id": 106,
+  "dataset": "gsm8k",
+  "question": "John has 3 boxes.  Each box is 5 inches by 6 inches by 4 inches.  The walls are 1 inch thick.  What is the total inner volume of all 3 boxes?",
+  "ground_truth": "72",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total inner volume of all 3 boxes, we need to consider the dimensions of the inner space of each box, given that the walls are 1 inch thick.\n\nEach box's outer dimensions are 5 inches by 6 inches by 4 inches. Due to the walls being 1 inch thick, the inner dimensions are reduced by 2 inches in each dimension (1 inch on each side of each dimension).\n\nStep 1: Calculate the inner dimensions of one box.\n- Inner length = 5 inches - 2 inches = 3 inches\n- Inner width = 6 inches - 2 inches = 4 inches\n- Inner height = 4 inches - 2 inches = 2 inches\n\nStep 2: Calculate the inner volume of one box.\n- Inner volume = Length * Width * Height\n- Inner volume = 3 inches * 4 inches * 2 inches = 24 cubic inches\n\nStep 3: Since there are 3 boxes, multiply the inner volume of one box by 3.\n- Total inner volume = 24 cubic inches * 3 = 72 cubic inches\n\nThe total inner volume of all 3 boxes is \\boxed{72} cubic inches.",
+  "boxed_answers": [
+    "72",
+    "72"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.122538566589355,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "72",
+    "ground_truth_clean": "72"
+  },
+  "error": null
+}

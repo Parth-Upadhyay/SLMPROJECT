@@ -1,0 +1,24 @@
+{
+  "sample_id": 403,
+  "dataset": "gsm8k",
+  "question": "Mel uses a 900-watt air conditioner for 8 hours a day. This means that each hour the AC uses 900 watts of energy. If he reduces the time he uses the air conditioner by 5 hours a day, how many kilowatts of electric energy will he save in 30 days?",
+  "ground_truth": "81",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the energy consumption before and after Mel reduces the usage time of his air conditioner and then find the difference.\n\nFirst, let's calculate the energy consumption before reducing the usage time:\n\n1. Mel uses the air conditioner for 8 hours a day.\n2. The air conditioner uses 900 watts per hour.\n3. Energy consumption per day = 900 watts/hour * 8 hours/day = 7200 watt-hours/day.\n4. Convert watt-hours to kilowatt-hours (kWh) by dividing by 1000: 7200 watt-hours/day \u00f7 1000 = 7.2 kWh/day.\n5. Energy consumption for 30 days = 7.2 kWh/day * 30 days = 216 kWh.\n\nNext, let's calculate the energy consumption after reducing the usage time by 5 hours a day:\n\n1. Mel now uses the air conditioner for 8 hours - 5 hours = 3 hours a day.\n2. Energy consumption per day = 900 watts/hour * 3 hours/day = 2700 watt-hours/day.\n3. Convert watt-hours to kilowatt-hours (kWh) by dividing by 1000: 2700 watt-hours/day \u00f7 1000 = 2.7 kWh/day.\n4. Energy consumption for 30 days = 2.7 kWh/day * 30 days = 81 kWh.\n\nFinally, let's calculate the energy saved:\n\n1. Energy saved = Energy consumption before - Energy consumption after.\n2. Energy saved = 216 kWh - 81 kWh = 135 kWh.\n\nMel will save \\boxed{135} kilowatt-hours of electric energy in 30 days by reducing the usage time of his air conditioner by 5 hours a day.",
+  "boxed_answers": [
+    "135"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.89771056175232,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "135",
+    "ground_truth_clean": "81"
+  },
+  "error": null
+}

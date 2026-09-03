@@ -1,0 +1,24 @@
+{
+  "sample_id": 380,
+  "dataset": "gsm8k",
+  "question": "Karan borrowed $3,650 for five months at an interest rate of 10%. She has to pay an equal amount every month. How much does she have to pay per month?",
+  "ground_truth": "803",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total amount Karan has to pay, including the interest, and then divide it by the number of months to find the monthly payment.\n\nStep 1: Calculate the total interest.\nInterest = Principal \u00d7 Rate \u00d7 Time\nInterest = $3,650 \u00d7 10% \u00d7 5/12 (since the interest rate is annual and the time is in months)\nInterest = $3,650 \u00d7 0.10 \u00d7 5/12\nInterest = $365 \u00d7 5/12\nInterest = $1825/12\nInterest = $152.0833 (approximately)\n\nStep 2: Calculate the total amount to be paid.\nTotal amount = Principal + Interest\nTotal amount = $3,650 + $152.0833\nTotal amount = $3,802.0833 (approximately)\n\nStep 3: Calculate the monthly payment.\nMonthly payment = Total amount / Number of months\nMonthly payment = $3,802.0833 / 5\nMonthly payment = $760.4167 (approximately)\n\nThe answer is \\boxed{760.42} (rounded to two decimal places).",
+  "boxed_answers": [
+    "760.42"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.93798017501831,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "760.42",
+    "ground_truth_clean": "803"
+  },
+  "error": null
+}

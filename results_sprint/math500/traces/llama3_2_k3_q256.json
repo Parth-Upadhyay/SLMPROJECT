@@ -1,0 +1,26 @@
+{
+  "sample_id": 256,
+  "dataset": "math500",
+  "question": "Simplify $\\frac{1}{5}\\cdot \\frac{8}{7}\\div \\frac{12}{20}$.",
+  "ground_truth": "\\frac{8}{21}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to follow the order of operations (PEMDAS):\n\nStep 1: Multiply the fractions $\\frac{1}{5}$ and $\\frac{8}{7}$:\n$\\frac{1}{5}\\cdot \\frac{8}{7} = \\frac{1\\cdot 8}{5\\cdot 7} = \\frac{8}{35}$\n\nStep 2: Divide the result by the fraction $\\frac{12}{20}$:\n$\\frac{8}{35}\\div \\frac{12}{20} = \\frac{8}{35}\\cdot \\frac{20}{12}$\n\nStep 3: Multiply the numerators and denominators:\n$\\frac{8\\cdot 20}{35\\cdot 12} = \\frac{160}{420}$\n\nStep 4: Simplify the fraction:\n$\\frac{160}{420} = \\frac{8}{21}$\n\nSo the answer is \\boxed{\\frac{8}{21}}.",
+  "boxed_answers": [
+    "\\frac{8}{21}",
+    "\\frac{8}{21}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.72457504272461,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{8}{21}",
+    "predicted_normalized": "\\frac{8}{21}",
+    "gt_normalized": "\\frac{8}{21}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 59,
+  "dataset": "math500",
+  "question": "In a class of 50 students, 28 participate in MATHCOUNTS, 21 participate in science club, and 6 students participate in neither. How many students participate in both MATHCOUNTS and science club?",
+  "ground_truth": "5",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis problem can be solved using the principle of inclusion and exclusion.\n\nStep 1: Find the total number of students participating in at least one of the activities.\nTotal students = Total students - Students participating in neither\n= 50 - 6\n= 44\n\nStep 2: Find the number of students participating in both activities.\nLet's denote the number of students participating in both activities as x.\n\nAccording to the principle of inclusion and exclusion:\nTotal students participating in at least one activity = Students in MATHCOUNTS + Students in Science Club - Students in both\n\nSo, 44 = 28 + 21 - x\n\nStep 3: Solve for x.\nx = 28 + 21 - 44\nx = 49 - 44\nx = 5\n\nThe answer is \\boxed{5}.\n\nThis means that 5 students participate in both MATHCOUNTS and science club.",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.157270193099976,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

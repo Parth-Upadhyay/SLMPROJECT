@@ -1,0 +1,20 @@
+{
+  "sample_id": 426,
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "predicted_answer": "\nTo solve this problem, we will follow these steps:\n\n1. Determine the length of the side of the equilateral triangle using its area.\n2. Find the perimeter of the equilateral triangle.\n3. Since the square and the triangle have equal perimeters, determine the length of a side of the square.\n4. Calculate the diagonal of the square using the Pythagorean theorem.\n\nStep 1: Determine the length of the side of the equilateral triangle using its area.\n\nThe area of an equilateral triangle is given by the formula A = (s^2 * sqrt(3)) / 4, where s is the length of a side.\n\nGiven that the area A = 16 * sqrt(3), we can solve for s:\n\n16 * sqrt(3) = (s^2 * sqrt(3)) / 4\n64 = s^2\ns = sqrt(64)\ns = 8\n\nSo, the side length of the equilateral triangle is 8 centims.\n\nStep 2: Find the perimeter of the equilateral triangle.\n\nThe perimeter P of an equilateral triangle is given by P = 3 * s.\n\nP = 3 * 8\nP = 24 centimeters\n\nStep 3: Determine the length of a side of the square.\n\nSince the square and the triangle have equal perimeters, the perimeter of the square is also 24 centimeters.\n\nThe perimeter of a square is given by P = 4 * s (where s is the side length of the square).\n\n24 = 4 * s\ns = 24 / 4\ns = 6 centimeters\n\nSo, the side length of the square is 6 centimeters.\n\nStep 4: Calculate the diagonal of the square using the Pythagorean theorem.\n\nThe diagonal d of a square can be found using the formula d = s * sqrt(2), where s is the side length.\n\nd = 6 * sqrt(2)\n\nThe diagonal of the square is \\boxed{6\\sqrt{2}} centimeters.\n\nThe answer is: 6\\sqrt{2}.",
+  "ground_truth": "6\\sqrt{2}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "6\\sqrt{2}",
+    "6\\sqrt{2}"
+  ],
+  "latency_seconds": 53.42947602272034
+}

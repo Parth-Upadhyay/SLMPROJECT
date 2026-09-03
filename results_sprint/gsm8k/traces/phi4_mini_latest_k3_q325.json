@@ -1,0 +1,25 @@
+{
+  "sample_id": 325,
+  "dataset": "gsm8k",
+  "question": "Jaime is a computer programmer for a company that currently has employed 100 people. Senior programmers are paid $400 more than junior programmers. If the number of Junior programmers is 2/5 of the total number of employees, and they are each paid $2000 per month, calculate the total amount of money the company pays to all the programmers per month.",
+  "ground_truth": "224000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Determine the number of junior programmers.\n   - The total number of employees is 100.\n   - The number of junior programmers is \\( \\frac{2}{5} \\times 100 = 40 \\).\n\n2. Determine the number of senior programmers.\n   - Total employees = junior programmers + senior programmers\n   - Therefore, senior programmers = 100 - junior programmers = 100 - 40 = 60.\n\n3. Determine the monthly salary of junior programmers.\n   - Each junior programmer earns $2000 per month.\n\n4. Determine the monthly salary of senior programmers.\n   - Senior programmers earn $400 more than junior programmers.\n   - Therefore, each senior programmer earns $2000 + $400 = $2400 per month.\n\n5. Calculate the total amount paid to junior programmers.\n   - Total amount paid to junior programmers = 40 junior programmers \u00d7 $2000 per junior programmer = $80,000.\n\n6. Calculate the total amount paid to senior programmers.\n   - Total amount paid to senior programmers = 60 senior programmers \u00d7 $2400 per senior programmer = $144,000.\n\n7. Calculate the total amount paid to all programmers.\n   - Total amount paid to all programmers = total amount paid to junior programmers + total amount paid to senior programmers = $80,000 + $144,000 = $224,000.\n\nThe total amount of money the company pays to all the programmers per month is \\boxed{$224,000}.",
+  "boxed_answers": [
+    "$224,000",
+    "224000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.21110534667969,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "224000",
+    "ground_truth_clean": "224000"
+  },
+  "error": null
+}

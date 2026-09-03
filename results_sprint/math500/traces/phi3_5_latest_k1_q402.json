@@ -1,0 +1,25 @@
+{
+  "sample_id": 402,
+  "dataset": "math500",
+  "question": "A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?",
+  "ground_truth": "1 - 12i",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: To solve this problem, we need to understand how complex numbers behave under rotation. A $90^\\circ$ rotation in the clockwise direction is equivalent to multiplying the complex number by $e^{i\\pi/2}$, where $i$ is the imaginary unit.\n\nStep 1: Convert the complex number $3$ to its complex form: $3 + 0i$.\n\nStep 2: Multiply the complex number by the rotation factor: $(3 + 0i) * e^{i\\pi/2}$.\n\nStep 3: Simplify the expression: $3 * (cos(\\pi/2) + i*sin(\\pi/2)) = 3 * (0 + i*1) = 3i$.\n\nStep 4: Now, we need to translate this rotation around the point $-4 - 5i$. To do this, we add the point of rotation to the result of the rotation: $3i + (-4 - 5i)$.\n\nStep 5: Combine the real and imaginary parts: $(-4) + (-5 + 3)i = -4 - 2i$.\n\nThe answer is \\boxed{-4 - 2i}.\n\nNote: The rotation factor $e^{i\\pi/2}$ is equivalent to $i$ in the complex plane, and a $90^\\circ$ rotation corresponds to multiplying by $i$. The final result is obtained by translating this rotation around the given point.\n\n\n",
+  "boxed_answers": [
+    "-4 - 2i"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.32723903656006,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-4 - 2i",
+    "predicted_normalized": "-4 - 2i",
+    "gt_normalized": "1 - 12i"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 305,
+  "dataset": "math500",
+  "question": "If $\\frac{\\sqrt{2x}}{\\sqrt{3x-1}}=\\frac32$, solve for $x$. Express your answer in simplest fractional form.",
+  "ground_truth": "\\frac9{19}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve for x, we first need to get rid of the square root in the denominator. We can do this by multiplying both sides of the equation by $\\sqrt{3x-1}$:\n\n$\\sqrt{2x} = \\frac32 * \\sqrt{3x-1}$\n\nNow, we square both sides to remove the square root:\n\n$2x = \\frac{9}{4}(3x - 1)$\n\nNext, simplify the right side of the equation:\n\n$2x = \\frac{27}{4}x - \\frac{9}{4}$\n\nRearrange the terms to isolate $x$:\n\n$2x - \\frac{27}{4}x = -\\frac{9}{4}$\n\nCombine like terms on the left side:\n\n$-\\frac{19}{4}x = -\\frac{9}{4}$\n\nFinally, solve for $x$ by dividing both sides by $-\\frac{19}{4}$:\n\n$x = \\frac{9}{4} * \\frac{4}{19}$\n\nSimplify to get:\n\n$x = \\frac{9}{19}$\n\nThe answer is \\boxed{\\frac{9}{19}}",
+  "boxed_answers": [
+    "\\frac{27}{64}",
+    "\\frac{27}{19}",
+    "\\frac{9}{19}",
+    "\\frac{9}{19}",
+    "\\frac{9}{19}"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 78.05004143714905,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{9}{19}",
+    "predicted_normalized": "\\frac{9}{19}",
+    "gt_normalized": "\\frac{9}{19}"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 44,
+  "dataset": "math500",
+  "question": "Bill walks $\\frac{1}{2}$ mile south, then $\\frac{3}{4}$ mile east, and finally $\\frac{1}{2}$ mile south. How many miles is he, in a direct line, from his starting point?  Express your answer as a decimal to the nearest hundredth.",
+  "ground_truth": "1.25",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can use the Pythagorean theorem. However, since the distances walked are in different directions, we can consider the south walks as one distance and the east walk as another. \n\nStep 1: Calculate the total distance walked south.\n$\\frac{1}{2} + \\frac{1}{2} = 1$ mile\n\nStep 2: Consider the east walk as the other side of the right triangle. The distance walked east is $\\frac{3}{4}$ mile.\n\nStep 3: Apply the Pythagorean theorem to find the distance from the starting point.\na^2 + b^2 = c^2\n1^2 + (\\frac{3}{4})^2 = c^2\n1 + \\frac{9}{16} = c^2\n\\frac{16}{16} + \\frac{9}{16} = c^2\n\\frac{25}{16} = c^2\n\nStep 4: Find the square root of both sides.\nc = sqrt(\\frac{25}{16}) = \\frac{5}{4} = 1.25\n\nThe answer is \\boxed{1.25}",
+  "boxed_answers": [
+    "1.25",
+    "0.90",
+    "1.25"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 29.690232276916504,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1.25",
+    "predicted_normalized": "1.25",
+    "gt_normalized": "1.25"
+  },
+  "error": null
+}

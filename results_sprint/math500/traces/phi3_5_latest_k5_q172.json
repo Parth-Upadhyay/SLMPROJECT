@@ -1,0 +1,29 @@
+{
+  "sample_id": 172,
+  "dataset": "math500",
+  "question": "If the fourth term of an arithmetic sequence is $200$ and the eighth term is $500$, what is the sixth term?",
+  "ground_truth": "350",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nIn an arithmetic sequence, the difference between consecutive terms is constant, and this difference is called the common difference (d).\n\nStep 1: Find the common difference.\nWe know that the difference between the 4th and 8th terms is $500 - 200 = 300$.\nSince there are $8 - 4 = 4$ such intervals, the common difference (d) is $300 / 4 = 75$.\n\nStep 2: Find the 6th term.\nThe 6th term is 2 intervals after the 4th term, so we add the common difference twice to the 4th term: $200 + 75 + 75 = 350$.\n\nThe answer is \\boxed{350}.\n\nThe answer is: 350.",
+  "boxed_answers": [
+    "350",
+    "600",
+    "350",
+    "425",
+    "350"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 81.58320355415344,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "350",
+    "predicted_normalized": "350",
+    "gt_normalized": "350"
+  },
+  "error": null
+}

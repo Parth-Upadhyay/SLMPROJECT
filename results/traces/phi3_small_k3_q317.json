@@ -1,0 +1,20 @@
+{
+  "sample_id": 317,
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "predicted_answer": "\nTo find the degree of the polynomial, we need to simplify the expression and look for the highest power of x.\n\nStep 1: Simplify each term separately:\n\n\\[ \\frac{(x - b)(x - c)}{(a - b)(a - c)} = \\frac{(x - b)(x - c)}{(b - a)(c - a)} = -\\frac{(b - x)(x - c)}{(b - a)(c - a)} \\]\n\n\\[ \\frac{(x - a)(x - c)}{(b - a)(b - c)} = \\frac{(a - x)(x - c)}{(a - b)(a - c)} = -\\frac{(a - x)(x - c)}{(a - b)(c - a)} \\]\n\n\\[ \\frac{(x - a)(x - b)}{(c - a)(c - b)} = \\frac{(a - x)(x - b)}{(a - b)(a - c)} = -\\frac{(a - x)(x - b)}{(a - b)(a - c)} \\]\n\nStep 2: Rewrite the expression with simplified terms:\n\n\\[ p(x) = -\\frac{(b - x)(x - c)}{(b - a)(c - a)} -\\frac{(a - x)(x - c)}{(a - b)(c - a)} -\\frac{(a - x)(x - b)}{(a - b)(a - c)} \\]\n\nStep 3: Multiply each term by the common denominator:\n\n\\[ p(x) = -\\frac{(b - x)(x - c)(a - b)(a - c) - (a - x)(x - c)(a - b) - (a - x)(x - b)(a - b)(a - c) \\]\n\nStep 4: Distribute the factors in each term:\n\n\\[ p(x) = -((b - x)(a - b)(a - c)(x - c) - (a - x)(b - x)(a - c) - (a - x)(a - b)(x - b)(a - c) \\]\n\nStep 5: Expand each term:\n\n\\[ p(x) = -(a^2c - ac^2 - ab^2 + b^2c - x^2c + xc^2 - x^2b + bx^2 - abx + acx + abb - b^2x) \\]\n\nStep 6: Collect like terms and simplify:\n\n\\[ p(x) = -(a^2c - ac^2 - ab^2 + b^2c + xc^2 - x^2c - x^2b + bx^2 - abx + acx) \\]\n\nStep 7: Notice that the highest power of x in the simplified polynomial is x^2:\n\n\\[ p(x) = -x^2(a - b + c - a) \\]\n\nStep 8: The degree of the polynomial is the highest power of x, which is 2.\n\nThe answer is \\boxed{2}. \n\nThe answer is: 2",
+  "ground_truth": "0",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "latency_seconds": 72.1203887462616
+}

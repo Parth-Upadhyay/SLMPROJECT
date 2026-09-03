@@ -1,0 +1,25 @@
+{
+  "sample_id": 207,
+  "dataset": "math500",
+  "question": "Mikka wants to order a pizza with two different toppings. He has 8 different toppings to choose from. How many different pizzas could he order?",
+  "ground_truth": "28",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis is a combination problem, as the order of the toppings does not matter. We need to find the number of ways Mikka can choose 2 toppings from a set of 8.\n\nStep 1: Use the combination formula: C(n, k) = n! / (k!(n-k)!)\nStep 2: C(8, 2) = 8! / (2!(8-2)!)\nStep 3: = (8 * 7) / (2 * 1) = 56 / 2 = 28\n\nThe answer is \\boxed{28}. Mikka can order 28 different pizzas with two different toppings from a set of 8.",
+  "boxed_answers": [
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.555798768997192,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

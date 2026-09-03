@@ -1,0 +1,25 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\n1. **Understand the given information:**\n   - The circle with center \\( Q \\) has a radius of 14 inches.\n   - Radii \\( AQ \\) and \\( BQ \\) form a right angle.\n   - The two smaller regions are tangent semicircles.\n\n2. **Visualize the problem:**\n   - Since \\( AQ \\) and \\( BQ \\) form a right angle, \\( \\triangle AQB \\) is a right triangle with \\( Q \\) as the right angle.\n   - The semicircles are tangent to each other and to the circle with center \\( Q \\).\n\n3. **Determine the radius of the smaller semicircle:**\n   - Let the radius of the smaller semicircle be \\( r \\).\n   - The semicircle with radius \\( r \\) is tangent to the circle with radius 14 inches at point \\( A \\) and point \\( B \\).\n\n4. **Use the Pythagorean theorem:**\n   - The distance from the center \\( Q \\) to the point of tangency on the smaller semicircle is \\( 14 - r \\).\n   - Since \\( AQ \\) and \\( BQ \\) form a right angle, the hypotenuse \\( AB \\) of \\( \\triangle AQB \\) is the diameter of the circle with center \\( Q \\), which is \\( 2 \\times 14 = 28 \\) inches.\n\n5. **Set up the equation:**\n   - In \\( \\triangle AQB \\), the legs are \\( 14 - r \\) and \\( 14 - r \\), and the hypotenuse is 28 inches.\n   - Using the Pythagorean theorem: \\((14 - r)^2 + (14 - r)^2 = 28^2\\).\n\n6. **Solve for \\( r \\):**\n   - Simplify the equation: \\( 2(14 - r)^2 = 28^2 \\).\n   - Divide both sides by 2: \\((14 - r)^2 = 392\\).\n   - Take the square root of both sides: \\( 14 - r = \\sqrt{392} \\).\n   - Simplify \\( \\sqrt{392} \\): \\( \\sqrt{392} = \\sqrt{4 \\times 98} = 2\\sqrt{98} = 2 \\times 7\\sqrt{2} = 14\\sqrt{2} \\).\n   - So, \\( 14 - r = 14\\sqrt{2} \\).\n\n7. **Isolate \\( r \\):**\n   - \\( r = 14 - 14\\sqrt{2} \\).\n\n8. **Express the answer as a common fraction:**\n   - The radius of the smaller semicircle is \\( 14(1 - \\sqrt{2}) \\).\n\nTherefore, the radius of the smaller semicircle is \\(\\boxed{14(1 - \\sqrt{2})}\\).",
+  "boxed_answers": [
+    "14(1 - \\sqrt{2})"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.53797221183777,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14(1 - \\sqrt{2})",
+    "predicted_normalized": "14(1 - \\sqrt{2})",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 271,
+  "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+  "predicted_answer": "Let's solve the problem step-by-step to compute \\( 997^{-1} \\mod 1000 \\).\n\nFirst, we need to find the multiplicative inverse of 997 modulo 1000. We are looking for an integer \\( x \\) such that:\n\\[\n997 \\cdot x \\equiv 1 \\mod 1000\n\\]\n\nThis requires us to solve the following congruence:\n\\[\n997x \\equiv 1 \\mod 1000\n\\]\n\nWe will use the Extended Euclidean Algorithm to find \\( x \\).\n\n1. **Apply the Euclidean Algorithm** to find the greatest common divisor (gcd) of 997 and 1000:\n\\[\n\\begin{align*}\n1000 & = 997 \\cdot 1 + 3 \\\\\n997 & = 3 \\cdot 332 + 1 \\\\\n3 & = 3 \\cdot 1 + 0 \\\\\n\\end{align*}\n\\]\nThe gcd of 997 and 1000 is 1, which means 997 and 1000 are coprime, and thus 997 has an inverse modulo 1000.\n\n2. **Use the Extended Euclidean Algorithm** to express 1 as a linear combination of 997 and 1000:\n\\[\n\\begin{align*}\n1 & = 997 - 332 \\cdot 3 \\\\\n3 & = 1000 - 997 \\\\\n\\Rightarrow 1 & = 997 - 332 \\cdot (1000 - 997) \\\\\n1 & = 997 - 332 \\cdot 1000 + 332 \\cdot 997 \\\\\n1 & = 997 (1 + 332) - 332 \\cdot 1000 \\\\\n1 & = 997 \\cdot 333 - 332 \\cdot 1000\n\\end{align*}\n\\]\n\nFrom this equation, we see that:\n\\[\n997 \\cdot 333 \\equiv 1 \\mod 1000\n\\]\n\nTherefore, the modular inverse of 997 modulo 1000 is:\n\\[\n\\boxed{333}\n\\]",
+  "boxed_answer": "333",
+  "ground_truth": "333",
+  "correct": true,
+  "latency_seconds": 22.323034048080444,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 436,
+  "dataset": "math500",
+  "question": "$n$ fair 6-sided dice are simultaneously rolled. The probability that exactly two of them show a number other than 1 is $\\frac{25}{216}$. Find $n$.",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.To solve this problem, we need to use the concept of binomial probability.\n\nLet's denote the number of dice as $n$. The probability that a single die shows a number other than 1 is $\\frac{5}{6}$. We want to find the probability that exactly two dice show a number other than 1.\n\nThe probability that exactly two dice show a number other than 1 can be calculated using the binomial distribution:\n\nP(X = 2) = C(n, 2) \\* (5/6)^2 \\* (1/6)^(n-2)\n\nWe are given that this probability is equal to $\\frac{25}{216}$. So, we can set up the equation:\n\nC(n, 2) \\* (5/6)^2 \\* (1/6)^(n-2) = 25/216\n\nStep 1: Simplify the binomial coefficient: C(n, 2) = n! / (2!(n-2)!) = (n * (n-1)) / 2\n\nStep 2: Substitute the binomial coefficient into the equation:\n\n(n * (n-1)) / 2 \\* (5/6)^2 \\* (1/6)^(n-2) = 25/216\n\nStep 3: Simplify the equation:\n\n(n * (n-1)) / 2 \\* (25/36) \\* (1/6)^(n-2) = 25/216\n\nStep 4: Multiply both sides by 2 to eliminate the fraction:\n\nn * (n-1) \\* (25/36) \\* (1/6)^(n-2) = 25/108\n\nStep 5: Multiply both sides by 36 and divide both sides by 25:\n\nn * (n-1) \\* (1/6)^(n-2) = 36/108 = 1/3\n\nStep 6: Try different values of n to satisfy the equation. We can start with n = 3:\n\n3 * (3-1) \\* (1/6)^(3-2) = 3 * 2 * 1/6 = 1/3\n\nYes, n = 3 satisfies the equation.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "$\\left(\\frac{",
+    "---",
+    "49 *",
+    "---"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 165.61833548545837,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

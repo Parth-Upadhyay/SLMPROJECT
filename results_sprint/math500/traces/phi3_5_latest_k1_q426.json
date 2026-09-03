@@ -1,0 +1,25 @@
+{
+  "sample_id": 426,
+  "dataset": "math500",
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "ground_truth": "6\\sqrt{2}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Find the side length of the equilateral triangle.\n\nThe area of an equilateral triangle is given by the formula: Area = (s^2 * sqrt(3))/4, where s is the side length.\n\nWe know the area is $16\\sqrt{3}$ square centimeters, so we can set up the equation:\n\n(s^2 * sqrt(3))/4 = 16\u221a3\n\nSolving for s, we get:\n\ns^2 = (16\u221a3 * 4) / \u221a3\ns^2 = 64\ns = 8 cm\n\nStep 2: Find the perimeter of the equilateral triangle.\n\nThe perimeter of an equilateral triangle is given by the formula: Perimeter = 3s\n\nSo, the perimeter of the triangle is: 3 * 8 = 24 cm\n\nStep 3: Find the side length of the square.\n\nSince the square and the triangle have equal perimeters, the perimeter of the square is also 24 cm.\n\nThe perimeter of a square is given by the formula: Perimeter = 4s, where s is the side length.\n\nSo, the side length of the square is: 24 / 4 = 6 cm\n\nStep 4: Find the diagonal of the square.\n\nThe diagonal of a square is given by the formula: Diagonal = s * sqrt(2)\n\nSo, the diagonal of the square is: 6 * sqrt(2) = 6\u221a2 cm\n\nThe answer is \\boxed{6\u221a2} cm.",
+  "boxed_answers": [
+    "6\u221a2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.75407576560974,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6\u221a2",
+    "predicted_normalized": "6\\sqrt{2}",
+    "gt_normalized": "6\\sqrt{2}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 328,
+  "dataset": "gsm8k",
+  "question": "The cell-phone recharges at the rate of 1 percentage-point of charge per 3 minutes. Now, the phone is at 60% charged. How long will it take to fully charge, in hours?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step-by-step:\n\n1. The phone needs to go from 60% to 100% charged, which means it needs to increase by 40 percentage points (100% - 60%).\n\n2. The phone recharges at the rate of 1 percentage-point per 3 minutes. Therefore, to increase by 40 percentage points, it will take:\n\\[ 40 \\text{ percentage points} \\times 3 \\text{ minutes per percentage point} = 120 \\text{ minutes} \\]\n\n3. Convert 120 minutes into hours:\n\\[ 120 \\text{ minutes} \\div 60 \\text{ minutes per hour} = 2 \\text{ hours} \\]\n\nThus, it will take 2 hours to fully charge the phone from 60%.\n\nThe answer is \\boxed{2} hours.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.831151723861694,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

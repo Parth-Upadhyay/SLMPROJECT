@@ -1,0 +1,24 @@
+{
+  "sample_id": 25,
+  "dataset": "gsm8k",
+  "question": "Marie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 each, 4 apples that cost $1.50 each, and some boxes of pizza. Marie paid a total of $50. How many boxes of pizza did Marie order if each box costs $8.50?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the total cost step by step and solve for the number of boxes of pizza Marie ordered.\n\n1. Calculate the cost of the chicken meal:\n   \\[\n   \\text{Chicken meal cost} = \\$12\n   \\]\n\n2. Calculate the cost of the 5 packs of milk:\n   \\[\n   \\text{Milk cost} = 5 \\times \\$3 = \\$15\n   \\]\n\n3. Calculate the cost of the 4 apples:\n   \\[\n   \\text{Apple cost} = 4 \\times \\$1.50 = 4 \\times 1.5 = \\$6\n   \\]\n\n4. Let \\( x \\) be the number of boxes of pizza. Each box costs $8.50, so the total cost for the pizza is:\n   \\[\n   \\text{Pizza cost} = x \\times \\$8.50\n   \\]\n\n5. The total amount Marie paid is $50. Therefore, we can set up the following equation:\n   \\[\n   12 + 15 + 6 + 8.50x = 50\n   \\]\n\n6. Combine the known costs:\n   \\[\n   33 + 8.50x = 50\n   \\]\n\n7. Subtract 33 from both sides to isolate the term with \\( x \\):\n   \\[\n   8.50x = 50 - 33\n   \\]\n   \\[\n   8.50x = 17\n   \\]\n\n8. Divide both sides by 8.50 to solve for \\( x \\):\n   \\[\n   x = \\frac{17}{8.50}\n   \\]\n   \\[\n   x = 2\n   \\]\n\nMarie ordered \\(\\boxed{2}\\) boxes of pizza.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.786864757537842,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

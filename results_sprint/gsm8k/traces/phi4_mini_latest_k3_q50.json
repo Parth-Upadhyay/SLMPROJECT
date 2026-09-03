@@ -1,0 +1,25 @@
+{
+  "sample_id": 50,
+  "dataset": "gsm8k",
+  "question": "Lloyd has an egg farm. His chickens produce 252 eggs per day and he sells them for $2 per dozen. How much does Lloyd make on eggs per week?",
+  "ground_truth": "294",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution:\n\nStep 1: Find the number of dozens produced per day.\nThere are 12 eggs in a dozen, so divide the total number of eggs produced per day by 12.\n252 eggs per day \u00f7 12 = 21 dozens per day\n\nStep 2: Calculate the daily revenue.\nLloyd sells each dozen for $2, so multiply the number of dozens by $2.\n21 dozens per day \u00d7 $2 per dozen = $42 per day\n\nStep 3: Calculate the weekly revenue.\nThere are 7 days in a week, so multiply the daily revenue by 7.\n$42 per day \u00d7 7 days per week = $294 per week\n\nThe answer is \\boxed{294}",
+  "boxed_answers": [
+    "294",
+    "294"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.314152002334595,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "294",
+    "ground_truth_clean": "294"
+  },
+  "error": null
+}

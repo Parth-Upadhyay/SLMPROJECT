@@ -1,0 +1,25 @@
+{
+  "sample_id": 267,
+  "dataset": "math500",
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "ground_truth": "180^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the sum of the measures of angles J and H.\nStep 1: Since HO and JN are tangent to the circle at O and N, respectively, we know that angle J and angle H are both right angles (90 degrees).\nStep 2: The sum of the measures of angles J and H is 90 + 90 = 180 degrees.\n\nThe answer is \\boxed{180}",
+  "boxed_answers": [
+    "180"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 4.692222595214844,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "180",
+    "predicted_normalized": "180",
+    "gt_normalized": "180"
+  },
+  "error": null
+}

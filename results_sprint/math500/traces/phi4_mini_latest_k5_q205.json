@@ -1,0 +1,20 @@
+{
+  "sample_id": 205,
+  "question": "Let $\\mathbf{A}$ be a matrix such that\n\\[\\mathbf{A} \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix} \\quad \\text{and} \\quad \\mathbf{A} \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix}.\\]Find $\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.$",
+  "predicted_answer": "To solve this problem, we will utilize the given matrix equations and linear combinations to find \\(\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}\\).\n\nGiven:\n\\[\n\\mathbf{A} \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix} \\quad \\text{and} \\quad \\mathbf{A} \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix}.\n\\]\n\nLet's denote:\n\\[\n\\mathbf{v}_1 = \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix}, \\quad \\mathbf{v}_2 = \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{u}_1 = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix}, \\quad \\mathbf{u}_2 = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix}.\n\\]\n\nWe need to express \\(\\mathbf{v}_3 = \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}\\) as a linear combination of \\(\\mathbf{v}_1\\) and \\(\\mathbf{v}_2\\):\n\\[\n\\mathbf{v}_3 = a\\mathbf{v}_1 + b\\mathbf{v}_2.\n\\]\n\nThis yields the system of equations:\n\\[\na \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix} + b \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.\n\\]\n\nBreaking it down component-wise, we get:\n\\[\n3a - 5b = -13,\n\\]\n\\[\na + 2b = 3,\n\\]\n\\[\n2b = 4.\n\\]\n\nFrom the third equation, we can solve for \\(b\\):\n\\[\n2b = 4 \\implies b = 2.\n\\]\n\nSubstituting \\(b = 2\\) into the second equation:\n\\[\na + 2(2) = 3 \\implies a + 4 = 3 \\implies a = -1.\n\\]\n\nThus, \\(\\mathbf{v}_3 = -1 \\mathbf{v}_1 + 2 \\mathbf{v}_2\\).\n\nNow using the linearity of matrix multiplication:\n\\[\n\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix} = \\mathbf{A}(-1 \\mathbf{v}_1 + 2 \\mathbf{v}_2) = -\\mathbf{A} \\mathbf{v}_1 + 2 \\mathbf{A} \\mathbf{v}_2.\n\\]\n\nSubstituting the given values of \\(\\mathbf{A}\\mathbf{v}_1\\) and \\(\\mathbf{A}\\mathbf{v}_2\\):\n\\[\n-\\mathbf{A} \\mathbf{v}_1 = -\\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ -4 \\\\ 3 \\end{pmatrix},\n\\]\n\\[\n2 \\mathbf{A} \\mathbf{v}_2 = 2 \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -10 \\\\ -10 \\end{pmatrix}.\n\\]\n\nAdding these results together:\n\\[\n\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ -4 \\\\ 3 \\end{pmatrix} + \\begin{pmatrix} 0 \\\\ -10 \\\\ -10 \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}.\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}}.\n\\]",
+  "ground_truth": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}",
+    "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}"
+  ],
+  "latency_seconds": 104.0247528553009
+}

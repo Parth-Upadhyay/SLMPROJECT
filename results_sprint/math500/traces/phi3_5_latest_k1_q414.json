@@ -1,0 +1,25 @@
+{
+  "sample_id": 414,
+  "dataset": "math500",
+  "question": "What is the sum of the values of $a$ that satisfy the equation $$(3)5^2-4(5-a)^2 \\div 3=63?$$",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this equation, we will follow these steps:\n\nStep 1: Simplify the equation\n$$(3)(5^2) - \\frac{4(5-a)^2}{3} = 63$$\n\nStep 2: Multiply through by 3 to eliminate the fraction\n$$3(25) - 4(5-a)^2 = 189$$\n\nStep 3: Simplify further\n$$75 - 4(5-a)^2 = 189$$\n\nStep 4: Isolate the term with the variable\n$$-4(5-a)^2 = 189 - 75$$\n$$-4(5-a)^2 = 114$$\n\nStep 5: Divide both sides by -4\n$$(5-a)^2 = -\\frac{114}{4}$$\n$$(5-a)^2 = -\\frac{57}{2}$$\n\nSince the left side of the equation is a square, it must be non-negative. However, the right side is negative, which means there are no real solutions for this equation.\n\nThe answer is \\boxed{\\text{No real solutions}}.\n\n\n",
+  "boxed_answers": [
+    "\\text{No real solutions}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.15154480934143,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\text{No real solutions}",
+    "predicted_normalized": "\\text{No real solutions}",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

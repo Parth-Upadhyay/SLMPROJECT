@@ -1,0 +1,25 @@
+{
+  "sample_id": 348,
+  "dataset": "math500",
+  "question": "Compute $\\dbinom{31}{28}$.",
+  "ground_truth": "4495",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: We can use the formula for combinations: C(n, k) = n! / (k!(n-k)!).\nStep 2: In this case, n = 31 and k = 28.\nStep 3: Plug in the values: C(31, 28) = 31! / (28!(31-28)!)\nStep 4: Simplify the expression: C(31, 28) = 31! / (28!3!)\nStep 5: Use the property of factorials: n! = n * (n-1) * ... * 1\nStep 6: Simplify the expression further: C(31, 28) = (31 * 30 * 29) / (3 * 2 * 1)\nStep 7: Calculate the numerator: 31 * 30 * 29 = 26970\nStep 8: Calculate the denominator: 3 * 2 * 1 = 6\nStep 9: Divide the numerator by the denominator: 26970 / 6 = 4495\n\nThe answer is \\boxed{4495}",
+  "boxed_answers": [
+    "4495"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.837306261062622,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "4495",
+    "predicted_normalized": "4495",
+    "gt_normalized": "4495"
+  },
+  "error": null
+}

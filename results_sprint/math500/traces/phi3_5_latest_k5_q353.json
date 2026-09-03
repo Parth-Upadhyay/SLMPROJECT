@@ -1,0 +1,29 @@
+{
+  "sample_id": 353,
+  "dataset": "math500",
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "ground_truth": "480",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nWe can solve this problem by considering the following steps:\n\nStep 1: Arrange the non-math books first. There are 4 non-math books, and they can be arranged in 4! ways.\n\nStep 2: Place the two math books into the arrangement created in Step 1. We have 5 possible positions for the two math books (before the first book, between the books, and after the last book). Since we don't want the math books to be next to each other, we must choose 2 out of these 5 positions to place the math books. This can be done in C(5, 2) ways.\n\nStep 3: Within these chosen positions, we can arrange the math books in 2! ways as they are distinct.\n\nNow, we multiply the results from all steps:\n\n(4! ways for the non-math books) * (C(5, 2) ways to choose positions for the math books) * (2! ways to arrange the math books within these positions)\n\nCalculations:\n\nStep 1: 4! = 24\nStep 2: C(5, 2) = 5! / (2! * (5-2)!) = 10\nStep 3: 2! = 2\n\nFinal result: 24 * 10 * 2 = 480\n\nThe answer is \\boxed{480}\n",
+  "boxed_answers": [
+    "480",
+    "720",
+    "240",
+    "480",
+    "480"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 118.15989518165588,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "480",
+    "predicted_normalized": "480",
+    "gt_normalized": "480"
+  },
+  "error": null
+}

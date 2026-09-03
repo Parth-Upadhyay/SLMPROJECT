@@ -1,0 +1,24 @@
+{
+  "sample_id": 37,
+  "dataset": "gsm8k",
+  "question": "John plans to sell all his toys and use the money to buy video games. He has 13 lego sets and he sells them for $15 each. He ends up buying 8 video games for $20 each and has $5 left. How many lego sets does he still have?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Calculate the total amount of money John earns from selling the lego sets.\n   - John sells 13 lego sets for $15 each.\n   - Total money earned = 13 * $15 = $195.\n\n2. Calculate the total amount of money John spends on video games.\n   - John buys 8 video games for $20 each.\n   - Total money spent on video games = 8 * $20 = $160.\n\n3. Determine how much money John has left after buying the video games.\n   - John has $5 left after buying the video games.\n\n4. Calculate the total amount of money John had initially.\n   - Total money initially = Money spent on video games + Money left\n   - Total money initially = $160 + $5 = $165.\n\n5. Determine how much money John earned from selling the lego sets.\n   - Total money earned from lego sets = Total money initially - Money left after buying video games\n   - Total money earned from lego sets = $165 - $5 = $160.\n\n6. Calculate how many lego sets John sold.\n   - Each lego set sells for $15.\n   - Number of lego sets sold = Total money earned from lego sets / Price per lego set\n   - Number of lego sets sold = $160 / $15 \u2248 10.67 (Since John can't sell a fraction of a lego set, we round down to 10).\n\n7. Determine how many lego sets John still has.\n   - John initially had 13 lego sets.\n   - Number of lego sets still with John = Initial number of lego sets - Number of lego sets sold\n   - Number of lego sets still with John = 13 - 10 = 3.\n\nTherefore, John still has \\boxed{3} lego sets.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.289247274398804,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

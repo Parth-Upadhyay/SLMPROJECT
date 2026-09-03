@@ -1,0 +1,26 @@
+{
+  "sample_id": 18,
+  "dataset": "math500",
+  "question": "$\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. What is the number of degrees represented by $x$?\n\n[asy]\ndraw((0,0)--(10,0));\ndraw((0,3)--(10,3));\ndraw((2,3)--(8,0));\ndraw((2,3)--(4,0));\nlabel(\"$A$\",(2,3),N);\nlabel(\"$B$\",(4,0),S);\nlabel(\"$C$\",(8,0),S);\nlabel(\"$124^{\\circ}$\",(2,3),SW);\nlabel(\"$x^{\\circ}$\",(4.5,3),S);\n[/asy]",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given that $\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. This means that $\\triangle ABC$ is an isosceles triangle.\n\nStep 1: We know that the sum of the interior angles of a triangle is $180^{\\circ}$.\n\nStep 2: Since $\\triangle ABC$ is an isosceles triangle, the base angles are congruent.\n\nStep 3: Let $y$ represent the measure of each base angle. Then the vertex angle is $180 - 2y$.\n\nStep 4: We are given that the vertex angle is equal to $124^{\\circ}$.\n\nStep 5: We can set up the equation: $180 - 2y = 124$\n\nStep 6: Solve for $y$: $2y = 180 - 124$ \n$2y = 56$ \n$y = 56/2$ \n$y = 28$\n\nStep 7: We are asked to find the measure of the vertex angle, which is $180 - 2y$. \n\nStep 8: Substitute the value of $y$: $180 - 2(28) = 180 - 56$ \n$= 180 - 56 = 124$\n\nStep 9: The measure of the vertex angle is $124^{\\circ}$.\n\nStep 10: Since the base angles are congruent, the measure of each base angle is $28^{\\circ}$.\n\nStep 11: Therefore, the measure of the angle represented by $x$ is $28^{\\circ}$.\n\nThe answer is \\boxed{28}.",
+  "boxed_answers": [
+    "28",
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 39.231834411621094,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 451,
+  "dataset": "math500",
+  "question": "On a particular map, $3$ inches on the map equates to $10$ miles in real life. If you know that the real life distance between two buildings on the map is $53.25$ miles, what would the distance between the buildings be (in inches) on the map, expressed as a fraction?",
+  "ground_truth": "\\frac{639}{40}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to set up a proportion because we have two ratios that are equivalent: the ratio of inches on the map to miles in real life, and the ratio of inches on the map to the real-life distance between the buildings.\n\nLet's denote the unknown distance on the map as \\( x \\) inches. We can write the proportion as follows:\n\n\\[\n\\frac{3 \\text{ inches}}{10 \\text{ miles}} = \\frac{x \\text{ inches}}{53.25 \\text{ miles}}\n\\]\n\nNow we can solve for \\( x \\) by cross-multiplying:\n\n\\[\n3 \\text{ inches} \\times 53.25 \\text{ miles} = 10 \\text{ miles} \\times x \\text{ inches}\n\\]\n\n\\[\n159.75 \\text{ inch-miles} = 10x \\text{ inch-miles}\n\\]\n\nNow we divide both sides by 10 to solve for \\( x \\):\n\n\\[\nx = \\frac{159.75}{10}\n\\]\n\n\\[\nx = 15.975 \\text{ inches}\n\\]\n\nSince we want to express the answer as a fraction, we can write 15.975 as a fraction. To convert the decimal to a fraction, we can write it as 15975/1000 and then simplify the fraction by dividing both the numerator and the denominator by 25:\n\n\\[\nx = \\frac{15975}{1000} = \\frac{639}{40}\n\\]\n\nSo the distance between the buildings on the map, expressed as a fraction, is \\boxed{\\frac{639}{40}} inches.",
+  "boxed_answers": [
+    "\\frac{639}{40}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.398523330688477,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{639}{40}",
+    "predicted_normalized": "\\frac{639}{40}",
+    "gt_normalized": "\\frac{639}{40}"
+  },
+  "error": null
+}

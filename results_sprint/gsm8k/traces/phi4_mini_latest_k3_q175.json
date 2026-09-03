@@ -1,0 +1,25 @@
+{
+  "sample_id": 175,
+  "dataset": "gsm8k",
+  "question": "Juan and his brother Carlos are selling lemonade. For each gallon they make it costs $3 for lemons and $2 for sugar. They sell each glass for $0.50 and get 20 glasses per gallon. If they made $25 in profit, how much did they spend on lemons?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\n1. Define the variables:\n   - Let \\( G \\) be the number of gallons of lemonade they made.\n   - The cost per gallon for lemons is $3.\n   - The cost per gallon for sugar is $2.\n   - The selling price per glass is $0.50.\n   - Each gallon yields 20 glasses.\n   - They made $25 in profit.\n\n2. Calculate the total revenue:\n   - Since each gallon yields 20 glasses, the total number of glasses sold is \\( 20G \\).\n   - The total revenue from selling lemonade is \\( 0.50 \\times 20G = 10G \\).\n\n3. Calculate the total cost per gallon:\n   - The total cost per gallon for lemons is $3.\n   - The total cost per gallon for sugar is $2.\n   - Therefore, the total cost per gallon is \\( 3 + 2 = 5 \\) dollars.\n\n4. Express the total profit:\n   - Total revenue - Total cost = Total profit.\n   - We know their total profit is $25.\n   - So, \\( 10G - 5G = 25 \\).\n\n5. Solve for \\( G \\):\n   - Simplify the equation: \\( 5G = 25 \\).\n   - Divide both sides by 5: \\( G = 5 \\).\n\n6. Calculate the total cost for lemons:\n   - Since each gallon costs $3 for lemons and they made 5 gallons, the total cost for lemons is \\( 3 \\times 5 = 15 \\) dollars.\n\nTherefore, the total amount they spent on lemons is \\(\\boxed{15}\\) dollars.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.15871238708496,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

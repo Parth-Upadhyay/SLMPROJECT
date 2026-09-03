@@ -1,0 +1,25 @@
+{
+  "sample_id": 15,
+  "dataset": "math500",
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "ground_truth": "6 - 5i",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the complex number $w$ after rotating $z$ counter-clockwise by $\\frac{\\pi}{4}$ around $c$, we can use the formula for rotating a complex number:\n\n$$w = z \\cdot c^{-1} \\cdot e^{i\\theta}$$\n\nwhere $\\theta$ is the angle of rotation (in this case, $\\frac{\\pi}{4}$) and $c^{-1}$ is the multiplicative inverse of $c$.\n\nFirst, let's find the multiplicative inverse of $c$:\n\n$$c = 2 - 3i$$\n\nThe magnitude of $c$ is:\n\n$$|c| = \\sqrt{2^2 + (-3)^2} = \\sqrt{13}$$\n\nThe angle $\\theta_c$ (in radians) is:\n\n$$\\theta_c = \\arctan\\left(\\frac{-3}{2}\\right)$$\n\nNow, we can find the multiplicative inverse of $c$:\n\n$$c^{-1} = \\frac{1}{\\sqrt{13}} \\cdot \\frac{2}{2} + \\frac{3}{2}i = \\frac{1}{\\sqrt{13}} \\cdot (2 - 3i)$$\n\nNext, we can find the exponential term:\n\n$$e^{i\\theta} = e^{i\\frac{\\pi}{4}} = \\cos\\left(\\frac{\\pi}{4}\\right) + i\\sin\\left(\\frac{\\pi}{4}\\right) = \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}i$$\n\nNow, we can find $w$:\n\n$$w = z \\cdot c^{-1} \\cdot e^{i\\theta}$$\n\n$$w = (2 + \\sqrt{2} - (3 + 3\\sqrt{2})i) \\cdot \\left(\\frac{1}{\\sqrt{13}} \\cdot (2 - 3i)\\right) \\cdot \\left(\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}i\\right)$$\n\nMultiplying the terms:\n\n$$w = \\frac{1}{\\sqrt{26}} \\cdot (4 + 2\\sqrt{2} - \\frac{6}{\\sqrt{2}} - 3\\sqrt{2}i + \\frac{6}{\\sqrt{2}} + 3\\sqrt{2}i - \\frac{9}{\\sqrt{2}}i - 9i + \\frac{9i}{\\sqrt{2}} + \\frac{9i^2}{\\sqrt{2}})$$\n\nSimplifying the expression:\n\n$$w = \\frac{1}{\\sqrt{26}} \\cdot (4 + 2\\sqrt{2} - \\frac{9}{\\sqrt{2}}i - 9i - 9i + \\frac{9i^2}{\\sqrt{2}})$$\n\nSince $i^2 = -1$, we have:\n\n$$w = \\frac{1}{\\sqrt{26}} \\cdot (4 + 2\\sqrt{2} - \\frac{9}{\\sqrt{2}}i - 9i + 9i - 9)$$\n\n$$w = \\frac{1}{\\sqrt{26}} \\cdot (4 - 5 + 2\\sqrt{2} - \\frac{18}{\\sqrt{2}}i)$$\n\n$$w = \\frac{1}{\\sqrt{26}} \\cdot (-\\frac{1}{2} + 2\\sqrt{2} - \\frac{18}{\\sqrt{2}}i)$$\n\n$$w = \\frac{-1}{2\\sqrt{26}} + \\frac{4\\sqrt{2}}{\\sqrt{26}} - \\frac{18}{\\sqrt{52}}i$$\n\n$$w = \\frac{-1}{2\\sqrt{13}} + \\frac{4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i$$\n\n$$w = \\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i$$\n\nThe final answer is:\n\n$$\\boxed{\\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i}$$\n\nThe answer is: \\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i.",
+  "boxed_answers": [
+    "\\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 72.21066117286682,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i",
+    "predicted_normalized": "\\frac{-1 + 4\\sqrt{2}}{2\\sqrt{13}} - \\frac{9}{\\sqrt{2}}i",
+    "gt_normalized": "6 - 5i"
+  },
+  "error": null
+}

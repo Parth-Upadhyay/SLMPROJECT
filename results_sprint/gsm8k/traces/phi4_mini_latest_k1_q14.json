@@ -1,0 +1,24 @@
+{
+  "sample_id": 14,
+  "dataset": "gsm8k",
+  "question": "In a dance class of 20 students, 20% enrolled in contemporary dance, 25% of the remaining enrolled in jazz dance, and the rest enrolled in hip-hop dance. What percentage of the entire students enrolled in hip-hop dance?",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step:\n\n1. Calculate the number of students enrolled in contemporary dance:\n   - 20% of 20 students = 0.20 * 20 = 4 students\n\n2. Calculate the number of students remaining after contemporary dance enrollment:\n   - Total students - Contemporary dance students = 20 - 4 = 16 students\n\n3. Calculate the number of students enrolled in jazz dance:\n   - 25% of the remaining 16 students = 0.25 * 16 = 4 students\n\n4. Calculate the number of students remaining after jazz dance enrollment:\n   - Remaining students - Jazz dance students = 16 - 4 = 12 students\n\n5. The remaining students enrolled in hip-hop dance:\n   - Number of students enrolled in hip-hop dance = 12 students\n\n6. Calculate the percentage of the entire students enrolled in hip-hop dance:\n   - Percentage = (Number of hip-hop students / Total students) * 100\n   - Percentage = (12 / 20) * 100 = 0.6 * 100 = 60%\n\nThe answer is \\boxed{60\\%}",
+  "boxed_answers": [
+    "60\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.247936010360718,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "60",
+    "ground_truth_clean": "60"
+  },
+  "error": null
+}

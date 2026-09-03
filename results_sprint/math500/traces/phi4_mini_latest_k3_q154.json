@@ -1,0 +1,21 @@
+{
+  "sample_id": 154,
+  "question": "A gecko is in a room that is 12 feet long, 10 feet wide and 8 feet tall. The gecko is currently on a side wall ($10^{\\prime}$ by $8^{\\prime}$), one foot from the ceiling and one foot from the back wall ($12^{\\prime}$ by $8^{\\prime}$). The gecko spots a fly on the opposite side wall, one foot from the floor and one foot from the front wall. What is the length of the shortest path the gecko can take to reach the fly assuming that it does not jump and can only walk across the ceiling and the walls? Express your answer in simplest radical form.",
+  "predicted_answer": "To solve this problem, let's first visualize the room as a rectangular prism. We are given the dimensions of the room as 12 feet long, 10 feet wide, and 8 feet tall. The gecko starts on a side wall, 1 foot from the ceiling and 1 foot from the back wall. It spots a fly on the opposite side wall, 1 foot from the floor and 1 foot from the front wall.\n\n1. Identify the starting and ending positions of the gecko and the fly in a three-dimensional coordinate system:\n   - Gecko's initial position: (1, 1, 7) (1 foot from the ceiling, 1 foot from the back wall, 8 feet tall)\n   - Fly's position: (11, 9, 1) (11 feet from the back wall, 9 feet from the front wall, 1 foot from the floor)\n\n2. Since the gecko can walk across the ceiling and walls, consider it traveling along the surfaces of the room. The shortest path can be found by unfolding the room into a 2D plane.\n\nLet's unfold the room into a 2D net. The room can be unfolded into several possible configurations; let's choose a configuration that simplifies our calculations:\n\n- One way to unfold the room is to lay it out as follows:\n\n```\n  _______________________\n |                     | 12 feet (length)\n |_____________________| \n |                     | \n |                     | 10 feet (width)\n |____________________| \n |                     | 8 feet (height)\n |____________________| \n |                     | \n |                     | 8 feet (height)\n |____________________| \n |                     | \n |____________________| \n |                     | 8 feet (height)\n |____________________| \n```\n\nIn this configuration, let's consider the shortest path from (1, 1, 7) to (11, 9, 1):\n\n- Unfold to a 2D coordinate system:\n  - Geckos' path: from (1, 7) to (11, 10 + 9)\n\nUsing the distance formula in 2D space:\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nPlugging in the coordinates:\n\\[ d = \\sqrt{(11 - 1)^2 + (10 + 9 - 7)^2} = \\sqrt{10^2 + 12^2} = \\sqrt{100 + 144} = \\sqrt{244} = 2\\sqrt{61} \\]\n\nThus, the shortest path the gecko can take is:\n\\[ \\boxed{2\\sqrt{61}} \\]\nWait, let me double check this.The problem involves finding the shortest path the gecko can take along the surfaces of a rectangular room. Let's unfold the room and visualize the shortest path in a 2D plane.\n\n1. Identify the starting and ending positions of the gecko and the fly in a 2D plane after unfolding the room:\n   - Gecko's initial position: (1, 7)\n   - Fly's position: (11, 19)\n\n2. Calculate the distance between these two points in the unfolded 2D plane using the distance formula:\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nPlugging in the coordinates:\n\\[ d = \\sqrt{(11 - 1)^2 + (19 - 7)^2} = \\sqrt{10^2 + 12^2} = \\sqrt{100 + 144} = \\sqrt{244} = 2\\sqrt{61} \\]\n\nThus, the shortest path the gecko can take is:\n\\[ \\boxed{2\\sqrt{61}} \\]",
+  "ground_truth": "2\\sqrt{113}",
+  "correct": true,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2\\sqrt{61}",
+    "6\\sqrt{10}",
+    "8\\sqrt{2}"
+  ],
+  "latency_seconds": 102.46705937385559
+}

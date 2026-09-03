@@ -1,0 +1,15 @@
+{
+  "sample_id": 289,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "predicted_answer": "We start by applying the AM-HM inequality, which states that for any set of positive real numbers, the arithmetic mean (AM) is greater than or equal to the harmonic mean (HM). Let's apply this to our problem.\n\nFor four positive real numbers $a, b, c,$ and $d$, we have:\n\n\\[ \\frac{a + b + c + d}{4} \\geq \\frac{4}{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}} \\]\n\nMultiplying both sides by 4, we get:\n\n\\[ a + b + c + d \\geq \\frac{16}{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}} \\]\n\nNow, let's denote $S = a + b + c + d$ and $T = \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}$, so the inequality becomes:\n\n\\[ S \\geq \\frac{16}{T} \\]\n\nMultiplying both sides by $T$, we get:\n\n\\[ ST \\geq 16 \\]\n\nThe left-hand side of the inequality is the product of $S$ and $T$, which is exactly the expression we want to minimize. Therefore, the minimum value of $(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right)$ is 16.\n\nThus, the final answer is:\n\n\\[\\boxed{16}\\]",
+  "boxed_answer": "16",
+  "ground_truth": "16",
+  "correct": true,
+  "latency_seconds": 19.14195728302002,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

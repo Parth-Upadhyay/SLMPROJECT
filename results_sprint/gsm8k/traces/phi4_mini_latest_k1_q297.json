@@ -1,0 +1,24 @@
+{
+  "sample_id": 297,
+  "dataset": "gsm8k",
+  "question": "Sam sells bread. He has a target of selling 120 crates of bread in a week. One week he was closed on Monday and Friday. Over the weekend he sold 20 crates. On Tuesday he sold 15 crates, on Wednesday 12 crates, and Thursday 18 crates. By how many crates was Sam off from his target for the week?",
+  "ground_truth": "55",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how many crates Sam was off from his target for the week, we need to calculate the total number of crates he sold and compare it to his target of 120 crates.\n\nFirst, let's sum up the crates sold each day:\n\n- Tuesday: 15 crates\n- Wednesday: 12 crates\n- Thursday: 18 crates\n- Over the weekend: 20 crates\n\nNow, let's add these amounts together:\n\n15 (Tuesday) + 12 (Wednesday) + 18 (Thursday) + 20 (Weekend) = 65 crates\n\nSam's target was to sell 120 crates in the week. To find out how many crates he was off from his target, we subtract the total number of crates he sold from his target:\n\n120 (target) - 65 (sold) = 55 crates\n\nSam was off from his target by 55 crates.\n\nThe answer is \\boxed{55}.",
+  "boxed_answers": [
+    "55"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.8884117603302,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "55",
+    "ground_truth_clean": "55"
+  },
+  "error": null
+}

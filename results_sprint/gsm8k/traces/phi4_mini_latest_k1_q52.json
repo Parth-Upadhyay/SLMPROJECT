@@ -1,0 +1,24 @@
+{
+  "sample_id": 52,
+  "dataset": "gsm8k",
+  "question": "Uriah's book bag is getting too heavy for him. He needs to remove 15 pounds from it. His comic books weigh 1/4 pound each and his toys weigh 1/2 pound each. If he removes 30 comic books, how many toys does he need to remove?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many toys Uriah needs to remove to achieve a total weight reduction of 15 pounds after removing 30 comic books.\n\nFirst, let's calculate the total weight of the 30 comic books:\n- Each comic book weighs 1/4 pound.\n- Total weight of 30 comic books = 30 * (1/4) = 30/4 = 7.5 pounds.\n\nNext, we need to find out how many toys Uriah needs to remove to make up the remaining weight reduction needed to reach 15 pounds:\n- Total weight reduction needed = 15 pounds.\n- Weight reduction already achieved by removing comic books = 7.5 pounds.\n- Remaining weight reduction needed = 15 - 7.5 = 7.5 pounds.\n\nEach toy weighs 1/2 pound. Let \\( x \\) be the number of toys Uriah needs to remove:\n- Total weight of \\( x \\) toys = \\( x \\) * (1/2) = 7.5 pounds.\n\nSet up the equation and solve for \\( x \\):\n\\[ x \\cdot \\frac{1}{2} = 7.5 \\]\nMultiply both sides by 2 to isolate \\( x \\):\n\\[ x = 7.5 \\cdot 2 \\]\n\\[ x = 15 \\]\n\nTherefore, Uriah needs to remove 15 toys to achieve the total weight reduction of 15 pounds.\n\nThe answer is \\(\\boxed{15}\\).",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.14089274406433,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

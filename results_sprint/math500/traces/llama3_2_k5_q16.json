@@ -1,0 +1,26 @@
+{
+  "sample_id": 16,
+  "dataset": "math500",
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "ground_truth": "-50",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "This problem is known as the \"alternating series\" problem, and the solution is a well-known result in mathematics.\n\nThe sum of the series can be rewritten as:\n\n$(1-2)+(3-4)+(5-6)+\\dots+(99-100)$\n\nNotice that each pair of terms cancels out, leaving only the first and last terms.\n\n$1-2= -1$\n$3-4= -1$\n$5-6= -1$\n...\n$99-100= -1$\n\nThere are 50 pairs of terms, so the sum of the series is:\n\n$-1 \\times 50 = -50$\n\nThe answer is \\boxed{-50}.",
+  "boxed_answers": [
+    "-50",
+    "-50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 11.83616828918457,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-50",
+    "predicted_normalized": "-50",
+    "gt_normalized": "-50"
+  },
+  "error": null
+}

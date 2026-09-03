@@ -1,0 +1,27 @@
+{
+  "sample_id": 16,
+  "dataset": "math500",
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "ground_truth": "-50",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Here is the step-by-step solution to the problem:\n\nWe can simplify the given expression by grouping the terms in pairs of positive and negative numbers.\n\nStep 1: Group the terms in pairs: $(1-2) + (3-4) + (5-6) + ... + (99-100)$\n\nStep 2: Simplify each pair: $-1 + (-1) + (-1) + ... + (-1)$\n\nStep 3: Count the number of pairs: There are 50 pairs, and each pair has a sum of -1.\n\nStep 4: Calculate the total sum: $-1 * 50 = -50$\n\nThe answer is \\boxed{-50}.",
+  "boxed_answers": [
+    "-100",
+    "-50",
+    "-50"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 21.421027421951294,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-50",
+    "predicted_normalized": "-50",
+    "gt_normalized": "-50"
+  },
+  "error": null
+}

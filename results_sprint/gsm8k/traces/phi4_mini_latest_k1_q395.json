@@ -1,0 +1,24 @@
+{
+  "sample_id": 395,
+  "dataset": "gsm8k",
+  "question": "Erica made 20 Valentine's cards to pass out.  Her dad brought her 2 boxes of pre-made Valentine's cards that had 15 cards each.  She passed out 24 to her classmates, 5 to her family and received 17 from family and friends.  How many Valentine's Day cards does Erica now have?",
+  "ground_truth": "38",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Erica initially made 20 Valentine's cards.\n2. Her dad brought her 2 boxes of pre-made Valentine's cards, with each box containing 15 cards. So, the total number of pre-made cards is:\n   \\[\n   2 \\times 15 = 30 \\text{ cards}\n   \\]\n3. Erica passed out 24 cards to her classmates and 5 cards to her family. So, the total number of cards she passed out is:\n   \\[\n   24 + 5 = 29 \\text{ cards}\n   \\]\n4. Erica received 17 cards from family and friends.\n\nNow, let's calculate the total number of Valentine's Day cards Erica has after all these transactions:\n\n- Start with the initial 20 cards Erica made.\n- Add the 30 pre-made cards her dad brought.\n- Subtract the 29 cards she passed out.\n- Add the 17 cards she received.\n\nSo, the total number of Valentine's Day cards Erica now has is:\n\\[\n20 + 30 - 29 + 17\n\\]\n\nLet's do the arithmetic step by step:\n\\[\n20 + 30 = 50\n\\]\n\\[\n50 - 29 = 21\n\\]\n\\[\n21 + 17 = 38\n\\]\n\nThe final answer is \\boxed{38}. Erica now has 38 Valentine's Day cards.",
+  "boxed_answers": [
+    "38"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.311752796173096,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "38",
+    "ground_truth_clean": "38"
+  },
+  "error": null
+}

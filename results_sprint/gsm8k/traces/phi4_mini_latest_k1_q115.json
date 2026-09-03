@@ -1,0 +1,24 @@
+{
+  "sample_id": 115,
+  "dataset": "gsm8k",
+  "question": "Sasha notices that prices for lumber have gone up 50% in the last few months after she bought some lumber. Since she has leftovers, she decides to sell them. She has leftover ten 2 x 4 x 10 boards that cost her $10 each. She also has five 4 x 4 x 10 boards she bought for $16 each. If she sells them all, how much profit does she make?",
+  "ground_truth": "90",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine Sasha's profit, we need to calculate the total cost of the lumber she bought and the total revenue she will get from selling it at the increased price.\n\nFirst, let's calculate the total cost of the lumber:\n\n1. Cost of ten 2 x 4 x 10 boards:\n   - Cost per board = $10\n   - Total cost for ten boards = 10 boards * $10/board = $100\n\n2. Cost of five 4 x 4 x 10 boards:\n   - Cost per board = $16\n   - Total cost for five boards = 5 boards * $16/board = $80\n\nTotal cost of all lumber = $100 + $80 = $180\n\nNext, let's calculate the selling price after a 50% increase:\n\n1. Selling price of ten 2 x 4 x 10 boards:\n   - Original cost per board = $10\n   - Increased price per board = $10 + 50% of $10 = $10 + $5 = $15\n   - Total selling price for ten boards = 10 boards * $15/board = $150\n\n2. Selling price of five 4 x 4 x 10 boards:\n   - Original cost per board = $16\n   - Increased price per board = $16 + 50% of $16 = $16 + $8 = $24\n   - Total selling price for five boards = 5 boards * $24/board = $120\n\nTotal selling price of all lumber = $150 + $120 = $270\n\nFinally, let's calculate the profit:\n\nProfit = Total selling price - Total cost\nProfit = $270 - $180 = $90\n\nThe profit Sasha makes is \\boxed{90}.",
+  "boxed_answers": [
+    "90"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.445817708969116,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "90",
+    "ground_truth_clean": "90"
+  },
+  "error": null
+}

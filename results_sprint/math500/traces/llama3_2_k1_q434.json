@@ -1,0 +1,25 @@
+{
+  "sample_id": 434,
+  "dataset": "math500",
+  "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+  "ground_truth": "32",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?\n\nSolution: Since it's an isosceles right triangle, the two legs are congruent, and the altitude to the hypotenuse bisects the right angle and the hypotenuse. Let's call the length of the legs x. Then, the hypotenuse has length x\u221a2.\n\nStep 1: The altitude to the hypotenuse divides the triangle into two smaller congruent triangles. Each of these triangles has a leg of length x/2 and a hypotenuse of length x. We can use the Pythagorean theorem to find the length of the leg of the smaller triangle: (x/2)^2 + h^2 = (x)^2, where h is the length of the altitude to the hypotenuse.\n\nStep 2: Substitute the given value of h into the equation: (x/2)^2 + (4\\sqrt{2})^2 = x^2\nStep 3: Simplify the equation: x^2/4 + 32 = x^2\nStep 4: Multiply both sides by 4 to eliminate the fraction: x^2 + 128 = 4x^2\nStep 5: Subtract x^2 from both sides: 128 = 3x^2\nStep 6: Divide both sides by 3: 128/3 = x^2\nStep 7: Take the square root of both sides: x = sqrt(128/3) = sqrt(42.67) = 6.60 (approximately)\n\nStep 8: Now that we have the length of the legs, we can find the area of the triangle using the formula A = (1/2) * base * height. Since the legs are congruent, we can use either leg as the base and the other leg as the height. The area is A = (1/2) * x * x = (1/2) * 6.60 * 6.60 = 21.66 (approximately)\n\nThe answer is \\boxed{21.66}",
+  "boxed_answers": [
+    "21.66"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.505201578140259,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "21.66",
+    "predicted_normalized": "21.66",
+    "gt_normalized": "32"
+  },
+  "error": null
+}

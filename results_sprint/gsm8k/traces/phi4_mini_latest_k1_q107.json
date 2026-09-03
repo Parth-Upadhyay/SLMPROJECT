@@ -1,0 +1,24 @@
+{
+  "sample_id": 107,
+  "dataset": "gsm8k",
+  "question": "Frankie watches TV after he finishes his homework every night. On Monday and Tuesday, he watched a 1-hour episode of his favorite show each night. On Wednesday, he watched a few episodes of a 30-minute show. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show. On Friday, he got to stay up late for the weekend, so he watched two 1-hour episodes. If he watched 7 hours of TV in all, how many 30-minute episodes did he watch on Wednesday?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step to find out how many 30-minute episodes Frankie watched on Wednesday.\n\nFirst, let's calculate the total hours of TV Frankie watched on Monday, Tuesday, Thursday, and Friday.\n\n- Monday: 1 hour\n- Tuesday: 1 hour\n- Thursday: 1 hour (for the 1-hour episode) + 0.5 hours (for the 30-minute show)\n- Friday: 2 hours (for the two 1-hour episodes)\n\nAdding these up gives us:\n1 + 1 + 1 + 0.5 + 2 = 5.5 hours\n\nFrankie watched a total of 7 hours of TV. To find out how many hours he watched on Wednesday, we subtract the hours watched on the other days from the total hours watched:\n\n7 hours (total) - 5.5 hours (other days) = 1.5 hours (Wednesday)\n\nNow, we know that on Wednesday, Frankie watched a few episodes of a 30-minute show. Since 1.5 hours is equivalent to 90 minutes, we can divide this time by the length of each 30-minute episode to find out how many episodes he watched:\n\n90 minutes / 30 minutes per episode = 3 episodes\n\nTherefore, Frankie watched \\boxed{3} 30-minute episodes on Wednesday.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.295213222503662,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 219,
+  "dataset": "math500",
+  "question": "The wheel shown is spun twice, so that the numbers indicated by the pointer are randomly determined (with each number on the wheel being equally likely). The two numbers determined in this way are recorded. The first number is divided by 4, determining one of the remainders 1,2,3 marking the columns of the checkerboard shown. The second number is divided by 5, determining one of the remainders 1,2,3,4 marking the rows of the checkerboard. Finally, a checker is placed on the square where this column and row meet. What is the probability that the checker is placed on a shaded square of the checkerboard?\n\n[asy]\nunitsize(1cm);\ndraw(Circle((0,0),2),linewidth(0.7));\ndraw((1.7,1)--(-1.7,-1),linewidth(0.7));\ndraw((1.7,-1)--(-1.7,1),linewidth(0.7));\ndraw((0,2)--(0,-2));\nlabel(\"1\",(0.8,0.5),NW);\nlabel(\"2\",(0.8,-0.5),SW);\nlabel(\"6\",(-0.8,0.5),NE);\nlabel(\"9\",(-0.8,-0.5),SE);\nlabel(\"3\",(-0.7,0),W);\nlabel(\"7\",(0.7,0),E);\ndraw((-2.8,0)--(-2.1,0),Arrow);\nlabel(\"Pointer\",(-2.8,0),W);\nfill((3,0)--(3,1)--(4,1)--(4,0)--cycle,gray(0.7));\nfill((3,-2)--(3,-1)--(4,-1)--(4,-2)--cycle,gray(0.7));\nfill((4,1)--(4,2)--(5,2)--(5,1)--cycle,gray(0.7));\nfill((4,-1)--(4,0)--(5,0)--(5,-1)--cycle,gray(0.7));\nfill((5,0)--(5,1)--(6,1)--(6,0)--cycle,gray(0.7));\nfill((5,-2)--(5,-1)--(6,-1)--(6,-2)--cycle,gray(0.7));\ndraw((3,-2)--(3,2)--(6,2)--(6,-2)--cycle,linewidth(0.7));\ndraw((3,-1)--(6,-1),linewidth(0.7));\ndraw((3,0)--(6,0),linewidth(0.7));\ndraw((3,1)--(6,1),linewidth(0.7));\ndraw((4,-2)--(4,2),linewidth(0.7));\ndraw((5,-2)--(5,2),linewidth(0.7));\nlabel(\"1\",(3.5,-2),S);\nlabel(\"2\",(4.5,-2),S);\nlabel(\"3\",(5.5,-2),S);\nlabel(\"1\",(3,-1.5),W);\nlabel(\"2\",(3,-0.5),W);\nlabel(\"3\",(3,0.5),W);\nlabel(\"4\",(3,1.5),W);\n[/asy]",
+  "ground_truth": "\\frac{1}{2}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to calculate the total number of possible outcomes and then determine the number of successful outcomes where the checker is placed on a shaded square.\n\nStep 1: Calculate the total number of possible outcomes.\nThe wheel is spun twice, so there are 4*5 = 20 possible outcomes.\n\nStep 2: Calculate the number of successful outcomes.\nWe need to find the number of squares where the column and row meet, which is the same as the number of common multiples of 4 and 5.\n\nStep 3: Count the number of common multiples of 4 and 5.\nThe common multiples of 4 and 5 are 20, 40, and 60. However, only the multiples less than 60 are relevant, and only the multiples that can be formed by the given numbers (1, 2, 3, 6, 7, 9) are relevant.\nWe have 20, 40,  and 60 as common multiples, but we only have 2 numbers on the wheel for 4, and 3 numbers on the wheel for 8. So there are only 2 common multiples of 4 and 5 on the relevant numbers, which are 20 and 40. But the multiples of 4 on the numbers on the wheel are 4, 8, and 12.  So there are 12 possible squares where the column and row meet that the checker can be placed on.\n\nStep 4: Calculate the probability.\nThe probability is the number of successful outcomes divided by the total number of possible outcomes.\n\nProbability = \\frac{12}{20} = \\frac{3}{5}\n\n\\boxed{\\frac{3}{5}}",
+  "boxed_answers": [
+    "1/5",
+    "\\frac{3}{5}",
+    "\\frac{3}{5}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 45.1815299987793,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{3}{5}",
+    "predicted_normalized": "\\frac{3}{5}",
+    "gt_normalized": "\\frac{1}{2}"
+  },
+  "error": null
+}

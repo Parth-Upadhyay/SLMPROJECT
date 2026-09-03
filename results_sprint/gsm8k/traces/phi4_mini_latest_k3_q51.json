@@ -1,0 +1,25 @@
+{
+  "sample_id": 51,
+  "dataset": "gsm8k",
+  "question": "Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  How long does it take him to get back?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to first calculate the distance Tom travels from 1 to 4 PM at a speed of 10 miles per hour.\n\nTime taken from 1 to 4 PM = 4 PM - 1 PM = 3 hours\n\nDistance traveled = Speed \u00d7 Time\nDistance traveled = 10 mph \u00d7 3 hours = 30 miles\n\nNext, Tom travels back at a speed of 6 miles per hour. We need to find out how long it takes him to travel back the 30 miles.\n\nTime taken to travel back = Distance / Speed\nTime taken to travel back = 30 miles / 6 mph = 5 hours\n\nSo, it takes Tom 5 hours to get back.\n\nThe final answer is \\boxed{5} hours.",
+  "boxed_answers": [
+    "5",
+    "5 \\text{ hours}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.094103813171387,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

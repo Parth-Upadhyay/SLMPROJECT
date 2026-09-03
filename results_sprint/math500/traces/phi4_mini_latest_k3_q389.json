@@ -1,0 +1,21 @@
+{
+  "sample_id": 389,
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "predicted_answer": "To solve for \\(\\sin{T}\\) in \\(\\triangle{RST}\\), we start by noting that \\(\\sin{R} = \\frac{2}{5}\\). \n\nFirst, let's determine the sides of the triangle \\(\\triangle{RST}\\). Since \\(\\sin{R} = \\frac{2}{5}\\), we know:\n\\[\n\\sin{R} = \\frac{\\text{opposite}}{\\text{hypotenuse}} = \\frac{ST}{RT} = \\frac{2}{5}\n\\]\nThis tells us that \\(ST = 2k\\) and \\(RT = 5k\\) for some constant \\(k\\).\n\nNext, we will use the Pythagorean theorem to find \\(RS\\):\n\\[\nRS^2 + ST^2 = RT^2\n\\]\nSubstituting the known values \\(ST = 2k\\) and \\(RT = 5k\\), we get:\n\\[\nRS^2 + (2k)^2 = (5k)^2\n\\]\n\\[\nRS^2 + 4k^2 = 25k^2\n\\]\n\\[\nRS^2 = 25k^2 - 4k^2\n\\]\n\\[\nRS^2 = 21k^2\n\\]\n\\[\nRS = \\sqrt{21k^2} = k\\sqrt{21}\n\\]\n\nNow we need to find \\(\\sin{T}\\). We know that:\n\\[\n\\sin{T} = \\frac{RS}{RT} = \\frac{k\\sqrt{21}}{5k} = \\frac{\\sqrt{21}}{5}\n\\]\n\nTherefore, the value of \\(\\sin{T}\\) is \\(\\frac{\\sqrt{21}}{5}\\).\n\n\\[\n\\boxed{\\frac{\\sqrt{21}}{5}}\n\\]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{2\\sqrt{29}}{29}",
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "latency_seconds": 63.709516763687134
+}

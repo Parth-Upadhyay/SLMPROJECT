@@ -1,0 +1,25 @@
+{
+  "sample_id": 26,
+  "dataset": "gsm8k",
+  "question": "Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. One pair of shorts costs $16.50. One pair of pants costs $22.50 and one pair of shoes costs $42. How many dollars did Mishka spend on all the clothing items?",
+  "ground_truth": "243",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much Mishka spent on all the clothing items, we need to calculate the total cost for each type of clothing and then sum these amounts.\n\nFirst, let's break down the costs:\n- Short costs: $16.50 per pair\n- Pants costs: $22.50 per pair\n- Shoes costs: $42.00 per pair\n\nMishka bought 3 pairs of each item.\n\nStep 1: Calculate the total cost for the shorts.\n\\[\n3 \\text{ pairs of shorts} \\times \\$16.50 \\text{ per pair} = 3 \\times 16.50 = \\$49.50\n\\]\n\nStep 2: Calculate the total cost for the pants.\n\\[\n3 \\text{ pairs of pants} \\times \\$22.50 \\text{ per pair} = 3 \\times 22.50 = \\$67.50\n\\]\n\nStep 3: Calculate the total cost for the shoes.\n\\[\n3 \\text{ pairs of shoes} \\times \\$42.00 \\text{ per pair} = 3 \\times 42.00 = \\$126.00\n\\]\n\nStep 4: Sum up all the costs to find the total amount spent.\n\\[\n\\$49.50 + \\$67.50 + \\$126.00 = \\$243.00\n\\]\n\nThe total amount Mishka spent on all the clothing items is \\boxed{243.00}.",
+  "boxed_answers": [
+    "243.00",
+    "243.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.848971605300903,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "243.00",
+    "ground_truth_clean": "243"
+  },
+  "error": null
+}

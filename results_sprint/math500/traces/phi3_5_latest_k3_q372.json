@@ -1,0 +1,21 @@
+{
+  "sample_id": 372,
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "predicted_answer": "\nTo find the measure of $\\angle BAC$, we can utilize the properties of an isosceles triangle. Since $AD = BD = CD$, $\\triangle ABD$ is isosceles with $AB = AD$.\n\nStep 1: Note that $\\angle ABC = \\angle CBD$ because they are base angles of the isosceles triangle $\\triangle ABD$.\n\nStep 2: We can find $\\angle ABC$ using the fact that the sum of angles in a triangle is $180^\\circ$. In triangle $\\triangle ABC$, we have $\\angle BCA + 2 \\times \\angle ABC = 180^\\circ$.\n\nStep 3: Substitute the given value $\\angle BCA = 40^\\circ$ into the equation: $40^\\circ + 2 \\times \\angle ABC = 180^\\circ$.\n\nStep 4: Solve for $\\angle ABC$: $2 \\times \\angle ABC = 140^\\circ$, so $\\angle ABC = 70^\\circ$.\n\nStep 5: Since $\\angle BAC = \\angle ABC$, we have $\\angle BAC = 70^\\circ$.\n\nThe answer is \\boxed{70}.\n\nNote: We used the fact that the base angles of an isosceles triangle are equal to each other, and that the sum of the angles of a triangle is $180^\\circ$.",
+  "ground_truth": "90^\\circ",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "70",
+    "25",
+    "70"
+  ],
+  "latency_seconds": 63.158796310424805
+}

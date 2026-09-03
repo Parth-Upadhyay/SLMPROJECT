@@ -1,0 +1,24 @@
+{
+  "sample_id": 100,
+  "dataset": "gsm8k",
+  "question": "Jerome had 4 friends who came to visit him on a certain day. The first friend pressed on the doorbell 20 times before Jerome opened, the second friend pressed on the doorbell 1/4 times more than Jerome's first friend. The third friend pressed on the doorbell 10 times more than the fourth friend. If the fourth friend pressed on the doorbell 60 times, how many doorbell rings did the doorbell make?",
+  "ground_truth": "175",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. The first friend pressed the doorbell 20 times.\n2. The second friend pressed the doorbell 1/4 times more than the first friend.\n   - First friend's presses: 20\n   - Additional presses by the second friend: 1/4 * 20 = 5\n   - Total presses by the second friend: 20 + 5 = 25\n3. The fourth friend pressed the doorbell 60 times.\n4. The third friend pressed the doorbell 10 times more than the fourth friend.\n   - Fourth friend's presses: 60\n   - Additional presses by the third friend: 10\n   - Total presses by the third friend: 60 + 10 = 70\n\nNow, let's sum up all the doorbell presses:\n- First friend: 20\n- Second friend: 25\n- Third friend: 70\n- Fourth friend: 60\n\nTotal doorbell presses = 20 + 25 + 70 + 60 = 175\n\nThe doorbell made \\boxed{175} rings.",
+  "boxed_answers": [
+    "175"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.114316701889038,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "175",
+    "ground_truth_clean": "175"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 192,
+  "dataset": "math500",
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "ground_truth": "30",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: In this case, we are asked to find the length of median $\\overline{QM}$ in $\\triangle PQR$, where $PQ = QR = 34$ and $PR = 32$.\n\nStep 1: Recall that the median of a triangle divides it into two equal areas. In an isosceles triangle (which $\\triangle PQR$ is, because $PQ = QR$), the median to the base also serves as an altitude and bisects the base.\n\nStep 2: So, $\\triangle PQM$ and $\\triangle PRM$ are two right triangles, where $\\overline{QM}$ is the hypotenuse of these right triangles.\n\nStep 3: We can use the Pythagorean theorem, which states that in a right triangle, the square of the length of the hypotenuse (c) is equal to the sum of the squares of the other two sides (a and b). Therefore, $QM^2 = PM^2 + PM^2 = 2 \\cdot PM^2$.\n\nStep 4: To find PM, we need to figure out the hypotenuse of the right triangle formed by the median and half of PR. By the Pythagorean theorem, $(PM)^2 = (32/2)^2 - (34/2)^2 = 256 - 270.4 = -14.4$. However, because lengths can't be negative, we take the positive square root of 14.4, which is 3.8.\n\nStep 5: Substituting this value back into our equation for $QM^2$, we get $QM^2 = 2 \\cdot 3.8^2 = 29.84$.\n\nStep 6: To find $QM$, we take the square root of 29.84, which is approximately 5.46.\n\nThe answer is \\boxed{5.46} (rounded to two decimal places).\n\nNote: This problem might seem confusing because of the negative result in Step 4. However, it's important to remember that in geometry, lengths can never be negative. The negative result indicates that the assumed lengths would not form a valid right triangle, but in this case, they do because $PQR$ is an isosceles triangle. So, we correctly find the positive square root.\n\n\nWait, let me double check this.\nUpon reevaluating the steps, it seems there was a mistake in the calculation. Let's correct this:\n\nStep 1: Recall that the median of a triangle divides it into two equal areas. In an isosceles triangle (which $\\triangle PQR$ is, because $PQ = QR$), the median to the base also serves as an altitude and bisects the base.\n\nStep 2: So, $\\triangle PQM$ and $\\triangle PRM$ are two right triangles, where $\\overline{QM}$ is the hypotenuse of these right triangles.\n\nStep 3: We can use the Pythagorean theorem, which states that in a right triangle, the square of the length of the hypotenuse (c) is equal to the sum of the squares of the other two sides (a and b). Therefore, $QM^2 = PM^2 + PM^2 = 2 \\cdot PM^2$.\n\nStep 4: To find PM, we need to figure out the hypotenuse of the right triangle formed by the median and half of PR. By the Pythagorean theorem, $(PM)^2 = (32/2)^2 - (34/2)^2 = 256 - 270 = -14$. Since lengths can't be negative, we realize there's a mistake in our formula. It should be $(PM)^2 = (34/2)^2 - (32/2)^2 = 270 - 14 = 256$.\n\nStep 5: Taking the square root of 256, we find that $PM = 16$.\n\nStep 6: Substituting this value back into our equation for $QM^2$, we get $QM^2 = 2 \\cdot 16^2 = 512$.\n\nStep 7: To find $QM$, we take the square root of 512, which is approximately 22.63.\n\nThe corrected answer is \\boxed{22.63} (rounded to two decimal places).\n\nNote: The discrepency in the initial calculation was due to an arithmetic error in Step 4. It's important to carefully apply the Pythag",
+  "boxed_answers": [
+    "5.46",
+    "\\sqrt{801}",
+    "33",
+    "23",
+    "30"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 165.57062005996704,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "22.63",
+    "predicted_normalized": "22.63",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

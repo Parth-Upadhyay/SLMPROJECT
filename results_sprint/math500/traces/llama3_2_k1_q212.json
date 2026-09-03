@@ -1,0 +1,25 @@
+{
+  "sample_id": 212,
+  "dataset": "math500",
+  "question": "Recently, Frank took a one-hundred question aptitude test where each correct answer scored $5$ points, each incorrect answer scored $-2$ points, and each question not answered scored zero points. Frank answered $80$ questions and scored $232$ points. How many questions did he answer correctly?",
+  "ground_truth": "56",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: Recently, Frank took a one-hundred question aptitude test where each correct answer scored $5$ points, each incorrect answer scored $-2$ points, and each question not answered scored zero points. Frank answered $80$ questions and scored $232$ points. How many questions did he answer correctly?\n\nSolution: Let's denote the number of correct answers as C, the number of incorrect answers as I, and the number of unanswered questions as U. We know that C + I + U = 80 (since Frank answered 80 questions).\n\nWe also know that the score is 232 points. Since each correct answer scores 5 points, each incorrect answer scores -2 points, and each question not answered scores 0 points, we can set up the equation:\n\n5C - 2I = 232\n\nWe can also express U in terms of C and I: U = 80 - C - I.\n\nSince U doesn't affect the score, we can ignore it for this problem. We are left with two equations and two variables:\n\n5C - 2I = 232\nC + I = 80\n\nStep 1: Solve the second equation for I: I = 80 - C\n\nStep 2: Substitute I into the first equation: 5C - 2(80 - C) = 232\n\nStep 3: Expand and simplify the equation: 5C - 160 + 2C = 232\nCombine like terms: 7C - 160 = 232\nAdd 160 to both sides: 7C = 392\nDivide both sides by 7: C = 56\n\nThe answer is \\boxed{56}",
+  "boxed_answers": [
+    "56"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.864037275314331,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "56",
+    "predicted_normalized": "56",
+    "gt_normalized": "56"
+  },
+  "error": null
+}

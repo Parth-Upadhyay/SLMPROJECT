@@ -1,0 +1,29 @@
+{
+  "sample_id": 157,
+  "dataset": "math500",
+  "question": "Compute $a+b+c,$ given that $a,$ $b,$ and $c$ are the roots of \\[\\frac{1}{x} + 5x^2 = 6x - 24.\\]",
+  "ground_truth": "\\frac65",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.To solve this problem, we need to first find the roots a, b, and c of the given quadratic equation.\n\nThe given equation can be rewritten as:\n\n$1 + 5x^2 = 6x - 24$\n\n$5x^2 - 6x + 25 = 0$\n\nSince the quadratic equation $5x^2 - 6x + 25 = 0$ does not factor easily, we will use the quadratic formula to find the roots:\n\n$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$\n\nIn this case, a = 5, b = -6, and c = 25.\n\nStep 1: Plug the values of a, b, and c into the quadratic formula:\n\n$x = \\frac{6 \\pm \\sqrt{(-6)^2 - 4(5)(25)}}{2(5)}$\n\nStep 2: Simplify the expression under the square root:\n\n$x = \\frac{6 \\pm \\sqrt{36 - 500}}{10}$\n\n$x = \\frac{6 \\pm \\sqrt{-464}}{10}$\n\n$x = \\frac{6 \\pm i\\sqrt{464}}{10}$\n\nStep 3: Simplify the square root:\n\n$\\sqrt{464} = \\sqrt{16*29} = 4\\sqrt{29}$\n\nStep 4: Rewrite the roots using the simplified square root:\n\n$x = \\frac{6 \\pm 4i\\sqrt{29}}{10}$\n\nStep 5: Simplify the roots:\n\n$x = \\frac{3 \\pm 2i\\sqrt{29}}{5}$\n\nSo, the roots of the quadratic equation are $a = \\frac{3 + 2i\\sqrt{29}}{5}$, $b = \\frac{3 - 2i\\sqrt{29}}{5}$, and $c = \\frac{3}{5}$.\n\nStep 6: Now, we need to compute $a+b+c$. Since a and b are complex conjugates, we can add them as follows:\n\n$a + b = \\frac{3 + 2i\\sqrt{29}}{5} + \\frac{3 - 2i\\sqrt{29}}{5}$\n\n$a + b = \\frac{6}{5}$\n\nNow, we can add c to the result:\n\n$a + b + c =",
+  "boxed_answers": [
+    "6/5",
+    "-1",
+    "---",
+    "---",
+    "---"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 38.967036724090576,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "$a + b + c =",
+    "predicted_normalized": "$a + b + c =",
+    "gt_normalized": "\\frac{6}{5}"
+  },
+  "error": null
+}

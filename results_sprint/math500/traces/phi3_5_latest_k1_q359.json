@@ -1,0 +1,25 @@
+{
+  "sample_id": 359,
+  "dataset": "math500",
+  "question": "Suppose that $x,$ $y,$ and $z$ satisfy the equations\n\\begin{align*}\nxyz &= 4, \\\\\nx^3 + y^3 + z^3 &= 4, \\\\\nxy^2 + x^2 y + xz^2 + x^2 z + yz^2 + y^2 z &= 12.\n\\end{align*}Calculate the value of $xy + yz + zx.$",
+  "ground_truth": "6",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the given equations and manipulate them to find the value of $xy + yz + zx$.\n\nStep 1: Notice that the first equation $xyz = 4$ can be rewritten as $x^3 + y^3 + z^3 - 3xy^2 - 3x^2y - 3xz^2 = 0$.\n\nStep 2: Substitute the second equation into the rewritten first equation:\n$4 - 3xy^2 - 3x^2y - 3xz^2 = 0$.\n\nStep 3: Now, let's rewrite the third equation as:\n$xy^2 + x^2 y + xz^2 + x^2 z + yz^2 + y^2 z = (xy + yz + zx)(x + y + z) - xyz(x + y + z)$.\n\nStep 4: Substitute the value of $xyz$ from the first equation into the rewritten third equation:\n$12 = (xy + yz + zx)(x + y + z) - 4(x + y + z)$.\n\nStep 5: Factor out $(x + y + z)$ from the right side of the equation:\n$12 = (x + y + z)(xy + yz + zx - 4)$.\n\nStep 6: Since $x$, $y$, and $z$ are distinct, $x + y + z$ cannot be zero. Therefore, we can divide both sides of the equation by $(x + y + z)$ to get:\n$12/(x + y + z) = xy + yz + zx - 4$.\n\nStep 7: Add 4 to both sides of the equation:\n$12/(x + y + z) + 4 = xy + yz + zx$.\n\nThe answer is \\boxed{\\frac{12 + 4(x + y + z)}{x + y + z}}.\n\nHowever, we can simplify this expression further by factoring out $(x + y + z)$:\n\nThe answer is \\boxed{\\frac{4(x + y + z) + 12}{x + y + z} = 4 + \\frac{12}{x + y + z}}.\n\nSince we cannot determine the exact values of $x$, $y$, and $z$, we cannot simplify this expression further without additional information. The final answer is expressed in terms of $x + y + z$.\n\n\n",
+  "boxed_answers": [
+    "\\frac{4(x + y + z) + 12}{x + y + z} = 4 + \\frac{12}{x + y + z}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 36.66412878036499,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{4(x + y + z) + 12}{x + y + z} = 4 + \\frac{12}{x + y + z}",
+    "predicted_normalized": "\\frac{4(x + y + z) + 12}{x + y + z} = 4 + \\frac{12}{x + y + z}",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

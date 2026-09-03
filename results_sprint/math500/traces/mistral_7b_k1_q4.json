@@ -1,0 +1,25 @@
+{
+  "sample_id": 4,
+  "dataset": "math500",
+  "question": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy]",
+  "ground_truth": "\\text{Evelyn}",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To find the student with the greatest average speed, we need to calculate the slope (speed) for each line representing each student's run and compare them.\n\nStep 1: Find the slope for each line.\n\nFor Evelyn:\ny1 = 4.5, x1 = 1.25\ny2 = 0, x2 = 1.25\nSlope (Evelyn) = (y1 - y2) / (x1 - x2) = (4.5 - 0) / (1.25 - 1.25) = 4.5\n\nFor Briana:\ny1 = 2.2, x1 = 2.5\ny2 = 0, x2 = 2.5\nSlope (Briana) = (y1 - y2) / (x1 - x2) = (2.2 - 0) / (2.5 - 2.5) = 2.2\n\nFor Carla:\ny1 = 5.2, x1 = 4.25\ny2 = 0, x2 = 4.25\nSlope (Carla) = (y1 - y2) / (x1 - x2) = (5.2 - 0) / (4.25 - 4.25) = 5.2\n\nFor Debra:\ny1 = 2.8, x1 = 5.6\ny2 = 0, x2 = 5.6\nSlope (Debra) = (y1 - y2) / (x1 - x2) = (2.8 - 0) / (5.6 - 5.6) = 2.8\n\nFor Angela:\ny1 = 1.4, x1 = 6.8\ny2 = 0, x2 = 6.8\nSlope (Angela) = (y1 - y2) / (x1 - x2) = (1.4 - 0) / (6.8 - 6.8) = 1.4\n\nStep 2: Compare the slopes to find the student with the greatest average speed.\n\nThe student with the greatest average speed is Carla, as her slope (5.2) is the highest among the other students.\n\nThe answer is \\boxed{Carla} (with the greatest average speed).",
+  "boxed_answers": [
+    "Carla"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 83.37369871139526,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Carla",
+    "predicted_normalized": "Carla",
+    "gt_normalized": "Evelyn"
+  },
+  "error": null
+}

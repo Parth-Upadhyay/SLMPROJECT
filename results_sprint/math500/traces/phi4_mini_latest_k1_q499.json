@@ -1,0 +1,25 @@
+{
+  "sample_id": 499,
+  "dataset": "math500",
+  "question": "Altitudes $\\overline{AD}$ and $\\overline{BE}$ of $\\triangle ABC$ intersect at $H$.  If $\\angle BAC = 54^\\circ$ and $\\angle ABC = 52^\\circ$, then what is $\\angle AHB$?",
+  "ground_truth": "106^\\circ",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve for \\(\\angle AHB\\), we need to use the properties of the altitudes and the angles in the triangle.\n\nGiven:\n- \\(\\angle BAC = 54^\\circ\\)\n- \\(\\angle ABC = 52^\\circ\\)\n\nFirst, let's find \\(\\angle BCA\\):\n\\[\n\\angle BCA = 180^\\circ - \\angle BAC - \\angle ABC = 180^\\circ - 54^\\circ - 52^\\circ = 74^\\circ\n\\]\n\nSince \\(\\overline{AD}\\) and \\(\\overline{BE}\\) are altitudes, they intersect at \\(H\\), the orthocenter of \\(\\triangle ABC\\).\n\nWe know that \\(\\angle AHB\\) is an angle formed by the intersection of the altitudes. In any triangle, the angle formed by two altitudes (which are perpendicular to the opposite sides) is supplementary to the angle at the vertex opposite the side where the altitudes intersect.\n\nThus, \\(\\angle AHB\\) is supplementary to \\(\\angle BAC\\):\n\\[\n\\angle AHB = 180^\\circ - \\angle BAC = 180^\\circ - 54^\\circ = 126^\\circ\n\\]\n\nTherefore, the measure of \\(\\angle AHB\\) is \\(\\boxed{126^\\circ}\\).",
+  "boxed_answers": [
+    "126^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.176681756973267,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "126^\\circ",
+    "predicted_normalized": "126",
+    "gt_normalized": "106"
+  },
+  "error": null
+}

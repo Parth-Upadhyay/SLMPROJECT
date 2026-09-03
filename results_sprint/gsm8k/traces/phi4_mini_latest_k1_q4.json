@@ -1,0 +1,24 @@
+{
+  "sample_id": 4,
+  "dataset": "gsm8k",
+  "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate meals. In the morning, she gives her flock of chickens 15 cups of feed.  In the afternoon, she gives her chickens another 25 cups of feed.  How many cups of feed does she need to give her chickens in the final meal of the day if the size of Wendi's flock is 20 chickens?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many cups of feed Wendi needs to give her chickens in the final meal of the day.\n\nFirst, let's calculate the total amount of feed Wendi gives to her chickens in the morning and afternoon:\n\n- Morning feed: 15 cups\n- Afternoon feed: 25 cups\n\nTotal feed given in the morning and afternoon:\n\\[ 15 + 25 = 40 \\text{ cups} \\]\n\nNext, we need to calculate the total amount of feed required for the entire day. Each chicken needs 3 cups of feed per day. Since Wendi has 20 chickens, the total amount of feed needed for the day is:\n\\[ 20 \\text{ chickens} \\times 3 \\text{ cups/chicken} = 60 \\text{ cups} \\]\n\nNow, we subtract the amount of feed already given in the morning and afternoon from the total daily requirement to find out how much feed is needed in the final meal:\n\\[ 60 \\text{ cups} - 40 \\text{ cups} = 20 \\text{ cups} \\]\n\nTherefore, Wendi needs to give her chickens 20 cups of feed in the final meal of the day.\n\nThe answer is \\boxed{20}.",
+  "boxed_answers": [
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.741374254226685,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

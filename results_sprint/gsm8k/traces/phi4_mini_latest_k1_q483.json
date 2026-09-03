@@ -1,0 +1,24 @@
+{
+  "sample_id": 483,
+  "dataset": "gsm8k",
+  "question": "Gabriel and Luri each own a portable media player that can store up to 100 songs. Gabriel has 20 songs on his player while Luri has 3 times as many songs. How many fewer songs can Luri add to his player than Gabriel can add to his?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many songs each person can still add to their player and then find the difference.\n\nFirst, let's find out how many songs Luri currently has:\nLuri has 3 times as many songs as Gabriel.\nGabriel has 20 songs.\nSo, Luri has \\( 3 \\times 20 = 60 \\) songs.\n\nNext, we calculate how many songs each person can still add to their player:\nGabriel's player can store up to 100 songs, and he currently has 20 songs.\nSo, Gabriel can still add \\( 100 - 20 = 80 \\) songs.\n\nLuri's player can also store up to 100 songs, and he currently has 60 songs.\nSo, Luri can still add \\( 100 - 60 = 40 \\) songs.\n\nFinally, we find the difference in the number of songs they can still add:\nGabriel can add 80 songs, and Luri can add 40 songs.\nThe difference is \\( 80 - 40 = 40 \\).\n\nTherefore, Luri can add 40 fewer songs to his player than Gabriel can add to his.\n\nThe answer is \\boxed{40}.",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.445818901062012,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

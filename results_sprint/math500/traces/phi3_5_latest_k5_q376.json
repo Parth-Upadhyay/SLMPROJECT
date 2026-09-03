@@ -1,0 +1,29 @@
+{
+  "sample_id": 376,
+  "dataset": "math500",
+  "question": "Determine the coordinates of the point $P$ on the line $y=-x+6$ such that $P$ is equidistant from the points $A(10,-10)$ and $O(0,0)$ (that is, so that $PA=PO$).  Express your answer as an ordered pair $(a,b)$.",
+  "ground_truth": "(8,-2)",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the coordinates of point P, we first note that P lies on the line y = -x + 6, and it is equidistant from A(10,-10) and O(0,0).\n\nStep 1: Determine the distance equation for PA and PO.\n\nFor PA, we use the distance formula:\n\nPA = sqrt[(x-10)^2 + (y+10)^2]\n\nSince P lies on the line y = -x + 6, we substitute y = -x + 6 into the equation:\n\nPA = sqrt[(x-10)^2 + (-x+10)^2]\n\nSimplify the equation:\n\nPA = sqrt[2*(x-10)^2]\n\nStep 2: Do the same for PO using the origin (0,0):\n\nPO = sqrt[(x-0)^2 + (y-0)^2]\n\nSubstitute y = -x + 6 into the equation:\n\nPO = sqrt[x^2 + (-x+6)^2]\n\nSimplify the equation:\n\nPO = sqrt[x^2 + x^2 - 12x + 36]\n\nStep 3: Set the two equations equal to each other since PA = PO:\n\nsqrt[2*(x-10)^2] = sqrt[x^2 + x^2 - 12x + 36]\n\nSquare both sides to remove the square roots:\n\n2*(x-10)^2 = x^2 + x^2 - 12x + 36\n\nSimplify the equation:\n\n2*(x^2 - 20x + 100) = 2x^2 - 12x + 36\n\nExpand and simplify:\n\n2x^2 - 40x + 200 = 2x^2 - 12x + 36\n\nSubt001:\n\n2x^2 - 40x + 200 = 2x^2 - 12x + 36\n\nSubtract 2x^2 from both sides:\n\n-40x + 200 = -12x + 36\n\nAdd 12x to both sides:\n\n-28x + 200 = 36\n\nSubtract 200 from both sides:\n\n-28x = -164\n\nDivide both sides by -28:\n\nx = 164/28\n\nSimplify the fraction:\n\nx = 2^2 * 2 * 13/2^2 * 2 = 13/2\n\nSubstitute x = 13/2 back into the line equation y = -x + 6:\n\ny = -(13/2) + 6\n\nMultiply 6 by 2/2 to have a common denominator:\n\ny = -13/2 + 12/2\n\ny = (-13 + 12)/2\n\ny = -1/2\n\nSo, the coordinates of point P are (13/2, -1/2).\n\nThe answer is \\boxed{\\left(\\frac{13}{2}, -\\frac{1}{2}\\right)}\n\n\nWait, let me double check this.\nUpon reviewing the steps, it seems there was a mistake in the algebraic manipulation. Let's correct it:\n\nStep 1: Set the distance equations for PA and PO equal to each other since PA = PO:\n\nsqrt[(x-10)^2 + (y+10)^2] = sqrt[x^2 + (y-0)^2]\n\nStep 2: Substitute y = -x + 6 into the distance equation:\n\nsqrt[(x-10)^2 + (-x+10)^2] = sqrt[x^2 + x^2]\n\nStep 3: Square both sides to eliminate the square roots:\n\n(x-10)^2 + (-x+10)^2 = x^2 + x^2\n\nStep 4: Expand and simplify the left side:\n\n(x^2 - 20x + 100) + (x^2 - 20x + 100) = 2x^2\n\nStep 5: Combine like terms:\n\n2x^2 - 40x + 200 = 2x^2\n\nStep 6: Subtract 2x^2 from both sides:\n\n200 = 0, which is not possible.\n\nThis indicates an error in our steps. Let's go back and carefully check our algebra:\n\nWe should have:\n\n(x - 10)^2 + (-x + 10)^2 = x^2 + x^2\n\nExpanding both sides correctly, we get:\n\n(x^2 - 20x + 100) + (x^2 - 20x + 100) = 2x^2\n\nSimplifying this, we should have:\n\n2x^2 - 40x + 200 = 2x^2\n\nSubtracting 2x^2 from both sides:\n\n200 = 0\n\nThis indicates a mistake in our algebraic manipulation. The correct steps should be:\n\n(x - 10)^2 + (-x + 10)^2 = x^2 + x^2\n\nExpanding:\n\n(x^2 - 2",
+  "boxed_answers": [
+    "\\left(\\frac{13}{2}, -\\frac{1}{2}\\right)",
+    "(16,-10)",
+    "(8, -2)",
+    "(7,-1)",
+    "(-4, 10)"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 342.2266662120819,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\left(\\frac{13}{2}, -\\frac{1}{2}\\right)",
+    "predicted_normalized": "\\left(\\frac{13}{2}, -\\frac{1}{2}\\right)",
+    "gt_normalized": "(8,-2)"
+  },
+  "error": null
+}

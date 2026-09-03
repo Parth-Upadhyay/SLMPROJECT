@@ -1,0 +1,25 @@
+{
+  "sample_id": 94,
+  "dataset": "math500",
+  "question": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2);\ndraw( (0,0)--(2,4) -- (7,4) -- (7, -2)-- cycle);\nlabel(\"$A$\", A, SW);\nlabel(\"$B$\", B, NW);\nlabel(\"$C$\", C, NE);\nlabel(\"$D$\", D, SE);\npair E, F;\nE = (4.5-.2,1-.2); F = (5, 3);\ndraw(A--E--D); draw(A--F--D);\nlabel(\"$E$\", E, N); label(\"$F$\", F, NW);\ndot(A);dot(B);dot(C);dot(D);dot(E);dot(F);\nlabel(\"$x$\", (1, 1.5), S); label(\"$x$\", (2, 1), S+W); label(\"$x$\", (2, -1), N+N+N+W);\nlabel(\"$y$\", (5.5+.3, .5-.3), S); label(\"$y$\", (6.5+.3, 0)); label(\"$y$\", (5+.5, -1.5+.3));\nlabel(\"$110^{\\circ}$\",(2.5,3.5)); label(\"$100^{\\circ}$\",(6.5-.2,3.5));\n[/asy]",
+  "ground_truth": "80",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Identify the given angles.\nWe are given that angle BAD is 110 degrees and angle CDA is 100 degrees.\n\nStep 2: Understand that the angles are trisected.\nSince the angles are trisected, we know that angle BAE, angle DEA, angle BAF, and angle DAF are all equal.\n\nStep 3: Calculate the measure of each trisected angle.\nLet's denote the measure of each trisected angle as x.\n\nSince angle BAD is 110 degrees and it is trisected, we have:\n3x = 110\nx = 110 / 3 = 36.67 degrees (approximately)\n\nSimilarly, since angle CDA is 100 degrees and it is trisected, we have:\n3x = 100\nx = 100 / 3 = 33.33 degrees (approximately)\n\nStep 4: Find the measure of angle AFD.\nAngle AFD is the exterior angle of triangle AEF, and the exterior angle of a triangle is equal to the sum of the two non-adjacent interior angles.\n\nSo, angle AFD = angle BAE + angle BAF\n= 36.67 + 33.33\n= 70 degrees\n\nThe answer is \\boxed{70}\n\nNote: The approximate values for x were used for simplicity. The exact values would be 110/3 and 100/3. The final answer remains the same, as the approximation does not affect the sum of the angles.\n\n",
+  "boxed_answers": [
+    "70"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.879968643188477,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "70",
+    "predicted_normalized": "70",
+    "gt_normalized": "80"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 294,
+  "dataset": "gsm8k",
+  "question": "Will buys 15 oranges. When he gets home, he asks his 2 sons to wash as many oranges as they are years old. The oldest son is 8 years old, the youngest is half as old as the oldest. How many oranges are left unwashed?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we'll break down the information step by step and perform the necessary calculations.\n\n1. Will buys 15 oranges.\n\n2. The oldest son is 8 years old, and the youngest son is half as old as the oldest. Therefore, the youngest son is 8 / 2 = 4 years old.\n\n3. The sons will wash as many oranges as they are years old. So, the oldest son will wash 8 oranges, and the youngest son will wash 4 oranges.\n\n4. We'll subtract the number of oranges washed by the sons from the total number of oranges bought to find out how many oranges are left unwashed.\n\nTotal oranges bought = 15\nOranges washed by the oldest son = 8\nOranges washed by the youngest son = 4\n\nTotal oranges washed = 8 + 4 = 12\n\n5. Subtract the total oranges washed from the total oranges bought:\nNumber of unwashed oranges = 15 - 12 = 3\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.32460069656372,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 426,
+  "dataset": "math500",
+  "question": "A square and an equilateral triangle have\tequal\tperimeters.\tThe area of the triangle is $16\\sqrt{3}$ square centimeters. How long, in centimeters, is a diagonal of the square? Express your answer in simplest radical form.\n\n[asy]\ndefaultpen(linewidth(1));\ndraw((0,0)--(1,0)--(1,1)--(0,1)--cycle);\npair a = (1.25,0)+1.25*dir(60);\npair b = a+1.25*dir(-60);\ndraw((1.25,0)--a--b--cycle);\n\n[/asy]",
+  "ground_truth": "6\\sqrt{2}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we first need to find the side length of the equilateral triangle. Since the area of the triangle is given, we can use the formula for the area of an equilateral triangle:\n\nStep 1: The formula for the area of an equilateral triangle is $\\frac{s^2\\sqrt{3}}{4}$, where s is the length of a side.\nStep 2: We are given that the area of the triangle is $16\\sqrt{3}$. So we can set up the equation $\\frac{s^2\\sqrt{3}}{4} = 16\\sqrt{3}$.\nStep 3: Multiply both sides by 4 to eliminate the fraction: $s^2\\sqrt{3} = 64\\sqrt{3}$.\nStep 4: Divide both sides by $\\sqrt{3}$ to isolate $s^2$: $s^2 = 64$.\nStep 5: Take the square root of both sides to find the value of s: $s = 8$.\n\n\nThe perimeter of the square and the equilateral triangle are equal. Since the perimeter of the equilateral triangle is 3s, the perimeter of the square is also 3s. The side length of the square is $\\frac{3s}{3} = s$. So the area of the square is $s^2$. The area of the square must be equal to $\\frac{3s}{3} = s$ times the length of a side, s. So $s^2 = s \\cdot s$. Therefore, $s^2 = s^2$. This is a true statement for all values of $s$. However, we can use the fact that the perimeter of the equilateral triangle and the square are equal to find the length of the diagonal of the square.\n\n\nThe perimeter of the square is equal to the perimeter of the equilateral triangle. The perimeter of the equilateral triangle is $3s = 3(8) = 24$. Therefore, the perimeter of the square is also 24. Since the square has four sides, each side has length $\\frac{24}{4} = 6$. The diagonal of a square can be found using the Pythagorean theorem:\n\nStep 1: Let d be the length of the diagonal of the square.\nStep 2: The Pythagorean theorem states that $d^2 = s^2 + s^2$, where s is the length of a side of the square.\nStep 3: Substitute s = 6 into the equation: $d^2 = 6^2 + 6^2 = 36 + 36 = 72$.\nStep 4: Take the square root of both sides to find the value of d: $d = \\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$.\n\nThe final answer is \\boxed{6\\sqrt{2}}.",
+  "boxed_answers": [
+    "6\\sqrt{2}",
+    "6\\sqrt{6}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.24231219291687,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6\\sqrt{2}",
+    "predicted_normalized": "6\\sqrt{2}",
+    "gt_normalized": "6\\sqrt{2}"
+  },
+  "error": null
+}

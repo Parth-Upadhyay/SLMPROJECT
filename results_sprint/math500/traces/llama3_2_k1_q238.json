@@ -1,0 +1,25 @@
+{
+  "sample_id": 238,
+  "dataset": "math500",
+  "question": "What real values of $x$ are not in the domain of\n\n$f(x)=\\frac{1}{|x^2+3x-4|+|x^2+9x+20|}$?",
+  "ground_truth": "-4",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the values of x that are not in the domain of the function, we need to find the values that make the denominator equal to zero.\n\nThe denominator is the sum of two absolute value expressions:\n\n$|x^2+3x-4|+|x^2+9x+20|$\n\nWe can start by factoring the quadratic expressions inside the absolute values:\n\n$|x^2+3x-4| = |(x+4)(x-1)|$\n\n$|x^2+9x+20| = |(x+5)(x+4)|$\n\nNow, we can see that the two expressions have a common factor of $(x+4)$. We can factor this out:\n\n$|x^2+3x-4|+|x^2+9x+20| = |(x+4)(x-1)|+|(x+5)(x+4)|$\n\nWe can now see that the denominator will be zero when $x+4=0$, which gives us $x=-4$. This is the only value that makes the denominator zero.\n\nTherefore, the values of x that are not in the domain of the function are $x=-4$.\n\nThe answer is \\boxed{-4}.",
+  "boxed_answers": [
+    "-4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.41622281074524,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-4",
+    "predicted_normalized": "-4",
+    "gt_normalized": "-4"
+  },
+  "error": null
+}

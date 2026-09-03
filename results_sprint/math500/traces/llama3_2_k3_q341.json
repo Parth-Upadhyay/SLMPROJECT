@@ -1,0 +1,27 @@
+{
+  "sample_id": 341,
+  "dataset": "math500",
+  "question": "What is the smallest number which is one less than twice its reciprocal?",
+  "ground_truth": "-2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Let's denote the number as x. The reciprocal of x is 1/x. Twice the reciprocal is 2(1/x) = 2/x.\n\nStep 2: The number is one less than twice its reciprocal, so the equation is x = 2/x - 1.\n\nStep 3: To isolate x, we need to get rid of the fraction. Multiply both sides by x to get x^2 = 2 - x.\n\nStep 4: Rearrange the equation to standard quadratic form: x^2 + x - 2 = 0.\n\nStep 5: We can factor the quadratic equation: (x + 2)(x - 1) = 0.\n\nStep 6: Solve for x by setting each factor to zero. This gives us x + 2 = 0 and x - 1 = 0.\n\nStep 7: Solve the first equation for x: x = -2.\n\nStep 8: Solve the second equation for x: x = 1.\n\nStep 9: Since we are looking for the smallest number, we choose x = -2, but since x = 1 makes more sense in the context of \"reciprocal\" we will check the value of -2.\n\nStep 10: Let's verify that -2 is indeed the smallest number that satisfies the condition. Substituting x = -2 into the original equation, we get -2 = 2(-2)^(-1) - 1 = 2(-1/2) - 1 = -1 - 1 = -2.\n\nStep 11: The value x = -2 indeed satisfies the original equation, and it is indeed the smallest possible value.\n\n\nThe answer is \\boxed{-2}",
+  "boxed_answers": [
+    "1",
+    "-2",
+    "-2"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 28.656519889831543,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-2",
+    "predicted_normalized": "-2",
+    "gt_normalized": "-2"
+  },
+  "error": null
+}

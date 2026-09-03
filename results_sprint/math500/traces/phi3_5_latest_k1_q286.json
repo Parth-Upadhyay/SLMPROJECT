@@ -1,0 +1,25 @@
+{
+  "sample_id": 286,
+  "dataset": "math500",
+  "question": "Let $T$ be the set of all triples $(a,b,c)$ of positive integers for which there exist triangles with side lengths $a,$ $b,$ $c.$  Compute\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{3^b 5^c}.\\]",
+  "ground_truth": "\\frac{17}{21}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to determine the conditions under which a triple of positive integers $(a, b, c)$ can form the sides of a triangle. According to the triangle inequality theorem, the sum of the lengths of any two sides of a triangle must be greater than the length of the third side. Therefore, for a triple of positive integers $(a, b, c)$ to form a triangle, the following conditions must be met:\n\n1) $a + b > c$\n2) $a + c > b$\n3) $b + c > a$\n\nSince $a$, $b$, and $c$ are positive integers, these conditions are always satisfied. Thus, any triple of positive integers can form the sides of a triangle.\n\nNow, we need to compute the sum of the given expression for all such triples:\n\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{3^b 5^c}\\]\n\nTo simplify the summation, we can rewrite the expression as:\n\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{(3 \\cdot 5)^b c}\\]\n\nNow, notice that the expression is a geometric series with a common ratio of $\\frac{2}{15}$:\n\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{(3 \\cdot 5)^b c} = \\sum_{(a,b,c) \\in T} \\left(\\frac{2}{75}\\right)^b \\frac{2^a}{c} = \\sum_{(a,b,c) \\in T} \\left(\\frac{2}{75}\\right)^b \\frac{1}{2^{a-b} 5^{c-b}}\\]\n\nSince $a$, $b$, and $c$ are positive integers, the minimum value of $a-b$ is 0, and the maximum value is unbounded. Therefore, the summation can be split into two separate summations:\n\n\\[\\sum_{(a,b,c) \\in T} \\frac{1}{2^{a-b} 5^{c-b}} = \\sum_{b=0}^{\\infty} \\sum_{a=b}^{\\infty} \\frac{1}{2^{a-b} 5^{c-b}}\\]\n\nNow, we can rewrite the inner summation as a geometric series:\n\n\\[\\sum_{a=b}^{\\infty} \\frac{1}{2^{a-b} 5^{c-b}} = \\sum_{a=0}^{\\infty} \\frac{1}{2^a 5^{c-2a}}\\]\n\nSince $c$ is a positive integer, the minimum value of $c-2a$ is $-2a$, and the maximum value is unbounded. Thus, we have two separate geometric series:\n\n\\[\\sum_{a=0}^{\\infty} \\frac{1}{2^a} \\text{ and } \\sum_{a=0}^{\\infty} \\frac{1}{5^{c-2a}}\\]\n\nThe first series is a standard geometric series with a common ratio of $\\frac{1}{2}$:\n\n\\[\\sum_{a=0}^{\\infty} \\frac{1}{2^a} = \\frac{1}{1-\\frac{1}{2}} = 2\\]\n\nThe second series can be rewritten as:\ns = \\sum_{a=0}^{\\infty} (5^{2a})^{-1} = \\sum_{a=0}^{\\infty} (5^{-2a}) = \\sum_{a=0}^{\\infty} \\left(\\frac{1}{25}\\right)^a\\]\n\nThis is another standard geometric series with a common ratio of $\\frac{1}{25}$:\n\n\\[s = \\frac{1}{1-\\frac{1}{25}} = \\frac{25}{24}\\]\n\nNow, we can combine the two series:\n\n\\[\\sum_{(a,b,c) \\in T} \\frac{1}{2^{a-b} 5^{c-b}} = 2 \\cdot \\frac{25}{24} = \\frac{50}{24} = \\frac{25}{12}\\]\n\nThe final answer is:\n\n\\[\\boxed{\\frac{25}{12}}\\]\n\nThe answer is: \\frac{25}{12}",
+  "boxed_answers": [
+    "\\frac{25}{12}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 58.74285173416138,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{25}{12}",
+    "predicted_normalized": "\\frac{25}{12}",
+    "gt_normalized": "\\frac{17}{21}"
+  },
+  "error": null
+}

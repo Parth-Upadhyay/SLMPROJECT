@@ -1,0 +1,25 @@
+{
+  "sample_id": 444,
+  "dataset": "math500",
+  "question": "Rectangle $ABCD$ has center $O$ and $AB/AD=k$. A point is randomly chosen from the interior of rectangle $ABCD$. What is the probability that it is closer to $O$ than to any of the four vertices?  [asy]\nsize(200);\ndraw((-250,100)--(250,100)--(250,-100)--(-250,-100)--cycle);\ndot((0,0));\nlabel(\"$O$\",(0,0),N);\nlabel(\"$A$\",(-250,100),NW); label(\"$B$\",(250,100),NE); label(\"$C$\",(250,-100),SE); label(\"$D$\",(-250,-100),SW);[/asy]",
+  "ground_truth": "\\frac{1}{2}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the region inside rectangle \\(ABCD\\) where any point is closer to the center \\(O\\) than to any of the vertices \\(A\\), \\(B\\), \\(C\\), or \\(D\\).\n\nGiven that \\(AB/AD = k\\), let \\(AB = k \\cdot AD\\). Without loss of generality, let \\(AD = 1\\). Then \\(AB = k\\).\n\nThe center \\(O\\) of rectangle \\(ABCD\\) divides the rectangle into four smaller rectangles, each with dimensions \\(k/2 \\times 1/2\\).\n\nA point is closer to \\(O\\) than to any vertex if it lies within the circle centered at \\(O\\) with radius equal to half the distance from \\(O\\) to any vertex. The distance from \\(O\\) to any vertex is \\(\\sqrt{(k/2)^2 + (1/2)^2}\\).\n\nThe radius of the circle is half of this distance:\n\\[\nr = \\frac{1}{2} \\sqrt{\\left(\\frac{k}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\frac{1}{2} \\sqrt{\\frac{k^2}{4} + \\frac{1}{4}} = \\frac{1}{2} \\sqrt{\\frac{k^2 + 1}{4}} = \\frac{1}{2} \\cdot \\frac{\\sqrt{k^2 + 1}}{2} = \\frac{\\sqrt{k^2 + 1}}{4}\n\\]\n\nThe area of the circle is:\n\\[\n\\text{Area of circle} = \\pi \\left(\\frac{\\sqrt{k^2 + 1}}{4}\\right)^2 = \\pi \\frac{k^2 + 1}{16}\n\\]\n\nThe area of rectangle \\(ABCD\\) is:\n\\[\n\\text{Area of rectangle} = AB \\times AD = k \\times 1 = k\n\\]\n\nThe probability that a randomly chosen point inside the rectangle is closer to \\(O\\) than to any vertex is the ratio of the area of the circle to the area of the rectangle:\n\\[\n\\text{Probability} = \\frac{\\pi \\frac{k^2 + 1}{16}}{k} = \\frac{\\pi (k^2 + 1)}{16k}\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{\\pi (k^2 + 1)}{16k}}\n\\]",
+  "boxed_answers": [
+    "\\frac{\\pi (k^2 + 1)}{16k}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.50255823135376,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{\\pi (k^2 + 1)}{16k}",
+    "predicted_normalized": "\\frac{\\pi (k^2 + 1)}{16k}",
+    "gt_normalized": "\\frac{1}{2}"
+  },
+  "error": null
+}

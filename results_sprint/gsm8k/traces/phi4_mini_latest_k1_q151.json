@@ -1,0 +1,24 @@
+{
+  "sample_id": 151,
+  "dataset": "gsm8k",
+  "question": "Shawnda decides that her neighborhood kids could really use a bike inflation service. She decides the best way to charge is by the tire. Each tire costs 25 cents to inflate. On the first day, 5 people on bicycles came by to get both tires inflated. 3 people came by to get all their tricycle tires inflated. Finally, one person actually came by on a unicycle. How many dollars did she make that day?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost Shawnda made from inflating the tires for all the bicycles, tricycles, and the unicycle.\n\n1. Calculate the cost for the bicycles:\n   - Each bicycle has 2 tires.\n   - 5 people came by with bicycles.\n   - Each tire costs 25 cents to inflate.\n   - Total cost for bicycles = 5 bicycles * 2 tires/bicycle * $0.25/tire = 10 tires * $0.25/tire = $2.50.\n\n2. Calculate the cost for the tricycles:\n   - Each tricycle has 3 tires.\n   - 3 people came by with tricycles.\n   - Each tire costs 25 cents to inflate.\n   - Total cost for tricycles = 3 tricycles * 3 tires/tricycle * $0.25/tire = 9 tires * $0.25/tire = $2.25.\n\n3. Calculate the cost for the unicycle:\n   - A unicycle has 1 tire.\n   - 1 person came by with a unicycle.\n   - Each tire costs 25 cents to inflate.\n   - Total cost for the unicycle = 1 unicycle * 1 tire/unicycle * $0.25/tire = 1 tire * $0.25/tire = $0.25.\n\n4. Add up all the costs:\n   - Total cost = $2.50 (bicycles) + $2.25 (tricycles) + $0.25 (unicycle) = $5.00.\n\nTherefore, Shawnda made \\boxed{5.00} dollars that day.",
+  "boxed_answers": [
+    "5.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.947588205337524,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5.00",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

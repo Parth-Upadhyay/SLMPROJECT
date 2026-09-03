@@ -1,0 +1,25 @@
+{
+  "sample_id": 261,
+  "dataset": "math500",
+  "question": "A triangle $\\triangle ABC$ with $\\angle A = 14^\\circ$ is inscribed in a circle where $AB$ is a diameter. How many degrees are in $\\angle B$?",
+  "ground_truth": "76^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: In a circle, an inscribed angle is half the measure of its intercepted arc. Since $AB$ is a diameter, it intercepts a semicircle, which is $180^\\circ$.\n\nStep 1: Find the measure of $\\angle B$ using the Inscribed Angle Theorem: $\\angle B = 1/2 * (180^\\circ - \\angle A)$\n\nStep 2: Substitute the given value of $\\angle A$: $\\angle B = 1/2 * (180^\\circ - 14^\\circ) = 1/2 * 166^\\circ = 83^\\circ$\n\nThe answer is \\boxed{83}\n\n\n",
+  "boxed_answers": [
+    "83"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.828416109085083,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "83",
+    "predicted_normalized": "83",
+    "gt_normalized": "76"
+  },
+  "error": null
+}

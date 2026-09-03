@@ -1,0 +1,25 @@
+{
+  "sample_id": 442,
+  "dataset": "gsm8k",
+  "question": "When Marcus wakes up, his house is 40 degrees. He spends 3 hours baking, and every hour the oven is on it raises the house's temperature by 5 degrees. Then Marcus opens a window for 30 minutes, and the house cools down 2 degrees for every 10 minutes the window is open. What is the house's final temperature?",
+  "ground_truth": "49",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step and calculate the final temperature of Marcus's house.\n\n1. Initial temperature of the house: 40 degrees.\n\n2. Marcus spends 3 hours baking, and every hour the oven raises the temperature by 5 degrees.\n   - Temperature increase from baking: 3 hours * 5 degrees/hour = 15 degrees.\n\n3. Calculate the temperature after baking:\n   - Initial temperature + Temperature increase = 40 degrees + 15 degrees = 55 degrees.\n\n4. Marcus opens a window for 30 minutes, and the house cools down 2 degrees for every 10 minutes the window is open.\n   - Cooling down rate: 2 degrees per 10 minutes.\n   - Marcus opens the window for 30 minutes.\n   - Number of 10-minute intervals in 30 minutes = 30 minutes / 10 minutes = 3 intervals.\n   - Total cooling down: 3 intervals * 2 degrees/interval = 6 degrees.\n\n5. Calculate the final temperature after cooling down:\n   - Temperature after baking - Total cooling down = 55 degrees - 6 degrees = 49 degrees.\n\nThe final temperature of Marcus's house is \\boxed{49 \\text{ degrees}}.",
+  "boxed_answers": [
+    "49 \\text{ degrees}",
+    "49"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.92647361755371,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "49",
+    "ground_truth_clean": "49"
+  },
+  "error": null
+}

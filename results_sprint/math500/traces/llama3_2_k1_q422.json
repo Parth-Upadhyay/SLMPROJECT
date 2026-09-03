@@ -1,0 +1,25 @@
+{
+  "sample_id": 422,
+  "dataset": "math500",
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can start by factoring the given equation $x^4+2x^3+2=0$.\n\nStep 1: Factor the equation\nWe can rewrite the equation as $x^4+2x^3+2 = (x^2+1)(x^2+x+2) = 0$.\n\nStep 2: Solve for the roots\nThe roots of the equation are the solutions to $(x^2+1)(x^2+x+2) = 0$. Since $x^2+1=0$ has no real solutions, we focus on the quadratic factor $x^2+x+2=0$.\n\nStep 3: Solve the quadratic factor\nUsing the quadratic formula, we have $x = \\frac{-1 \\pm \\sqrt{(-1)^2 - 4(1)(2)}}{2(1)} = \\frac{-1 \\pm \\sqrt{-7}}{2}$.\n\nStep 4: Express the roots in complex form\nThe roots of the equation are $\\alpha_1 = \\frac{-1 + i\\sqrt{7}}{2}$, $\\alpha_2 = \\frac{-1 - i\\sqrt{7}}{2}$, $\\alpha_3 = \\frac{-1 + i\\sqrt{7}}{2}$, and $\\alpha_4 = \\frac{-1 - i\\sqrt{7}}{2}$.\n\nStep 5: Calculate the desired expressions\nWe need to calculate the expressions $\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4$, $\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4$, and $\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3$.\n\nStep 6: Calculate the first expression\n$\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = \\left(\\frac{-1 + i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 - i\\sqrt{7}}{2}\\right) + \\left(\\frac{-1 + i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 - i\\sqrt{7}}{2}\\right) = \\frac{2}{4} + \\frac{2}{4} = \\frac{4}{4} = 1$\n\nStep 7: Calculate the second expression\n$\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = \\left(\\frac{-1 + i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 + i\\sqrt{7}}{2}\\right) + \\left(\\frac{-1 - i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 - i\\sqrt{7}}{2}\\right) = \\frac{2}{4} + \\frac{2}{4} = \\frac{4}{4} = 1$\n\nStep 8: Calculate the third expression\n$\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = \\left(\\frac{-1 + i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 - i\\sqrt{7}}{2}\\right) + \\left(\\frac{-1 - i\\sqrt{7}}{2}\\right)\\left(\\frac{-1 + i\\sqrt{7}}{2}\\right) = \\frac{2}{4} + \\frac{2}{4} = \\frac{4}{4} = 1$\n\nThe answer is $\\boxed{1}$",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.393605709075928,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "\\{1\\pm\\sqrt{5},-2\\}"
+  },
+  "error": null
+}

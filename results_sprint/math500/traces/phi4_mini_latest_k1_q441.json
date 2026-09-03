@@ -1,0 +1,25 @@
+{
+  "sample_id": 441,
+  "dataset": "math500",
+  "question": "Karla drove her vehicle 12,000 miles last year. How many gallons of gasoline would she have saved last year had she driven a fuel-efficient hybrid car averaging 48 miles per gallon rather than an SUV averaging 15 miles per gallon?",
+  "ground_truth": "550",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the amount of gasoline used by both the SUV and the hybrid car for 12,000 miles, and then find the difference.\n\nFirst, let's calculate the gasoline used by the SUV:\n- The SUV averages 15 miles per gallon.\n- Total miles driven = 12,000 miles.\n\nGasoline used by the SUV = Total miles driven / Miles per gallon\nGasoline used by the SUV = 12,000 miles / 15 miles per gallon\nGasoline used by the SUV = 800 gallons\n\nNext, let's calculate the gasoline used by the hybrid car:\n- The hybrid car averages 48 miles per gallon.\n- Total miles driven = 12,000 miles.\n\nGasoline used by the hybrid car = Total miles driven / Miles per gallon\nGasoline used by the hybrid car = 12,000 miles / 48 miles per gallon\nGasoline used by the hybrid car = 250 gallons\n\nNow, we find the difference in gasoline used between the SUV and the hybrid car:\nGasoline saved = Gasoline used by the SUV - Gasoline used by the hybrid car\nGasoline saved = 800 gallons - 250 gallons\nGasoline saved = 550 gallons\n\nThe answer is \\boxed{550} gallons. Karla would have saved 550 gallons of gasoline last year by driving a fuel-efficient hybrid car instead of an SUV.",
+  "boxed_answers": [
+    "550"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.548066854476929,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "550",
+    "predicted_normalized": "550",
+    "gt_normalized": "550"
+  },
+  "error": null
+}

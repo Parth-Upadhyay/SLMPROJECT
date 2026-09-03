@@ -1,0 +1,25 @@
+{
+  "sample_id": 484,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\sqrt{x + \\sqrt{3x + 6}} + \\sqrt{x - \\sqrt{3x + 6}} = 6.\\]",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this equation, we will proceed step by step:\n\nStep 1: Let's denote\n\\[y = \\sqrt{3x + 6}.\\]\n\nThe equation becomes:\n\\[\\sqrt{x + y} + \\sqrt{x - y} = 6.\\]\n\nStep 2: Square both sides of the equation to eliminate the square roots:\n\\[(x + y) + 2\\sqrt{(x + y)(x - y)} + (x - y) = 36.\\]\n\nSimplify the equation:\n\\[2x + 2y = 36 - 2\\sqrt{(x + y)(x - y)}.\\]\n\nDivide both sides by 2:\n\\[x + y = 18 - \\sqrt{(x + y)(x - y)}.\\]\n\nStep 3: Isolate the square root term:\n\\[\\sqrt{(x + y)(x - y)} = 18 - (x + y).\\]\n\nSquare both sides again:\n\\[(x + y)^2 = (18 - (x + y))^2.\\]\n\nExpand both sides:\n\\[x^2 + 2xy + y^2 = 324 - 36(x + y) + (x + y)^2.\\]\n\nSimplify the equation:\n\\[0 = 324 - 36(x + y) + x^2 + 2xy + y^2 - x^2 - 2xy - y^2.\\]\n\nFurther simplify:\n\\[0 = 324 - 36(x + y).\\]\n\nDivide both sides by 36:\n\\[0 = 9 - (x + y).\\]\n\nRearrange the equation:\n\\[x + y = 9.\\]\n\nStep 4: Substitute back the expression for y:\n\\[x + \\sqrt{3x + 6} = 9.\\]\n\nSquare both sides again:\n\\[x^2 + 2x\\sqrt{3x + 6} + 3x + 6 = 81.\\]\n\nRearrange the equation:\n\\[2x\\sqrt{3x + 6} = 75 - 3x - x^2.\\]\n\nDivide both sides by 2x:\n\\[\\sqrt{3x + 6} = \\frac{75 - 3x - x^2}{2x}.\\]\n\nSquare both sides again:\n\\[3x + 6 = \\left(\\frac{75 - 3x - x^2}{2x}\\right)^2.\\]\n\nThis equation is a quadratic equation in terms of x. Solving it will give us the possible values of x.\n\nStep 5: Solve the quadratic equation:\n\\[3x + 6 = \\frac{(75 - 3x - x^2)^2}{4x^2}.\\]\n\nMultiply both sides by \\(4x^2\\):\n\\[12x^3 - 15x^2 - 117x = 0.\\]\n\nFactor out an x:\n\\[x(12x^2 - 15x - 117) = 0.\\]\n\nThe solutions are \\(x = 0\\) and \\(x = \\frac{15 \\pm \\sqrt{(-15)^2 - 4(12)(-117)}}{2(12)}\\).\n\nSimplify the expression under the square root:\n\\[x = \\frac{15 \\pm \\sqrt{225 + 5568}}{24}.\\]\n\n\\[x = \\frac{15 \\pm \\sqrt{5803}}{24}.\\]\n\nSince \\(x\\) represents a length in the original equation, we only consider the positive solution:\n\\[x = \\frac{15 + \\sqrt{5803}}{24}.\\]\n\nThe answer is \\boxed{\\frac{15 + \\sqrt{5803}}{24}}.\n\nNote: The original equation has two solutions for \\(x\\), but we only consider the positive solution because lengths cannot be negative.\n\nThe answer is: \\frac{15 + \\sqrt{5803}}{24}.",
+  "boxed_answers": [
+    "\\frac{15 + \\sqrt{5803}}{24}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 62.31593084335327,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{15 + \\sqrt{5803}}{24}",
+    "predicted_normalized": "\\frac{15 + \\sqrt{5803}}{24}",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

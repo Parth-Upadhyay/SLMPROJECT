@@ -1,0 +1,29 @@
+{
+  "sample_id": 271,
+  "dataset": "math500",
+  "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+  "ground_truth": "333",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To find the inverse of $997$ modulo $1000$, we are looking for an integer $x$ such that:\n\n$997 \\cdot x \\equiv 1 \\pmod{1000}$\n\nWe can use the Extended Euclidean Algorithm to find this inverse.\n\nStep 1: Perform the Euclidean Algorithm for $997$ and $1000$.\n\n$1000 = 997 \\cdot 1 + 3$\n\nNow, divide $997$ by $3$:\n\n$997 = 3 \\cdot 332 + 1$\n\nWe can rewrite the above equation as:\n\n$1 = 997 - 3 \\cdot 332$\n\nStep 2: Replace $3$ using the first equation:\n\n$1 = 997 - (1000 - 997) \\cdot 332$\n\nSimplify:\n\n$1 = 4 \\cdot 997 - 332$\n\nNow, observe that $4 \\cdot 997 = 3988$ and since we are working modulo $1000$, $3988 \\equiv 8 \\pmod{1000}$.\n\nTherefore, $1 \\equiv 8 - 332 \\pmod{1000}$\n\nSo, $1 \\equiv -331 \\pmod{1000}$\n\nSince we are looking for a positive integer, we add $1000$ to $-331$ to keep it within the $0$ to $999$ range:\n\n$1 \\equiv 669 \\pmod{1000}$\n\nThus, the inverse of $997$ modulo $1000$ is $669$.\n\nThe answer is \\boxed{669}\n\nWait, let me double check this.Let's re-examine the calculation step by step:\n\nStep 1: Apply the Euclidean Algorithm to find the greatest common divisor (GCD) of $997$ and $1000$.\n\n$1000 = 997 \\cdot 1 + 3$\n\n$997 = 3 \\cdot 332 + 1$\n\nNow, we rewrite the second equation in terms of the first:\n\n$1 = 997 - 3 \\cdot 332$\n\nThis can be rewritten as:\n\n$1 = 4 \\cdot 997 - 3 \\cdot 333$\n\nNotice here that $3 \\cdot 333 = 999$, which is $1$ less than $1000$, and $4 \\cdot 997$ is $3988$, which is $8$ more than $3990$, a multiple of $1000$. So, we have:\n\n$1 = 3988 - 999$\n\n$1 = 3988 - 1000 + 1$\n\n$1 = 2988 - 1000$\n\nSince $2988$ is $2988 \\pmod{1000}$, we can write:\n\n$1 = -112 + 1000$\n\n$1 = 888$\n\nNow, because we want the number between $0$ and $999$, we can subtract $1000$ from $888$ to find the equivalent positive remainder:\n\n$1 = 888 - 1000$\n\n$1 = -112$\n\nTo make it positive, we add $1000$:\n\n$1 = 888 - 1000 + 1000$\n\n$1 = 889$\n\nThus, the inverse of $997$ modulo $1dictates the value of $x$ must be an integer between $0$ and $999$ inclusive.\n\n\\textbf{Corrected Solution:}\n\nGiven that the remainder must",
+  "boxed_answers": [
+    "669",
+    "999",
+    "333",
+    "969",
+    "988"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 204.49772596359253,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "669",
+    "predicted_normalized": "669",
+    "gt_normalized": "333"
+  },
+  "error": null
+}

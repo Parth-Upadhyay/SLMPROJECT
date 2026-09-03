@@ -1,0 +1,25 @@
+{
+  "sample_id": 374,
+  "dataset": "gsm8k",
+  "question": "Mary has 30 sheep. She gets 1 kg of milk from half of them and 2 kg of milk from the other half every day. How much milk does she collect every day?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Mary has 30 sheep.\n2. Half of the sheep (which is 30 / 2 = 15 sheep) produce 1 kg of milk each day.\n3. The other half (also 15 sheep) produce 2 kg of milk each day.\n\nNow, we calculate the total amount of milk collected each day:\n\n- Milk from the first 15 sheep: 15 sheep * 1 kg/sheep = 15 kg\n- Milk from the second 15 sheep: 15 sheep * 2 kg/sheep = 30 kg\n\nTotal milk collected every day = 15 kg + 30 kg = 45 kg\n\nThe answer is \\boxed{45}",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.037943840026855,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

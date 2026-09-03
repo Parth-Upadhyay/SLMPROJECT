@@ -1,0 +1,29 @@
+{
+  "sample_id": 233,
+  "dataset": "math500",
+  "question": "If $\\mathbf{a}$ and $\\mathbf{b}$ are vectors such that $\\|\\mathbf{a}\\| = 2,$ $\\|\\mathbf{b}\\| = 7,$ and\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix},\\]then find the smallest possible angle between $\\mathbf{a}$ and $\\mathbf{b},$ in degrees.",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Here's the solution to the problem:\n\nWe are given vectors $\\mathbf{a}$ and $\\mathbf{b}$ with magnitudes $\\|\\mathbf{a}\\| = 2$ and $\\|\\mathbf{b}\\| = 7$, and that their cross product is given by $\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix}$.\n\nStep 1: The magnitude of the cross product of two vectors is given by $\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\|\\|\\mathbf{b}\\|\\sin(\\theta)$, where $\\theta$ is the angle between $\\mathbf{a}$ and $\\mathbf{b}$.\n\nStep 2: Given $\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix}$, we can find its magnitude: $\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{49} = 7$.\n\nStep 3: We can now use the formula from Step 1 to find $\\sin(\\theta)$: $7 = 2 \\cdot 7 \\cdot \\sin(\\theta)$.\n\nStep 4: Simplifying the equation from Step 3, we get $\\sin(\\theta) = \\frac{1}{2}$.\n\nStep 5: Since we are asked for the smallest possible angle, we need to find the angle whose sine is $\\frac{1}{2}$. This angle is 30 degrees.\n\nThe answer is \\boxed{30}.",
+  "boxed_answers": [
+    "20.5",
+    "30",
+    "30",
+    "30",
+    "\\arcsin\\left(\\frac{1}{7}\\right)"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 77.7229528427124,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "30",
+    "predicted_normalized": "30",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

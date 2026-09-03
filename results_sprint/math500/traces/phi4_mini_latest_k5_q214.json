@@ -1,0 +1,23 @@
+{
+  "sample_id": 214,
+  "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+  "predicted_answer": "To solve this problem, let's denote the number of students taking calculus as C, physics as P, chemistry as H, calculus and physics as CP, calculus and chemistry as CH, physics and chemistry as PC, and none of them as N.\n\nWe are given the following information:\n\n1. Total number of students = 360\n2. Students taking calculus = C = 180\n3. Students taking none = N = 15\n4. Students taking all three subjects (calculus, physics, and chemistry) = 15\n5. Students taking both calculus and chemistry = CH = 75\n6. Students taking both physics and chemistry = PC = 75\n7. Students taking both physics and calculus = CP = 30\n8. Twice as many students take chemistry as take physics (H = 2P)\n\nFrom (1) and (3), we can find the number of students taking at least one of the subjects:\nA = Total - None = 360 - 15 = 345\n\nNow we want to find the number of students taking physics (P).\n\nWe can use the principle of inclusion-exclusion to find P:\nP = Total - (C + H + P - (CP + CH + PC) + CH + CP + PC + None)\n\nWe know H = 2P, so let's substitute H with 2P in the equation:\n\nP = 345 - (180 + 2P + P - (30 + 75 + 75) + 75 + 30 + 75 + 15)\n\nNow let's simplify the equation:\n\nP = 345 - (180 + 3P - 205 + 135 + 15)\n\nP = 345 - (180 + 3P - 55)\n\nP = 345 - 180 - 3P + 55\n\nP + 3P = 345 - 180 + 55\n\n4P = 220\n\nP = 220 / 4\n\nP = 55\n\nThe number of students taking physics is 55.\n\nThe answer is \\boxed{55}.\nWait, let me double check this.Sure, let's go through the problem step by step to ensure accuracy.\n\nWe have the following information:\n\n1. Total number of students = 360\n2. Students taking calculus (C) = 180\n3. Students taking none (N) = 15\n4. Students taking all three subjects (C \u2229 P \u2229 H) = 15\n5. Students taking both calculus and chemistry (C \u2229 H) = 75\n6. Students taking both physics and chemistry (P \u2229 H) = 75\n7. Students taking both physics and calculus (P \u2229 C) = 30\n8. Twice as many students take chemistry as take physics (H = 2P)\n\nFirst, let's find the number of students taking at least one subject (A):\n\\[ A = 360 - 15 = 345 \\]\n\nNext, we use the principle of inclusion-exclusion to find P (the number of students taking physics):\n\n\\[ P = A - (C + H + P - (CP + CH + PC) + CH + CP + PC + N) \\]\n\nSubstitute \\( H = 2P \\):\n\n\\[ P = 345 - (180 + 2P + P - (30 + 75 + 75) + 75 + 30 + 75 + 15) \\]\n\nNow, let's simplify the equation step by step:\n\n\\[ P = 345 - (180 + 2P + P - 180 + 75 + 30 + 75 + 15) \\]\n\\[ P = 345 - (180 + 3P - 180 + 75 + 30 + 75 + 15) \\]\n\\[ P = 345 - (3P + 75 + 30 + 75 + 15) \\]\n\\[ P = 345 - (3P + 195) \\]\n\\[ P = 345 - 3P - 195 \\]\n\\[ P + 3P = 345 - 195 \\]\n\\[ 4P = 150 \\]\n\\[ P = \\frac{150}{4} \\]\n\\[ P = 37.5 \\]\n\nUpon reviewing the calculations, it appears there was an error. Let's correct it:\n\n\\[ P = 345 - (180 + 2P + P - (30 + 75 + 75) + 75 + 30 + 75 + 15) \\]\n\\[ P = 345 - (180 + 3P -",
+  "ground_truth": "110",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "120",
+    "110",
+    "90",
+    "55",
+    "55"
+  ],
+  "latency_seconds": 173.46078276634216
+}

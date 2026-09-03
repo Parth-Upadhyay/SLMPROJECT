@@ -1,0 +1,20 @@
+{
+  "sample_id": 230,
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "predicted_answer": "We are given the equations:\n\n\\[\na + b + c + d + e = 8\n\\]\n\n\\[\na^2 + b^2 + c^2 + d^2 + e^2 = 16\n\\]\n\nWe want to find the maximum value of \\( e \\).\n\nFirst, we express \\( a + b + c + d \\) and \\( a^2 + b^2 + c^2 + d^2 \\) in terms of \\( e \\):\n\n\\[\na + b + c + d = 8 - e\n\\]\n\n\\[\na^2 + b^2 + c^2 + d^2 = 16 - e^2\n\\]\n\nUsing the Cauchy-Schwarz inequality on \\( (a + b + c + d)^2 \\) and \\( (1^2 + 1^2 + 1^2 + 1^2) \\), we get:\n\n\\[\n(a + b + c + d)^2 \\leq 4(a^2 + b^2 + c^2 + d^2)\n\\]\n\nSubstituting the values we have:\n\n\\[\n(8 - e)^2 \\leq 4(16 - e^2)\n\\]\n\nExpanding and simplifying:\n\n\\[\n64 - 16e + e^2 \\leq 64 - 4e^2\n\\]\n\nCombining like terms and moving everything to one side gives:\n\n\\[\ne^2 + 4e^2 \\leq 16e\n\\]\n\n\\[\n5e^2 - 16e + 64 - 64 \\leq 0\n\\]\n\n\\[\n5e^2 - 16e + 64 - 64 = 0\n\\]\n\n\\[\n5e^2 - 16e \\leq 0\n\\]\n\nFactoring out the common term:\n\n\\[\ne(5e - 16) \\leq 0\n\\]\n\nThis inequality holds when \\( 0 \\leq e \\leq \\frac{16}{5} = 3.2 \\).\n\nSo, the maximum value of \\( e \\) is \\( \\boxed{3.2} \\).",
+  "ground_truth": "\\frac{16}{5}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3.2",
+    "3.2"
+  ],
+  "latency_seconds": 67.0918517112732
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 330,
+  "dataset": "gsm8k",
+  "question": "A customer\u2019s loyalty card at a store gives them rewards of $1 off their next purchase for every $20 they spend. Their last shopping trip, they spent $80. This shopping trip, they spent $43, used their rewards, and applied a coupon that took twice the amount of rewards off the price. How many dollars did the customer pay on this shopping trip?",
+  "ground_truth": "31",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Calculate the rewards earned from the last shopping trip.\n2. Determine the total rewards available.\n3. Apply the rewards to the current shopping trip.\n4. Apply the coupon to the remaining amount after using the rewards.\n5. Calculate the final amount paid by the customer.\n\n**Step 1: Calculate the rewards earned from the last shopping trip.**\nThe customer earned $1 off for every $20 spent. They spent $80 last time.\n\\[\n\\text{Rewards earned} = \\frac{80}{20} = 4 \\text{ dollars}\n\\]\n\n**Step 2: Determine the total rewards available.**\nThe total rewards available are $4.\n\n**Step 3: Apply the rewards to the current shopping trip.**\nThe customer spent $43 this time. Using the rewards:\n\\[\n\\text{Remaining amount after rewards} = 43 - 4 = 39 \\text{ dollars}\n\\]\n\n**Step 4: Apply the coupon to the remaining amount after using the rewards.**\nThe coupon takes twice the amount of rewards off the price. The rewards amount to $4, so the coupon takes off:\n\\[\n2 \\times 4 = 8 \\text{ dollars}\n\\]\nApplying the coupon:\n\\[\n\\text{Remaining amount after coupon} = 39 - 8 = 31 \\text{ dollars}\n\\]\n\n**Step 5: Calculate the final amount paid by the customer.**\nThe final amount paid by the customer is:\n\\[\n\\boxed{31}\n\\]",
+  "boxed_answers": [
+    "31"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.83719563484192,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31",
+    "ground_truth_clean": "31"
+  },
+  "error": null
+}

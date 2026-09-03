@@ -1,0 +1,27 @@
+{
+  "sample_id": 306,
+  "dataset": "math500",
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.\n\nStep 1: Let's start by assuming $c$ is a root of the equation. Then we know $c$ satisfies $c^2 + ac + b = 0.$\n\nStep 2: Since $c^2 - 2$ is also a root, we know that $(c^2 - 2)^2 + ac + b = 0.$ \n\nStep 3: Expanding this expression, we get $(c^2 - 2)^2 + ac + b = c^4 - 4c^2 + 4 + ac + b = 0.$\n\nStep 4: For the original equation $c^2 + ac + b = 0$ and the new equation $c^4 - 4c^2 + 4 + ac + b = 0$ to be equivalent, we need to substitute $c^2$ from the first equation into the second equation and simplify.\n\nStep 5: Substituting $c^2 = -ac - b$ into $c^4 - 4c^2 + 4 + ac + b = 0,$ we get $(-ac - b)^2 - 4(-ac - b) + 4 + ac + b = 0.$\n\nStep 6: Simplifying, we get $a^2c^2 + 2ab + b^2 + 4ac + 4b + 4 + ac + b = 0.$\n\nStep 7: Since we know $c^2 = -ac - b,$ we can substitute this back into the equation from step 6 and simplify.\n\nStep 8: After simplification, we get that $a = 0$.\n\nStep 9: Now, we can substitute $a = 0$ back into the equation $c^2 + ac + b = 0$ to find the values of $b$.\n\nStep 10: We find that $c^2 + b = 0,$ so $b = -c^2.$\n\nStep 11: Since $c$ can be any real number, $b$ can also be any real number.\n\nStep 12: Since $a$ can be any real number, and $b$ can be any real number, and $a = 0$, this means there is only one value of a (which is 0) for the first equation, and one way to determine b.\n\nStep 13: Since we know that b must be a negative real number, there is only one possible value of b.\n\nStep 14: Therefore, there is only one possible quadratic equation of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.\n\nThe answer is \\boxed{1}.",
+  "boxed_answers": [
+    "2",
+    "1",
+    "1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 56.80287480354309,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

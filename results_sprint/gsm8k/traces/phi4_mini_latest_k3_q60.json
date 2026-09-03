@@ -1,0 +1,25 @@
+{
+  "sample_id": 60,
+  "dataset": "gsm8k",
+  "question": "A basket contains 25 oranges among which 1 is bad, 20% are unripe, 2 are sour and the rest are good. How many oranges are good?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\n1. Identify the total number of oranges: 25.\n2. Identify the number of bad oranges: 1.\n3. Identify the percentage of unripe oranges: 20%.\n\nFirst, calculate the number of unripe oranges:\n20% of 25 = 0.20 * 25 = 5 unripe oranges.\n\n4. Identify the number of sour oranges: 2.\n5. Identify the number of bad and unripe oranges: 1 (bad) + 5 (unripe) = 6 oranges.\n\n6. Calculate the number of good oranges:\nTotal oranges - (bad + unripe + sour) = 25 - (1 + 5 + 2) = 25 - 8 = 17 good oranges.\n\nThe answer is \\boxed{17}.",
+  "boxed_answers": [
+    "17",
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.924741506576538,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "17",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

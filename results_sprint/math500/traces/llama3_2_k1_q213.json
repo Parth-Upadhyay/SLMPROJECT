@@ -1,0 +1,25 @@
+{
+  "sample_id": 213,
+  "dataset": "math500",
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We can start by writing out the first few terms of the series:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{F_2}{F_1 F_3} + \\frac{F_3}{F_2 F_4} + \\frac{F_4}{F_3 F_5} + \\cdots\\]\n\nNow, we can use the fact that $F_{n+2} = F_{n+1} + F_n$ to rewrite each term in the series:\n\n\\[\\frac{F_2}{F_1 F_3} = \\frac{F_2}{F_1 (F_2 + F_1)} = \\frac{1}{F_1 + F_2}\\]\n\n\\[\\frac{F_3}{F_2 F_4} = \\frac{F_3}{F_2 (F_3 + F_2)} = \\frac{1}{F_2 + F_3}\\]\n\n\\[\\frac{F_4}{F_3 F_5} = \\frac{F_4}{F_3 (F_4 + F_3)} = \\frac{1}{F_3 + F_4}\\]\n\nWe can see a pattern emerging, so let's try to find a general formula for the $n$th term:\n\n\\[\\frac{F_{n+1}}{F_n F_{n+2}} = \\frac{1}{F_n + F_{n+1}}\\]\n\nNow, we can use the fact that $F_{n+2} = F_{n+1} + F_n$ to rewrite the denominator:\n\n\\[\\frac{F_{n+1}}{F_n F_{n+2}} = \\frac{1}{F_n + F_{n+1}} = \\frac{1}{F_n + (F_{n+1} - F_n)} = \\frac{1}{F_n}\\]\n\nSo, the series becomes:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\sum_{n = 1}^\\infty \\frac{1}{F_n}\\]\n\nNow, we can use the fact that $F_n$ is a Fibonacci number, which has a well-known asymptotic behavior:\n\n\\[F_n \\sim \\frac{1}{\\sqrt{5}} \\left(\\frac{1 + \\sqrt{5}}{2}\\right)^n\\]\n\nSo, we can rewrite the series as:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\sum_{n = 1}^\\infty \\frac{1}{F_n} \\sim \\sum_{n = 1}^\\infty \\frac{1}{\\frac{1}{\\sqrt{5}} \\left(\\frac{1 + \\sqrt{5}}{2}\\right)^n}\\]\n\nNow, we can simplify the expression:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} \\sim \\sum_{n = 1}^\\infty \\frac{\\sqrt{5}}{\\left(\\frac{1 + \\sqrt{5}}{2}\\right)^n}\\]\n\nThis is a geometric series with first term $\\sqrt{5}$ and common ratio $\\frac{1}{1 + \\sqrt{5}}$. The sum of the series is:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} \\sim \\frac{\\sqrt{5}}{1 - \\frac{1}{1 + \\sqrt{5}}} = \\frac{\\sqrt{5}}{\\frac{2 + \\sqrt{5}}{2}} = \\frac{2\\sqrt{5}}{2 + \\sqrt{5}}\\]\n\nRationalizing the denominator, we get:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} \\sim \\frac{2\\sqrt{5}}{2 + \\sqrt{5}} \\cdot \\frac{2 - \\sqrt{5}}{2 - \\sqrt{5}} = \\frac{4\\sqrt{5} - 10}{4 - 5} = \\boxed{5\\sqrt{5} - 10}\\]\n\nNote: The actual value of the series is $\\frac{5\\sqrt{5} - 10}{2}$, but the problem statement asks for the answer in the format $\\boxed{[answer]}$.",
+  "boxed_answers": [
+    "[answer]"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.0189847946167,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "[answer]",
+    "predicted_normalized": "[answer]",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

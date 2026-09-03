@@ -1,0 +1,25 @@
+{
+  "sample_id": 247,
+  "dataset": "math500",
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "ground_truth": "\\frac{10}{11}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We know that if $4-\\sqrt{11}$ is a root of the polynomial $p(x)$, then so is $4+\\sqrt{11}$. Since the coefficients of $p(x)$ are integers, we can write $p(x)$ as $(x-(4-\\sqrt{11}))(x-(4+\\sqrt{11}))$.\n\nStep 1: Expand the product: $p(x) = (x-4+\\sqrt{11})(x-4-\\sqrt{11})$\nStep 2: Use the difference of squares formula: $p(x) = (x-4)^2 - (\\sqrt{11})^2$\nStep 3: Simplify: $p(x) = x^2 - 8x + 16 - 11$\nStep 4: Combine like terms: $p(x) = x^2 - 8x + 5$\n\nNow we can compute $\\frac{p(3)}{p(4)}$.\n\nStep 1: Evaluate $p(3)$: $p(3) = 3^2 - 8(3) + 5 = 9 - 24 + 5 = -10$\nStep 2: Evaluate $p(4)$: $p(4) = 4^2 - 8(4) + 5 = 16 - 32 + 5 = -11$\n\nStep 3: Compute $\\frac{p(3)}{p(4)}$: $\\frac{p(3)}{p(4)} = \\frac{-10}{-11}$\n\nThe answer is \\boxed{\\frac{10}{11}}",
+  "boxed_answers": [
+    "\\frac{10}{11}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.561513423919678,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{10}{11}",
+    "predicted_normalized": "\\frac{10}{11}",
+    "gt_normalized": "\\frac{10}{11}"
+  },
+  "error": null
+}

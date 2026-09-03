@@ -1,0 +1,28 @@
+{
+  "sample_id": 39,
+  "dataset": "gsm8k",
+  "question": "Dana can run at a rate of speed four times faster than she can walk, but she can skip at a rate of speed that is half as fast as she can run. If she can skip at 3 miles per hour, how many miles can she travel in six hours if she spends one-third of the time running and two-thirds of the time walking?",
+  "ground_truth": "18",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's first determine Dana's running speed. Given that she can skip at 3 miles per hour and skipping is half as fast as running, we can set up the following relationship:\n\nSkip Speed = 1/2 * Run Speed\n3 mph = 1/2 * Run Speed\nRun Speed = 2 * 3 mph = 6 mph\n\nNow we know Dana can run at 6 miles per hour and walk at one-fourth of her running speed since she runs four times faster than she walks:\n\nWalk Speed = Run Speed / 4\nWalk Speed = 6 mph / 4 = 1.5 mph\n\nDana spends one-third of the time running and two-thirds of the time walking. So out of the 6 hours, she spends:\n\nRunning Time = 1/3 * 6 hours = 2 hours\nWalking Time = 2/3 * 6 hours = 4 hours\n\nNow we can calculate the distance she covers while running and walking:\n\nRunning Distance = Run Speed * Running Time\nRunning Distance = 6 mph * 2 hours = 12 miles\n\nWalking Distance = Walk Speed * Walking Time\nWalking Distance = 1.5 mph * 4 hours = 6 miles\n\nFinally, we add the distances together to find the total distance Dana can travel in 6 hours:\n\nTotal Distance = Running Distance + Walking Distance\nTotal Distance = 12 miles + 6 miles = 18 miles\n\nThe answer is \\boxed{18} miles.",
+  "boxed_answers": [
+    "18",
+    "28",
+    "18",
+    "18",
+    "18"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 89.29749011993408,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "18",
+    "ground_truth_clean": "18"
+  },
+  "error": null
+}

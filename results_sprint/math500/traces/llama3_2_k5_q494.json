@@ -1,0 +1,26 @@
+{
+  "sample_id": 494,
+  "dataset": "math500",
+  "question": "Let $S$ be the set of points $(a,b)$ with $0 \\le a,$ $b \\le 1$ such that the equation\n\\[x^4 + ax^3 - bx^2 + ax + 1 = 0\\]has at least one real root.  Determine the area of the graph of $S.$",
+  "ground_truth": "\\frac{1}{4}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The problem describes a set $S$ of points $(a,b)$ in the unit square $[0,1] \\times [0,1]$ such that the given quartic equation has at least one real root. We need to find the area of the graph of $S$.\n\nFirst, let's analyze the given quartic equation:\n\n$$x^4 + ax^3 - bx^2 + ax + 1 = 0$$\n\nWe can factor this quartic as\n\n$$(x^2 + 1)(x^2 + ax - b) = 0$$\n\nSince we are interested in real roots, we consider the quadratic factors. The first factor, $x^2 + 1$, has no real roots, so we focus on the second factor, $x^2 + ax - b$.\n\nFor this quadratic to have real roots, its discriminant must be nonnegative:\n\n$$a^2 - 4b \\ge 0$$\n\nThis gives us a boundary curve in the $ab$-plane. We can graph this boundary and see that it is a parabola opening downward.\n\nThe set $S$ consists of all points $(a,b)$ such that the quadratic has real roots. These points lie below the boundary curve.\n\nTo find the area of the graph of $S$, we need to find the portion of the parabola $a^2 - 4b = 0$ that lies within the unit square.\n\nWe can solve this equation for $b$:\n\n$$b = \\frac{a^2}{4}$$\n\nThis gives us a parabola opening upward. We are interested in the part of this parabola that lies within the unit square.\n\nThe region we are interested in is bounded by the curve $b = \\frac{a^2}{4}$ and the lines $a = 0$ and $b = 1$.\n\nTo find the intersection points, we set $b = 1$ and solve for $a$:\n\n$$1 = \\frac{a^2}{4} \\Rightarrow a^2 = 4 \\Rightarrow a = \\pm 2$$\n\nSo the region we are interested in is bounded by the curve $b = \\frac{a^2}{4}$ and the lines $a = 0$, $a = 2$, and $b = 1$.\n\nWe can graph this region and see that it is a triangle with vertices at $(0,0)$, $(2,1)$, and $(0,1)$.\n\nThe area of this triangle is:\n\n$$\\text{Area} = \\frac{1}{2} \\cdot \\text{base} \\cdot \\text{height} = \\frac{1}{2} \\cdot 2 \\cdot 1 = 1$$\n\nTherefore, the area of the graph of $S$ is $\\boxed{1}.$",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.68919086456299,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "\\frac{1}{4}"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 422,
+  "dataset": "math500",
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we will use Vieta's formulas, which relate the coefficients of a polynomial to sums and products of its roots.\n\nThe polynomial is given by $x^4 + 2x^3 + 2 = 0$. According to Vieta's formulas, the sum of roots taken one at a time is equal to $-b/a$, where $b$ is the coefficient of $x^3$ and $a$ is the leading coefficient (which is 1 in this case). In other words:\n\n$\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -2$\n\nThe sum of roots taken two at a time is equal to $c/a$, where $c$ is the coefficient of $x^2$ (which is 0 in this case). Thus:\n\n$\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0$\n\nThe problem asks for the set $\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}$. We can rewrite these using the sums we just found:\n\n$\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = -(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4)$\n\n$\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = -\\alpha_1\\alpha_2 - \\alpha_3\\alpha_4$\n\n$\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = \\frac{1}{2}(\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3)$\n\nSo, the unordered set is $\\{-(\\alpha_1\\alpha_2 - \\alpha_3\\alpha_4, -\\alpha_1\\alpha_2 - \\alpha_3\\alpha_4, \\frac{1}{2}(-\\alpha_1\\alpha_2 - \\alpha_1\\alpha_3 - \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3)\\}$.\n\nBut we know that $\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = 0$. Thus, the set simplifies to $\\{-0, 0, 0\\}$, which is just the set of all zeros.\n\nTherefore, the answer is:\n\n\\boxed{\\{-0, 0, 0\\}} or, equivalently, $\\boxed{0}$.\n\nThe answer is: 0.",
+  "boxed_answers": [
+    "(a^2 + b^2 + c^2 + d^2, 2(ac + bd))",
+    "0, -2, -2",
+    "0",
+    "0",
+    "0"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 257.3893029689789,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "\\{1\\pm\\sqrt{5},-2\\}"
+  },
+  "error": null
+}

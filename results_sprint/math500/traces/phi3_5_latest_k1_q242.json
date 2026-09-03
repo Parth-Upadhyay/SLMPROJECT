@@ -1,0 +1,25 @@
+{
+  "sample_id": 242,
+  "dataset": "math500",
+  "question": "An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nExpress your answer to the nearest whole number.",
+  "ground_truth": "\\$32,\\!348",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to calculate the compound interest for each bi-monthly period over the five years.\n\nStep 1: Determine the number of compounding periods.\nSince the interest is compounded bi-monthly, there are 6 compounding periods in a year. Over five years, there will be 5 * 6 = 30 compounding periods.\n\nStep 2: Calculate the interest rate per compounding period.\nThe annual interest rate is 1%, and since there are 6 compounding periods in a year, the interest rate per compounding period is 1% / 6 = 0.1667%.\n\nStep 3: Calculate the final amount using the compound interest formula:\nA = P(1 + r/n)^(nt)\n\nWhere:\nA = the future value of the investment\nP = the principal amount (initial investment) = $24,000\nr = annual interest rate (in decimal form) = 0.01\nn = number of times the interest is compounded per year = 6\nt = time the money is invested for (in years) = 5\n\nA = 24000(1 + 0.01/6)^(6*5)\n\nStep 4: Calculate the final amount:\nA = 24000(1 + 0.001667)^30\nA \u2248 24000(1.001667)^30\nA \u2248 24000 * 1.0513\nA \u2248 25231.2\n\nRounding to the nearest whole number, the total amount in the investment after five years is approximately $25,231.\n\nThe answer is \\boxed{25231}\n",
+  "boxed_answers": [
+    "25231"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 29.998718976974487,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "25231",
+    "predicted_normalized": "25231",
+    "gt_normalized": "\\$32,\\!348"
+  },
+  "error": null
+}

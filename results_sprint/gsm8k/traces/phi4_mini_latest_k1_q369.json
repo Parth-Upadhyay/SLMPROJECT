@@ -1,0 +1,24 @@
+{
+  "sample_id": 369,
+  "dataset": "gsm8k",
+  "question": "44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  How much will be spent on the senior gifts?",
+  "ground_truth": "1198",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the costs step by step:\n\n1. Cost of picture frames:\nEach senior receives a picture frame that costs $20.\nTotal cost for picture frames = 44 seniors * $20/senior = $880\n\n2. Cost of etching logos on picture frames:\nEtching costs 20% of the cost of each picture frame.\nEtching cost per frame = 20% of $20 = 0.20 * $20 = $4\nTotal etching cost = 44 seniors * $4/senior = $176\n\n3. Cost of pins for 2 seniors:\nEach pin costs $5.\nTotal cost for pins = 2 seniors * $5/senior = $10\n\n4. Cost of cords for 1/4 of the seniors:\n1/4 of 44 seniors = 44 / 4 = 11 seniors\nEach cord costs $12.\nTotal cost for cords = 11 seniors * $12/senior = $132\n\nNow, let's add up all the costs to find the total amount spent on senior gifts:\n\nTotal cost = Cost of picture frames + Cost of etching logos + Cost of pins + Cost of cords\nTotal cost = $880 + $176 + $10 + $132\nTotal cost = $1198\n\nThe total amount spent on the senior gifts is \\boxed{1198}.",
+  "boxed_answers": [
+    "1198"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.68907904624939,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1198",
+    "ground_truth_clean": "1198"
+  },
+  "error": null
+}

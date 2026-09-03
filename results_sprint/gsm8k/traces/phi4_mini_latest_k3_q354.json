@@ -1,0 +1,25 @@
+{
+  "sample_id": 354,
+  "dataset": "gsm8k",
+  "question": "Annabelle is saving for a phone that costs $400. She already has $80 in her savings. Her first job, where she earns $10 per hour, pays her for 20 hours of work. She is also paid for 15 hours of work at her second job, where she earns $5 an hour. In dollars, how much money does Annabelle still need to save?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down Annabelle's savings step by step.\n\nFirst, let's calculate the money Annabelle earns from her first job:\n- She earns $10 per hour and works 20 hours.\n- Income from first job = $10/hour * 20 hours = $200\n\nNext, let's calculate the money Annabelle earns from her second job:\n- She earns $5 per hour and works 15 hours.\n- Income from second job = $5/hour * 15 hours = $75\n\nNow, let's calculate Annabelle's total earnings:\n- Total earnings = Income from first job + Income from second job\n- Total earnings = $200 + $75 = $275\n\nAnnabelle already had $80 in her savings. So, her total savings now are:\n- Total savings = Previous savings + Total earnings\n- Total savings = $80 + $275 = $355\n\nThe phone costs $400. We need to find out how much more money Annabelle needs:\n- Amount still needed = Cost of the phone - Total savings\n- Amount still needed = $400 - $355 = $45\n\nAnnabelle still needs to save \\boxed{45} dollars.",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.092138290405273,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

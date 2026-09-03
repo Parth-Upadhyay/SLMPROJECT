@@ -1,0 +1,25 @@
+{
+  "sample_id": 407,
+  "dataset": "math500",
+  "question": "If $f(x)=\\dfrac{2}{x+1}$, then what is the value of $f^{-1}\\left(\\frac{1}{5}\\right)$?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the inverse function $f^{-1}(x)$, we need to solve for $x$ in terms of $y$ where $y = f(x)$. So, we start with the equation $y = \\frac{2}{x+1}$ and solve for $x$.\n\nStep 1: Multiply both sides by $x+1$ to get rid of the denominator: $y(x+1) = 2$.\n\nStep 2: Distribute $y$: $yx + y = 2$.\n\nStep 3: Subtract $y$ from both sides to isolate terms with $x$: $yx = 2 - y$.\n\nStep 4: Divide both sides by $y$ to solve for $x$: $x = \\frac{2 - y}{y}$.\n\nNow we have the inverse function $f^{-1}(y) = \\frac{2 - y}{y}$.\n\nTo find $f^{-1}\\left(\\frac{1}{5}\\right)$, we substitute $\\frac{1}{5}$ for $y$ in the inverse function:\n\n$f^{-1}\\left(\\frac{1}{5}\\right) = \\frac{2 - \\frac{1}{5}}{\\frac{1}{5}}$\n\nStep 1: Simplify the numerator: $2 - \\frac{1}{5} = \\frac{10}{5} - \\frac{1}{5} = \\frac{9}{5}$.\n\nStep 2: Divide by $\\frac{1}{5}$: $\\frac{\\frac{9}{5}}{\\frac{1}{5}} = \\frac{9}{5} \\cdot \\frac{5}{1} = 9$.\n\nThe value of $f^{-1}\\left(\\frac{1}{5}\\right)$ is $\\boxed{9}$.",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.1290602684021,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "9"
+  },
+  "error": null
+}

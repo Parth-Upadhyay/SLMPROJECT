@@ -1,0 +1,25 @@
+{
+  "sample_id": 469,
+  "dataset": "gsm8k",
+  "question": "Mary has 6 jars of sprinkles in her pantry. Each jar of sprinkles can decorate 8 cupcakes. Mary wants to bake enough cupcakes to use up all of her sprinkles. If each pan holds 12 cupcakes, how many pans worth of cupcakes should she bake?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Determine the total number of cupcakes that can be decorated with the sprinkles Mary has.\n   - Mary has 6 jars of sprinkles.\n   - Each jar can decorate 8 cupcakes.\n   - Total cupcakes = 6 jars * 8 cupcakes/jar = 48 cupcakes.\n\n2. Determine how many pans worth of cupcakes Mary needs to bake.\n   - Each pan holds 12 cupcakes.\n   - Number of pans needed = Total cupcakes / Cupcakes per pan.\n   - Number of pans needed = 48 cupcakes / 12 cupcakes/pan = 4 pans.\n\nThe answer is \\boxed{4}. Mary should bake 4 pans worth of cupcakes.",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.210029125213623,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

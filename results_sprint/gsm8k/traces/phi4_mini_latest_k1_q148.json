@@ -1,0 +1,24 @@
+{
+  "sample_id": 148,
+  "dataset": "gsm8k",
+  "question": "Brittany and her mom go to the museum. The cost of admission is $12 for adults and $10 for children. Brittany's mom gives the cashier money for 1 child ticket and 1 adult ticket. If she received $8 in change, how much money, in dollars, did she give the cashier?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Determine the total cost of 1 child ticket and 1 adult ticket.\n   - Cost of 1 child ticket = $10\n   - Cost of 1 adult ticket = $12\n   - Total cost = $10 + $12 = $22\n\n2. Brittany's mom received $8 in change after paying for the tickets.\n   - Let \\( x \\) be the amount of money Brittany's mom gave the cashier.\n   - Therefore, \\( x - 22 = 8 \\) (since the change received is $8).\n\n3. Solve for \\( x \\):\n   - \\( x - 22 = 8 \\)\n   - Add 22 to both sides: \\( x = 8 + 22 \\)\n   - \\( x = 30 \\)\n\nThe amount of money Brittany's mom gave the cashier is \\(\\boxed{30}\\) dollars.",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.736624479293823,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

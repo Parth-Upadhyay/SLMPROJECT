@@ -1,0 +1,24 @@
+{
+  "sample_id": 305,
+  "dataset": "gsm8k",
+  "question": "John arm wrestles 20 people.  He beats 80%.  How many people did he lose to?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many people John beat and then subtract that number from the total number of people he arm wrestled to find out how many he lost to.\n\nStep 1: Calculate the number of people John beat.\nJohn beats 80% of the 20 people he arm wrestled.\nNumber of people John beat = 80% of 20 = 0.80 * 20 = 16\n\nStep 2: Calculate the number of people John lost to.\nTotal number of people John arm wrestled = 20\nNumber of people John lost to = Total number of people - Number of people John beat\nNumber of people John lost to = 20 - 16 = 4\n\nThe answer is \\boxed{4}",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.42951226234436,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

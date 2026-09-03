@@ -1,0 +1,25 @@
+{
+  "sample_id": 398,
+  "dataset": "gsm8k",
+  "question": "Nancy is cleaning out her old woodshed. She saw 90 spiders, 1/3rd as many millipedes as spiders, and a number of stink bugs equal to twice the number of millipedes minus 12. How many bugs did she count total?",
+  "ground_truth": "168",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine the number of each type of bug Nancy saw and then sum them up.\n\n1. **Calculate the number of millipedes:**\n   Nancy saw 90 spiders. She saw 1/3 as many millipedes as spiders.\n   \\[\n   \\text{Number of millipedes} = \\frac{1}{3} \\times 90 = 30\n   \\]\n\n2. **Calculate the number of stink bugs:**\n   The number of stink bugs is twice the number of millipedes minus 12.\n   \\[\n   \\text{Number of stink bugs} = 2 \\times (\\text{Number of millipedes}) - 12 = 2 \\times 30 - 12 = 60 - 12 = 48\n   \\]\n\n3. **Calculate the total number of bugs:**\n   Sum the number of spiders, millipedes, and stink bugs.\n   \\[\n   \\text{Total number of bugs} = \\text{Number of spiders} + \\text{Number of millipedes} + \\text{Number of stink bugs}\n   \\]\n   \\[\n   \\text{Total number of bugs} = 90 + 30 + 48 = 168\n   \\]\n\nThe final total number of bugs Nancy counted is \\boxed{168}.",
+  "boxed_answers": [
+    "168",
+    "168"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.76988410949707,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "168",
+    "ground_truth_clean": "168"
+  },
+  "error": null
+}

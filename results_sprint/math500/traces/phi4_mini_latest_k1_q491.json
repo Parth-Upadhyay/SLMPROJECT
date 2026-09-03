@@ -1,0 +1,25 @@
+{
+  "sample_id": 491,
+  "dataset": "math500",
+  "question": "Tom got a Mr. Potato Head for his birthday. It came with 3 hairstyles, 2 sets of eyebrows, 1 pair of googly eyes, 2 sets of ears, and 2 sets of lips, a pair of regular shoes, and a bonus pair of clown shoes. If a complete Mr. Potato Head personality includes eyebrows, eyes, ears, lips, shoes and optionally hair, how many different wacky personalities can Tom come up with? Note that Mr. Potato Head can be bald.\n\nNote: You cannot \"mix and match\".  For example, you cannot take the left eyebrow from one pair and the right eyebrow from the other pair.",
+  "ground_truth": "64",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine the number of different wacky personalities Tom can come up with, we need to consider all possible combinations of the given features. Let's break down the features and their combinations:\n\n1. **Hair Styles**: 3 options (including being bald)\n2. **Eyebrows**: 2 options (left or right)\n3. **Eyes**: 1 option (pair of googly eyes)\n4. **Ears**: 2 options (left or right)\n5. **Lips**: 2 options (left or right)\n6. **Shoes**: 2 options (regular shoes or clown shoes)\n\nSince Mr. Potato Head can be bald, we have 4 options for hair (3 hairstyles + 1 bald option).\n\nNow, let's calculate the total number of different wacky personalities by multiplying the number of options for each feature:\n\n\\[\n\\text{Total combinations} = (\\text{Hair options}) \\times (\\text{Eyebrow options}) \\times (\\text{Eye options}) \\times (\\text{Ear options}) \\times (\\text{Lip options}) \\times (\\text{Shoe options})\n\\]\n\nSubstituting the values:\n\n\\[\n\\text{Total combinations} = 4 \\times 2 \\times 1 \\times 2 \\times 2 \\times 2\n\\]\n\nCalculating step-by-step:\n\n\\[\n4 \\times 2 = 8\n\\]\n\\[\n8 \\times 1 = 8\n\\]\n\\[\n8 \\times 2 = 16\n\\]\n\\[\n16 \\times 2 = 32\n\\]\n\\[\n32 \\times 2 = 64\n\\]\n\nTherefore, Tom can come up with \\(\\boxed{64}\\) different wacky personalities.",
+  "boxed_answers": [
+    "64"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.872188806533813,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "64",
+    "predicted_normalized": "64",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

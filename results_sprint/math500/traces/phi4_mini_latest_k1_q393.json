@@ -1,0 +1,25 @@
+{
+  "sample_id": 393,
+  "dataset": "math500",
+  "question": "It's a well-known physics formula that force equals mass times acceleration.  Jen wants to throw a softball with the same force as Jack throws a baseball.  If the softball has a mass of $200$ g and the baseball has a mass of $150$ g, what is the ratio of acceleration of Jen's ball to Jack's?  Answer as a fraction in lowest terms.",
+  "ground_truth": "\\frac 34",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the formula for force, which is given by:\n\n\\[ F = m \\cdot a \\]\n\nwhere \\( F \\) is the force, \\( m \\) is the mass, and \\( a \\) is the acceleration.\n\nSince Jen wants to throw the softball with the same force as Jack throws the baseball, we can set up the following equation:\n\n\\[ F_{\\text{Jen}} = F_{\\text{Jack}} \\]\n\nGiven that the mass of Jen's softball is \\( m_{\\text{Jen}} = 200 \\) g and the mass of Jack's baseball is \\( m_{\\text{Jack}} = 150 \\) g, we can express the force for each as:\n\n\\[ F_{\\text{Jen}} = m_{\\text{Jen}} \\cdot a_{\\text{Jen}} \\]\n\\[ F_{\\text{Jack}} = m_{\\text{Jack}} \\cdot a_{\\text{Jack}} \\]\n\nSince the forces are equal, we have:\n\n\\[ m_{\\text{Jen}} \\cdot a_{\\text{Jen}} = m_{\\text{Jack}} \\cdot a_{\\text{Jack}} \\]\n\nWe want to find the ratio of the acceleration of Jen's ball to Jack's, which is \\( \\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} \\). Rearranging the equation to solve for this ratio gives us:\n\n\\[ \\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} = \\frac{m_{\\text{Jack}}}{m_{\\text{Jen}}} \\]\n\nPlugging in the given masses:\n\n\\[ \\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} = \\frac{150 \\text{ g}}{200 \\text{ g}} \\]\n\nTo simplify this fraction, we divide both the numerator and the denominator by their greatest common divisor, which is 50 g:\n\n\\[ \\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} = \\frac{150/50}{200/50} = \\frac{3}{4} \\]\n\nSo the ratio of the acceleration of Jen's ball to Jack's is \\( \\boxed{\\frac{3}{4}} \\).",
+  "boxed_answers": [
+    "\\frac{3}{4}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.49501395225525,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{3}{4}",
+    "predicted_normalized": "\\frac{3}{4}",
+    "gt_normalized": "\\frac{3}{4}"
+  },
+  "error": null
+}

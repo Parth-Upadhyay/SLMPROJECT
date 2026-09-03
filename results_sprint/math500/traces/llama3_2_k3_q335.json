@@ -1,0 +1,26 @@
+{
+  "sample_id": 335,
+  "dataset": "math500",
+  "question": "The Fibonacci sequence is the sequence 1, 1, 2, 3, 5, $\\ldots$ where each term is the sum of the previous two terms. What is the remainder when the $100^{\\mathrm{th}}$ term of the sequence is divided by 4?",
+  "ground_truth": "3",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The problem asks for the remainder when the 100th term of the Fibonacci sequence is divided by 4. To find this, we need to understand the pattern of remainders for the Fibonacci sequence when divided by 4.\n\nThe first few terms of the Fibonacci sequence are:\n1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...\n\nWe can find the remainder of each term when divided by 4:\n1, 1, 2, 3, 1, 0, 1, 1, 2, 3, ...\n\nWe can see that the sequence of remainders repeats in a cycle of length 4, with the pattern being 1, 1, 2, 3.\n\nTo find the remainder of the 100th term, we need to find the remainder of 100 when divided by 4, which is 0. Since 100 is a multiple of 4, the 100th term has the same remainder as the 4th term (which is 3) and the 8th term (which is 1). Since 100 is even, we can consider the 50th term, which is the same as the 4th term.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.248247385025024,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

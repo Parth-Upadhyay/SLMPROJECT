@@ -1,0 +1,25 @@
+{
+  "sample_id": 483,
+  "dataset": "math500",
+  "question": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$",
+  "ground_truth": "\\frac{8}{15}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo compute $\\tan A$, we first need to understand the relationship between the sides of the triangle and the tangent of angle $A$. In any triangle, the tangent of an angle can be found using the sine and cosine of that angle, which are defined as the ratios of the lengths of the opposite and adjacent sides to the angle, respectively.\n\nGiven that the area of triangle $ABC$ is $a^2 - (b - c)^2$, we can use the formula for the area of a triangle, which is $\\frac{1}{2}ab\\sin(C)$, where $a$ and $b$ are two sides of the triangle and $C$ is the angle between them.\n\nSo, we have:\n\n$\\frac{1}{2}ab\\sin(C) = a^2 - (b - c)^2$\n\nWe can simplify the right side of the equation:\n\n$a^2 - (b - c)^2 = a^2 - (b^2 - 2bc + c^2) = -b^2 + 2bc + a^2 - c^2 = (a - b + c)(a + b - 2c)$\n\nNow, we can equate the two expressions for the area:\n\n$\\frac{1}{2}ab\\sin(C) = (a - b + c)(a + b - 2c)$\n\nWe can divide both sides by $ab$ to isolate $\\sin(C)$:\n\n$\\frac{1}{2}\\sin(C) = \\frac{(a - b + c)(a + b - 2c)}{ab}$\n\nNow, we can use the trigonometric identity $\\sin(C) = \\frac{c}{\\sqrt{a^2 + b^2 - c^2}}$:\n\n$\\frac{1}{2}\\frac{c}{\\sqrt{a^2 + b^2 - c^2}} = \\frac{(a - b + c)(a + b - 2c)}{ab}$\n\nNow, we can solve for $\\tan(C)$:\n\n$\\tan(C) = \\frac{\\sin(C)}{\\cos(C)} = \\frac{\\frac{c}{\\sqrt{a^2 + b^2 - c^2}}}{\\sqrt{\\frac{1}{4}\\left(\\frac{(a - b + c)(a + b - 2c)}{ab}\\right)}}$\n\nSimplifying the right side:\n\n$\\tan(C) = \\frac{2c}{\\sqrt{(a - b + c)(a + b - 2c)}}$\n\nNow, we can use the fact that in a right triangle, the tangent of an angle is the ratio of the opposite side to the adjacent side. In this case, $\\tan(C) = \\frac{c}{a - b}$.\n\nSo, we have:\n\n$\\frac{2c}{\\sqrt{(a - b + c)(a + b - 2c)}} = \\frac{c}{a - b}$\n\nSquaring both sides to eliminate the square root:\n\n$\\frac{4c^2}{(a - b + c)(a + b - 2c)} = \\frac{c^2}{(a - b)^2}$\n\nCross-multiplying:\n\n$4c^2(a - b)^2 = c^2(a - b + c)(a + b - 2c)$\n\nExpanding and simplifying:\n\n$4c^2(a^2 - 2ab + b^2) = c^2(a^2 - b^2 + ac - 2ac + ab - 2b^2)$\n\n$4a^2b^2 - 8a^2b + 4b^3 = a^2b^2 - b^4 + ac^2 - 2ac^2 + ab^2 - 2b^3$\n\n$3a^2b^2 - 8a^2b + 3b^3 = ac^2 - 2ac^2 - b^4$\n\n$3a^2b^2 - 8a^2b + 3b^3 + b^4 = -ac^2$\n\nNow, we can divide both sides by $b^2$:\n\n$3a^2 - 8a + 3b + b^2 = -\\frac{a}{b}c^2$\n\nFinally, we can solve for $\\tan(A)$:\n\n$\\tan(A) = \\frac{\\sin(A)}{\\cos(A)} = \\frac{\\frac{a}{\\sqrt{a^2 + b^2 - c^2}}}{\\sqrt{\\frac{1}{4}\\left(\\frac{(a - b + c)(a + b - 2c)}{ab}\\right)}} = \\frac{a}{\\sqrt{(a - b + c)(a + b - 2c)}} = \\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}$\n\nThe answer is \\boxed{\\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}}.\n\nThe answer is: \\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}",
+  "boxed_answers": [
+    "\\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 72.29203867912292,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}",
+    "predicted_normalized": "\\frac{a}{\\sqrt{3a^2 - 8a + 3b + b^2}}",
+    "gt_normalized": "\\frac{8}{15}"
+  },
+  "error": null
+}

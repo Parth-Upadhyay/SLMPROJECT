@@ -1,0 +1,25 @@
+{
+  "sample_id": 341,
+  "dataset": "gsm8k",
+  "question": "A pink frog weighs the same as a blue beetle, the same as a green toad, 10 pounds less than a yellow snake, but 20 pounds more than a red bird. If the pink frog weighs 50 pounds, calculate the total weight of a container carrying one of each animal if the container also weighs 20 pounds.",
+  "ground_truth": "260",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve the problem step by step, we will first determine the weights of the animals based on the given relationships and then calculate the total weight of the container with one of each animal and itself.\n\nGiven:\n- The pink frog weighs 50 pounds.\n- The pink frog weighs the same as a blue beetle and a green toad.\n- The pink frog weighs 10 pounds less than a yellow snake.\n- The pink frog weighs 20 pounds more than a red bird.\n\nWe can set up the following equations based on the given relationships:\n1. Pink frog = Blue beetle = Green toad = 50 pounds\n2. Pink frog + 10 pounds = Yellow snake \u2192 Yellow snake = Pink frog + 10 pounds = 50 + 10 = 60 pounds\n3. Pink frog - 20 pounds = Red bird \u2192 Red bird = Pink frog - 20 pounds = 50 - 20 = 30 pounds\n\nNow we need to calculate the total weight of the container carrying one of each animal plus the weight of the container itself:\n- Pink frog: 50 pounds\n- Blue beetle: 50 pounds\n- Green toad: 50 pounds\n- Yellow snake: 60 pounds\n- Red bird: 30 pounds\n- Weight of the container itself: 20 pounds\n\nTotal weight = 50 + 50 + 50 + 60 + 30 + 20 = 260 pounds\n\nThe total weight of the container carrying one of each animal plus the container itself is \\boxed{260} pounds.",
+  "boxed_answers": [
+    "260",
+    "260"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.38288331031799,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "260",
+    "ground_truth_clean": "260"
+  },
+  "error": null
+}

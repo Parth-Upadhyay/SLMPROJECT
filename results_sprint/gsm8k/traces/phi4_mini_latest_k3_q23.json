@@ -1,0 +1,25 @@
+{
+  "sample_id": 23,
+  "dataset": "gsm8k",
+  "question": "A candle melts by 2 centimeters every hour that it burns. How many centimeters shorter will a candle be after burning from 1:00 PM to 5:00 PM?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution: We need to calculate the total time the candle has been burning and then multiply by the rate at which it melts.\n\nStep 1: Determine the total burning time.\n- From 1:00 PM to 5:00 PM is 4 hours.\n\nStep 2: Multiply the burning time by the melting rate.\n- Melting rate = 2 cm/hour\n- Total melting = 4 hours * 2 cm/hour = 8 cm\n\nThe candle will be \\boxed{8} centimeters shorter after burning from 1:00 PM to 5:00 PM.",
+  "boxed_answers": [
+    "8",
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.178621530532837,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

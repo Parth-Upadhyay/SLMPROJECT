@@ -1,0 +1,25 @@
+{
+  "sample_id": 114,
+  "dataset": "math500",
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "ground_truth": "-5",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to find the values of $C$ and $D$ that make the equation true for all real values of $x$ except $-8$ and $3$.\n\nThe given equation is:\n\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]\n\nNotice that the denominator on the right side of the equation can be factored as:\n\n\\[x^2 + 5x - 24 = (x - 3)(x + 8)\\]\n\nNow, rewrite the equation as:\n\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{(x-3)(x+8)}\\]\n\nTo make the denominators on the left side of the equation match the denominator on the right side, we multiply the first term by $\\frac{x+8}{x+8}$ and the second term by $\\frac{x-3}{x-3}$:\n\n\\[\\frac{C(x+8)}{(x-3)(x+8)}+\\frac{D(x-3)}{(x-3)(x+8)}\\]\n\nThis simplifies to:\n\n\\[\\frac{Cx+8C+Dx-3D}{(x-3)(x+8)}=\\frac{4x-23}{(x-3)(x+8)}\\]\n\nNow, since the denominators are the same, we can equate the numerators:\n\n\\[Cx + 8C + Dx - 3D = 4x - 23\\]\n\nRearrange the terms to group the variables and constants:\n\n\\[(C + D)x + (8C - 3D) = 4x - 23\\]\n\nNow, we can equate the coefficients of the corresponding terms on both sides of the equation:\n\nFor the $x$ terms: $C + D = 4$\n\nFor the constant terms: $8C - 3D = -23$\n\nNow we have a system of linear equations:\n\n1) $C + D = 4$\n2) $8C - 3D = -23$\n\nWe can solve this system by multiplying the first equation by 3 and adding it to the second equation:\n\n$3C + 3D = 12$\n$8C - 3D = -23$\n\nAdding these equations, we get:\n\n$11C = -11$\n\nSo, $C = -1$.\n\nNow, we can substitute $C = -1$ into the first equation:\n\n$-1 + D = 4$\n\nThus, $D = 5$.\n\nThe product $CD$ is:\n\n\\[\\boxed{-5}\\]\n\nThe answer is: -5",
+  "boxed_answers": [
+    "-5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 45.05930423736572,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-5",
+    "predicted_normalized": "-5",
+    "gt_normalized": "-5"
+  },
+  "error": null
+}

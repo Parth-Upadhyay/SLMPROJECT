@@ -1,0 +1,24 @@
+{
+  "sample_id": 260,
+  "dataset": "gsm8k",
+  "question": "Two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. How many cups of flour will Carla need to bake the cookies today and tomorrow?",
+  "ground_truth": "11",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many cups of flour Carla will need for the total number of cookies she plans to bake today and tomorrow.\n\nFirst, let's find out how many cups of flour are needed for one dozen cookies:\n- 2 cups of flour are needed for 12 cookies.\n\nNext, we need to calculate the total number of cookies Carla plans to bake:\n- Today: 36 cookies\n- Tomorrow: 30 cookies\n- Total: 36 + 30 = 66 cookies\n\nNow, we need to determine how many dozens of cookies Carla is making:\n- 66 cookies / 12 cookies per dozen = 5.5 dozens\n\nSince Carla needs 2 cups of flour for each dozen cookies, we can calculate the total amount of flour needed:\n- 5.5 dozens * 2 cups per dozen = 11 cups of flour\n\nTherefore, Carla will need \\boxed{11} cups of flour to bake the cookies today and tomorrow.",
+  "boxed_answers": [
+    "11"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.6568443775177,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "11",
+    "ground_truth_clean": "11"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 318,
+  "dataset": "math500",
+  "question": "Write the expression \\[\\frac{4+6a}{5}-\\frac{1+3a}{4}\\] as a single fraction.",
+  "ground_truth": "\\frac{11+9a}{20}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: To combine these two fractions into a single fraction, we need to find a common denominator. The least common multiple of 5 and 4 is 20.\n\nStep 1: Convert each fraction to have the common denominator of 20:\n\\[\\frac{4*4}{5*4} + \\frac{6a*5}{4*5} - \\frac{1*5}{4*5} - \\frac{3a*4}{4*4}\\]\nThis simplifies to:\n\\[\\frac{16}{20} + \\frac{30a}{20} - \\frac{5}{20} - \\frac{12a}{20}\\]\n\nStep 2: Combine the fractions:\n\\[\\frac{16 + 30a - 5 - 12a}{20}\\]\n\nStep 3: Simplify the numerator:\n\\[\\frac{11 + 18a}{20}\\]\n\nSo, the expression \\[\\frac{4+6a}{5}-\\frac{1+3a}{4}\\] as a single fraction is \\[\\boxed{\\frac{11+18a}{20}}\\]\n\nThe answer is: \\frac{11+18a}{20} \n\n",
+  "boxed_answers": [
+    "\\frac{11+18a}{20}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.315698862075806,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{11+18a}{20}",
+    "predicted_normalized": "\\frac{11+18a}{20}",
+    "gt_normalized": "\\frac{11+9a}{20}"
+  },
+  "error": null
+}

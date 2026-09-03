@@ -1,0 +1,25 @@
+{
+  "sample_id": 224,
+  "dataset": "math500",
+  "question": "Find $\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ.$",
+  "ground_truth": "\\frac{9}{256}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can use the identity $\\sin(x)\\sin(180^\\circ - x) = \\frac{1}{2}$.\n\nStep 1: We can rewrite the expression as $\\sin 20^\\circ \\sin 160^\\circ \\sin 40^\\circ \\sin 140^\\circ \\sin 60^\\circ \\sin 120^\\circ \\sin 100^\\circ \\sin 80^\\circ$.\n\nStep 2: Using the identity, we can rewrite $\\sin 20^\\circ \\sin 160^\\circ$ as $\\frac{1}{2}$, $\\sin 40^\\circ \\sin 140^\\circ$ as $\\frac{1}{2}$, $\\sin 60^\\circ \\sin 120^\\circ$ as $\\frac{1}{2}$, and $\\sin 100^\\circ \\sin 80^\\circ$ as $\\frac{1}{2}$.\n\nStep 3: Now we have $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\sin 60^\\circ \\sin 100^\\circ$.\n\nStep 4: Using the identity $\\sin(x)\\sin(180^\\circ - x) = \\frac{1}{2}$ again, we can rewrite $\\sin 60^\\circ \\sin 120^\\circ$ as $\\frac{1}{2}$ and $\\sin 100^\\circ \\sin 80^\\circ$ as $\\frac{1}{2}$.\n\nStep 5: Now we have $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2}$.\n\nStep 6: Multiplying the fractions together, we get $\\frac{1}{2^7} = \\frac{1}{128}$.\n\nThe answer is \\boxed{\\frac{1}{128}}.",
+  "boxed_answers": [
+    "\\frac{1}{128}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.874654293060303,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{128}",
+    "predicted_normalized": "\\frac{1}{128}",
+    "gt_normalized": "\\frac{9}{256}"
+  },
+  "error": null
+}

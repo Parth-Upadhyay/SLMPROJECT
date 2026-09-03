@@ -1,0 +1,24 @@
+{
+  "sample_id": 434,
+  "dataset": "gsm8k",
+  "question": "The vending machines sell chips for 40 cents and candy bars for 75 cents. George spent $5 and got 3 bags of chips and had 1% of his money left. How many candy bars did he buy?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. George spent $5, which is equivalent to 500 cents.\n2. He got 3 bags of chips, and each bag costs 40 cents.\n3. The total cost for the chips is \\( 3 \\times 40 = 120 \\) cents.\n4. George had 1% of his money left after buying the chips and candy bars.\n\nFirst, let's calculate 1% of $5:\n\\[ 1\\% \\text{ of } 500 \\text{ cents} = 0.01 \\times 500 = 5 \\text{ cents} \\]\n\nSo, George had 5 cents left after spending the rest on chips and candy bars. This means he spent:\n\\[ 500 - 5 = 495 \\text{ cents} \\]\n\nNext, let's calculate how much he spent on candy bars:\n\\[ \\text{Total spent} - \\text{Spent on chips} = 495 - 120 = 375 \\text{ cents} \\]\n\nEach candy bar costs 75 cents. Let \\( x \\) be the number of candy bars George bought. We can set up the equation:\n\\[ 75x = 375 \\]\n\nSolving for \\( x \\):\n\\[ x = \\frac{375}{75} = 5 \\]\n\nSo, George bought 5 candy bars.\n\nThe final answer is \\(\\boxed{5}\\).",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.327831983566284,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

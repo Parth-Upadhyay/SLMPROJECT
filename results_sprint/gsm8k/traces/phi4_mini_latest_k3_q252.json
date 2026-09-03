@@ -1,0 +1,25 @@
+{
+  "sample_id": 252,
+  "dataset": "gsm8k",
+  "question": "Last night Rick killed ten wolves and 15 cougars while hunting. Today Rick killed three times as many wolves as cougars and three fewer cougars than the previous night. How many animals did Rick kill?",
+  "ground_truth": "73",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n**1. Wolves killed last night:**\nRick killed 10 wolves.\n\n**2. Cougars killed last night:**\nRick killed 15 cougars.\n\n**3. Cougars killed today:**\nRick killed three fewer cougars than the previous night.\nSo, the number of cougars killed today = 15 - 3 = 12.\n\n**4. Wolves killed today:**\nRick killed three times as many wolves as cougars.\nSo, the number of wolves killed today = 3 * 12 = 36.\n\n**Total animals killed:**\n\nWolves killed last night + Wolves killed today + Cougars killed last night + Cougars killed today\n= 10 + 36 + 15 + 12\n= 73\n\nThe total number of animals Rick killed is \\boxed{73}.",
+  "boxed_answers": [
+    "73",
+    "73"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.8711040019989,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "73",
+    "ground_truth_clean": "73"
+  },
+  "error": null
+}

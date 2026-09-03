@@ -1,0 +1,29 @@
+{
+  "sample_id": 447,
+  "dataset": "math500",
+  "question": "Thirty-five students attend a math club meeting. The number of girls at the meeting is a multiple of 13, and there are more girls than boys attending the meeting. How many boys are at the meeting?",
+  "ground_truth": "9",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Thirty-five students attend a math club meeting. The number of girls at the meeting is a multiple of 13, and there are more girls than boys attending the meeting. How many boys are at the meeting?\n\nSolution: Let's denote the number of boys as B and the number of girls as G.\nWe know that G is a multiple of 13, so G = 13k, where k is a positive integer.\nWe also know that G > B and G + B = 35.\nStep 1: Substitute G = 13k into the equation G + B = 35: 13k + B = 35\nStep 2: Since G > B, 13k > B. The largest multiple of 13 that is less than 35 is 13 * 2 = 26. So, k = 2, and G = 13 * 2 = 26.\nStep 3: Solve for B: 26 + B = 35, B = 35 - 26 = 9\n\nThe answer is \\boxed{9}",
+  "boxed_answers": [
+    "9",
+    "Here's the solution to the problem:",
+    "9",
+    "Now we can subtract the number of girls from the total number of students. We have 35 - 26 = 9, so there are 9 boys.",
+    "9"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 37.3231086730957,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "9"
+  },
+  "error": null
+}

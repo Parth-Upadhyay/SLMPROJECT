@@ -1,0 +1,25 @@
+{
+  "sample_id": 489,
+  "dataset": "gsm8k",
+  "question": "The highest temperature ever recorded in Southlandia is -48 degrees Fahrenheit. The highest temperature ever recorded in Northlandia is 21 degrees Fahrenheit. The highest temperature recorded in Midlandia is -3 degrees Fahrenheit. What is the average highest temperature of these 3 countries?",
+  "ground_truth": "-10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the average highest temperature of the three countries, we need to sum up the highest temperatures of Southlandia, Northlandia, and Midlandia and then divide by 3 (the number of countries).\n\nStep 1: Sum up the highest temperatures of the three countries.\n\\[ -48 + 21 + (-3) = -48 + 21 - 3 = -30 \\]\n\nStep 2: Divide the sum by the number of countries (3).\n\\[ \\text{Average highest temperature} = \\frac{-30}{3} = -10 \\]\n\nThe average highest temperature of these three countries is \\(\\boxed{-10}\\) degrees Fahrenheit.",
+  "boxed_answers": [
+    "-10",
+    "-10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.373857736587524,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "-10",
+    "ground_truth_clean": "-10"
+  },
+  "error": null
+}

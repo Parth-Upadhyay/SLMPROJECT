@@ -1,0 +1,27 @@
+{
+  "sample_id": 417,
+  "dataset": "math500",
+  "question": "Let $f(x)$ be the polynomial \\[f(x)=3x^4+5x^2-9x-2.\\] If $g(x)$ is equal to the polynomial $f(x-1)$, what is the sum of the coefficients of $g$?",
+  "ground_truth": "-2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the polynomial $g(x)$, we need to substitute $(x-1)$ for $x$ in the polynomial $f(x)$.\n\nFirst, let's expand $f(x-1)$:\n\\begin{align*}\ng(x) &= f(x-1)\\\\\n&=3(x-1)^4+5(x-1)^2-9(x-1)-2\\\\\n&=3(x^4-4x^3+6x^2-4x+1)+5(x^2-2x+1)-9(x-1)-2\\\\\n&=3x^4-12x^3+18x^2-12x+3+5x^2-10x+5-9x+9-2\\\\\n&=3x^4-12x^3+23x^2-31x+14\n\\end{align*}\n\nNow we need to find the sum of the coefficients of $g(x)$, which is $3-12+23-31+14$.\n\n\nThe answer is \\boxed{17}.\nWait, let me double check this.To find the sum of the coefficients of $g$, we need to calculate $3-12+23-31+14$.\n\nStep 1: Add the positive numbers: $3+23+14 = 40$\nStep 2: Add the negative numbers: $-12-31 = -43$\nStep 3: Add the results of steps 1 and 2: $40 - 43 = -3$\n\nThe final answer is \\boxed{-3}.",
+  "boxed_answers": [
+    "17",
+    "-3",
+    "-7"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 38.684584617614746,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-3",
+    "predicted_normalized": "-3",
+    "gt_normalized": "-2"
+  },
+  "error": null
+}

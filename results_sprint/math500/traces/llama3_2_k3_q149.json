@@ -1,0 +1,27 @@
+{
+  "sample_id": 149,
+  "dataset": "math500",
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "ground_truth": "49",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find a number of the form 12k + 1 that leaves a remainder of 0 when divided by 7. \n\nStep 1: Try values of k until we find a match\nk = 1: 12(1) + 1 = 13, remainder 6 when divided by 7 (not a match)\nk = 2: 12(2) + 1 = 25, remainder 4 when divided by 7 (not a match)\nk = 3: 12(3) + 1 = 37, remainder 1 when divided by 7 (not a match, but we're getting close)\nk = 4: 12(4) + 1 = 49, remainder 0 when divided by 7 (match)\n\nStep 2: Check that 49 satisfies all the conditions\nWhen divided by 2, remainder 1: 49 = 24 * 2 + 1\nWhen divided by 3, remainder 1: 49 = 16 * 3 + 1\nWhen divided by 4, remainder 1: 49 = 12 * 4 + 1\nWhen divided by 6, remainder 1: 49 = 8 * 6 + 1\nWhen divided by 7, remainder 0: 49 = 7 * 7 + 0\n\nStep 3: Verify that the solution is below 75\nSince 49 is below 75, this solution satisfies all the conditions.\n\nThe answer is \\boxed{49}\nWait, let me double check this.Question: If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?\n\nSolution: We need to find a number of the form 12k + 1 that leaves a remainder of 0 when divided by 7.\n\nStep 1: Try values of k until we find a match\nk = 1: 12(1) + 1 = 13, remainder 6 when divided by 7 (not a match)\nk = 2: 12(2) + 1 = 25, remainder 4 when divided by 7 (not a match)\nk = 3: 12(3) + 1 = 37, remainder 1 when divided by 7 (not a match, but we're getting close)\nk = 4: 12(4) + 1 = 49, remainder 0 when divided by 7 (match)\n\nStep 2: Check that 49 satisfies all the conditions\nWhen divided by 2, remainder 1: 49 = 24 * 2 + 1\nWhen divided by 3, remainder 1: 49 = 16 * 3 + 1\nWhen divided by 4, remainder 1: 49 = 12 * 4 + 1\nWhen divided by 6, remainder 1: 49 = 8 * 6 + 1\nWhen divided by 7, remainder 0: 49 = 7 * 7 + 0\n\nStep 3: Verify that the solution is below 75\nSince 49 is below 75, this solution satisfies all the conditions.\n\nThe answer is \\boxed{49}",
+  "boxed_answers": [
+    "49",
+    "73",
+    "Step 4: 6x +"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 102.4036693572998,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "49",
+    "predicted_normalized": "49",
+    "gt_normalized": "49"
+  },
+  "error": null
+}

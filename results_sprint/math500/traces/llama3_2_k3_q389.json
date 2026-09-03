@@ -1,0 +1,26 @@
+{
+  "sample_id": 389,
+  "dataset": "math500",
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given $\\sin{R}=\\frac{2}{5}$ in $\\triangle{RST}$.\n\nStep 1:  Since $\\triangle{RST}$ is a right triangle with the right angle at vertex $S$, the sine of an angle is equal to the ratio of the length of the opposite side to the length of the hypotenuse. So, we can use this property to find the value of $\\sin{T}$.\nStep 2:  We know that $\\sin{R}=\\frac{2}{5}$. Since $R$ is an angle in a right triangle, we can use the sine ratio to find the length of the opposite side over the hypotenuse. In this case, the opposite side to angle $R$ is $2$, and the hypotenuse is $5$.\nStep 3:  Now, we need to find the value of $\\sin{T}$. We know that $\\sin{T}$ is equal to the ratio of the length of the side opposite to angle $T$ to the length of the hypotenuse. Since $\\triangle{RST}$ is a right triangle, the side opposite to angle $T$ is the side adjacent to angle $R$. Using the Pythagorean theorem, we can find the length of this side.\nStep 4:  The Pythagorean theorem states that in a right triangle, the square of the length of the hypotenuse is equal to the sum of the squares of the lengths of the other two sides. So, we have $c^2 = a^2 + b^2$, where $a$ and $b$ are the lengths of the two sides, and $c$ is the length of the hypotenuse.\nStep 5:  In this case, we know that the length of the hypotenuse is $5$, and the length of one of the other sides is $2$. Using the Pythagorean theorem, we can find the length of the third side, which is the side adjacent to angle $R$.\nStep 6:  Therefore, we have $5^2 = 2^2 + x^2$, where $x$ is the length of the side adjacent to angle $R$. Solving for $x$, we get $x = \\sqrt{25 - 4} = \\sqrt{21}$.\nStep 7:  Now that we have found the length of the side adjacent to angle $R$, we can use this value to find the value of $\\sin{T}$.\nStep 8:  The sine of angle $T$ is equal to the ratio of the length of the side opposite to angle $T$ to the length of the hypotenuse. Since the length of the side opposite to angle $T$ is $\\sqrt{21}$, and the length of the hypotenuse is $5$, we have $\\sin{T} = \\frac{\\sqrt{21}}{5}$.\n\nThe answer is $\\boxed{\\frac{\\sqrt{21}}{5}}$",
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.031747579574585,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{21}}{5}",
+    "predicted_normalized": "\\frac{\\sqrt{21}}{5}",
+    "gt_normalized": "\\frac{\\sqrt{21}}{5}"
+  },
+  "error": null
+}

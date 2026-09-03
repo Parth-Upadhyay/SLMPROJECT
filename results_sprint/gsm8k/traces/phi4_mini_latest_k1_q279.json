@@ -1,0 +1,24 @@
+{
+  "sample_id": 279,
+  "dataset": "gsm8k",
+  "question": "Ruby is 6 times older than Sam. In 9 years, Ruby will be 3 times as old as Sam. How old is Sam now?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote Sam's current age as \\( S \\) and Ruby's current age as \\( R \\).\n\nFrom the problem, we have two pieces of information:\n\n1. Ruby is 6 times older than Sam: \\( R = 6S \\)\n2. In 9 years, Ruby will be 3 times as old as Sam: \\( R + 9 = 3(S + 9) \\)\n\nWe can now solve these equations step by step.\n\nFirst, substitute \\( R = 6S \\) into the second equation:\n\n\\[ 6S + 9 = 3(S + 9) \\]\n\nNext, expand and simplify the equation:\n\n\\[ 6S + 9 = 3S + 27 \\]\n\nSubtract \\( 3S \\) from both sides:\n\n\\[ 3S + 9 = 27 \\]\n\nSubtract 9 from both sides:\n\n\\[ 3S = 18 \\]\n\nDivide both sides by 3:\n\n\\[ S = 6 \\]\n\nSo, Sam is currently \\( \\boxed{6} \\) years old.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.469193696975708,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

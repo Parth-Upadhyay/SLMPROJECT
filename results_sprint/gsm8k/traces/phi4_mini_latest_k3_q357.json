@@ -1,0 +1,25 @@
+{
+  "sample_id": 357,
+  "dataset": "gsm8k",
+  "question": "Morgan's dad said that she had $90 budgeted for her birthday party. She wants to make sure she and her friends all get to play one round of mini-golf, have $5 in arcade tokens, and get to ride the go-karts twice. A round of mini-golf is $5. The Go-karts cost $10 a ride. How many friends can she invite?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the costs step-by-step.\n\n1. **Mini-golf costs**: \n   - One round of mini-golf costs $5.\n   - If there are \\( n \\) friends including Morgan, they will need \\( n \\) rounds of mini-golf.\n   - The total cost for mini-golf will be \\( 5n \\) dollars.\n\n2. **Arcade tokens costs**: \n   - Each person will have $5 in arcade tokens.\n   - If there are \\( n \\) friends including Morgan, the total cost for arcade tokens will be \\( 5n \\) dollars.\n\n3. **Go-karts costs**: \n   - Each ride on the go-karts costs $10.\n   - Morgan wants to ride twice, so she will pay $20 for her own rides.\n   - Each friend will also ride twice, costing $20 per friend.\n   - The total cost for go-karts will be \\( 20 + 20n \\) dollars.\n\nLet's add up all these costs and set it equal to Morgan's budget of $90.\n\n\\[\n5n + 5n + 20 + 20n = 90\n\\]\n\nCombine like terms:\n\n\\[\n5n + 5n + 20n + 20 = 90\n\\]\n\n\\[\n30n + 20 = 90\n\\]\n\nSubtract 20 from both sides:\n\n\\[\n30n = 70\n\\]\n\nDivide both sides by 30:\n\n\\[\nn = \\frac{70}{30}\n\\]\n\n\\[\nn = \\frac{7}{3}\n\\]\n\n\\[\nn \\approx 2.33\n\\]\n\nSince \\( n \\) must be a whole number (Morgan can't invite a fraction of a person), we need to check for \\( n = 2 \\) and \\( n = 3 \\).\n\n1. **If \\( n = 2 \\)** (Morgan + 1 friend):\n   - Mini-golf: \\( 5 \\times 2 = 10 \\)\n   - Arcade tokens: \\( 5 \\times 2 = 10 \\)\n   - Go-karts: \\( 20 + 20 \\times 2 = 20 + 40 = 60 \\)\n   - Total cost: \\( 10 + 10 + 60 = 80 \\)\n\n2. **If \\( n = 3 \\)** (Morgan + 2 friends):\n   - Mini-golf: \\( 5 \\times 3 = 15 \\)\n   - Arcade tokens: \\( 5 \\times 3 = 15 \\)\n   - Go-karts: \\( 20 + 20 \\times 3 = 20 + 60 = 80 \\)\n   - Total cost: \\( 15 + 15 + 80 = 110 \\)\n\nSince $110 exceeds her budget, she can only invite 2 friends.\n\nThus, Morgan can invite \\(\\boxed{2}\\) friends.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 55.25055956840515,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

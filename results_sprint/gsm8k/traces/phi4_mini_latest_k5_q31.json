@@ -1,0 +1,25 @@
+{
+  "sample_id": 31,
+  "dataset": "gsm8k",
+  "question": "Gunter is trying to count the jelly beans in a jar. He asks his friends how many they think are in the jar. One says 80. Another says 20 more than half the first one. A third says 25% more than the first one. What is their average guess?",
+  "ground_truth": "80",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's break down the guesses step by step.\n\n1. First friend's guess: \\( 80 \\)\n\n2. Second friend's guess: 20 more than half the first guess.\n   - Half of 80 is \\( \\frac{80}{2} = 40 \\)\n   - Adding 20 more: \\( 40 + 20 = 60 \\)\n\n3. Third friend's guess: 25% more than the first guess.\n   - 25% of 80 is \\( 0.25 \\times 80 = 20 \\)\n   - Adding this to the first guess: \\( 80 + 20 = 100 \\)\n\nNow we have the three guesses:\n- First friend: 80\n- Second friend: 60\n- Third friend: 100\n\nNext, we need to calculate the average of these guesses.\n\n\\[\n\\text{Average} = \\frac{\\text{Sum of guesses}}{\\text{Number of guesses}}\n\\]\n\nSum of guesses = \\( 80 + 60 + 100 = 240 \\)\n\nNumber of guesses = 3\n\n\\[\n\\text{Average} = \\frac{240}{3} = 80\n\\]\n\nThe average guess is \\( \\boxed{80} \\)",
+  "boxed_answers": [
+    "80",
+    "80"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.23307466506958,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "80",
+    "ground_truth_clean": "80"
+  },
+  "error": null
+}

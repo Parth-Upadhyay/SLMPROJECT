@@ -1,0 +1,25 @@
+{
+  "sample_id": 210,
+  "dataset": "math500",
+  "question": "Twelve 1 by 1 squares form a rectangle, as shown. What is the total area of the shaded region? [asy]\nsize(4cm);defaultpen(linewidth(0.75));\n\n// Filled portions\nfill((0, 4)--(0, 0)--(2, 0)--cycle, gray(0.75));\nfill((0, 4)--(3, 4)--(3, 0)--cycle, gray(0.75));\n\n// grid\nint j;\nfor (j = 0; j < 4; ++j) {draw((j, 0)--(j, 4));}\nfor (j = 0; j < 5; ++j) {draw((0, j)--(3, j));}\n\n//diagonals\ndraw((0, 4)--(3, 0)); draw((0, 4)--(2, 0));\n[/asy]",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: Find the total area of the shaded region.\n\nSolution: The shaded region consists of two rectangles. \nStep 1: The first rectangle has dimensions 2 by 4, so its area is 2 * 4 = 8.\nStep 2: The second rectangle has dimensions 1 by 4, so its area is 1 * 4 = 4.\nStep 3: The total area of the shaded region is the sum of the areas of the two rectangles: 8 + 4 = 12.\n\nThe answer is \\boxed{12}.",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 5.628602981567383,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

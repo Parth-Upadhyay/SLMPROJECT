@@ -1,0 +1,20 @@
+{
+  "sample_id": 456,
+  "question": "Find all the integer roots of\n\\[x^4 + 5x^3 + 9x^2 - x - 14 = 0.\\]Enter all the integer roots, separated by commas.",
+  "predicted_answer": "\nSolution: To find integer roots, we will use the Rational Root Theorem. The theorem states that any rational root, p/q, of a polynomial equation with integer coefficients, can be expressed in the form p/q where p is a factor of the constant term, and q is a factor of the leading coefficient.\n\nIn this case, the constant term is -14 and the leading coefficient is 1 (since the coefficient of the highest power of x is 1). The factors of -14 are: \u00b11, \u00b12, \u00b17, \u00b114. The factors of 1 are \u00b11.\n\nSo, the possible rational roots are \u00b11, \u00b12, \u00b17, \u00b114.\n\nLet's test these roots:\n\nFor x = 1:\n\\[ (1)^4 + 5(1)^3 + 9(1)^2 - (1) - 14 = 1 + 5 + 9 - 1 - 14 = 0 \\]\nSo, x = 1 is a root of the polynomial.\n\nFor x = -1:\n\\[ (-1)^4 + 5(-1)^3 + 9(-1)^2 - (-1) - 14 = 1 - 5 + 9 + 1 - 14 = -0 \\]\nSo, x = -1 is not a root of the polynomial.\n\nFor x = 2:\n\\[ (2)^4 + 5(2)^3 + 9(2)^2 - (2) - 14 = 16 + 40 + 36 - 2 - 14 = 76 \\]\nSo, x = 2 is not a root of the polynomial.\n\nFor x = -2:\n\\[ (-2)^4 + 5(-2)^3 + 9(-2)^2 - (-2) - 14 = 16 - 40 + 36 + 2 - 14 = -0 \\]\nSo, x = -2 is not a root of the polynomial.\n\nFor x = 7:\n\\[ (7)^4 + 5(7)^3 + 9(7)^2 - (7) - 14 = 2401 + 1715 + 441 - 7 - 14 = 4538 \\]\nSo, x = 7 is not a root of the polynomial.\n\nFor x = -7:\n\\[ (-7)^4 + 5(-7)^3 + 9(-7)^2 - (-7) - 14 = 2401 - 1715 + 441 + 7 - 14 = 1020 \\]\nSo, x = -7 is not a root of the polynomial.\n\nFor x = 14:\n\\[ (14)^4 + 5(14)^3 + 9(14)^2 - (14) - 14 = 38416 + 11760 + 1764 - 14 - 14 = 50992 \\]\nSo, x = 14 is not a root of the polynomial.\n\nFor x = -14:\n\\[ (-14)^4 + 5(-14)^3 + 9(-14)^2 - (-14) - 14 = 38416 - 11760 + 1764 + 14 - 14 = 28340 \\]\nSo, x = -14 is not a root of the polynomial.\n\nSo, the only integer root of the polynomial is x = 1.\n\nThe answer is \\boxed{1}\n\nNote: The Rational Root Theorem only provides potential roots. It doesn't guarantee that these are the only roots. Also, because we are dealing with a fourth-degree polynomial, there are supposed to be four roots (including multiplicities), but we only found one integer root. We would need to use a different method (e.g., factoring or applying a formula for quartic equations) to find the remaining roots, which are not integers.\n\nSo, the integer roots are \\boxed{1}.\n\nAlternatively, if you were looking for the complete set of roots including non-integer ones, you would need to solve the quartic equation, which generally requires more advanced methods or computational tools and is beyond the scope of simple factoring.\n\nThe answer is: 1.",
+  "ground_truth": "-2,1",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "latency_seconds": 87.07353043556213
+}

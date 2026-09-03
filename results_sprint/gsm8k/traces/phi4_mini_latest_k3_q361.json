@@ -1,0 +1,26 @@
+{
+  "sample_id": 361,
+  "dataset": "gsm8k",
+  "question": "A train travels between 3 different cities.  It goes 75 miles from the first city to the second city, 100 miles from the second city to the third city, and 50 miles less than that combined distance to go from the third city to the first city.  It does this trip 3 times a day.  The train needs service every 18,000 miles so how many days does it go between services?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. **Calculate total distance for one round trip:**\n\n   - Distance from City 1 to City 2: 75 miles\n   - Distance from City 2 to City 3: 100 miles\n   - Distance from City 3 to City 1: \\( (75 + 100) - 50 = 175 - 50 = 125 \\) miles\n\n   So, the total distance for one round trip is:\n   \\[\n   75 + 100 + 125 = 300 \\text{ miles}\n   \\]\n\n2. **Calculate the total distance traveled in a day (since it makes 3 trips a day):**\n\n   \\[\n   300 \\text{ miles/trip} \\times 3 \\text{ trips/day} = 900 \\text{ miles/day}\n   \\]\n\n3. **Determine the number of days between services:**\n\n   The train needs service every 18,000 miles. We need to find out how many days it takes to travel 18,000 miles:\n\n   \\[\n   \\frac{18,000 \\text{ miles}}{900 \\text{ miles/day}} = 20 \\text{ days}\n   \\]\n\nThus, the train goes between services every \\(\\boxed{20}\\) days.",
+  "boxed_answers": [
+    "26.67",
+    "20",
+    "20"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 47.51064467430115,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

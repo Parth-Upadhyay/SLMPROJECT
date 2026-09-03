@@ -1,0 +1,25 @@
+{
+  "sample_id": 252,
+  "dataset": "math500",
+  "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+  "ground_truth": "81",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: Expand the expression $4(x + 7)(2 - x)$ to get $4(2x + 14 - x^2)$.\n\nStep 2: Simplify the expression to get $-4x^2 + 8x + 56$.\n\nStep 3: To find the maximum value, we need to find the vertex of the parabola represented by the quadratic expression. The x-coordinate of the vertex is given by $x = -b / 2a$, where $a = -4$ and $b = 8$.\n\nStep 4: Calculate the x-coordinate of the vertex: $x = -8 / (2 * -4) = 1$.\n\nStep 5: Substitute the x-coordinate of the vertex into the expression to find the maximum value: $-4(1)^2 + 8(1) + 56 = -4 + 8 + 56 = 60$.\n\nThe answer is \\boxed{60}.",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.515900135040283,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

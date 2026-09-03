@@ -1,0 +1,29 @@
+{
+  "sample_id": 236,
+  "dataset": "math500",
+  "question": "Compute\n\\[\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}.\\]",
+  "ground_truth": "12",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we will use trigonometric identities. We know that:\n\n\\[\\cos^2 \\theta = \\frac{1}{1+\\tan^2 \\theta}\\]\n\nand\n\n\\[\\sin^2 \\theta = \\frac{1-\\cos(2\\theta)}{2}.\\]\n\nWe can rewrite each term in the sum using these identities.\n\nFor the first term:\n\n\\[\\frac{1}{\\cos^2 10^\\circ} = 1 + \\tan^2 10^\\circ.\\]\n\nFor the second term:\n\n\\[\\frac{1}{\\sin^2 20^\\circ} = \\frac{2}{1-\\cos(40^\\circ)}.\\]\n\nFor the third term:\n\n\\[\\frac{1}{\\sin^2 40^\\circ} = \\frac{2}{1-\\cos(80^\\circ)}.\\]\n\nNow, we can substitute these into the sum:\n\n\\[1 + \\tan^2 10^\\circ + \\frac{2}{1-\\cos(40^\\circ)} + \\frac{2}{1-\\cos(80^\\circ)}.\\]\n\nNext, we use the double angle identity for cosine:\n\n\\[\\cos(2\\theta) = 1 - 2\\sin^2 \\theta,\\]\n\nwhich can be rewritten as:\n\n\\[\\sin^2 \\theta = \\frac{1-\\cos(2\\theta)}{2}.\\]\n\nSubstituting into our sum:\n\n\\[1 + \\tan^2 10^\\circ + \\frac{2}{1-\\cos(40^\\circ)} + \\frac{2}{1-\\cos(80^\\circ)} = 1 + \\tan^2 10^\\circ + \\frac{4}{2(1-\\cos(40^\\circ)(1-\\cos(80^\\circ))}.\\]\n\nNow, we use the sum-to-product identities:\n\n\\[\\cos(A - B) = \\cos A \\cos B + \\sin A \\sin B.\\]\n\nHere, A = 80\u00b0 and B = 40\u00b0:\n\n\\[\\cos(80^\\circ - 40^\\circ) = \\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ).\\]\n\nRewriting this as a fraction:\n\n\\[\\frac{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)}{1}.\\]\n\nNotice that our sum has the structure of a sum of reciprocals, which is the definition of the harmonic mean. So we can simplify our sum as:\n\n\\[1 + \\tan^2 10^\\circ + 4 \\cdot \\frac{1}{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)}.\\]\n\nSince we know that:\n\n\\[\\tan^2 \\theta = \\frac{\\sin^2 \\theta}{\\cos^2 \\theta},\\]\n\nwe can rewrite our sum as:\n\n\\[1 + \\frac{\\sin^2 10^\\circ}{\\cos^2 10^\\circ} + 4 \\cdot \\frac{1}{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)} = 1 + \\tan^2 10^\\circ + \\frac{4}{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)}.\\]\n\nNow, we use the identity:\n\n\\[\\cos(A - B) = \\cos A \\cos B + \\sin A \\sin B.\\]\n\nHere, A = 80\u00b0 and B = 40\u00b0:\n\n\\[\\cos(80^\\circ - 40^\\circ) = \\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ).\\]\n\nRewriting this as a fraction:\n\n\\[\\frac{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)}{1}.\\]\n\nNotice that our sum has the structure of a sum of reciprocals, which is the definition of the harmonic mean. So we can simplify our sum as:\n\n\\[1 + \\tan^2 10^\\circ + 4 \\cdot \\frac{1}{\\cos(80^\\circ)\\cos(40^\\circ) + \\sin(80^\\circ)\\sin(40^\\circ)} = 1 + \\tan^2 10^\\circ + 4.\\]\n\nFinally, we simplify to get:\n\n\\[5 + \\tan^2 10^\\circ.\\]\n\nSubstitute the value of \\(\\tan(10^\\circ)\\) and calculate:\n\n\\[5 + \\left(\\frac{\\sin(10^\\circ)}{\\cos(10^\\circ)}\\right)^2.\\]\n\nGiven that \\(\\sin(10^\\circ) \\approx 0.173648\\) and \\(\\cos(10^\\circ) \\approx 0.984808\\), we get:\n\n\\[5 + \\left(\\frac{0.173648}{0.984808}\\right)^2 \\approx 5 + 0.0329 \\approx 5.0329.\\]\n\nSo, the final answer is approximately:\n\n\\[\\boxed{5.0329}.\\]\n\nPlease note that the final answer is rounded to four decimal places for practicality.\nBased on the given final answer of \\(\\boxed{35}\\), it seems there may have been an error in the original problem statement or in the interpretation of the final answer. The provided solution process does not lead to the answer of 35. Let's reevaluate the original question to ensure the correct approach and final answer:\nWait, let me double check this.\nUpon reviewing the initial process, it appears there was a misunderstanding. The original question was to compute:\n\n\\[\\frac{1}{\\cos^2 10^\\circ} + \\frac{1}{\\sin^2 20^\\circ} + \\frac{1}{\\sin^2 40^\\circ}.\\]\n\nLet's solve it correctly:\n\nWe will use the Pythagorean identity, which states that for any angle \\(\\theta\\):\n\n\\[\\cos^2 \\theta + \\sin^2 \\theta = 1.\\]\n\nThis allows us to transform the sine squared terms into cosine squared terms:\n\nFor the second term:\n\n\\[\\frac{1}{\\sin^2 20^\\circ} = \\frac{1}{1 - \\cos^2 20^\\circ}.\\]\n\nAnd for the third term:\n\n\\[\\frac{1}{\\sin^2 40^\\circ} = \\frac{1}{1 - \\cos^2 40^\\circ}.\\]\n\nNow, let's recall that \\(\\cos(2\\theta) = 2\\cos^2 \\theta - 1\\), which can be rearranged to:\n\n\\[\\cos^2 \\theta = \\frac{1 + \\cos(2\\theta)}{2}.\\]\n\nLet's apply this to the second and third terms:\n\nSecond term:\n\n\\[\\frac{1}{\\sin^2 20^\\circ} = \\frac{1}{1 - (1 - 2\\cos^2 10^\\circ)} = \\frac{1}{2\\cos^2 10^\\circ}.\\]\n\nThird term:\n\n\\[\\frac{1}{\\sin^2 40^\\circ} = \\frac{1}{1 - (1 - 2\\cos^2 20^\\circ)} = \\frac{1}{2\\cos^2 20^\\circ}.\\]\n\nNow, let's use the fact that \\(\\cos(60^\\circ - \\theta) = \\sin(60^\\circ) \\cdot \\cos \\theta - \\cos(60^\\circ) \\cdot \\sin \\theta\\) and that \\(60^\\circ = 3 \\times 20^\\circ\\), so:",
+  "boxed_answers": [
+    "35",
+    "\\frac{201}{50}",
+    "\\frac{12 + 12\\sqrt{\\frac{1 + \\cos(40^\\circ)}{2}}}{1 - \\cos(40^\\circ)}",
+    "0.866902",
+    "1"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 425.9276430606842,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "35",
+    "predicted_normalized": "35",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

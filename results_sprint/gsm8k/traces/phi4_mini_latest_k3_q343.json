@@ -1,0 +1,25 @@
+{
+  "sample_id": 343,
+  "dataset": "gsm8k",
+  "question": "In his training as a professional athlete, Tyson runs 5000 meters every day. His coach, however, wants him to run 1/5 times more meters in a day. If he took the coach's advice and trained for a month, what is the total distance he covered in June?",
+  "ground_truth": "180000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step.\n\n1. Calculate the additional distance Tyson needs to run:\n   Tyson's coach wants him to run 1/5 times more meters each day.\n   Additional distance = \\(\\frac{1}{5} \\times 5000 = 1000\\) meters.\n\n2. Calculate the new daily distance:\n   New daily distance = Original distance + Additional distance\n   New daily distance = \\(5000 + 1000 = 6000\\) meters.\n\n3. Calculate the total distance Tyson runs in a month (June has 30 days):\n   Total distance in June = Daily distance \\(\\times\\) Number of days in June\n   Total distance in June = \\(6000 \\times 30 = 180000\\) meters.\n\nThe answer is \\(\\boxed{180000}\\) meters.",
+  "boxed_answers": [
+    "180000",
+    "180000 \\text{ meters}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.943790197372437,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "180000",
+    "ground_truth_clean": "180000"
+  },
+  "error": null
+}

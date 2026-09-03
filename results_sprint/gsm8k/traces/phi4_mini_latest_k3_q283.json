@@ -1,0 +1,25 @@
+{
+  "sample_id": 283,
+  "dataset": "gsm8k",
+  "question": "Katerina makes designer jewelry.  Her specialty is topaz necklaces.  She uses 8 topaz gemstones per necklace, and fills the space between gemstones using sterling silver beads.  If each topaz gemstone is one inch long, each sterling silver bead is one-quarter of an inch long, and each necklace is made to a total length of 25 inches, how many sterling silver beads does Katerina use per necklace?",
+  "ground_truth": "68",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of sterling silver beads Katerina uses as \\( b \\).\n\nWe know that each topaz gemstone is 1 inch long, and there are 8 topaz gemstones per necklace. Therefore, the total length of the topaz gemstones is \\( 8 \\times 1 = 8 \\) inches.\n\nThe total length of the necklace is 25 inches. To find the length covered by sterling silver beads, we subtract the length covered by topaz gemstones from the total length of the necklace:\n\n\\( 25 - 8 = 17 \\) inches\n\nNow, we need to find out how many 1/4 inch sterling silver beads are needed to cover 17 inches. To do this, we divide the total length to be covered by the length of each bead:\n\n\\( b = \\frac{17}{\\frac{1}{4}} \\)\n\nTo divide by a fraction, we multiply by its reciprocal:\n\n\\( b = 17 \\times 4 \\)\n\n\\( b = 68 \\)\n\nTherefore, Katerina uses \\( \\boxed{68} \\) sterling silver beads per necklace.",
+  "boxed_answers": [
+    "68",
+    "68"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.120907306671143,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "68",
+    "ground_truth_clean": "68"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 278,
+  "dataset": "math500",
+  "question": "What's the largest eight-digit base 2 integer?  Express your answer in base 10.",
+  "ground_truth": "255",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the largest eight-digit base 2 integer, we need to understand that base 2 (binary) only uses two digits: 0 and 1. An eight-digit number in base 2 would look something like this: 11111111.\n\nSolution:\nStep 1: Recognize that each digit in the binary number represents a power of 2, starting from the rightmost digit (which is 2^0).\nStep 2: Calculate the decimal value of each digit: (1*2^7) + (1*2^6) + (1*2^5) + (1*2^4) + (1*2^3) + (1*2^2) + (1*2^1) + (1*2^0)\nStep 3: Perform the calculation: (1*128) + (1*64) + (1*32) + (1*16) + (1*8) + (1*4) + (1*2) + (1*1) = 195\n\nThe answer is \\boxed{195}\n\nThe answer is: 195",
+  "boxed_answers": [
+    "195"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.353657960891724,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "195",
+    "predicted_normalized": "195",
+    "gt_normalized": "255"
+  },
+  "error": null
+}

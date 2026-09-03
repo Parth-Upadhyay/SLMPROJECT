@@ -1,0 +1,27 @@
+{
+  "sample_id": 147,
+  "dataset": "math500",
+  "question": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Since $x,$ $y,$ and $z$ are positive real numbers, we can apply the AM-GM (Arithmetic Mean-Geometric Mean) inequality to the expression $x^4 + 4y^2 + 4z^4$.\n\nStep 2: The AM-GM inequality states that for any non-negative real numbers $a_1, a_2, \\ldots, a_n,$ we have\n\\[\\frac{a_1 + a_2 + \\cdots + a_n}{n} \\geq \\sqrt[n]{a_1 a_2 \\cdots a_n}.\\]\nWe can rewrite the given expression as $x^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4.$\n\nStep 3: Applying the AM-GM inequality to the expression $x^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4,$ we get\n\\begin{align*}\nx^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4 &\\geq 7\\sqrt[7]{x^4 y^2 y^2 y^2 z^4 z^4 z^4}\\\\\n&= 7\\sqrt[7]{x^4 y^4 y^4 z^4 x^4 z^4 z^4}\\\\\n&= 7\\sqrt[7]{x^8 y^8 z^8}\\\\\n&= 7\\sqrt[7]{(xyz)^4}\\\\\n&= 7\\sqrt[7]{2^4}\\\\\n&= 7 \\cdot 2\\\\\n&= 14.\n\\end{align*}\n\nStep 4: Therefore, the minimum value of $x^4 + 4y^2 + 4z^4$ is $\\boxed{14}.$\nWait, let me double check this.Question: Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]\n\nStep 1: Since $x,$ $y,$ and $z$ are positive real numbers, we can apply the AM-GM (Arithmetic Mean-Geometric Mean) inequality to the expression $x^4 + 4y^2 + 4z^4$.\n\nStep 2: The AM-GM inequality states that for any non-negative real numbers $a_1, a_2, \\ldots, a_n,$ we have\n\\[\\frac{a_1 + a_2 + \\cdots + a_n}{n} \\geq \\sqrt[n]{a_1 a_2 \\cdots a_n}.\\]\nWe can rewrite the given expression as $x^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4.$\n\nStep 3: Applying the AM-GM inequality to the expression $x^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4,$ we get\n\\begin{align*}\nx^4 + y^2 + y^2 + y^2 + z^4 + z^4 + z^4 &\\geq 7\\sqrt[7]{x^4 y^2 y^2 y^2 z^4 z^4 z^4}\\\\\n&= 7\\sqrt[7]{x^4 y^4 y^4 z^4 x^4 z^4 z^4}\\\\\n&= 7\\sqrt[7]{x^8 y^8 z^8}\\\\\n&= 7\\sqrt[7]{(xyz)^4}\\\\\n&= 7\\sqrt[7]{2^4}\\\\\n&= 7 \\cdot 2\\\\\n&= 14.\n\\end{align*}\n\nStep 4: The equality condition of the AM-GM inequality occurs when $x^4 = y^2 = z^4.$\nSince $xyz = 2,$ we have $x = \\frac{2}{y^2} = \\frac{2}{z^4}.$\nTherefore, $y = z = \\frac{1}{\\",
+  "boxed_answers": [
+    "14",
+    "16",
+    "12\\sqrt[3]{\\frac{2}{3}}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 64.68600249290466,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

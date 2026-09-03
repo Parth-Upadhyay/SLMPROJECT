@@ -1,0 +1,29 @@
+{
+  "sample_id": 354,
+  "dataset": "math500",
+  "question": "The sum of 27 consecutive positive integers is $3^7$. What is their median?",
+  "ground_truth": "81",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to first express the sum of 27 consecutive positive integers. Let's assume the first integer is x. Then, the next 26 consecutive integers are x+1, x+2,...,x+26.\n\nThe sum of these 27 consecutive integers is:\n\nx + (x+1) + (x+2) + ... + (x+26) = 27x + (1 + 2 + ... + 26)\n\nWe can simplify the sum of the integers from 1 to 26 using the formula for the sum of an arithmetic series:\n\n1 + 2 + ... + 26 = 26 * 27 / 2 = 351\n\nNow, we know that the sum of the 27 consecutive positive integers is $3^7$. We can write this as:\n\n27x + 351 = 2187\n\nNow, we need to solve for x. First, subtract 351 from both sides:\n\n27x = 2187 - 351 = 1836\n\nNext, divide both sides by 27:\n\nx = 1836/27 = 68\n\nNow that we have the first integer, x, the median of the 27 consecutive positive integers is the same as the 14th integer, which is x+13. \n\nThe answer is \\boxed{68}.\nWait, let me double check this.Question: The sum of 27 consecutive positive integers is $3^7$. What is their median?\n\nSolution: Let's assume the first integer is x. Then, the next 26 consecutive integers are x+1, x+2,...,x+26.\n\nThe sum of these 27 consecutive integers is:\n\nx + (x+1) + (x+2) + ... + (x+26) = 27x + (1 + 2 + ... + 26)\n\nWe can simplify the sum of the integers from 1 to 26 using the formula for the sum of an arithmetic series:\n\n1 + 2 + ... + 26 = 26 * 27 / 2 = 351\n\nNow, we know that the sum of the 27 consecutive positive integers is $3^7$. We can write this as:\n\n27x + 351 = 2187\n\nNow, we need to solve for x. First, subtract 351 from both sides:\n\n27x = 2187 - 351 = 1836\n\nNext, divide both sides by 27:\n\nx = 1836/27 = 68\n\nNow that we have the first integer, x, the median of the 27 consecutive positive integers is the same as the 14th integer, which is x+13. \n\nThe 14th integer would be x + 13, which is 68 + 13 = 81.\n\nThe answer is \\boxed{81}.",
+  "boxed_answers": [
+    "68",
+    "---",
+    "---",
+    "81.5",
+    "68"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 54.41132879257202,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "81",
+    "predicted_normalized": "81",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

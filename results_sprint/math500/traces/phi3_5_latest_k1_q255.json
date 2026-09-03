@@ -1,0 +1,25 @@
+{
+  "sample_id": 255,
+  "dataset": "math500",
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "ground_truth": "\\text{(E)}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to recognize the form of the given equation and relate it to a known conic section.\n\nThe equation is given by:\n\\[r^2 \\cos 2 \\theta = 4.\\]\n\nWe can rewrite the equation as:\n\\[\\cos 2 \\theta = \\frac{4}{r^2}.\\]\n\nNotice that the equation involves both \\(r\\) (the radius) and \\(\\theta\\) (the angle), which suggests that it represents a conic section in polar coordinates.\n\nThe term \\(\\cos 2 \\theta\\) can be expanded using the double-angle formula:\n\\[\\cos 2 \\theta = 2\\cos^2 \\theta - 1.\\]\n\nSubstituting this into the original equation, we get:\n\\[2\\cos^2 \\theta - 1 = \\frac{4}{r^2}.\\]\n\nRearranging the terms, we have:\n\\[2\\cos^2 \\theta = \\frac{4}{r^2} + 1.\\]\n\nDividing both sides by 2, we get:\n\\[\\cos^2 \\theta = \\frac{2}{r^2} + \\frac{1}{2}.\\]\n\nNow, recall that in polar coordinates, the equation of a circle with radius \\(a\\) centered at the origin is given by:\n\\[r(\\theta) = 2a\\cos(\\theta).\\]\n\nComparing this with our equation, we can see that \\(a = \\sqrt{2}\\).\n\nThus, the given equation represents a circle with radius \\(\\sqrt{2}\\) centered at the origin.\n\nThe correct option is:\n\n(B) Circle\n\nThe answer is \\boxed{B}.",
+  "boxed_answers": [
+    "B"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.21469235420227,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "B",
+    "predicted_normalized": "B",
+    "gt_normalized": "E"
+  },
+  "error": null
+}

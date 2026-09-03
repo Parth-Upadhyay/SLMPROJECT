@@ -1,0 +1,25 @@
+{
+  "sample_id": 34,
+  "dataset": "gsm8k",
+  "question": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raymond's jewels. If Raymond has 40 jewels, how many jewels does Siobhan have?",
+  "ground_truth": "23",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Find out how many jewels Aaron has.\n   - Raymond has 40 jewels.\n   - Half of Raymond's jewels is 40 / 2 = 20.\n   - Aaron has 5 more jewels than half of Raymond's jewels: 20 + 5 = 25 jewels.\n   \n2. Find out how many jewels Siobhan has.\n   - Siobhan has 2 fewer jewels than Aaron.\n   - Aaron has 25 jewels, so Siobhan has 25 - 2 = 23 jewels.\n\nThe answer is \\boxed{23}.",
+  "boxed_answers": [
+    "23",
+    "23"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.884488105773926,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "23",
+    "ground_truth_clean": "23"
+  },
+  "error": null
+}

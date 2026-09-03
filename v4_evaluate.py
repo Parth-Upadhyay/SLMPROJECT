@@ -20,16 +20,24 @@ def evaluate_v4(
     k_max: int = 3,
     prm_mode: str = "off",
     seed: int = 42,
-    test_name: str = "test"
+    test_name: str = "test",
+    solver_name: str = "phi4-mini:latest"
 ):
     """Evaluate V4 with self-consistency and agreement-based health"""
     
     print(f"\n{'='*60}")
     print(f"EVALUATING V4 (SELF-CONSISTENCY)")
-    print(f"Samples: {num_samples} | k_max: {k_max} | prm_mode: {prm_mode} | seed: {seed}")
+    print(f"Model: {solver_name} | Samples: {num_samples} | k_max: {k_max} | seed: {seed}")
     print(f"{'='*60}\n")
     
-    solver = V4Solver()
+    # Map common model aliases
+    resolved_model = solver_name
+    if resolved_model in ["phi-4-mini:latest", "phi-4-mini"]:
+        resolved_model = "phi4-mini:latest"
+    elif resolved_model in ["phi-3-small:latest", "phi-3-small", "phi3-small:latest", "phi3:small"]:
+        resolved_model = "phi3.5:latest"
+        
+    solver = V4Solver(solver_name=resolved_model)
     
     print(f"[Evaluate] Loading math500_samples.json...")
     try:

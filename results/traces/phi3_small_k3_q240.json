@@ -1,0 +1,21 @@
+{
+  "sample_id": 240,
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "predicted_answer": "\nStep 1: Identify the given angles. The angle PTQ is $x^{\\circ}$ and the angle TQR is $2x^{\\circ}$. We are also given that the angle PQR is $128^{\\circ}$.\n\nStep 2: Understand that because PT is parallel to QR, angles PTQ and PQR are same side interior angles. These angles are supplementary, which means their measures add up to $180^{\\circ}$.\n\nStep 3: Set up the equation: $x^{\\circ} + 2x^{\\circ} = 180^{\\circ} - 128^{\\circ}$ (since $PTQ$ and $PQR$ form a straight line and their sum should equal $180^{\\circ}$)\n\nStep 4: Solve the equation: $3x = 52$\n\nStep 5: Solve for $x$: $x = 52/3 \\approx 17.33^{\\circ}$\n\nStep 6: Find $2x$: $2 * 17.33^{\\circ} \\approx 34.67^{\\circ}$\n\nStep 7: Check the result: $17.33^{\\circ} + 34.67^{\\circ} + 128^{\\circ} = 180^{\\circ}$ (which confirms our solution is correct).\n\nThe measure of $\\angle PQR$ is $\\boxed{128^{\\circ}}$ (since the question asks specifically for $\\angle PQR$, this is our final answer).\n\nNote: It seems there was a misunderstanding in the original question. If we're asked for the measure of $\\angle PQR$, it's given as $128^{\\circ}$ in the diagram. Hence, the extra steps involving $x$ weren't needed in this context.\n\n\n\n",
+  "ground_truth": "116",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{256}{3}",
+    "128^{\\circ}",
+    "128"
+  ],
+  "latency_seconds": 74.54762673377991
+}

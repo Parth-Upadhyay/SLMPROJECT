@@ -1,0 +1,26 @@
+{
+  "sample_id": 231,
+  "dataset": "math500",
+  "question": "The average of Amy's, Ben's, and Chris's ages is 6. Four years ago,  Chris was the same age as Amy is now. In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. How many years old is Chris now?",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.We are given that the average of Amy's, Ben's, and Chris's ages is 6, so we can start by writing the equation:\n\n(Amy's age + Ben's age + Chris's age)/3 = 6\n\nWe can multiply both sides by 3 to get:\n\nAmy's age + Ben's age + Chris's age = 18\n\nWe are also given that four years ago, Chris was the same age as Amy is now, so we can write the equation:\n\nChris's age - 4 = Amy's age\n\nWe can simplify this to:\n\nChris's age = Amy's age + 4\n\nSubstituting this into the first equation, we get:\n\nAmy's age + Ben's age + (Amy's age + 4) = 18\n\nCombine like terms:\n\n2Amy's age + Ben's age = 14\n\nWe are also given that in four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. We can write the equation:\n\nBen's age + 4 = (3/5)(Amy's age + 4)\n\nSubstituting 14 for 2Amy's age, we get:\n\n14 + Ben's age = 14\n\nSubtract 14 from both sides:\n\nBen's age = 0\n\nHowever, this is not a valid solution, as Ben's age cannot be 0.\n\nLet's go back to the equation:\n\nBen's age + 4 = (3/5)(Amy's age + 4)\n\nWe can simplify this to:\n\nBen's age = (3/5)Amy's age - (12/5)\n\nSubstituting 14 for 2Amy's age, we get:\n\nBen's age = (3/5)Amy's age - 12/5\n\nWe can substitute this into the equation:\n\nAmy's age + Ben's age + Amy's age + 4 = 18\n\nCombine like terms:\n\n2Amy's age + Ben's age + 4 = 18\n\nSubtract 4 from both sides:\n\n2Amy's age + Ben's age = 14\n\nSubtract (3/5)Amy's age from both sides:\n\n(2/5)Amy's age + Ben's age = 14 - (3/5)Amy's age\n\nSubtract (3/5)Amy's age from both sides:\n\n(2/5)Amy's age + Ben's age - (3/5)Amy's age = ",
+  "boxed_answers": [
+    "---",
+    "---"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.99939513206482,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(2/5)Amy's age + Ben's age - (3/5)Amy's age =",
+    "predicted_normalized": "(2/5)Amy's age + Ben's age - (3/5)Amy's age =",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

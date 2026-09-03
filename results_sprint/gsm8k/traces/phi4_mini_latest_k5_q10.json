@@ -1,0 +1,25 @@
+{
+  "sample_id": 10,
+  "dataset": "gsm8k",
+  "question": "A new program had 60 downloads in the first month. The number of downloads in the second month was three times as many as the downloads in the first month, but then reduced by 30% in the third month. How many downloads did the program have total over the three months?",
+  "ground_truth": "366",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this problem step by step.\n\n1. First, we know that the number of downloads in the first month is 60.\n   \\[\n   D_1 = 60\n   \\]\n\n2. In the second month, the number of downloads was three times as many as in the first month.\n   \\[\n   D_2 = 3 \\times D_1 = 3 \\times 60 = 180\n   \\]\n\n3. In the third month, the number of downloads was reduced by 30% compared to the second month.\n   \\[\n   D_3 = D_2 \\times (1 - 0.30) = 180 \\times 0.70 = 180 \\times 0.7 = 126\n   \\]\n\n4. Now, let's calculate the total number of downloads over the three months by adding up the downloads for each month.\n   \\[\n   \\text{Total downloads} = D_1 + D_2 + D_3 = 60 + 180 + 126\n   \\]\n\n5. Adding these numbers together:\n   \\[\n   60 + 180 + 126 = 366\n   \\]\n\nTherefore, the total number of downloads over the three months is:\n\\[\n\\boxed{366}\n\\]",
+  "boxed_answers": [
+    "366",
+    "366"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.98627018928528,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "366",
+    "ground_truth_clean": "366"
+  },
+  "error": null
+}

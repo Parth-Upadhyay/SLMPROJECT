@@ -1,0 +1,25 @@
+{
+  "sample_id": 355,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ and $c$ be positive real numbers.  Find the minimum value of\n\\[\\frac{(a + b + c)[(a + b)^2 + (a + b + 4c)^2]}{abc}.\\]",
+  "ground_truth": "100",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the minimum value of the expression.\n\nStep 1: Apply the Cauchy-Schwarz inequality to the expression.\n\n\\[(a + b + c)[(a + b)^2 + (a + b + 4c)^2] \\ge [(a + b + c)^2]^2\\]\n\nStep 2: Divide both sides by abc.\n\n\\[\\frac{(a + b + c)[(a + b)^2 + (a + b + 4c)^2]}{abc} \\ge \\frac{(a + b + c)^4}{a^2b^2c^2}\\]\n\nStep 3: Apply the AM-GM inequality to the right-hand side.\n\n\\[\\frac{(a + b + c)^4}{a^2b^2c^2} \\ge 3^4 = 81\\]\n\nStep 4: The minimum value of the expression is 81.\n\nThe answer is \\boxed{81}.",
+  "boxed_answers": [
+    "81"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.934829950332642,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "81",
+    "predicted_normalized": "81",
+    "gt_normalized": "100"
+  },
+  "error": null
+}

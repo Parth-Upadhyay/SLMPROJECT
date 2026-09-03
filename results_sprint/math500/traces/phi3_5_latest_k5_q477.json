@@ -1,0 +1,29 @@
+{
+  "sample_id": 477,
+  "dataset": "math500",
+  "question": "The two-digit number $``B6,''$ where $B$ is the tens digit, is the square of a positive integer. How many distinct possible values are there for $B$?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We need to find the two-digit squares of positive integers that result in a number of the form $B6$.\n\nStep 1: We know that the tens digit (B) must be a non-negative integer, and since it's a two-digit number, B must be between 1 and 9.\n\nStep 2: We also know that the square of a number must end in either 0, 1, 4, 5, 6, or 9. Since we're looking for a number that ends in 6, we can narrow down the possibilities for B to be 4 or 6 (because 4^2 = 16 and 6^2 = 36).\n\nStep 3: Now, we check which of these possibilities can form a two-digit number of the form $B6$. We already know 4 and 6 work, so the possibilities for B are 4 and 6.\n\nThe answer is that there are \\boxed{2} distinct possible values for B.\n\n\n\nYour answer: \\boxed{2}\n\n\n",
+  "boxed_answers": [
+    "2",
+    "1",
+    "4",
+    "2",
+    "2"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 115.66332054138184,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

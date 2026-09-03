@@ -1,0 +1,29 @@
+{
+  "sample_id": 276,
+  "dataset": "math500",
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "ground_truth": "11",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We need to find the values of $x$ for which the expression under the square root, $120-\\sqrt{x}$, is a perfect square (since the square root of a perfect square is an integer).\n\nStep 1: Identify perfect squares up to 120: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121\n\nStep 2: Subtract these values from 120 and set equal to $\\sqrt{x}$:\n\n120 - 1 = 119 (not a perfect square)\n120 - 4 = 116 (not a perfect square)\n120 - 9 = 111 (not a perfect square)\n120 - 16 = 104 (not a perfect square)\n120 - 25 = 95 (not a perfect square)\n120 - 36 = 84 (not a perfect square)\n120 - 49 = 71 (not a perfect square)\n120 - 64 = 56 (not a perfect square)\n120 - 81 = 39 (not a perfect square)\n120 - 100 = 20 (not a perfect square)\n120 - 121 = -1 (not a positive number, and can't be a perfect square)\n\nSo, there are no real values of $x$ for which $\\sqrt{120-\\sqrt{x}}$ is an integer.\n\nThe answer is \\boxed{0}.\nWait, let me double check this.\nUpon revisiting your solution, I realized there was a mistake in the initial interpretation. The expression under the square root, $120 - \\sqrt{x}$, must be a non-negative number for the square root to be real, and it must be a perfect square for it to be an integer. Let's correct this:\n\nStep 1: Identify perfect squares up to 120: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121\n\nStep 2: Subtsract these values from 120 and set equal to $\\sqrt{x}$:\n\n120 - 1 = 119 (not a perfect square)\n120 - 4 = 116 (not a perfect square)\n120 - 9 = 111 (not a perfect square)\n120 - 16 = 104 (not a perfect square)\n120 - 25 = 95 (not a perfect square)\n120 - 36 = 84 (not a perfect square)\n120 - 49 = 71 (not a perfect square)\n120 - 64 = 56 (not a perfect square)\n120 - 81 = 39 (not a perfect square)\n120 - 100 = 20 (not a perfect square)\n120 - 121 = -1 (not a positive number, and can't be a perfect square)\n\nThe list of perfect squares less than 120 is correct, but we need to find values for which $120 - \\sqrt{x}$ equals each of these perfect squares and also results in a positive $x$.\n\nLet's adjust our approach:\n\nStep 1: List the perfect squares less than 120: 1, 4, 9, 16, 25, 36, 49, 64, 81\n\nStep 2: Solve for $x$ in the equation $120 - \\sqrt{x} = y^2$ where $y$ is each of the",
+  "boxed_answers": [
+    "121",
+    "0",
+    "0",
+    "12",
+    "12"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 233.46861171722412,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

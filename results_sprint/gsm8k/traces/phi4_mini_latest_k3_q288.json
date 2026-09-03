@@ -1,0 +1,25 @@
+{
+  "sample_id": 288,
+  "dataset": "gsm8k",
+  "question": "A landscaping company is delivering flagstones to a customer\u2019s yard. Each flagstone weighs 75 pounds. If the delivery trucks can carry a total weight of 2000 pounds, how many trucks will be needed to transport 80 flagstones in one trip?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we'll go through the following steps:\n\n1. Calculate the total weight of 80 flagstones.\n2. Determine how many trucks are needed to transport that weight if each truck can carry 2000 pounds.\n\n**Step 1: Calculate the total weight of 80 flagstones**\n\nEach flagstone weighs 75 pounds. Therefore, the total weight of 80 flagstones is:\n\\[ 80 \\times 75 = 6000 \\text{ pounds} \\]\n\n**Step 2: Determine the number of trucks needed**\n\nEach truck can carry 2000 pounds. To find out how many trucks are needed, we divide the total weight by the carrying capacity of one truck:\n\\[ \\frac{6000 \\text{ pounds}}{2000 \\text{ pounds/truck}} = 3 \\text{ trucks} \\]\n\nTherefore, the number of trucks needed to transport 80 flagstones in one trip is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.400910139083862,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 272,
+  "question": "If $0.\\overline{1331}$ is written as a fraction $\\frac{a}{b}$ with $a$ and $b$ being positive integers with a greatest common divisor of 1, what is $a+b$?",
+  "predicted_answer": "\nSolution: Let's denote the repeating decimal as $x$:\n\nx = 0.\\overline{1331}\n\nTo convert this repeating decimal into a fraction, we can multiply x by a power of 10 that matches the length of the repeating section. Here, the repeating section is 1331 and has a length of 4, so we multiply by 10^4 (or 10000):\n\n10000x = 1331.\\overline{1331}\n\nNow, we subtract the original equation from this result:\n\n10000x - x = 1331.\\overline{1331} - 0.\\overline{1331}\n9999x = 1331\n\nNow, we solve for x:\n\nx = 1331 / 9999\n\nTo simplify the fraction, we can find the greatest common divisor (GCD) of 1331 and 9999. Since 1331 and 9999 are both prime numbers (1331 being a factor of 9999), their GCD is 1:\n\nx = (1331/1) / (9999/1) = 1331/9999\n\nSo, the simplified fraction is $x = \\frac{1331}{9999}$.\n\nThe sum of the numerator and denominator is:\n\n1331 + 9999 = 11330\n\nThe answer is \\boxed{11330}.\n\n\nNote: In the original question's case, the process involves recognizing that the decimal $0.\\overline{1331}$ can be represented as a repeating geometric series, which can be summed up using the formula for the sum of an infinite geometric series: $S = a / (1 - r)$, where $a$ is the first term and $r$ is the common ratio. Here, $a = 0.1331$ and $r = 1/1000$. This approach would lead to the same simplified fraction of $\\frac{1331}{9999}$, and therefore the same final sum $a+b$.",
+  "ground_truth": "1030",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "11330",
+    "2 + 15 = 17",
+    "11330"
+  ],
+  "latency_seconds": 87.62402558326721
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 265,
+  "dataset": "gsm8k",
+  "question": "Mrs. Cruz is looking for a house that will not go beyond her $400 000 budget. She saw a property that has a selling price of $350 000. On top of that, the buyer has to pay a brokerage fee which is 5% of the selling price, and also the transfer fee that is 12% of the selling price. How much more is the total price of the house than Mrs. Cruz's budget?",
+  "ground_truth": "9500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how much more the total price of the house is than Mrs. Cruz's budget, we need to calculate the total cost including the selling price, the brokerage fee, and the transfer fee. Then we subtract Mrs. Cruz's budget from this total cost.\n\nLet's break down the costs step by step:\n\n1. Selling price of the house: $350,000\n2. Brokerage fee: 5% of the selling price\n3. Transfer fee: 12% of the selling price\n\nFirst, we calculate the brokerage fee:\nBrokerage fee = 5% of $350,000\nBrokerage fee = 0.05 * $350,000\nBrokerage fee = $17,500\n\nNext, we calculate the transfer fee:\nTransfer fee = 12% of $350,000\nTransfer fee = 0.12 * $350,000\nTransfer fee = $42,000\n\nNow, we add up all the costs to get the total price of the house:\nTotal price = Selling price + Brokerage fee + Transfer fee\nTotal price = $350,000 + $17,500 + $42,000\nTotal price = $409,500\n\nFinally, we subtract Mrs. Cruz's budget from the total price to find out how much more it is:\nAmount over budget = Total price - Budget\nAmount over budget = $409,500 - $400,000\nAmount over budget = $9,500\n\nThe total price of the house is $9,500 more than Mrs. Cruz's budget. The final answer is \\boxed{9500}.",
+  "boxed_answers": [
+    "9500"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.762686729431152,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9500",
+    "ground_truth_clean": "9500"
+  },
+  "error": null
+}

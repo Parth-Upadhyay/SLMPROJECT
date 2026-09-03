@@ -1,0 +1,23 @@
+{
+  "sample_id": 175,
+  "question": "If $m$ and $n$ are integers such that $3m + 4n = 100$, what is the smallest possible value of $\\left| m - n \\right|$ ?",
+  "predicted_answer": "To solve the given problem, we need to find integer values of \\( m \\) and \\( n \\) such that \\( 3m + 4n = 100 \\), and then determine the smallest possible value of \\( |m - n| \\).\n\nWe start by expressing \\( m \\) in terms of \\( n \\):\n\\[ 3m = 100 - 4n \\]\n\\[ m = \\frac{100 - 4n}{3} \\]\n\nFor \\( m \\) to be an integer, \\( \\frac{100 - 4n}{3} \\) must be an integer. This implies that \\( 100 - 4n \\) must be divisible by 3.\n\nLet's check the divisibility condition modulo 3:\n\\[ 100 \\equiv 1 \\pmod{3} \\]\n\\[ 4n \\equiv 1 \\pmod{3} \\]\nSince \\( 4 \\equiv 1 \\pmod{3} \\), this simplifies to:\n\\[ n \\equiv 1 \\pmod{3} \\]\n\nThus, \\( n \\) must be of the form:\n\\[ n = 3k + 1 \\]\nwhere \\( k \\) is an integer.\n\nSubstituting \\( n = 3k + 1 \\) into the equation \\( 3m + 4n = 100 \\):\n\\[ 3m + 4(3k + 1) = 100 \\]\n\\[ 3m + 12k + 4 = 100 \\]\n\\[ 3m = 96 - 12k \\]\n\\[ m = 32 - 4k \\]\n\nWe now have:\n\\[ m = 32 - 4k \\]\n\\[ n = 3k + 1 \\]\n\nWe want to minimize \\( |m - n| \\):\n\\[ |m - n| = |(32 - 4k) - (3k + 1)| \\]\n\\[ = |32 - 4k - 3k - 1| \\]\n\\[ = |31 - 7k| \\]\n\nTo minimize \\( |31 - 7k| \\), we need to find the integer \\( k \\) such that \\( 31 - 7k \\) is as close to zero as possible.\n\nWe check values of \\( k \\):\nFor \\( k = 4 \\):\n\\[ |31 - 7 \\times 4| = |31 - 28| = 3 \\]\n\nFor \\( k = 5 \\):\n\\[ |31 - 7 \\times 5| = |31 - 35| = 4 \\]\n\nSince 3 is smaller than 4, we have found that the smallest possible value is achieved when \\( k = 4 \\).\n\nThus, the smallest possible value of \\( |m - n| \\) is:\n\\[ \\boxed{3} \\]",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "21",
+    "3",
+    "24",
+    "3",
+    "3"
+  ],
+  "latency_seconds": 199.87272763252258
+}

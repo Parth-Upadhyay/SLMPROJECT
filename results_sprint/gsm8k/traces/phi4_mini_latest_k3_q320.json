@@ -1,0 +1,25 @@
+{
+  "sample_id": 320,
+  "dataset": "gsm8k",
+  "question": "At the beginning of the party, there were 25 men and 15 women. After an hour, 1/4 of the total number of people left. How many women are left if 22 men stayed at the party?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Calculate the initial total number of people at the party:\n\\[ 25 \\text{ men} + 15 \\text{ women} = 40 \\text{ people} \\]\n\n2. Determine how many people left after an hour. According to the problem, 1/4 of the total number of people left:\n\\[ \\frac{1}{4} \\times 40 = 10 \\text{ people left} \\]\n\n3. Calculate how many people stayed at the party:\n\\[ 40 - 10 = 30 \\text{ people stayed} \\]\n\n4. We know that 22 men stayed at the party. Let's use this information to find out how many women stayed.\n\n5. Let \\( w \\) be the number of women who stayed. We know the total number of people who stayed is 30:\n\\[ 22 \\text{ men} + w \\text{ women} = 30 \\text{ people} \\]\n\n6. Solve for \\( w \\):\n\\[ w = 30 - 22 = 8 \\text{ women stayed} \\]\n\nThe answer is \\(\\boxed{8}\\).",
+  "boxed_answers": [
+    "8",
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.34924554824829,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

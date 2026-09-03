@@ -1,0 +1,25 @@
+{
+  "sample_id": 494,
+  "dataset": "gsm8k",
+  "question": "9 out of 10 cheerleaders are 64\" tall.  The 10th cheerleader is 60\" tall.  If they build a human pyramid, where 4 girls are on the bottom,  3 stand on top of the 4, 2 stand on top of the 3 and the shortest girl is at the top, how tall is the human pyramid in feet?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to first determine the height of each level of the pyramid and then sum these heights to get the total height of the pyramid in feet.\n\n1. Identify the heights of the cheerleaders:\n   - 9 cheerleaders are 64 inches tall\n   - 1 cheerleader is 60 inches tall\n\n2. Determine the height of each level of the pyramid:\n\n   - Bottom level: 4 cheerleaders each 64 inches tall\n     Total height = 4 * 64 = 256 inches\n\n   - Second level: 3 cheerleaders each 64 inches tall\n     Total height = 3 * 64 = 192 inches\n\n   - Third level: 2 cheerleaders each 64 inches tall\n     Total height = 2 * 64 = 128 inches\n\n   - Top level: 1 cheerleader 60 inches tall\n     Total height = 60 inches\n\n3. Sum the heights to get the total height in inches:\n   Total height in inches = 256 + 192 + 128 + 60 = 636 inches\n\n4. Convert the total height from inches to feet:\n   There are 12 inches in a foot.\n   Total height in feet = 636 inches / 12 = 53 feet\n\nThe height of the human pyramid in feet is \\(\\boxed{53}\\).",
+  "boxed_answers": [
+    "53",
+    "53 \\text{ feet}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.423826932907104,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "53",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

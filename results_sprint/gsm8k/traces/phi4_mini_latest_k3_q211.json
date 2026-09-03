@@ -1,0 +1,25 @@
+{
+  "sample_id": 211,
+  "dataset": "gsm8k",
+  "question": "Jerry has a flock of chickens. The red chickens produce 3 eggs a day, and the white chickens produce 5 eggs a day. Every day Jerry collects 42 eggs. If he has two more white chickens than red chickens, how many red chickens does he have?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of red chickens as R and the number of white chickens as W.\n\nAccording to the problem, Jerry collects 42 eggs a day. Each red chicken produces 3 eggs a day, and each white chicken produces 5 eggs a day. We also know that Jerry has two more white chickens than red chickens (W = R + 2).\n\nThe total number of eggs produced daily by the chickens can be expressed as:\n3R (from red chickens) + 5W (from white chickens) = 42\n\nUsing the relationship between the number of white chickens and red chickens (W = R + 2), we can rewrite the equation as:\n3R + 5(R + 2) = 42\n\nNow, we solve for R step by step:\n\nStep 1: Distribute the 5 into the terms inside the parentheses:\n3R + 5R + 10 = 42\n\nStep 2: Combine like terms (3R and 5R):\n8R + 10 = 42\n\nStep 3: Subtract 10 from both sides to isolate terms with R:\n8R = 42 - 10\n8R = 32\n\nStep 4: Divide both sides by 8 to solve for R:\nR = 32 / 8\nR = 4\n\nJerry has 4 red chickens.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.13128089904785,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

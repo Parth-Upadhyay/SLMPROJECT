@@ -1,0 +1,20 @@
+{
+  "sample_id": 380,
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "predicted_answer": "To solve the inequality \\(\\frac{|x^2 - 81|}{x^2 - 36x} < 0\\), we need to analyze the expression in steps.\n\n### Step 1: Factorize the expressions inside absolute value and the denominator\n\nFirst, let's factorize \\(x^2 - 81\\):\n\\[x^2 - 81 = (x - 9)(x + 9)\\]\n\nNext, let's factorize \\(x^2 - 36x\\):\n\\[x^2 - 36x = x(x - 36)\\]\n\nThus, the inequality becomes:\n\\[\\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0\\]\n\n### Step 2: Analyze the sign of \\((x - 9)(x + 9)\\) and \\(x(x - 36)\\)\n\nNow we consider the intervals determined by the roots \\(x = -9\\), \\(x = 0\\), \\(x = 9\\), and \\(x = 36\\). These points divide the real number line into intervals:\n\n1. \\( (-\\infty, -9) \\)\n2. \\( (-9, 0) \\)\n3. \\( (0, 9) \\)\n4. \\( (9, 36) \\)\n5. \\( (36, \\infty) \\)\n\nWe will test a point from each interval to determine the sign of the expression \\(\\frac{|(x - 9)(x + 9)|}{x(x - 36)}\\).\n\n### Step 3: Test points in each interval\n\n**Interval 1: \\( (-\\infty, -9) \\)**\n- Pick \\(x = -10\\):\n  \\[ \\frac{|(-10 - 9)(-10 + 9)|}{(-10)(-10 - 36)} = \\frac{|(-19)(-1)|}{(-10)(-46)} = \\frac{19}{460} > 0 \\]\n\n**Interval 2: \\( (-9, 0) \\)**\n- Pick \\(x = -1\\):\n  \\[ \\frac{|(-1 - 9)(-1 + 9)|}{(-1)(-1 - 36)} = \\frac{|(-10)(8)|}{(-1)(-37)} = \\frac{80}{37} > 0 \\]\n\n**Interval 3: \\( (0, 9) \\)**\n- Pick \\(x = 1\\):\n  \\[ \\frac{|(1 - 9)(1 + 9)|}{(1)(1 - 36)} = \\frac{|(-8)(10)|}{(1)(-35)} = \\frac{80}{-35} < 0 \\]\n\n**Interval 4: \\( (9, 36) \\)**\n- Pick \\(x = 10\\):\n  \\[ \\frac{|(10 - 9)(10 + 9)|}{(10)(10 - 36)} = \\frac{|(1)(19)|}{(10)(-26)} = \\frac{19}{-260} < 0 \\]\n\n**Interval 5: \\( (36, \\infty) \\)**\n- Pick \\(x = 37\\):\n  \\[ \\frac{|(37 - 9)(37 + 9)|}{(37)(37 - 36)} = \\frac{|(28)(46)|}{(37)(1)} = \\frac{1288}{37} > 0 \\]\n\n### Step 4: Determine the sign of the expression in each interval\nThe expression \\(\\frac{|(x - 9)(x + 9)|}{x(x - 36)} < 0\\) holds true in the intervals where the expression is negative, i.e., \\( (0, 9) \\) and \\( (9, 36) \\).\n\n### Step 5: Combine the intervals and exclude points that make the denominator zero\nThe solution is:\n\\[ (0, 9) \\cup (9, 36) \\]\n\nCombining these intervals and excluding the points where the denominator is zero (i.e., \\(x = 0\\) and \\(x = 36\\)), we get:\n\\[ (0, 9) \\cup (9, 36) \\]\n\nThus, the final answer is:\n\\[\\boxed{(0, 9) \\cup (9, 36)}\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(0, 9) \\cup (9, 36)",
+    "(0, 9) \\cup (9, 36)"
+  ],
+  "latency_seconds": 93.23363733291626
+}

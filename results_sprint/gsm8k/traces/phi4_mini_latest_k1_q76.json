@@ -1,0 +1,24 @@
+{
+  "sample_id": 76,
+  "dataset": "gsm8k",
+  "question": "Cecilia just bought a new puppy. According to her veterinarian, she has to feed the puppy 1 cup of dog food every day for the first 180 days. Then she has to feed the puppy 2 cups of dog food every day for the rest of its life. If one bag of dog food contains 110 cups, how many bags of dog food will Cecilia use in the first year?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total amount of dog food Cecilia will use in the first year and then determine how many bags of dog food she will need.\n\nStep 1: Calculate the amount of dog food used in the first 180 days.\nCecilia feeds the puppy 1 cup of dog food every day for the first 180 days.\nTotal amount of dog food used in the first 180 days = 1 cup/day * 180 days = 180 cups\n\nStep 2: Calculate the amount of dog food used in the remaining days of the first year.\nThere are 365 days in a year. So, the remaining days after the first 180 days = 365 days - 180 days = 185 days.\nCecilia feeds the puppy 2 cups of dog food every day for the remaining 185 days.\nTotal amount of dog food used in the remaining 185 days = 2 cups/day * 185 days = 370 cups\n\nStep 3: Calculate the total amount of dog food used in the first year.\nTotal amount of dog food used in the first year = 180 cups + 370 cups = 550 cups\n\nStep 4: Determine how many bags of dog food Cecilia will need.\nOne bag of dog food contains 110 cups.\nNumber of bags needed = Total amount of dog food used / Amount of dog food per bag = 550 cups / 110 cups/bag = 5 bags\n\nThe answer is \\boxed{5} bags of dog food.",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.056923151016235,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

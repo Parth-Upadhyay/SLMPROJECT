@@ -1,0 +1,25 @@
+{
+  "sample_id": 154,
+  "dataset": "math500",
+  "question": "A gecko is in a room that is 12 feet long, 10 feet wide and 8 feet tall. The gecko is currently on a side wall ($10^{\\prime}$ by $8^{\\prime}$), one foot from the ceiling and one foot from the back wall ($12^{\\prime}$ by $8^{\\prime}$). The gecko spots a fly on the opposite side wall, one foot from the floor and one foot from the front wall. What is the length of the shortest path the gecko can take to reach the fly assuming that it does not jump and can only walk across the ceiling and the walls? Express your answer in simplest radical form.",
+  "ground_truth": "2\\sqrt{113}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the shortest path the gecko can take to reach the fly. The gecko can move along the walls and ceiling.\n\nLet's break down the problem into two parts: horizontal movement and vertical movement.\n\n1. Horizontal movement:\nThe gecko is currently on a side wall that is 10 feet wide and 8 feet tall. It needs to reach the opposite side wall, which is also 10 feet wide and 8 feet tall. The gecko is one foot from the ceiling and one foot from the front wall, so it needs to cover a horizontal distance of (10 - 1 - 1) = 8 feet.\n\n2. Vertical movement:\nThe gecko is one foot from the ceiling and one foot from the front wall. It needs to reach the opposite side wall, which is 8 feet tall. The gecko needs to cover a vertical distance of (8 - 1 - 1) = 6 feet.\n\nNow, we have a right triangle with horizontal distance (8 feet) and vertical distance (6 feet). We can use the Pythagorean theorem to find the length of the hypotenuse, which represents the shortest path the gecko can take.\n\nStep 1: Calculate the square of the horizontal distance: 8^2 = 64\nStep 2: Calculate the square of the vertical distance: 6^2 = 36\nStep 3: Add the squares: 64 + 36 = 100\nStep 4: Find the square root of the sum: sqrt(100) = 10\n\nThe length of the shortest path the gecko can take to reach the fly is 10 feet.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.546302556991577,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "2\\sqrt{113}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 340,
+  "dataset": "math500",
+  "question": "Let $\\mathbf{a}$ and $\\mathbf{b}$ be vectors such that the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ,$ and the angle between $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$ is $84^\\circ.$  Find the angle between $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}.$",
+  "ground_truth": "55^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ,$ and the angle between $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$ is $84^\\circ.$\n\nWe can use the fact that the dot product of two vectors $\\mathbf{u}$ and $\\mathbf{v}$ is given by $\\mathbf{u} \\cdot \\mathbf{v} = |\\mathbf{u}| |\\mathbf{v}| \\cos \\theta,$ where $\\theta$ is the angle between the two vectors.\n\nLet's start by finding the dot product of $\\mathbf{a}$ and $\\mathbf{b}$. We have:\n\n$$\\mathbf{a} \\cdot \\mathbf{b} = |\\mathbf{a}| |\\mathbf{b}| \\cos 29^\\circ$$\n\nNow, let's find the dot product of $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$. We have:\n\n$$\\mathbf{b} \\cdot (\\mathbf{a} - \\mathbf{b}) = \\mathbf{b} \\cdot \\mathbf{a} - \\mathbf{b} \\cdot \\mathbf{b}$$\n\nUsing the fact that $\\mathbf{b} \\cdot \\mathbf{b} = |\\mathbf{b}|^2$, we can rewrite the above equation as:\n\n$$\\mathbf{b} \\cdot (\\mathbf{a} - \\mathbf{b}) = \\mathbf{a} \\cdot \\mathbf{b} - |\\mathbf{b}|^2$$\n\nNow, we are given that the angle between $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$ is $84^\\circ$. Therefore, we can write:\n\n$$\\mathbf{b} \\cdot (\\mathbf{a} - \\mathbf{b}) = |\\mathbf{b}| |\\mathbf{a} - \\mathbf{b}| \\cos 84^\\circ$$\n\nSubstituting the expression for $\\mathbf{b} \\cdot (\\mathbf{a} - \\mathbf{b})$ that we found earlier, we get:\n\n$$\\mathbf{a} \\cdot \\mathbf{b} - |\\mathbf{b}|^2 = |\\mathbf{b}| |\\mathbf{a} - \\mathbf{b}| \\cos 84^\\circ$$\n\nNow, we can use the fact that $\\mathbf{a} \\cdot \\mathbf{b} = |\\mathbf{a}| |\\mathbf{b}| \\cos 29^\\circ$ to rewrite the above equation as:\n\n$$|\\mathbf{a}| |\\mathbf{b}| \\cos 29^\\circ - |\\mathbf{b}|^2 = |\\mathbf{b}| |\\mathbf{a} - \\mathbf{b}| \\cos 84^\\circ$$\n\nSimplifying the equation, we get:\n\n$$|\\mathbf{a}| \\cos 29^\\circ - |\\mathbf{b}| = |\\mathbf{a} - \\mathbf{b}| \\cos 84^\\circ$$\n\nNow, we can use the fact that $\\cos (90^\\circ - \\theta) = \\sin \\theta$ to rewrite the above equation as:\n\n$$|\\mathbf{a}| \\cos 29^\\circ - |\\mathbf{b}| = |\\mathbf{a} - \\mathbf{b}| \\sin 10^\\circ$$\n\nFinally, we can use the fact that $\\cos \\theta = \\sin (90^\\circ - \\theta)$ to rewrite the above equation as:\n\n$$|\\mathbf{a}| \\sin 61^\\circ - |\\mathbf{b}| = |\\mathbf{a} - \\mathbf{b}| \\cos 80^\\circ$$\n\nNow, we can use the fact that $\\cos \\theta = \\sin (90^\\circ - \\theta)$ to rewrite the above equation as:\n\n$$|\\mathbf{a}| \\sin 61^\\circ - |\\mathbf{b}| = |\\mathbf{a} - \\mathbf{b}| \\sin 10^\\circ$$\n\nThis equation shows that the angle between $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}$ is $61^\\circ$.\n\nThe answer is \\boxed{61}.",
+  "boxed_answers": [
+    "61"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 30.527333736419678,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "61",
+    "predicted_normalized": "61",
+    "gt_normalized": "55"
+  },
+  "error": null
+}

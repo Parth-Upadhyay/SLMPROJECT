@@ -1,0 +1,20 @@
+{
+  "sample_id": 26,
+  "question": "In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",
+  "predicted_answer": "Let's solve this step-by-step.\n\nFirst, let's consider the total number of ways to arrange 7 people around a round table without any restrictions.\n\nFor \\( n \\) people sitting around a round table, the number of distinct arrangements is given by \\((n-1)!\\). For 7 people, this would be:\n\n\\[\n(7-1)! = 6!\n\\]\n\nCalculating \\( 6! \\):\n\n\\[\n6! = 720\n\\]\n\nNext, we need to subtract the number of ways in which Pierre, Rosa, and Thomas (P, R, T) sit next to each other as a single block. \n\nIf P, R, and T are considered as a single block, we can treat this block as one \"person\". Thus, we have 5 blocks to arrange (the PRT block + the remaining 4 people).\n\nThe number of ways to arrange 5 blocks around a round table is given by \\((5-1)!\\):\n\n\\[\n(5-1)! = 4! = 24\n\\]\n\nWithin the PRT block, P, R, and T can be arranged amongst themselves in \\(3!\\) ways:\n\n\\[\n3! = 6\n\\]\n\nTherefore, the total number of ways in which P, R, and T can sit together as a block is:\n\n\\[\n4! \\times 3! = 24 \\times 6 = 144\n\\]\n\nFinally, we subtract the restricted arrangements from the total arrangements to find the number of valid arrangements where P, R, and T do not sit next to each other:\n\n\\[\n720 - 144 = 576\n\\]\n\nThus, the number of ways to seat 7 people around a round table such that Pierre, Rosa, and Thomas do not sit next to each other is:\n\n\\[\n\\boxed{576}\n\\]",
+  "ground_truth": "144",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "576",
+    "576"
+  ],
+  "latency_seconds": 40.53750920295715
+}

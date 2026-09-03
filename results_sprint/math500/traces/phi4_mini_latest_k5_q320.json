@@ -1,0 +1,23 @@
+{
+  "sample_id": 320,
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to use the given information and trigonometric identities. \n\nGiven: \\(\\sin \\angle RPQ = \\frac{7}{25}\\)\n\nWe can use the Pythagorean identity for sine and cosine: \\(\\sin^2 \\theta + \\cos^2 \\theta = 1\\).\n\nLet \\(\\theta = \\angle RPQ\\).\n\nSo, \\(\\sin \\theta = \\frac{7}{25}\\).\n\nFirst, we find \\(\\cos \\theta\\) using the identity:\n\n\\[\n\\sin^2 \\theta + \\cos^2 \\theta = 1\n\\]\n\nSubstitute \\(\\sin \\theta = \\frac{7}{25}\\):\n\n\\[\n\\left( \\frac{7}{25} \\right)^2 + \\cos^2 \\theta = 1\n\\]\n\nCalculate \\(\\left( \\frac{7}{25} \\right)^2\\):\n\n\\[\n\\left( \\frac{7}{25} \\right)^2 = \\frac{49}{625}\n\\]\n\nSo,\n\n\\[\n\\frac{49}{625} + \\cos^2 \\theta = 1\n\\]\n\nSubtract \\(\\frac{49}{625}\\) from both sides:\n\n\\[\n\\cos^2 \\theta = 1 - \\frac{49}{625}\n\\]\n\nConvert 1 into a fraction with a denominator of 625:\n\n\\[\n1 = \\frac{625}{625}\n\\]\n\nSo,\n\n\\[\n\\cos^2 \\theta = \\frac{625}{625} - \\frac{49}{625} = \\frac{576}{625}\n\\]\n\nNow, take the square root of both sides to find \\(\\cos \\theta\\):\n\n\\[\n\\cos \\theta = \\sqrt{\\frac{576}{625}} = \\frac{\\sqrt{576}}{\\sqrt{625}} = \\frac{24}{25}\n\\]\n\nSince \\(\\cos \\theta = \\frac{24}{25}\\) and this angle is in a right triangle, we can conclude:\n\n\\[\n\\cos \\angle RPS = \\cos \\theta = \\frac{24}{25}\n\\]\n\nTherefore, the final answer is:\n\n\\[\n\\boxed{\\frac{24}{25}}\n\\]\nWait, let me double check this.Sure, let's go through the solution step by step to ensure accuracy.\n\nGiven: \\(\\sin \\angle RPQ = \\frac{7}{25}\\)\n\nWe need to find \\(\\cos \\angle RPS\\).\n\nFirst, let's use the Pythagorean identity for sine and cosine:\n\n\\[\n\\sin^2 \\theta + \\cos^2 \\theta = 1\n\\]\n\nLet \\(\\theta = \\angle RPQ\\).\n\nSo, \\(\\sin \\theta = \\frac{7}{25}\\).\n\nFirst, we find \\(\\cos \\theta\\):\n\n\\[\n\\sin^2 \\theta + \\cos^2 \\theta = 1\n\\]\n\nSubstitute \\(\\sin \\theta = \\frac{7}{25}\\):\n\n\\[\n\\left( \\frac{7}{25} \\right)^2 + \\cos^2 \\theta = 1\n\\]\n\nCalculate \\(\\left( \\frac{7}{25} \\right)^2\\):\n\n\\[\n\\left( \\frac{7}{25} \\right)^2 = \\frac{49}{625}\n\\]\n\nSo,\n\n\\[\n\\frac{49}{625} + \\cos^2 \\theta = 1\n\\]\n\nSubtract \\(\\frac{49}{625}\\) from both sides:\n\n\\[\n\\cos^2 \\theta = 1 - \\frac{49}{625}\n\\]\n\nConvert 1 into a fraction with a denominator of 625:\n\n\\[\n1 = \\frac{625}{625}\n\\]\n\nSo,\n\n\\[\n\\cos^2 \\theta = \\frac{625}{625} - \\frac{49}{625} = \\frac{576}{625}\n\\]\n\nNow, take the square root of both sides to find \\(\\cos \\theta\\):\n\n\\[\n\\cos \\theta = \\sqrt{\\frac{576}{625}} = \\frac{\\sqrt{576}}{\\sqrt{625}} = \\frac{24}{25}\n\\]\n\nSince \\(\\cos \\theta = \\frac{24}{25}\\) and this angle is in a right triangle, we can conclude:\n\n\\[\n\\cos \\angle RPS = \\cos \\theta = \\frac{24}{25}\n\\]\n\nTherefore, the final answer is:\n\n\\[\n\\boxed{\\frac{24}{25}}\n\\]",
+  "ground_truth": "-\\frac{24}{25}",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{24}{25}",
+    "-\\frac{24}{25}",
+    "\\frac{7}{25}",
+    "\\frac{24}{25}",
+    "\\frac{7}{25}"
+  ],
+  "latency_seconds": 155.5225808620453
+}

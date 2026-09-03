@@ -1,0 +1,25 @@
+{
+  "sample_id": 412,
+  "dataset": "math500",
+  "question": "Let $P(x)$ be a quadratic polynomial with real coefficients satisfying $x^2 - 2x + 2 \\le P(x) \\le 2x^2 - 4x + 3$ for all real  numbers $x$, and suppose $P(11) = 181$. Find $P(16)$.",
+  "ground_truth": "406",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to understand the given inequalities and the information about the polynomial $P(x)$.\n\nWe have:\n\n1) $x^2 - 2x + 2 \\le P(x)$\n\n2) $P(x) \\le 2x^2 - 4x + 3$\n\nSince $P(x)$ is a quadratic polynomial, it can be written in the form $P(x) = ax^2 + bx + c$.\n\nNow, let's compare the coefficients of the quadratic terms and the linear terms in the given inequalities:\n\nFrom inequality (1), we have $a = 1$ and $b = 2$.\n\nFrom inequality (2), we have $a = 2$ and $b = 4$.\n\nSince $P(x)$ must satisfy both inequalities, we can deduce that $a = 2$ and $b = 3$.\n\nNow, we have $P(x) = 2x^2 + 3x + c$.\n\nWe also know that $P(11) = 181$. Let's use this information to find the value of $c$:\n\n$181 = 2(11)^2 + 3(11) + c$\n\n$181 = 2(121) + 33 + c$\n\n$181 = 242 + 33 + c$\n\n$c = 181 - 242 - 33$\n\n$c = -94$\n\nSo, the polynomial $P(x)$ is $P(x) = 2x^2 + 3x - 94$.\n\nNow, we need to find $P(16)$:\n\n$P(16) = 2(16)^2 + 3(16) - 94$\n\n$P(16) = 2(256) + 48 - 94$\n\n$P(16) = 512 + 48 - 94$\n\n$P(16) = 560 - 94$\n\n$P(16) = 466$\n\nThe answer is \\boxed{466}.",
+  "boxed_answers": [
+    "466"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 39.51032304763794,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "466",
+    "predicted_normalized": "466",
+    "gt_normalized": "406"
+  },
+  "error": null
+}

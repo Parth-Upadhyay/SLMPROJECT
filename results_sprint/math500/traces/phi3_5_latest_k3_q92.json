@@ -1,0 +1,21 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "\nThis is a binomial probability problem. We are looking for the probability of exactly 4 successes (islands with treasure) in 7 trials (islands), with each success having a probability of $\\frac{1}{5}$.\n\nThe formula for binomial probability is:\n\nP(X=k) = C(n, k) * (p^k) * ((1-p)^(n-k))\n\nwhere:\nP(X=k) is the probability of k successes,\nC(n, k) is the combination of n items taken k at a time,\np is the probability of success on a single trial, and\nn is the number of trials.\n\nStep 1: Calculate C(7, 4) = 7! / (4! * (7-4)!) = 35\nStep 2: Calculate (p^k) = (1/5)^4\nStep 3: Calculate ((1-p)^(n-k)) = (4/5)^(7-4)\nStep 4: Multiply these results together: \n\nP(X=4) = 35 * (1/5)^4 * (4/5)^3 = 35 * (1/625) * (64/125)\n\nThe answer is \\boxed{0.03584}\n\nNote: The exact answer may vary slightly based on how you round off intermediate results. Here, I've used a standard rounding method, where numbers like 64/125 are approximated to 0.512.\n\nSo, the probability that exactly 4 of the islands have treasure is approximately 0.03584 or 3.584% when rounded to three decimal places.\n\nThe answer is: 0.03584.\nWait, let me double check this.\nLet's reassess the calculation:\n\nStep 1: Calculate C(7, 4) = 7! / (4! * (7-4)) = 35\nStep 2: Calculate (p^k) = (1/5)^4 = 1/625\nStep 3: Calculate ((1-p)^(n-k)) = (4/5)^(7-4) = (4/5)^3 = 64/125\nStep 4: Multiply these results together: \n\nP(X=4) = 35 * (1/625) * (64/125)\n\nNow, let's simplify the expression:\n\nP(X=4) = 35 * (64/78125)\n\nThe exact answer is:\n\nP(X=4) = 2240/78125\n\nTo convert this to a decimal, we divide 2240 by 78125:\n\n2240 \u00f7 78125 = 0.02865424\n\nRounded to five decimal places, this is approximately 0.02865.\n\nSo, the corrected probability that exactly 4 of the islands have treasure is approximately 0.02865 or 2.865% when rounded to three decimal places.\n\nThe final answer is: 0.02865.",
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0.03584",
+    "\\frac{16}{7}",
+    "\\frac{2240}{78125}"
+  ],
+  "latency_seconds": 131.12545108795166
+}

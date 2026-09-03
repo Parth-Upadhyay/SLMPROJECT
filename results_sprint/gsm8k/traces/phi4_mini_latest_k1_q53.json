@@ -1,0 +1,24 @@
+{
+  "sample_id": 53,
+  "dataset": "gsm8k",
+  "question": "A mechanic charges different rates to repair the tires of trucks and cars.  For each truck tire that is repaired, the mechanic will charge $60 and for each car tire that is repaired, the mechanic will charge $40.  On Thursday, the mechanic repairs 6 truck tires and 4 car tires.  On Friday, the mechanic repairs 12 car tries and doesn't repair any truck tires.  How much more revenue did the mechanic earn on the day with higher revenue?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's calculate the revenue for each day separately and then compare them.\n\n**Thursday:**\n- Truck tires: 6 tires * $60/tire = $360\n- Car tires: 4 tires * $40/tire = $160\n- Total revenue for Thursday = $360 + $160 = $520\n\n**Friday:**\n- Car tires: 12 tires * $40/tire = $480\n- Total revenue for Friday = $480 (no truck tires were repaired)\n\nNow, let's compare the revenues for both days to find out how much more revenue was earned on the day with higher revenue.\n\n- Revenue on Thursday = $520\n- Revenue on Friday = $480\n\nDifference in revenue = Revenue on Thursday - Revenue on Friday\nDifference in revenue = $520 - $480 = $40\n\nThe mechanic earned $40 more on Thursday, the day with higher revenue.\n\nThe answer is \\boxed{40}.",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.927929162979126,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

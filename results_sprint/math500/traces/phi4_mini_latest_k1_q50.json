@@ -1,0 +1,15 @@
+{
+  "sample_id": 50,
+  "question": "You have seven bags of gold coins. Each bag has the same number of gold coins. One day, you find a bag of 53 coins. You decide to redistribute the number of coins you have so that all eight bags you hold have the same number of coins. You successfully manage to redistribute all the coins, and you also note that you have more than 200 coins. What is the smallest number of coins you could have had before finding the bag of 53 coins?",
+  "predicted_answer": "Let's denote the number of coins in each of the seven bags as \\( x \\). We are given that one bag contains 53 coins.\n\nFirst, calculate the total number of coins in the seven bags:\n\\[ 7x + 53 \\]\n\nWe need to redistribute these coins equally into 8 bags. Let\u2019s denote the new number of coins in each bag as \\( y \\). Thus, we have the equation:\n\\[ 7x + 53 = 8y \\]\n\nWe are also given that after redistribution, you have more than 200 coins:\n\\[ 8y > 200 \\]\n\\[ y > 25 \\]\n\nFrom the equation \\( 7x + 53 = 8y \\), we solve for \\( y \\):\n\\[ y = \\frac{7x + 53}{8} \\]\n\nSince \\( y \\) must be an integer, \\( 7x + 53 \\) must be divisible by 8. Let's find the smallest \\( x \\) such that \\( 7x + 53 \\equiv 0 \\pmod{8} \\).\n\nFirst, let's find \\( 53 \\mod 8 \\):\n\\[ 53 \\div 8 = 6 \\text{ R } 5 \\]\nSo,\n\\[ 53 \\equiv 5 \\pmod{8} \\]\n\nNow, we need \\( 7x + 5 \\equiv 0 \\pmod{8} \\):\n\\[ 7x \\equiv -5 \\pmod{8} \\]\nSince \\( -5 \\equiv 3 \\pmod{8} \\), we have:\n\\[ 7x \\equiv 3 \\pmod{8} \\]\n\nTo find \\( x \\), we need to find the multiplicative inverse of 7 modulo 8. Since \\( 7 \\equiv -1 \\pmod{8} \\), we have:\n\\[ 7x \\equiv 3 \\pmod{8} \\]\n\\[ -x \\equiv 3 \\pmod{8} \\]\n\\[ x \\equiv -3 \\pmod{8} \\]\n\\[ x \\equiv 5 \\pmod{8} \\]\n\nThe smallest positive \\( x \\) satisfying this congruence is 5. \n\nLet's verify:\n\\[ x = 5 \\]\nTotal coins before redistribution:\n\\[ 7x + 53 = 7 \\cdot 5 + 53 = 35 + 53 = 88 \\]\nAfter redistribution into 8 bags:\n\\[ y = \\frac{88}{8} = 11 \\]\n\nHowever, 11 is not greater than 25, so we check the next multiple of 8 that satisfies \\( x \\equiv 5 \\pmod{8} \\).\n\nNext possible value:\n\\[ x = 13 \\]\nTotal coins:\n\\[ 7 \\cdot 13 + 53 = 91 + 53 = 144 \\]\nRedistributed into 8 bags:\n\\[ y = \\frac{144}{8} = 18 \\]\n\nStill not greater than 25. Let's continue this process until the smallest \\( y \\) is greater than 25.\n\nNext possible value:\n\\[ x = 21 \\]\nTotal coins:\n\\[ 7 \\cdot 21 + 53 = 147 + 53 = 200 \\]\nRedistributed into 8 bags:\n\\[ y = \\frac{200}{8} = 25 \\]\n\nWe need more than 200 coins. Let's try \\( x = 29 \\):\n\\[ 7 \\cdot 29 + 53 = 203 + 53 = 256 \\]\nRedistributed into 8 bags:\n\\[ y = \\frac{256}{8} = 32 \\]\n\n32 is greater than 25. Therefore, the smallest number of coins you could have had before finding the bag of 53 coins is:\n\\[ \\boxed{256} \\]",
+  "boxed_answer": "256",
+  "ground_truth": "203",
+  "correct": false,
+  "latency_seconds": 40.25222849845886,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 157,
+  "dataset": "math500",
+  "question": "Compute $a+b+c,$ given that $a,$ $b,$ and $c$ are the roots of \\[\\frac{1}{x} + 5x^2 = 6x - 24.\\]",
+  "ground_truth": "\\frac65",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given the equation \\[\\frac{1}{x} + 5x^2 = 6x - 24.\\]\n\nStep 1: Multiply both sides by x to eliminate the fraction: \n\\[1 + 5x^3 = 6x^2 - 24x.\\]\n\nStep 2: Move all terms to one side to get a cubic equation:\n\\[5x^3 - 6x^2 + 24x + 1 = 0.\\]\n\nStep 3: Use Vieta's formulas for sum of roots, which states that given a polynomial $ax^n + bx^{n-1} + ...$, the sum of the roots equals $-b/a$. In our case, $a = 5$ and $b = -6$.\n\nTherefore, the sum of the roots, which is $a+b+c$, is:\n\\[a+b+c = -\\frac{-6}{5}\\]\n\n\\[a+b+c = \\frac{6}{5}\\]\n\n\\boxed{\\frac{6}{5}}",
+  "boxed_answers": [
+    "\\frac{6}{5}",
+    "\\frac{6}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.605205774307251,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{6}{5}",
+    "predicted_normalized": "\\frac{6}{5}",
+    "gt_normalized": "\\frac{6}{5}"
+  },
+  "error": null
+}

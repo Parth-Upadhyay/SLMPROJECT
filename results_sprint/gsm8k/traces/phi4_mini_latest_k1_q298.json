@@ -1,0 +1,24 @@
+{
+  "sample_id": 298,
+  "dataset": "gsm8k",
+  "question": "Carmen goes to an auction to win an antique desk. She accepts the opening bid of $200 and continues bidding until she wins. The bids on the desk rise by $50 each time and 3 other people each bid once. Carmen bids after each of the 3 other people and eventually wins. How much money, in dollars, does the desk cost her?",
+  "ground_truth": "500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Carmen accepts the opening bid of $200.\n2. The bids rise by $50 each time.\n3. There are 3 other people, each bidding once before Carmen bids.\n\nFirst, let's determine the total number of bids before Carmen's final bid. Since there are 3 other people, there will be 3 bids before Carmen's final bid.\n\nNext, let's calculate the total amount of money spent on the desk before Carmen's final bid:\n\n- Opening bid: $200\n- First bid: $200 + $50 = $250\n- Second bid: $250 + $50 = $300\n- Third bid: $300 + $50 = $350\n\nSo, before Carmen's final bid, the total amount spent is $350.\n\nNow, Carmen makes her final bid, which is $50 more than the third bid:\n\n- Carmen's final bid: $350 + $50 = $400\n\nTherefore, the total cost of the desk for Carmen is $400.\n\nThe answer is \\boxed{400}.",
+  "boxed_answers": [
+    "400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.265501260757446,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "400",
+    "ground_truth_clean": "500"
+  },
+  "error": null
+}

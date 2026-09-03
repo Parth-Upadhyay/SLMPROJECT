@@ -1,0 +1,21 @@
+{
+  "sample_id": 214,
+  "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+  "predicted_answer": "To solve this problem, we can use the principle of inclusion-exclusion and the information given.\n\nLet C represent the number of students who take calculus, P represent the number of students who take physics, and H represent the number of students who take chemistry.\n\nStep 1: Establish the known values:\nC = 180 (students take calculus)\nTotal people = 360\nPeople who take none = 15\nC \u2229 H = 75 (students take both calculus and chemistry)\nC \u2229 P = 30 (students take both calculus and physics)\n\nStep 2: Find the number of students who take chemistry (H) using the given information that twice as many students take chemistry as take physics:\nH = 2 * P\n\nStep 3: Using the principle of inclusion-exclusion for the students who take either physics or chemistry:\n|P \u222a H| = |P| + |H| - |P \u2229 H|\n\nWe need to find |P|, the number of students who take physics. We can rewrite the equation from Step 3 as:\n|P \u222a H| = |P| + 2*|P| - 75 (since H = 2*P)\n\nStep 4: Calculate |P \u222a H|. Since there are 360 people in the school and 15 of them don't take any of the subjects, there are:\n|P \u222a H| = 360 - 15 = 345\n\nStep 5: Plug in the values and solve for |P|:\n345 = |P| + 2*|P| - 75\n345 + 75 = 3*|P|\n420 = 3*|P|\n|P| = 420 / 3\n|P| = 140\n\nThe answer is \\boxed{140}. Therefore, 140 students take physics.\n\n\n\nWait, let me double check this.\nLet's review the steps to ensure the solution is correct:\n\n1. We know there are 360 people in total, and 15 of them don't take any of the subjects.\n2. There are 180 students who take calculus (C).\n3. According to the problem, twice as many students take chemistry (H) as take physics (P): H = 2P.\n4. There are 75 students who take both calculus and chemistry (C \u2229 H).\n5. There are 30 students who take both calculus and physics (C \u2229 P).\n6. We need to find the number of students who take physics (P).\n\nLet's use the principle of inclusion-exclusion:\n\n|P \u222a H| = |P| + |H| - |P \u2229 H|\n\nSince H = 2P, we can rewrite the equation as:\n\n|P \u222a H| = |P| + 2|P| - 75\n\nWe know |P \u222a H| is the total number of students minus those who don't take any subject, which is 360 - 15 = 345.\n\nNow we have:\n\n345 = |P| + 2|P| - 75\n\nCombine the terms with |P|:\n\n345 = 3|P| - 75\n\nNow, add 75 to both sides to isolate terms with |P|:\n\n345 + 75 = 3|P|\n420 = 3|P|\n\nDivide both sides by 3 to find |P|:\n\n420 / 3 = |P|\n140 = |P|\n\nSo, there are 140 students who take physics.\n\nThe answer is correct, and the final answer is:\n\nThe answer is \\boxed{140}. Therefore, 140 students take physics.\n\n\n\nNow for a more complex problem with additional constraints:",
+  "ground_truth": "110",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "140",
+    "3",
+    "120"
+  ],
+  "latency_seconds": 111.73736333847046
+}

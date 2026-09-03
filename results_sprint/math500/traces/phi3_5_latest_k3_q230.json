@@ -1,0 +1,21 @@
+{
+  "sample_id": 230,
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "predicted_answer": "To find the maximum value of $e$, we can use the Cauchy-Schwarz inequality, which states that for any real numbers $x_1, x_2, ..., x_n$ and $y_1, y_2, ..., y_n$:\n\n$(x_1^2 + x_2^2 + ... + x_n^2)(y_1^2 + y_2^2 + ... + y_n^2) \\geq (x_1y_1 + x_2y_2 + ... + x_ny_n)^2$\n\nIn our case, we have $x_1 = a, x_2 = b, x_3 = c, x_4 = d, x_5 = e$ and $y_1 = y_2 = y_3 = y_4 = y_5 = 1$. Applying the Cauchy-Schwarz inequality, we get:\n\n$(a^2 + b^2 + c^2 + d^2 + e^2)(1^2 + 1^2 + 1^2 + 1^2 + 1^2) \\geq (a + b + c + d + e)^2$\n\nSubstituting the given values, we get:\n\n$16(5) \\geq 8^2$\n\n$80 \\geq 64$\n\nSince the inequality holds, we can deduce that the maximum value of $e$ is achieved when the inequality becomes an equality. In other words, when $a = b = c = d = e$.\n\nNow, we can find the value of $a$ (which is equal to $e$) by using the first equation:\n\n$a + a + a + a + a = 8$\n\n$5a = 8$\n\n$a = \\frac{8}{5} = 1.6$\n\nSo, the maximum value of $e$ is $1.6$.\n\nThe answer is \\boxed{1.6}\nWait, let me double check this.\nUpon reevaluating the solution, we realize that the application of the Cauchy-Schwarz inequality was incorrect. The inequality is not applicable in this context since we are dealing with a system of linear equations, not vectors in an inner product space.\n\nInstead, we can use the method of Lagrange multipliers, which is a strategy for finding the local maxima and minima of a function subject to equality constraints.\n\nLet's define a function $f(a, b, c, d, e) = a + b + c + d + e - 8$, which we want to maximize. We also have the constraint $g(a, b, c, d, e) = a^2 + b^2 + c^2 + d^2 + e^2 - 16 = 0$.\n\nThe Lagrange multiplier method states that at the maximum, the gradients of $f$ and $g$ will be proportional. So, we can set up the following system of equations:\n\n$\\frac{\\partial f}{\\partial a} = \\lambda \\frac{\\partial g}{\\partial a}$\n\n$\\frac{\\partial f}{\\partial b} = \\lambda \\frac{\\partial g}{\\partial b}$\n\n$\\frac{\\partial f}{\\partial c} = \\lambda \\frac{\\partial g}{\\partial c}$\n\n$\\frac{\\partial f}{\\partial d} = \\lambda \\frac{\\partial g}{\\partial d}$\n\n$\\frac{\\partial f}{\\partial e} = \\lambda \\frac{\\partial g}{\\partial e}$\n\nwhere $\\lambda$ is the Lagrange multiplier. Calculating the partial derivatives, we get:\n\n$1 = 2\\lambda a$\n\n$1 = 2\\lambda b$\n\n$1 = 2\\lambda c$\n\n$1 = 2\\lambda d$\n\n$1 = 2\\lambda e$\n\n$-8 = 0$\n\nThe last equation, $-8 = 0$, is a contradiction, which suggests that we made an error in setting up our equations. The correct approach is to realize that we can use the method of Lagrange multipliers in conjunction with the fact that the sum of squares is minimized when all variables are equal (given the constraint).\n\nLet's assume $a = b = c = d = x$. Then we have:",
+  "ground_truth": "\\frac{16}{5}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1.6",
+    "8",
+    "0"
+  ],
+  "latency_seconds": 221.28955388069153
+}

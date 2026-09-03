@@ -1,0 +1,27 @@
+{
+  "sample_id": 418,
+  "dataset": "math500",
+  "question": "What is the shortest distance from the point $(6, 0)$ to the line $y = 2x-2$? Express your answer in simplest radical form.",
+  "ground_truth": "2\\sqrt{5}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- Question: What is the shortest distance from the point $(6, 0)$ to the line $y = 2x-2$?\n\nSolution: We need to find the distance between a point $(x_1, y_1)$ and a line $Ax + By + C = 0$. The distance is given by the formula $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$.\n\nStep 1: Rewrite the line equation in the standard form: $y - 2x + 2 = 0$. Here, $A = -2$, $B = 1$, and $C = 2$.\n\nStep 2: Plug in the values of the point $(6, 0)$ and the coefficients of the line into the formula: $d = \\frac{|(-2)(6) + (1)(0) + 2|}{\\sqrt{(-2)^2 + 1^2}}$\n\nStep 3: Simplify the expression: $d = \\frac{|-12 + 0 + 2|}{\\sqrt{4 + 1}}$\n$d = \\frac{|-10|}{\\sqrt{5}}$\n\nStep 4: Simplify the absolute value: $d = \\frac{10}{\\sqrt{5}}$\n\nStep 5: Rationalize the denominator by multiplying the numerator and denominator by $\\sqrt{5}$: $d = \\frac{10}{\\sqrt{5}} \\cdot \\frac{\\sqrt{5}}{\\sqrt{5}} = \\frac{10\\sqrt{5}}{5} = 2\\sqrt{5}$\n\nThe answer is $\\boxed{2\\sqrt{5}}$",
+  "boxed_answers": [
+    "2\\sqrt{5}",
+    "---",
+    "2*sqrt(5)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 31.904728174209595,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2\\sqrt{5}",
+    "predicted_normalized": "2\\sqrt{5}",
+    "gt_normalized": "2\\sqrt{5}"
+  },
+  "error": null
+}

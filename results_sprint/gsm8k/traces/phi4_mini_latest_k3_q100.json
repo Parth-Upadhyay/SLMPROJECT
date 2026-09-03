@@ -1,0 +1,25 @@
+{
+  "sample_id": 100,
+  "dataset": "gsm8k",
+  "question": "Jerome had 4 friends who came to visit him on a certain day. The first friend pressed on the doorbell 20 times before Jerome opened, the second friend pressed on the doorbell 1/4 times more than Jerome's first friend. The third friend pressed on the doorbell 10 times more than the fourth friend. If the fourth friend pressed on the doorbell 60 times, how many doorbell rings did the doorbell make?",
+  "ground_truth": "175",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step.\n\nFirst, we know that the fourth friend pressed the doorbell 60 times.\n\nThe third friend pressed the doorbell 10 times more than the fourth friend. So the third friend pressed the doorbell:\n\n60 (fourth friend's presses) + 10 = 70 times.\n\nThe second friend pressed the doorbell 1/4 times more than the first friend. The first friend pressed the doorbell 20 times. So to find 1/4 of the first friend's presses:\n\n1/4 * 20 = 5 times more.\n\nTherefore, the second friend pressed the doorbell:\n\n20 (first friend's presses) + 5 = 25 times.\n\nNow, we know the first friend pressed the doorbell 20 times, the second friend pressed 25 times, the third friend pressed 70 times, and the fourth friend pressed 60 times.\n\nTo find the total number of doorbell rings, we add these numbers together:\n\n20 (first friend) + 25 (second friend) + 70 (third friend) + 60 (fourth friend) = 175 times.\n\nThe doorbell rang \\boxed{175} times.",
+  "boxed_answers": [
+    "175",
+    "175"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.568525791168213,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "175",
+    "ground_truth_clean": "175"
+  },
+  "error": null
+}

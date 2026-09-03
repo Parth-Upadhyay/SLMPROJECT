@@ -1,0 +1,24 @@
+{
+  "sample_id": 46,
+  "dataset": "gsm8k",
+  "question": "Candice put 80 post-it notes in her purse before she headed out to her job at the coffee shop.  On her way, she stopped off at the store and purchased a package of Post-it notes;  At work, she placed a single Post-it note on each of 220 different cups of coffee.  If she had 23 post-it notes remaining overall, how many Post-it notes were in the package that she purchased?",
+  "ground_truth": "163",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Candice initially had 80 post-it notes.\n2. She purchased a package of post-it notes.\n3. At work, she placed a single post-it note on each of 220 different cups of coffee.\n4. She had 23 post-it notes remaining overall.\n\nWe need to find out how many post-it notes were in the package she purchased.\n\nFirst, let's calculate the total number of post-it notes she used at work:\n\\[ 220 \\text{ (post-it notes used at work)} \\]\n\nNext, let's calculate the total number of post-it notes she had after using some at work and having 23 remaining:\n\\[ 80 \\text{ (initial post-it notes)} + x \\text{ (post-it notes purchased)} - 220 \\text{ (post-it notes used at work)} = 23 \\text{ (post-it notes remaining)} \\]\n\nWe can set up the equation as follows:\n\\[ 80 + x - 220 = 23 \\]\n\nNow, let's solve for \\( x \\):\n\\[ 80 + x - 220 = 23 \\]\n\\[ x - 140 = 23 \\]\n\\[ x = 23 + 140 \\]\n\\[ x = 163 \\]\n\nSo, the number of post-it notes in the package she purchased is:\n\\[ \\boxed{163} \\]",
+  "boxed_answers": [
+    "163"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.39608097076416,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "163",
+    "ground_truth_clean": "163"
+  },
+  "error": null
+}

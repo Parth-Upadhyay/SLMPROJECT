@@ -1,0 +1,25 @@
+{
+  "sample_id": 43,
+  "dataset": "gsm8k",
+  "question": "According to its nutritional info, a bag of chips has 250 calories per serving. If a 300g bag has 5 servings, how many grams can you eat if your daily calorie target is 2000 and you have already consumed 1800 calories?",
+  "ground_truth": "48",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine how many grams of chips you can consume without exceeding your daily calorie target.\n\nStep 1: Find the total calorie intake limit for the day.\nYou already consumed 1800 calories, and your daily calorie target is 2000 calories. Therefore, the remaining calorie allowance is:\n\\[ 2000 - 1800 = 200 \\text{ calories} \\]\n\nStep 2: Determine how many servings of chips this calorie limit corresponds to.\nEach serving of chips has 250 calories. To find out how many servings you can have with 200 calories, we use the formula:\n\\[ \\text{Number of servings} = \\frac{\\text{Remaining calorie allowance}}{\\text{Calories per serving}} \\]\n\\[ \\text{Number of servings} = \\frac{200}{250} = 0.8 \\]\n\nStep 3: Convert the number of servings into grams.\nEach serving weighs 300 grams. Therefore, 0.8 servings will weigh:\n\\[ 0.8 \\text{ servings} \\times 300 \\text{ grams/serving} = 240 \\text{ grams} \\]\n\nSo, you can consume \\(\\boxed{240}\\) grams of chips without exceeding your daily calorie target.",
+  "boxed_answers": [
+    "240",
+    "240"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.05898952484131,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "240",
+    "ground_truth_clean": "48"
+  },
+  "error": null
+}

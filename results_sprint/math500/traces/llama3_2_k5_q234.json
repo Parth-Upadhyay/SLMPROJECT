@@ -1,0 +1,29 @@
+{
+  "sample_id": 234,
+  "dataset": "math500",
+  "question": "Let $f$ be the function defined by $f(x) = x^3 - 49x^2 + 623x - 2015,$ and let $g(x) = f(x + 5).$  Compute the sum of the roots of $g.$",
+  "ground_truth": "34",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given the function $f(x) = x^3 - 49x^2 + 623x - 2015,$ and we want to find the function $g(x) = f(x + 5).$\n\nTo find the function $g(x),$ we substitute $(x + 5)$ into the function $f(x):$\n\n$g(x) = f(x + 5) = (x + 5)^3 - 49(x + 5)^2 + 623(x + 5) - 2015$\n\nExpanding and simplifying this expression, we get:\n\n$g(x) = x^3 + 15x^2 + 75x + 125 - 49x^2 - 490x - 1225 + 623x + 3105 - 2015$\n\n$g(x) = x^3 - 14x^2 + 208x + 0$\n\nNow we need to find the roots of the function $g(x).$ By Vieta's formulas, we know that if $r_1, r_2, r_3$ are the roots of $g(x),$ then:\n\n$r_1 + r_2 + r_3 = -\\frac{-14}{1} = 14$\n\nSo, the sum of the roots of $g(x)$ is $\\boxed{14}.$",
+  "boxed_answers": [
+    "49",
+    "14",
+    "14",
+    "7",
+    "14"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 61.973042488098145,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "34"
+  },
+  "error": null
+}

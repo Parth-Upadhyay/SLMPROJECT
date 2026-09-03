@@ -1,0 +1,25 @@
+{
+  "sample_id": 362,
+  "dataset": "gsm8k",
+  "question": "Mark makes custom dog beds. A bed for a Rottweiler takes 8 pounds of stuffing, a bed for a chihuahua takes 2 pounds of stuffing, and a bed for a collie takes the average amount of stuffing between the first two kinds of beds. How many pounds of stuffing does Mark need to make 4 chihuahua beds and 3 collie beds?",
+  "ground_truth": "23",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine the amount of stuffing needed, we first need to find the average amount of stuffing required for a collie bed.\n\nGiven:\n- A bed for a Rottweiler takes 8 pounds of stuffing.\n- A bed for a chihuahua takes 2 pounds of stuffing.\n\nThe average amount of stuffing for a collie bed is the average of the stuffing needed for a Rottweiler bed and a chihuahua bed:\n\n\\[\n\\text{Average stuffing} = \\frac{8 + 2}{2} = \\frac{10}{2} = 5 \\text{ pounds}\n\\]\n\nNext, we calculate the total amount of stuffing required for the 4 chihuahua beds and 3 collie beds.\n\n1. For 4 chihuahua beds:\n\\[\n4 \\text{ beds} \\times 2 \\text{ pounds per bed} = 8 \\text{ pounds}\n\\]\n\n2. For 3 collie beds:\n\\[\n3 \\text{ beds} \\times 5 \\text{ pounds per bed} = 15 \\text{ pounds}\n\\]\n\nAdding these amounts together gives us the total amount of stuffing needed:\n\\[\n8 \\text{ pounds} + 15 \\text{ pounds} = 23 \\text{ pounds}\n\\]\n\nThus, Mark needs \\(\\boxed{23}\\) pounds of stuffing to make 4 chihuahua beds and 3 collie beds.",
+  "boxed_answers": [
+    "23",
+    "23"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.662286520004272,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "23",
+    "ground_truth_clean": "23"
+  },
+  "error": null
+}

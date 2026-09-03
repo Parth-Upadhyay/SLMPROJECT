@@ -1,0 +1,25 @@
+{
+  "sample_id": 490,
+  "dataset": "math500",
+  "question": "Suppose the polynomial\n$$f(x) = a_nx^n + a_{n-1}x^{n-1} + \\cdots + a_2x^2 + a_1x + a_0$$has integer coefficients, and its roots are distinct integers.\n\nGiven that $a_n=2$ and $a_0=66$, what is the least possible value of $|a_{n-1}|$?",
+  "ground_truth": "14",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we will use the fact that the roots of the polynomial are distinct integers. Let's denote the roots as $r_1, r_2, \\ldots, r_n$. According to Vieta's formulas, the sum of the roots of the polynomial is equal to $-a_{n-1}/a_n$.\n\nSince $a_n = 2$, we have:\n\n$$r_1 + r_2 + \\cdots + r_n = -\\frac{a_{n-1}}{2}$$\n\nNow, we need to find the least possible value of $|a_{n-1}|$. To minimize $|a_{n-1}|$, we need to maximize the sum of the roots, as $|a_{n-1}|$ is inversely proportional to the sum of the roots.\n\nThe sum of distinct integers is maximized when the integers are as close to each other as possible. Since we have a polynomial with integer coefficients, the roots must be integers. The sum of integers closest to each other that add up to 66 is $18 + 18 + 30 = 66$.\n\nSo, the roots are $r_1 = r_2 = 18$ and $r_3 = 30$. Now, we can find $|a_{n-1}|$:\n\n$$|a_{n-1}| = |-18 + 18 + 30| = |30| = 30$$\n\nThe least possible value of $|a_{n-1}|$ is $\\boxed{30}$.\n\nThe answer is: 30",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.143661975860596,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "30",
+    "predicted_normalized": "30",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 207,
+  "dataset": "math500",
+  "question": "Mikka wants to order a pizza with two different toppings. He has 8 different toppings to choose from. How many different pizzas could he order?",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Mikka wants to order a pizza with two different toppings. He has 8 different toppings to choose from. How many different pizzas could he order?\n\nSolution: This is a combination problem: C(n, k) = n! / (k!(n-k)!)\nStep 1: Since Mikka wants to choose two different toppings, we need to find C(8, 2) = 8! / (2! * 6!)\nStep 2: = (8 * 7) / (2 * 1) = 56 / 2 = 28\n\nThe answer is \\boxed{28}",
+  "boxed_answers": [
+    "28",
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 12.116965770721436,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

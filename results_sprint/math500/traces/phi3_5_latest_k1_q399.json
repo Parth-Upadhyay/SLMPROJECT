@@ -1,0 +1,25 @@
+{
+  "sample_id": 399,
+  "dataset": "math500",
+  "question": "Add 313.9 to 12.6. Express the result as a decimal.",
+  "ground_truth": "326.5",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We need to add the two decimal numbers.\nStep 1: Align the decimal points:\n\n   313.9\n+   12.6\n________\n\nStep 2: Add the numbers column by column, starting from the rightmost column (the hundredths place):\n\n   9 (hundredths) + 6 (hundredths) = 15, write down 5 and carry over 1 to the next column.\n\n   3 (tens) + 1 (tens) + 1 (carry over) = 5, write down 5.\n\n   1 (ones) + 2 (ones) = 3, write down 3.\n\n   3 (hundreds) + nothing to add = 3, write down 3.\n\n   3 (thousands) + nothing to add = 3, write down 3.\n\nSo, the sum of 313.9 and 12.6 is 326.5.\n\nThe answer is \\boxed{326.5}\n\n",
+  "boxed_answers": [
+    "326.5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.206326007843018,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "326.5",
+    "predicted_normalized": "326.5",
+    "gt_normalized": "326.5"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 247,
+  "dataset": "math500",
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "ground_truth": "\\frac{10}{11}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: We are given that $p(x)$ is a quadratic polynomial with integer coefficients and has $4-\\sqrt{11}$ as a root. Since the coefficients are integers, we know that the irrational conjugate of $4-\\sqrt{11}$, which is $4+\\sqrt{11}$, must also be a root of $p(x)$.\n\nStep 2:  We can use these roots to find the factored form of $p(x)$. Since $4-\\sqrt{11}$ and $4+\\sqrt{11}$ are roots, we can write $p(x) = a(x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11}))$ for some constant $a$.\n\nStep 3:  We can simplify the factored form of $p(x)$ as follows:\n\\begin{align*}\np(x) &= a(x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11}) \\\\\n&= a(x^2 - 4x - \\sqrt{11}x - \\sqrt{11}x + 16 + 11) \\\\\n&= a(x^2 - 4x - 2\\sqrt{11}x + 27) \\\\\n\\end{align*}Step 4:  Now that we have the factored form of $p(x)$, we can compute $\\frac{p(3)}{p(4)}$. We have \\begin{align*}\n\\frac{p(3)}{p(4)} &= \\frac{a(3^2 - 4(3) - 2\\sqrt{11}(3) + 27)}{a(4^2 - 4(4) - 2\\sqrt{11}(4) + 27)} \\\\\n&= \\frac{3^2 - 4(3) - 2\\sqrt{11}(3) + 27}{4^2 - 4(4) - 2\\sqrt{11}(4) + 27} \\\\\n&= \\frac{9-12-6\\sqrt{11}+27}{16-16-8\\sqrt{11}+27} \\\\\n&= \\frac{24-6\\sqrt{11}}{19-8\\sqrt{11}}.\n\\end{align*}Step 5:  We can rationalize the denominator of $\\frac{24-6\\sqrt{11}}{19-8\\sqrt{11}}$ by multiplying the numerator and denominator by $19+8\\sqrt{11}$.\n\n\\begin{align*}\n\\frac{p(3)}{p(4)} &= \\frac{24-6\\sqrt{11}}{19-8\\sqrt{11}} \\cdot \\frac{19+8\\sqrt{11}}{19+8\\sqrt{11}}\\\\\n&= \\frac{(24-6\\sqrt{11})(19+8\\sqrt{11})}{(19-8\\sqrt{11})(19+8\\sqrt{11})}\\\\\n&= \\frac{24(19+8\\sqrt{11})-6\\sqrt{11}(19+8\\sqrt{11})}{19^2-(8\\sqrt{11})^2}\\\\\n&=\\frac{24\\cdot 19 + 24 \\cdot 8 \\sqrt{11} - 6 \\sqrt{11} \\cdot 19 - 6 \\sqrt{11} \\cdot 8\\sqrt{11}}{19^2-(8\\sqrt{11})^2}\\\\\n&= \\frac{24 \\cdot 19 + 24 \\cdot 8 \\sqrt{11} - 6 \\sqrt{11} \\cdot 19 - 6 \\cdot 11 \\cdot 11}{19^2-(8\\sqrt{11})^2}\\\\\n&=\\frac{456 + 192 \\sqrt{11} - 114 \\sqrt{11} - 726}{361 - 704}\\\\\n&= \\frac{456+78\\sqrt{11}-726}{-343}\\\\\n&= \\frac{78\\sqrt{11}-270}{-343}\\\\\n&= \\frac{270 - 78 \\sqrt{11}}{343}.\n\\end{align*}Step 6:  Thus, we have \\begin{align*}\n\\frac{p(3)}{p(4)} = \\frac{270 - 78 \\sqrt{11}}{343}.\n\\end{align*}\n\nThe final answer is: $\\boxed{\\frac{270 - 78 \\sqrt{11}}{343}}$\nWait, let me double check this.The solution looks good, but I'll provide a simplified version.\n\nStep 1: We are given that $p(x)$ is a quadratic polynomial with integer coefficients and has $4-\\sqrt{11}$ as a root. Since the coefficients are integers, we know that the irrational conjugate of $4-\\sqrt{11}$, which is $4+\\sqrt{11}$, must also be a root of $p(x)$.\n\nStep 2:  We can use these roots to find the factored form of $p(x)$. Since $4-\\sqrt{11}$ and $4+\\sqrt{11}$ are roots, we can write $p(x) = a(x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11}))$ for some constant $a$.\n\nStep 3:  We can simplify the factored form of $p(x)$ as follows:\n\\begin{align*}\np(x) &= a(x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11}) \\\\\n&= a(x^2 - 4x - \\sqrt{11}x - \\sqrt{11}x + 16 + 11) \\\\\n&= a(x^2 - 4x - 2\\sqrt{11}x + 27) \\\\\n\\end{align*}Step 4:  Now that we have the factored form of $p(x)$, we can compute $\\frac{p(3)}{p(4)}$. We have \\begin{align*}\n\\frac{p(3)}{p(4)} &= \\frac{a(3^2 - 4(3) - 2\\sqrt{11}(3) + 27)}{a(4^2 - 4(4) - 2\\sqrt{11}(4) + 27)} \\\\\n&= \\frac{3^2 - 4(3) - 2\\sqrt{11}(3) + 27}{4^2 - 4(4) - 2\\sqrt{11}(4) + 27} \\\\\n&= \\frac{9-12-6\\sqrt{11}+27}{16-16-8\\sqrt{11}+27} \\\\\n&= \\frac{24-6\\sqrt{11}}{19-8\\sqrt{11}}.\n\\end{align*}Step 5:  We can",
+  "boxed_answers": [
+    "\\frac{270 - 78 \\sqrt{11}}{343}",
+    "\\frac{10}{11}",
+    "\\frac{18}{19}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 72.70850253105164,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{270 - 78 \\sqrt{11}}{343}",
+    "predicted_normalized": "\\frac{270 - 78 \\sqrt{11}}{343}",
+    "gt_normalized": "\\frac{10}{11}"
+  },
+  "error": null
+}

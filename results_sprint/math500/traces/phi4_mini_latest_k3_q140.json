@@ -1,0 +1,21 @@
+{
+  "sample_id": 140,
+  "question": "Let $n$ be a positive integer.  What is the greatest possible value of $\\gcd(n + 7, 2n + 1)$?",
+  "predicted_answer": "To find the greatest common divisor (gcd) of two numbers, we can use the Euclidean algorithm, which involves repeatedly applying the gcd operation until we reach a remainder of 0. The last non-zero remainder is the gcd.\n\nLet's denote $a = n + 7$ and $b = 2n + 1$. We want to find $\\gcd(a, b)$.\n\nStep 1: Apply the Euclidean algorithm by subtracting multiples of $b$ from $a$ until we get a remainder of 0 or until we reach a simpler form.\n\n$2a - b = 2(n + 7) - (2n + 1) = 2n + 14 - 2n - 1 = 13$\n\nStep 2: Now we have $\\gcd(n + 7, 2n + 1) = \\gcd(13, 2n + 1)$.\n\nSince 13 is a prime number and does not divide evenly into any even number (as $2n + 1$ is odd for any integer $n$), the gcd will be 1 unless $2n + 1$ is a multiple of 13.\n\nStep 3: For $2n + 1$ to be a multiple of 13, we need $2n + 1 = 13k$ for some integer $k$. Solving for $n$ gives us $n = \\frac{13k - 1}{2}$.\n\nSince $n$ is a positive integer, $k$ must be chosen such that $\\frac{13k - 1}{2}$ is also an integer. The smallest such $k$ is 1, which gives us $n = \\frac{13*1 - 1}{2} = \\frac{12}{2} = 6$.\n\nTherefore, the greatest possible value of $\\gcd(n + 7, 2n + 1)$ is $\\boxed{1}$, as it is the case for all positive integers $n$ except when $n = 6$.",
+  "ground_truth": "13",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "1",
+    "1"
+  ],
+  "latency_seconds": 80.77009415626526
+}

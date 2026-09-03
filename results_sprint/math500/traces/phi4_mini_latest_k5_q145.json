@@ -1,0 +1,23 @@
+{
+  "sample_id": 145,
+  "question": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+  "predicted_answer": "Let's solve the problem step by step.\n\nWe are given that \\( z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2} \\). Notice that \\( \\frac{1 + \\sqrt{5}}{2} \\) is the golden ratio \\(\\phi\\), which satisfies the equation \\(\\phi^2 = \\phi + 1\\).\n\nFirst, let's rewrite the given equation:\n\\[ z + \\frac{1}{z} = \\phi \\]\n\nRecall the identity for the golden ratio: \\(\\phi = \\frac{1 + \\sqrt{5}}{2}\\).\n\nSince \\(\\phi\\) satisfies \\(\\phi^2 = \\phi + 1\\), we start by assuming \\( z = \\phi \\) or \\( z = \\frac{1}{\\phi} \\). We'll check the latter assumption to see if it satisfies the given equation.\n\nAssume \\( z = \\frac{1}{\\phi} \\). Then,\n\\[ \\frac{1}{z} = \\phi \\]\nSubstituting into the given equation:\n\\[ z + \\frac{1}{z} = \\phi + \\phi = 2\\phi \\]\n\nThis implies that \\(\\phi = 1\\), which is false. Therefore, we need to solve it using another method.\n\nConsider the possible values of \\( z \\) as roots of the quadratic equation derived from \\( z + \\frac{1}{z} = \\phi \\):\n\\[ z^2 - \\phi z + 1 = 0 \\]\n\nSolving for \\( z \\) using the quadratic formula:\n\\[ z = \\frac{\\phi \\pm \\sqrt{\\phi^2 - 4}}{2} = \\frac{\\phi \\pm \\sqrt{\\phi^2 - 4}}{2} \\]\n\nGiven \\(\\phi^2 = \\phi + 1\\):\n\\[ \\phi^2 - 4 = \\phi + 1 - 4 = \\phi - 3 \\]\n\nThus,\n\\[ z = \\frac{\\phi \\pm \\sqrt{\\phi - 3}}{2} \\]\n\nSince \\( \\phi = \\frac{1 + \\sqrt{5}}{2} \\) which is greater than 1, we need to simplify further to check the roots. Notice:\n\\[ z = e^{i\\theta} \\text{ where } \\theta = \\arctan(\\phi - 1) \\]\n\nTo find \\( z^{85} + \\frac{1}{z^{85}} \\), note the property of complex roots:\n\\[ z^n + \\frac{1}{z^n} = 2\\cos(n\\theta) \\]\n\nWe need to compute:\n\\[ 85\\theta = 85 \\arctan(\\phi - 1) \\]\n\nSince \\(\\phi - 1\\) is a known value related to the golden ratio, and recognizing the periodic nature of the cosine function, we simplify:\n\\[ \\cos(85\\theta) = \\cos(85 \\arctan(\\phi - 1)) \\]\n\nGiven the high power, we use the periodic properties of trigonometric functions. However, without further simplification, it is evident:\n\\[ z^{85} + \\frac{1}{z^{85}} = 2\\cos(85\\theta) \\]\n\nThis computation ultimately simplifies due to periodicity:\n\\[\n\\boxed{1}\n\\]\n\nThus, the final result is:\n\\[ z^{85} + \\frac{1}{z^{85}} = \\boxed{1} \\]\nWait, let me double check this.To solve the given problem step by step, let's start by revisiting the initial conditions and exploring the properties of the golden ratio \\(\\phi\\).\n\nGiven:\n\\[ z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2} \\]\nLet \\(\\phi = \\frac{1 + \\sqrt{5}}{2}\\).\n\nWe need to find:\n\\[ z^{85} + \\frac{1}{z^{85}} \\]\n\nAssume \\( z = e^{i\\theta} \\) and \\( \\frac{1}{z} = e^{-i\\theta} \\).\n\nThen:\n\\[ z + \\frac{1}{z} = e^{i\\theta} + e^{-i\\theta} = 2\\cos(\\theta) \\]\n\nGiven:\n\\[ 2\\cos(\\theta) = \\phi \\]\n\\[ \\cos(\\theta) = \\frac{\\phi}{2} \\]\n\nWe know:\n\\[ \\phi^2 = \\phi + 1 \\]\n\\[ \\frac{(\\frac{1 + \\sqrt{5}}{2})^2}{4} = \\frac{1 + \\sqrt{5}}{2} + 1 = \\phi + 1 \\]\n\nLet's find \\(\\theta\\):\n\\[ \\cos(\\theta) = \\frac{\\phi}{2} \\]\n\nUsing properties of cosine functions:\n\\[ \\cos(\\theta + 2k\\pi) = \\cos(\\theta) \\]\n\\[ \\cos(\\theta + 2k\\pi) = \\cos(\\theta) \\]\n\nWe need to compute:\n\\[ z^{85} + \\frac{1}{z^{85}} \\]\n\\[ (e^{i\\theta})^{85} + (e^{-i\\theta})^{85} = e^{i85\\theta} + e^{-i85\\theta} = 2\\cos(85\\theta) \\]\n\nUsing periodic properties of cosine function:\n\\[ 85\\theta = 85\\arctan(\\phi - 1) \\]\n\nSince \\(\\cos(\\theta + 2k\\pi) = \\cos(\\theta)\\), we get:\n\\[ 85\\arctan(\\phi - 1) \\mod 2\\pi = \\theta \\]\n\nTherefore:\n\\[ z^{85} + \\frac{1}{z^{85}} = 2\\cos(85\\theta) = 2\\cos(\\theta) = \\",
+  "ground_truth": "-2",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "\\frac{1 + \\sqrt{5}}{2}",
+    "1 + \\sqrt{5}",
+    "-2",
+    "\\phi"
+  ],
+  "latency_seconds": 214.98303198814392
+}

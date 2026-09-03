@@ -1,0 +1,29 @@
+{
+  "sample_id": 437,
+  "dataset": "math500",
+  "question": "The symbols $\\triangle$, $\\square$, $\\diamond$, $\\clubsuit$ represent four different integers from 1 to 9. Using the equations below, what is the value of   $\\square$ ? \\begin{align*}\n\\triangle + \\square &= \\clubsuit \\\\\n\\triangle + \\triangle &= \\diamond +\\diamond + \\diamond + \\diamond + \\diamond \\\\\n\\triangle + \\triangle &= \\clubsuit + \\diamond.\n\\end{align*}",
+  "ground_truth": "3",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---\n\nWait, let me double check this.To solve for , we need to isolate it. Let's start by using the first equation:\n\n$$\\triangle + \\square = \\clubsuit.$$\n\nWe can rewrite the second equation as:\n\n$$2\\triangle = \\diamond + \\diamond + \\diamond + \\diamond + \\diamond.$$\n\nWe can rewrite the third equation as:\n\n$$2\\triangle = \\clubsuit + \\diamond.$$\n\nNow, we can equate the first and third equations:\n\n$$\\triangle + \\square = \\clubsuit$$\n$$\\triangle + \\square = \\clubsuit + \\diamond$$\n\nThis means that  and  must be equal to  and  respectively. \n\nNow we can substitute  for  in the first equation:\n\n$$\\triangle + \\square = \\clubsuit$$\n$$\\triangle + \\square = \\clubsuit$$\n\nSince  and  are equal, we can equate the two expressions:\n\n$$(\\clubsuit - \\diamond) + \\square = \\clubsuit$$\n$$\\square = \\clubsuit - (\\clubsuit - \\diamond)$$\n\nNow we can substitute  for  in the second equation:\n\n$$2\\triangle = \\diamond + \\diamond + \\diamond + \\diamond + \\diamond$$\n$$2(\\clubsuit - \\diamond) = \\diamond + \\diamond + \\diamond + \\diamond + \\diamond$$\n\nNow we can equate the two expressions:\n\n$$(\\clubsuit - \\diamond) + (\\clubsuit - \\diamond) + (\\clubsuit - \\diamond) + (\\clubsuit - \\diamond) + (\\clubsuit - \\diamond) = \\diamond + \\diamond + \\diamond + \\diamond + \\diamond$$\n$$(\\clubsuit - \\diamond) = \\diamond$$\n\nThis means that  is equal to . We can now substitute  for  in the equation for:\n\n$$\\square = \\clubsuit - (\\clubsuit - \\diamond)$$\n$$\\square = \\clubsuit - \\clubsuit + \\diamond$$\n$$\\square = \\diamond$$\n\nNow we can use the third equation to find the value of :\n\n$$\\triangle + \\triangle = \\clubsuit + \\diamond$$\n$$2\\triangle = \\clubsuit + \\diamond$$\n$$\\clubsuit = 2\\triangle - \\diamond$$\n\nNow we can substitute  for  in the equation for  :\n\n$$\\square = \\diamond$$\n$$\\square = 2\\triangle - \\diamond$$",
+  "boxed_answers": [
+    "---",
+    "4",
+    "3",
+    "\\frac{9}{2}",
+    "---"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 77.99490475654602,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "$$\\square = 2\\triangle - \\diamond$$",
+    "predicted_normalized": "$$\\square = 2\\triangle - \\diamond$$",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

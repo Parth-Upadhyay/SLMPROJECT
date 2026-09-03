@@ -1,0 +1,25 @@
+{
+  "sample_id": 317,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "ground_truth": "0",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the degree of the polynomial $p(x)$, we need to analyze each term separately.\n\nStep 1: The first term is $\\frac{(x - b)(x - c)}{(a - b)(a - c)}$. This term has a degree of 2, since the numerator is a quadratic expression and the denominator is a linear expression.\n\nStep 2: The second term is $\\frac{(x - a)(x - c)}{(b - a)(b - c)}$. This term also has a degree of 2, for the same reason as the first term.\n\nStep 3: The third term is $\\frac{(x - a)(x - b)}{(c - a)(c - b)}$. Again, this term has a degree of 2.\n\nStep 4: Now, we need to add the three terms together. When we do this, the highest degree term will be the term with the highest degree among the three terms. Since each term has a degree of 2, the highest degree term will be the term with the highest degree among the three terms.\n\nStep 5: To find the highest degree term, we need to multiply out the numerators and denominators of each term. After multiplying out, we get:\n\np(x) = ((x^2 - (b+c)x + bc) / (a-b)(a-c)) + ((x^2 - (a+c)x + ac) / (b-a)(b-c)) + ((x^2 - (a+b)x + ab) / (c-a)(c-b))\n\nStep 6: Now, we can simplify the expression by combining like terms. After simplifying, we get:\n\np(x) = (3x^2 - 2ax - 2bx - 2cx + a^2 + b^2 + c^2) / ((a-b)(a-c)(b-a)(b-c))\n\nStep 7: Now, we can see that the highest degree term is the term with the highest degree among the three terms. In this case, the highest degree term is the term with the degree 2.\n\nStep 8: Therefore, the degree of the polynomial $p(x)$ is 2.\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.357738018035889,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "0"
+  },
+  "error": null
+}

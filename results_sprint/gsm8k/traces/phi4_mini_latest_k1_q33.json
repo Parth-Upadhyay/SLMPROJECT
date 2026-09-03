@@ -1,0 +1,24 @@
+{
+  "sample_id": 33,
+  "dataset": "gsm8k",
+  "question": "Gretchen has 110 coins. There are 30 more gold coins than silver coins. How many gold coins does Gretchen have?",
+  "ground_truth": "70",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of silver coins as \\( S \\) and the number of gold coins as \\( G \\).\n\nAccording to the problem, we have two pieces of information:\n\n1. The total number of coins is 110.\n2. There are 30 more gold coins than silver coins.\n\nWe can write these as two equations:\n\n1. \\( S + G = 110 \\) (Total coins)\n2. \\( G = S + 30 \\) (Gold coins are 30 more than silver coins)\n\nNow we can substitute the second equation into the first to solve for \\( S \\):\n\n\\( S + (S + 30) = 110 \\)\n\nCombine like terms:\n\n\\( 2S + 30 = 110 \\)\n\nSubtract 30 from both sides:\n\n\\( 2S = 80 \\)\n\nDivide both sides by 2:\n\n\\( S = 40 \\)\n\nNow that we have the number of silver coins, we can find the number of gold coins by substituting \\( S \\) back into the second equation:\n\n\\( G = S + 30 \\)\n\n\\( G = 40 + 30 \\)\n\n\\( G = 70 \\)\n\nGretchen has \\boxed{70} gold coins.",
+  "boxed_answers": [
+    "70"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.086249828338623,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "70",
+    "ground_truth_clean": "70"
+  },
+  "error": null
+}

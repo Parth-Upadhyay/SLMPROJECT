@@ -1,0 +1,25 @@
+{
+  "sample_id": 235,
+  "dataset": "math500",
+  "question": "Compute: $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$. Express your answer as a common fraction.",
+  "ground_truth": "\\frac 59",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to convert the repeating decimals to fractions.\n\nStep 1: Convert $0.\\overline{7}$ to a fraction.\nLet x = 0.\\overline{7}. Multiply both sides by 10 to get 10x = 7.\\overline{7}. Subtract x from both sides to get 9x = 7. Divide both sides by 9 to get x = 7/9.\n\nStep 2: Convert $0.\\overline{4}$ to a fraction.\nLet x = 0.\\overline{4}. Multiply both sides by 10 to get 10x = 4.\\overline{4}. Subtract x from both sides to get 9x = 4. Divide both sides by 9 to get x = 4/9.\n\nStep 3: Convert $0.\\overline{2}$ to a fraction.\nLet x = 0.\\overline{2}. Multiply both sides by 10 to get 10x = 2.\\overline{2}. Subtract x from both sides to get 9x = 2. Divide both sides by 9 to get x = 2/9.\n\nStep 4: Compute the expression $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$.\nSubstitute the fractions for the repeating decimals: (7/9) - (4/9) + (2/9).\n\nStep 5: Simplify the expression.\nCombine the fractions: (7 - 4 + 2)/9 = 5/9.\n\nThe answer is \\boxed{5/9}.",
+  "boxed_answers": [
+    "5/9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.660006046295166,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5/9",
+    "predicted_normalized": "5/9",
+    "gt_normalized": "\\frac{5}{9}"
+  },
+  "error": null
+}

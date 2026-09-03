@@ -1,0 +1,24 @@
+{
+  "sample_id": 317,
+  "dataset": "gsm8k",
+  "question": "John fills a 6 foot by 4 foot pool that is 5 feet deep.  It cost $.1 per cubic foot to fill.  How much does it cost to fill?",
+  "ground_truth": "12",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the volume of the pool and then multiply it by the cost per cubic foot to find the total cost.\n\nStep 1: Calculate the volume of the pool.\nThe volume \\( V \\) of a rectangular prism (which is the shape of the pool) is given by the formula:\n\\[ V = \\text{length} \\times \\text{width} \\times \\text{depth} \\]\n\nGiven:\n- Length = 6 feet\n- Width = 4 feet\n- Depth = 5 feet\n\nSo,\n\\[ V = 6 \\times 4 \\times 5 = 24 \\times 5 = 120 \\text{ cubic feet} \\]\n\nStep 2: Calculate the cost to fill the pool.\nThe cost per cubic foot is $0.1.\n\nTotal cost \\( C \\) is given by:\n\\[ C = V \\times \\text{cost per cubic foot} \\]\n\nSo,\n\\[ C = 120 \\times 0.1 = 12 \\]\n\nThe cost to fill the pool is \\(\\boxed{12}\\) dollars.",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.91478157043457,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "12"
+  },
+  "error": null
+}

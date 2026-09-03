@@ -1,0 +1,29 @@
+{
+  "sample_id": 319,
+  "dataset": "math500",
+  "question": "In the equation $|x-4| -10 = 2$, what is the product of all possible values of $x$?",
+  "ground_truth": "-128",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve the equation $|x-4| -10 = 2$, we first isolate the absolute value expression:\n\nStep 1: Add 10 to both sides: $|x-4| = 12\n\nNow we have two cases to consider:\n\nCase 1: $x-4 = 12$\nStep 2: Add 4 to both sides: $x = 16\n\nCase 2: $-(x-4) = 12$\nStep 2: Distribute the negative sign: $-x + 4 = 12\nStep 3: Subtract 4 from both sides: $-x = 8\nStep 4: Multiply by -1: $x = -8\n\nThe possible values of $x$ are 16 and -8. The product of these values is:\n\n16 * (-8) = -128\n\nThe answer is \\boxed{-128}.",
+  "boxed_answers": [
+    "-64",
+    "-128",
+    "-128",
+    "-128",
+    "-128"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 80.25860404968262,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-128",
+    "predicted_normalized": "-128",
+    "gt_normalized": "-128"
+  },
+  "error": null
+}

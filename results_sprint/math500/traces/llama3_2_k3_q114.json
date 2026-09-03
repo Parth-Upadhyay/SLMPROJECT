@@ -1,0 +1,27 @@
+{
+  "sample_id": 114,
+  "dataset": "math500",
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "ground_truth": "-5",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.To solve the given equation, we need to find the values of C and D that satisfy the equation for all real values of x except -8 and 3.\n\nThe equation is:\n\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]\n\nFirst, we can factor the denominator of the right-hand side:\n\n\\[x^2+5x-24 = (x+8)(x-3)\\]\n\nNow, we can rewrite the equation as:\n\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{(x+8)(x-3)}\\]\n\nTo eliminate the fractions, we can multiply both sides of the equation by the least common multiple of the denominators, which is (x+8)(x-3):\n\n\\[(x+8)(x-3)\\left(\\frac{C}{x-3}+\\frac{D}{x+8}\\right) = (x+8)(x-3)\\left(\\frac{4x-23}{(x+8)(x-3)}\\right)\\]\n\nThis simplifies to:\n\n\\[C(x+8) + D(x-3) = 4x-23\\]\n\nNow, we can equate the coefficients of like terms on both sides of the equation:\n\n\\[C(x+8) = 4x - 3\\]\n\\[D(x-3) = -x + 23\\]\n\nComparing the coefficients of x, we get:\n\n\\[C = 4\\]\n\\[D = -1\\]\n\nTherefore, the product CD is:\n\n\\[CD = 4 \\times (-1) = -4\\]\n\nThe answer is \\boxed{-4}.",
+  "boxed_answers": [
+    "---",
+    "-5",
+    "\\frac{39}{121}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 44.69143724441528,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-4",
+    "predicted_normalized": "-4",
+    "gt_normalized": "-5"
+  },
+  "error": null
+}

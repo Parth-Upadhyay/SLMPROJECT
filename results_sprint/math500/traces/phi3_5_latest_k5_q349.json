@@ -1,0 +1,29 @@
+{
+  "sample_id": 349,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "ground_truth": "10080",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution: For this problem, we need to consider rotational symmetry. Each side of the square table can be treated as a permutation problem with 4 distinct spots to fill (each spot corresponding to a person), and each spot can be occupied by any of the 8 people. However, as rotations of the table yield equivalent configurations, we divide by the number of rotations, which is 4.\n\nStep 1: Calculate permutations without considering rotations: P(8, 4) = 8! / (8 - 4)!\nStep 2: P(8, 4) = (8 * 7 * 6 * 5) = 1680\nStep 3: Divide by the number of rotations: 1680 / 4 = 420\n\nThe answer is \\boxed{420}.\n\nThe answer is: 420\nWait, let me double check this.\nUpon revisiting the problem, it seems there was a miscalculation in the division step. Let's correct that:\n\nStep 1: Calculate permutations without considering rotations: P(8, 4) = 8! / (8 - 4)!\nStep 2: P(8, 4) = (8 * 7 * 6 * 5) = 1680\nStep 3: Divide by the number of rotations: 1680 / 4 = 420\n\nThe answer is indeed \\boxed{420}.\n\nThe final answer is correct. I apologize for the initial confusion. The correct answer is \\boxed{420}.\n\nThe answer is: 420",
+  "boxed_answers": [
+    "420",
+    "5040",
+    "120",
+    "720",
+    "16"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 95.96790909767151,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "420",
+    "predicted_normalized": "420",
+    "gt_normalized": "10080"
+  },
+  "error": null
+}

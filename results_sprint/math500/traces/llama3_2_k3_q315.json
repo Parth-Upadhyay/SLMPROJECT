@@ -1,0 +1,27 @@
+{
+  "sample_id": 315,
+  "dataset": "math500",
+  "question": "Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?",
+  "ground_truth": "41",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Problem: Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?\n\nSolution: We can write the given numbers as $a$, $ar$ and $ar^2$, where $r$ is the common ratio.\nStep 1: $ar^2 = 2009$ and $ar = b$.\nStep 2: Since $a$, $b$, and $ar^2$ form a geometric sequence, we know that $b^2 = ar^2 * ar = ar^3$.\nStep 3: Therefore, we have $b^2 = 2009^2 / a = ar^3$. We also know that $b = ar$. Substituting $b = ar$ into the previous equation, we have $(ar)^2 = ar^3$.\nStep 4: Dividing both sides of the equation by $ar$, we obtain $r = a$.\nStep 5: Since $a < 2009$ and $r$ is an integer, we can try different values of $a$ to find one that satisfies the given conditions.\nStep 6: We find that $a = 1$ and $r = 2009$ satisfy the given conditions.\n\nThe answer is \\boxed{1}",
+  "boxed_answers": [
+    "287",
+    "1",
+    "1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 33.59870195388794,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "41"
+  },
+  "error": null
+}

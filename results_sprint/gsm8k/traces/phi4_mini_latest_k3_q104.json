@@ -1,0 +1,25 @@
+{
+  "sample_id": 104,
+  "dataset": "gsm8k",
+  "question": "Poppy is solving a 1000-piece jigsaw puzzle. She places a quarter of the pieces on the board, then her mom places a third of the remaining pieces. How many jigsaw pieces are left to be placed?",
+  "ground_truth": "500",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Poppy places a quarter of the 1000 pieces on the board:\n   - A quarter of 1000 is \\( \\frac{1000}{4} = 250 \\) pieces.\n   - Pieces left after Poppy's placement: \\( 1000 - 250 = 750 \\) pieces.\n\n2. Poppy's mom places a third of the remaining pieces:\n   - A third of 750 pieces is \\( \\frac{750}{3} = 250 \\) pieces.\n   - Pieces left after Poppy's mom's placement: \\( 750 - 250 = 500 \\) pieces.\n\nSo, the number of jigsaw pieces left to be placed is \\( \\boxed{500} \\).",
+  "boxed_answers": [
+    "500",
+    "500"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.808063507080078,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "500",
+    "ground_truth_clean": "500"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 220,
+  "dataset": "math500",
+  "question": "Sam is carrying a 2 gallon bucket of milk to his house from the barn, which is 3 miles away from his house. However, the bucket has a leak in it. For each mile he walks, there is $\\frac{2}{3}$ as much milk in the bucket as at the beginning of the mile. How many gallons of milk will be in the bucket when Sam gets home?",
+  "ground_truth": "\\frac{16}{27}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution: Let's calculate the amount of milk remaining in the bucket after each mile.\n\nMile 1: Initially, the bucket has 2 gallons of milk. After the first mile, there is $\\frac{2}{3}$ of the milk left. So, 2 gallons * $\\frac{2}{3}$ = $\\frac{4}{3}$ gallons of milk.\n\nMile 2: For the second mile, $\\frac{2}{3}$ of the remaining $\\frac{4}{3}$ gallons are left. So, $\\frac{4}{3}$ gallons * $\\frac{2}{3}$ = $\\frac{8}{9}$ gallons of milk.\n\nMile 3: For the third mile, $\\frac{2}{3}$ of the remaining $\\frac{8}{9}$ gallons are left. So, $\\frac{8}{9}$ gallons * $\\frac{2}{3}$ = $\\frac{16}{27}$ gallons of milk.\n\nThe answer is \\boxed{\\frac{16}{27}} gallons of milk when Sam gets home.",
+  "boxed_answers": [
+    "\\frac{16}{27}",
+    "\\frac{16}{27}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.70851516723633,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{16}{27}",
+    "predicted_normalized": "\\frac{16}{27}",
+    "gt_normalized": "\\frac{16}{27}"
+  },
+  "error": null
+}

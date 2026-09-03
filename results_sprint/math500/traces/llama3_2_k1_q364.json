@@ -1,0 +1,25 @@
+{
+  "sample_id": 364,
+  "dataset": "math500",
+  "question": "If each point of the circle $x^2 + y^2 = 25$ is reflected in the point $(4,1),$ the set of image points satisfies the equation\n\\[x^2 + ay^2 + bx + cy + d = 0.\\]Compute the ordered quadruple $(a,b,c,d)$ of real numbers.",
+  "ground_truth": "(1,-16,-4,43)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Reflection of a point $(x,y)$ in the point $(4,1)$ is given by $(x-4,y-1)$.\n\nThe equation of the circle is $x^2 + y^2 = 25$. We need to find the equation of the circle with the reflected points.\n\nLet $(x,y)$ be a point on the original circle. Then, $(x-4,y-1)$ is the corresponding reflected point. The equation of the circle with the reflected points is given by:\n\n$$(x-4)^2 + (y-1)^2 = 25$$\n\nExpanding the equation, we get:\n\n$$x^2 - 8x + 16 + y^2 - 2y + 1 = 25$$\n\nSimplifying the equation, we get:\n\n$$x^2 + y^2 - 8x - 2y - 8 = 0$$\n\nComparing this equation with the given equation $x^2 + ay^2 + bx + cy + d = 0$, we get:\n\n$$a = 1, b = -8, c = -2, d = -8$$\n\nTherefore, the ordered quadruple $(a,b,c,d)$ of real numbers is:\n\n$$(1, -8, -2, -8)$$\n\nThe answer is \\boxed{(1, -8, -2, -8)}.",
+  "boxed_answers": [
+    "(1, -8, -2, -8)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.303409576416016,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(1, -8, -2, -8)",
+    "predicted_normalized": "(1, -8, -2, -8)",
+    "gt_normalized": "(1,-16,-4,43)"
+  },
+  "error": null
+}

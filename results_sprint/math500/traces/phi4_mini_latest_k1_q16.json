@@ -1,0 +1,25 @@
+{
+  "sample_id": 16,
+  "dataset": "math500",
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "ground_truth": "-50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve the problem \\(1 - 2 + 3 - 4 + 5 - \\dots + 99 - 100\\), we can observe the pattern in the series. The series alternates between adding and subtracting consecutive integers.\n\nLet's group the terms in pairs:\n\\[\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n\\]\n\nEach pair \\((2k-1) - 2k\\) simplifies to \\(-1\\):\n\\[\n(1 - 2) = -1, \\quad (3 - 4) = -1, \\quad (5 - 6) = -1, \\quad \\dots, \\quad (99 - 100) = -1\n\\]\n\nNow, we need to count the number of pairs. Since we are starting from 1 and ending at 100, there are 100 terms in total. Each pair consists of 2 terms, so the number of pairs is:\n\\[\n\\frac{100}{2} = 50\n\\]\n\nSince each pair sums to \\(-1\\), the total sum of the series is:\n\\[\n50 \\times (-1) = -50\n\\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{-50}\n\\]",
+  "boxed_answers": [
+    "-50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.400361061096191,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-50",
+    "predicted_normalized": "-50",
+    "gt_normalized": "-50"
+  },
+  "error": null
+}

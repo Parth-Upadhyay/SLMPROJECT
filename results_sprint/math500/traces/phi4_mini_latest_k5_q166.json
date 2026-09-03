@@ -1,0 +1,23 @@
+{
+  "sample_id": 166,
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to find the degree measure of angle \\( BAC \\) given the geometric configuration of a square and a regular heptagon sharing a common side \\( \\overline{AD} \\).\n\n1. **Determine the interior angles of the heptagon and the square:**\n    - A regular heptagon has 7 sides. The formula for the measure of each interior angle of a regular \\( n \\)-gon is \\( \\frac{(n-2) \\times 180^\\circ}{n} \\). For a heptagon:\n    \\[\n    \\text{Interior angle of a heptagon} = \\frac{(7-2) \\times 180^\\circ}{7} = \\frac{5 \\times 180^\\circ}{7} = \\frac{900^\\circ}{7} \\approx 128.57^\\circ\n    \\]\n    - A square has 4 sides. The measure of each interior angle of a square is \\( 90^\\circ \\).\n\n2. **Find the measure of angle \\( \\angle A \\):**\n    - Since \\( A \\) is a vertex of both the square and the heptagon, consider the geometric arrangement.\n    - Note that \\( \\angle A \\) in the heptagon contributes \\( 128.57^\\circ \\) and \\( \\angle A \\) in the square contributes \\( 90^\\circ \\). However, the angle \\( BAC \\) we need is part of the heptagon's angle and square's angle combination.\n\n3. **Calculate the measure of angle \\( BAC \\):**\n    - Recognize that angle \\( BAC \\) is formed by subtracting the angle of the square's interior angle from the angle of the heptagon's interior angle since they are sharing a common side \\( AD \\).\n    - Therefore, we calculate:\n    \\[\n    \\angle BAC = 128.57^\\circ - 90^\\circ = 38.57^\\circ\n    \\]\n\nTo express this as a common fraction:\n\\[\n38.57^\\circ = \\frac{900^\\circ}{7} - 90^\\circ = \\frac{900^\\circ - 630^\\circ}{7} = \\frac{270^\\circ}{7} = \\frac{270}{7}\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{270}{7}}\n\\]\nWait, let me double check this.To solve this problem correctly, let's follow the steps carefully without skipping any key details.\n\n1. **Determine the measure of the interior angles of the heptagon and square:**\n    - A regular heptagon has 7 sides. The formula for the measure of each interior angle of a regular \\( n \\)-gon is \\( \\frac{(n-2) \\times 180^\\circ}{n} \\). For a heptagon:\n    \\[\n    \\text{Interior angle of a heptagon} = \\frac{(7-2) \\times 180^\\circ}{7} = \\frac{5 \\times 180^\\circ}{7} = \\frac{900^\\circ}{7} \\approx 128.57^\\circ\n    \\]\n    - A square has 4 sides. The measure of each interior angle of a square is \\( 90^\\circ \\).\n\n2. **Find the measure of angle \\( \\angle BAC \\):**\n    - In the given problem, \\( \\angle BAC \\) is formed by the intersection of the square and the heptagon along the common side \\( AD \\). \n    - The key here is to recognize that \\( BAC \\) is the difference between the exterior angle of the heptagon at \\( A \\) (which directly contributes to \\( BAC \\)) and the interior angle of the square at \\( A \\) (which directly contributes to \\( BAC \\)).\n\n3. **Calculate the measure of angle \\( BAC \\):**\n    - The exterior angle of a regular heptagon at any vertex is \\( 180^\\circ - \\text{interior angle} \\). For heptagon:\n    \\[\n    \\text{Exterior angle of a heptagon} = 180^\\circ - \\frac{900^\\circ}{7} = 180^\\circ - \\frac{900}{7} = 180^\\circ - 128.57^\\circ = 51.43^\\circ\n    \\]\n    - Since angle \\( BAC \\) is formed by subtracting the interior angle of the square from this exterior angle:\n    \\[\n    \\angle BAC = 51.43^\\circ - 90^\\circ = -38.57^\\circ\n    \\]\n    - Correcting for the angle calculation, it should be:\n    \\[\n    \\angle BAC = 180^\\circ - 90^\\circ - \\left(180^\\circ - 128.57^\\circ\\right",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "correct": true,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{360^\\circ}{7}",
+    "\\frac{270}{7}",
+    "\\frac{900}{7}",
+    "77.143",
+    "\\frac{270^\\circ}{7}"
+  ],
+  "latency_seconds": 186.3580358028412
+}

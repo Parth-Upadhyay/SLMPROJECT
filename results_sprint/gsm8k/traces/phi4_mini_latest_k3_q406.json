@@ -1,0 +1,26 @@
+{
+  "sample_id": 406,
+  "dataset": "gsm8k",
+  "question": "At Allan's house, there is twice as much corn as cannolis. He has a total of 40 cannolis in his house. Allan bought 60 more cannolis at the store and 40 fewer corns than the number of cannolis. Find the combined total of the number of corns and cannolis Allan has in the house?",
+  "ground_truth": "200",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "We are given the following information:\n1. There is twice as much corn as cannolis.\n2. Allan initially has 40 cannolis.\n3. Allan buys 60 more cannolis.\n4. Allan buys 40 fewer corns than the number of cannolis.\n\nLet's denote:\n- The initial number of cannolis as \\( C_i \\)\n- The initial number of corns as \\( H_i \\)\n- The final number of cannolis as \\( C_f \\)\n- The final number of corns as \\( H_f \\)\n\nFrom the information given, we know:\n1. \\( C_i = 40 \\)\n2. \\( C_f = C_i + 60 = 40 + 60 = 100 \\)\n3. \\( H_f = C_f - 40 = 100 - 40 = 60 \\)\n4. \\( H_i = \\frac{C_i}{2} = \\frac{40}{2} = 20 \\)\n\nThe combined total of the number of corns and cannolis Allan has in the house after his purchases is:\n\\[ C_f + H_f = 100 + 60 = 160 \\]\n\nTherefore, the combined total of the number of corns and cannolis Allan has in the house is \\( \\boxed{160} \\).",
+  "boxed_answers": [
+    "240",
+    "160",
+    "160"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 38.94776916503906,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "160",
+    "ground_truth_clean": "200"
+  },
+  "error": null
+}

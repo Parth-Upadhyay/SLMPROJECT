@@ -1,0 +1,15 @@
+{
+  "sample_id": 45,
+  "question": "In right triangle $ABC$ with $\\angle B = 90^\\circ$, we have $\\sin A = 2\\cos A$.  What is $\\tan A$?",
+  "predicted_answer": "We are given that \\(\\sin A = 2\\cos A\\). To solve for \\(\\tan A\\), we start by using the Pythagorean identity for sine and cosine in a right triangle:\n\n\\[\n\\sin^2 A + \\cos^2 A = 1\n\\]\n\nLet \\( \\sin A = x \\). Then \\( \\cos A = \\frac{x}{2} \\), since \\(\\sin A = 2\\cos A\\).\n\nSubstitute these into the Pythagorean identity:\n\n\\[\nx^2 + \\left(\\frac{x}{2}\\right)^2 = 1\n\\]\n\nSimplify the equation:\n\n\\[\nx^2 + \\frac{x^2}{4} = 1\n\\]\n\nCombine the terms on the left-hand side:\n\n\\[\nx^2 \\left(1 + \\frac{1}{4}\\right) = 1\n\\]\n\n\\[\nx^2 \\left(\\frac{4}{4} + \\frac{1}{4}\\right) = 1\n\\]\n\n\\[\nx^2 \\left(\\frac{5}{4}\\right) = 1\n\\]\n\nMultiply both sides by \\(\\frac{4}{5}\\):\n\n\\[\nx^2 = \\frac{4}{5}\n\\]\n\nTake the square root of both sides to solve for \\( x \\):\n\n\\[\nx = \\sqrt{\\frac{4}{5}} = \\frac{2}{\\sqrt{5}} = \\frac{2\\sqrt{5}}{5}\n\\]\n\nSo, \\(\\sin A = \\frac{2\\sqrt{5}}{5}\\).\n\nNext, we find \\(\\cos A\\):\n\n\\[\n\\cos A = \\frac{x}{2} = \\frac{\\frac{2\\sqrt{5}}{5}}{2} = \\frac{2\\sqrt{5}}{10} = \\frac{\\sqrt{5}}{5}\n\\]\n\nNow, we can find \\(\\tan A\\):\n\n\\[\n\\tan A = \\frac{\\sin A}{\\cos A} = \\frac{\\frac{2\\sqrt{5}}{5}}{\\frac{\\sqrt{5}}{5}} = \\frac{2\\sqrt{5}}{5} \\cdot \\frac{5}{\\sqrt{5}} = 2\n\\]\n\nThus, the value of \\(\\tan A\\) is:\n\n\\[\n\\boxed{2}\n\\]",
+  "boxed_answer": "2",
+  "ground_truth": "2",
+  "correct": true,
+  "latency_seconds": 25.33597469329834,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

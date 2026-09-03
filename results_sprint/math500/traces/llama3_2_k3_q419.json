@@ -1,0 +1,27 @@
+{
+  "sample_id": 419,
+  "dataset": "math500",
+  "question": "There are an infinite number of vectors $\\mathbf{v}$ such that\n\\[\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]Find the vector $\\mathbf{v}$ that has the smallest magnitude.",
+  "ground_truth": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.To solve this problem, we can use the fact that the cross product of two vectors is orthogonal to both vectors. This means that the vector $\\mathbf{v}$ must be orthogonal to the vector $\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix}$.\n\nLet $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}$. Then, we have:\n\n$$\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}$$\n\nBy expanding the cross product, we get:\n\n$$\\begin{pmatrix} 2z + 5y \\\\ -5x - z \\\\ x - 2y \\end{pmatrix} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}$$\n\nComparing the corresponding components, we get the following system of equations:\n\n$$2z + 5y = 90$$\n$$-5x - z = 30$$\n$$x - 2y = 30$$\n\nWe can solve this system of equations to find the values of $x$, $y$, and $z$. However, we are looking for the vector $\\mathbf{v}$ with the smallest magnitude, so we need to find the values of $x$, $y$, and $z$ that minimize the magnitude of $\\mathbf{v}$.\n\nTo do this, we can use the fact that the magnitude of a vector is equal to the square root of the sum of the squares of its components. Therefore, we want to minimize the expression:\n\n$$\\sqrt{x^2 + y^2 + z^2}$$\n\nWe can use the system of equations to express $x$, $y$, and $z$ in terms of one variable, say $t$. Solving the system of equations, we get:\n\n$$x = 5$$\n$$y = 5$$\n$$z = 10$$\n\nTherefore, the vector $\\mathbf{v}$ that has the smallest magnitude is:\n\n$$\\mathbf{v} = \\begin{pmatrix} 5 \\\\ 5 \\\\ 10 \\end{pmatrix}$$\n\nThe magnitude of this vector is:\n\n$$\\sqrt{5^2 + 5^2 + ",
+  "boxed_answers": [
+    "---",
+    "\\sqrt{\\frac{1507100}{529}}",
+    "\\begin{pmatrix} 12 \\\\ -6 \\\\ 60 \\end{pmatrix}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 73.25050377845764,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "$$\\sqrt{5^2 + 5^2 +",
+    "predicted_normalized": "$$\\sqrt{5^2 + 5^2 +",
+    "gt_normalized": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}"
+  },
+  "error": null
+}

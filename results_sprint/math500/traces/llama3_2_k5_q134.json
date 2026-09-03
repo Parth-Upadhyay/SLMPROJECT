@@ -1,0 +1,29 @@
+{
+  "sample_id": 134,
+  "dataset": "math500",
+  "question": "Let $F_1 = (10,2)$ and $F_ 2= (-16,2).$  Then the set of points $P$ such that\n\\[|PF_1 - PF_2| = 24\\]form a hyperbola.  The equation of this hyperbola can be written as\n\\[\\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1.\\]Find $h + k + a + b.$",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the equation of the hyperbola defined by the set of points $P$ such that $|PF_1 - PF_2| = 24$, we need to first find the values of $a$, $b$, $h$, and $k$.\n\nThe foci of the hyperbola are given as $F_1 = (10,2)$ and $F_2 = (-16,2)$. The center of the hyperbola is the midpoint of the line segment connecting the foci. So, we can find the center $(h,k)$ as follows:\n\n$$\n\\begin{aligned}\nh &= \\frac{x_1 + x_2}{2} = \\frac{10 + (-16)}{2} = -3 \\\\\nk &= \\frac{y_1 + y_2}{2} = \\frac{2 + 2}{2} = 2\n\\end{aligned}\n$$\n\nThe distance between the foci is equal to $2c$, so we can find the value of $c$ as follows:\n\n$$\n\\begin{aligned}\n2c &= |F_1F_2| = |10 - (-16)| = 26 \\\\\nc &= \\frac{26}{2} = 13\n\\end{aligned}\n$$\n\nThe value of $a$ is half the distance between the vertices of the hyperbola. Since $2a$ is the length of the transverse axis, we can find the value of $a$ as follows:\n\n$$\n\\begin{aligned}\n2a &= |PF_1 - PF_2| = 24 \\\\\na &= \\frac{24}{2} = 12\n\\end{aligned}\n$$\n\nNow, we can use the relationship $b^2 = c^2 - a^2$ to find the value of $b$:\n\n$$\n\\begin{aligned}\nb^2 &= c^2 - a^2 \\\\\nb^2 &= 13^2 - 12^2 \\\\\nb^2 &= 169 - 144 \\\\\nb^2 &= 25 \\\\\nb &= \\sqrt{25} = 5\n\\end{aligned}\n$$\n\nNow that we have found the values of $a$, $b$, $h$, and $k$, we can write the equation of the hyperbola:\n\n$$\n\\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1\n$$\n\nSubstituting the values we found, we get:\n\n$$\n\\frac{(x + 3)^2}{12^2} - \\frac{(y - 2)^2}{5^2} = 1\n$$\n\nTherefore, $h + k + a + b = -3 + 2 + 12 + 5 = \\boxed{16}$",
+  "boxed_answers": [
+    "29",
+    "16",
+    "16",
+    "16",
+    "16"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 71.49527716636658,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

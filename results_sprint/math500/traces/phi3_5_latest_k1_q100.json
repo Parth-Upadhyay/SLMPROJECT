@@ -1,0 +1,25 @@
+{
+  "sample_id": 100,
+  "dataset": "math500",
+  "question": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+  "ground_truth": "145^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the measure of $\\alpha$, we first need to understand the properties of a hexagon inscribed in a circle. In a regular hexagon, all sides and angles are equal. However, in this case, we are given specific angle measures, and we need to find the missing angle $\\alpha$.\n\nStep 1: Calculate the sum of the given angles.\nSum of given angles = $105^\\circ + 110^\\circ = 215^\\circ$\n\nStep 2: Find the sum of all angles in a hexagon.\nThe sum of interior angles in a hexagon = $(6-2) \\times 180^\\circ = 720^\\circ$\n\nStep 3: Calculate the sum of the remaining angles.\nSum of remaining angles = $720^\\circ - 215^\\circ = 505^\\circ$\n\nStep 4: Since all angles in the hexagon are equal, divide the sum of the remaining angles by 6.\n$\\alpha = \\frac{505^\\circ}{6} = 84.1666667^\\circ$\n\nThe measure of $\\alpha$ is approximately $84.1666667^\\circ$.\n\nThe answer is \\boxed{84.1666667^\\circ}\n\nNote: The answer provided in the original question, $\\boxed{\\frac{505}{6}}$, is the exact fractional form of the decimal answer. If you prefer the exact fraction, you can leave the answer as $\\boxed{\\frac{505}{6}}$.",
+  "boxed_answers": [
+    "\\frac{505}{6}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.07904291152954,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{505}{6}",
+    "predicted_normalized": "\\frac{505}{6}",
+    "gt_normalized": "145"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 143,
+  "dataset": "gsm8k",
+  "question": "John buys milk for 2 dollars, eggs for 3 dollars, light bulbs for 3 dollars, cups for 3 dollars, and roach traps for 4 dollars.  If there is a 10% tax on all nonfood items how much did everything cost.",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost of the items John bought, including the 10% tax on the nonfood items (milk and eggs). Let's break it down step by step:\n\n1. **Calculate the total cost of all items before tax:**\n   - Milk: $2\n   - Eggs: $3\n   - Light bulbs: $3\n   - Cups: $3\n   - Roach traps: $4\n\n   Total cost before tax = $2 + $3 + $3 + $3 + $4 = $15\n\n2. **Identify the nonfood items to apply the tax:**\n   - Nonfood items: Light bulbs ($3), Cups ($3), Roach traps ($4)\n\n   Total cost of nonfood items = $3 + $3 + $4 = $10\n\n3. **Calculate the 10% tax on the nonfood items:**\n   - Tax on nonfood items = 10% of $10 = 0.10 * $10 = $1\n\n4. **Calculate the total cost including tax:**\n   - Total cost before tax = $15\n   - Tax amount = $1\n\n   Total cost after tax = $15 + $1 = $16\n\nThe final answer is \\boxed{16}.",
+  "boxed_answers": [
+    "16",
+    "16.90",
+    "16"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 50.91098690032959,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

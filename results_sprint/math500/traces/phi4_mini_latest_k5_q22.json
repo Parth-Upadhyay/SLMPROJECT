@@ -1,0 +1,20 @@
+{
+  "sample_id": 22,
+  "question": "Denali and Nate work for a dog walking business and are paid for each dog they walk. Denali is responsible for $16$ dogs and Nate is responsible for $12$ dogs. Under the company's new policy, they will be assigned or unassigned new dogs in groups of $x$ dogs. The ratio of Denali's pay to Nate's pay would be the same if Denali started walking $4x$ more dogs and Nate stayed at $12$ dogs or if $x$ of Nate's dogs were reassigned to Denali. Find $x$ if $x\\neq0$.",
+  "predicted_answer": "Let's break this down step by step.\n\n1. Let Denali's pay per dog be denoted as \\(d\\), and Nate's pay per dog be denoted as \\(n\\).\n\n2. Denali walks \\(16\\) dogs and Nate walks \\(12\\) dogs initially.\n\n3. Under the new policy, Denali and Nate may be reassigned dogs in groups of \\(x\\) dogs.\n\n4. We need to find \\(x\\) such that the ratio of Denali's pay to Nate's pay would remain the same if Denali walked \\(4x\\) more dogs and Nate stayed with his current number of dogs or if \\(x\\) of Nate's dogs were reassigned to Denali.\n\nFirst, let's set up the initial ratios:\n\n\\[\n\\frac{16d}{12n}\n\\]\n\nNext, let's set up the new scenarios:\n\n1. If Denali walked \\(4x\\) more dogs and Nate stayed with \\(12\\) dogs:\nDenali's new total number of dogs = \\(16 + 4x\\)\nNate's total number of dogs = \\(12\\)\n\nThe new ratio would be:\n\\[\n\\frac{(16 + 4x)d}{12n}\n\\]\n\n2. If \\(x\\) of Nate's dogs were reassigned to Denali:\nDenali's new total number of dogs = \\(16 + x\\)\nNate's new total number of dogs = \\(12 - x\\)\n\nThe new ratio would be:\n\\[\n\\frac{(16 + x)d}{(12 - x)n}\n\\]\n\nSince the ratios are the same in both scenarios, we can set up the following equation:\n\n\\[\n\\frac{(16 + 4x)d}{12n} = \\frac{(16 + x)d}{(12 - x)n}\n\\]\n\nWe can cancel out \\(d\\) and \\(n\\) from both sides since they are common factors (assuming \\(d \\neq 0\\) and \\(n \\neq 0\\)):\n\n\\[\n\\frac{16 + 4x}{12} = \\frac{16 + x}{12 - x}\n\\]\n\nCross multiply to solve for \\(x\\):\n\n\\[\n(16 + 4x)(12 - x) = 12(16 + x)\n\\]\n\nExpand both sides:\n\n\\[\n(16 \\cdot 12) + (16 \\cdot -x) + (4x \\cdot 12) + (4x \\cdot -x) = 12 \\cdot 16 + 12 \\cdot x\n\\]\n\n\\[\n192 - 16x + 48x - 4x^2 = 192 + 12x\n\\]\n\nCombine like terms:\n\n\\[\n192 + 32x - 4x^2 = 192 + 12x\n\\]\n\nSubtract 192 from both sides:\n\n\\[\n32x - 4x^2 = 12x\n\\]\n\nSubtract 12x from both sides:\n\n\\[\n32x - 12x - 4x^2 = 0\n\\]\n\n\\[\n20x - 4x^2 = 0\n\\]\n\nFactor out \\(4x\\):\n\n\\[\n4x(5 - x) = 0\n\\]\n\nSet each factor to zero:\n\n\\[\n4x = 0 \\quad \\text{or} \\quad 5 - x = 0\n\\]\n\nSolve for \\(x\\):\n\n\\[\nx = 0 \\quad \\text{or} \\quad x = 5\n\\]\n\nSince we are given that \\(x \\neq 0\\), the solution is:\n\n\\[\nx = 5\n\\]\n\nThe answer is \\(\\boxed{5}\\).",
+  "ground_truth": "5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "latency_seconds": 75.17235207557678
+}

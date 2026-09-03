@@ -1,0 +1,24 @@
+{
+  "sample_id": 225,
+  "dataset": "gsm8k",
+  "question": "Andrew plans a road trip from New Jersey to Rochester. It takes 6 days to travel by bus and half as many days to travel by car from New Jersey to Rochester. How many days will he travel if he plans to go to Rochester by bus and return from Rochester by car?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Andrew plans to travel from New Jersey to Rochester by bus, which takes 6 days.\n2. He plans to return from Rochester to New Jersey by car, which takes half as many days as traveling by bus.\n\nFirst, we need to determine how many days it takes to travel by car:\n- Time by bus = 6 days\n- Time by car = 6 days / 2 = 3 days\n\nNow, we need to calculate the total travel time for Andrew's trip:\n- Time to travel to Rochester by bus = 6 days\n- Time to return to New Jersey by car = 3 days\n\nTotal travel time = 6 days + 3 days = 9 days\n\nThe answer is \\boxed{9}.",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.561156988143921,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 435,
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "predicted_answer": "To find the domain of the function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$, we need to find all the values of $x$ that make the function defined.\n\nThe function is defined as long as the denominator $\\sqrt{x^2-5x+6}$ is not equal to zero (because we cannot divide by zero) and the expression inside the square root is non-negative (because we cannot take the square root of a negative number).\n\nThe denominator equals zero when $x^2-5x+6=0$. To find the values of $x$ that satisfy this equation, we can factor the quadratic:\n\n$x^2 - 5x + 6 = (x-2)(x-3)$\n\nSetting each factor equal to zero gives us $x = 2$ and $x = 3$. So, the denominator is zero when $x = 2$ and $x = 3$, and these values must be excluded from the domain.\n\nThe expression inside the square root must be non-negative. We have $x^2 - 5x + 6 \\ge 0$. We can factor this as we did before:\n\n$(x-2)(x-3) \\ge 0$\n\nThe roots of the quadratic are $x = 2$ and $x = 3$. We can test the intervals determined by these roots to find where the inequality holds:\n\n- For $x < 2$, both factors $(x-2)$ and $(x-3)$ are negative, so their product is positive. Therefore, the inequality holds for $x < 2$.\n- For $2 < x < 3$, the factor $(x-2)$ is positive, while $(x-3)$ is negative, so their product is negative. Therefore, the inequality does not hold for $2 < x < 3$.\n- For $x > 3$, both factors $(x-2)$ and $(x-3)$ are positive, so their product is positive. Therefore, the inequality holds for $x > 3$.\n\nCombining these results, the domain of the function is all real numbers except for the interval between $2$ and $3$. In interval notation, the domain is:\n\n\\boxed{(-\\infty, 2) \\cup (3, \\infty)}\n\nNote that we exclude the points $x = 2$ and $x = 3$ because the function is not defined at these points.",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-\\infty, 2) \\cup (3, \\infty)",
+    "(-\\infty, 2] \\cup [3, \\infty)"
+  ],
+  "latency_seconds": 55.78997755050659
+}

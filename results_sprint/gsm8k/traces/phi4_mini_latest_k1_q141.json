@@ -1,0 +1,24 @@
+{
+  "sample_id": 141,
+  "dataset": "gsm8k",
+  "question": "There are 700 bees in a hive. There are twice as many worker bees as baby bees, and there are twice as many babies as queens.  How many worker bees are there?",
+  "ground_truth": "400",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of baby bees as \\( b \\), the number of worker bees as \\( w \\), and the number of queens as \\( q \\).\n\nFrom the problem, we have the following relationships:\n1. \\( w = 2b \\) (twice as many worker bees as baby bees)\n2. \\( b = 2q \\) (twice as many baby bees as queens)\n3. The total number of bees is 700: \\( w + b + q = 700 \\)\n\nFirst, let's express everything in terms of \\( q \\):\n\nFrom \\( b = 2q \\), we have:\n\\[ b = 2q \\]\n\nFrom \\( w = 2b \\), substituting \\( b = 2q \\):\n\\[ w = 2(2q) = 4q \\]\n\nNow we substitute \\( w \\) and \\( b \\) in terms of \\( q \\) into the total number of bees equation:\n\\[ w + b + q = 700 \\]\n\\[ 4q + 2q + q = 700 \\]\n\\[ 7q = 700 \\]\n\nSolving for \\( q \\):\n\\[ q = \\frac{700}{7} = 100 \\]\n\nNow we can find the number of worker bees \\( w \\):\n\\[ w = 4q = 4 \\times 100 = 400 \\]\n\nSo, the number of worker bees is \\( \\boxed{400} \\).",
+  "boxed_answers": [
+    "400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.569175481796265,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "400",
+    "ground_truth_clean": "400"
+  },
+  "error": null
+}

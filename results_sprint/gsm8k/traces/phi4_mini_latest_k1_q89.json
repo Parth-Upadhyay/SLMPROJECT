@@ -1,0 +1,24 @@
+{
+  "sample_id": 89,
+  "dataset": "gsm8k",
+  "question": "Christina is planning a birthday party and needs .75 gift bags per invited guest, because 1/4 of attendees don't show up. She invited 16 friends. Gift bags are $2 each. How much will she spend?",
+  "ground_truth": "24",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the expected number of guests who will attend.\n2. Calculate the total number of gift bags needed.\n3. Compute the total cost of the gift bags.\n\nLet's go through each step:\n\n**Step 1: Determine the expected number of guests who will attend.**\n\nChristina invited 16 friends. Since 1/4 of the attendees don't show up, 3/4 of them will attend.\n\nExpected number of guests attending = 16 * (3/4) = 16 * 0.75 = 12 guests\n\n**Step 2: Calculate the total number of gift bags needed.**\n\nChristina needs 0.75 gift bags per invited guest.\n\nTotal number of gift bags needed = 12 guests * 0.75 gift bags/guest = 9 gift bags\n\n**Step 3: Compute the total cost of the gift bags.**\n\nEach gift bag costs $2.\n\nTotal cost = 9 gift bags * $2/gift bag = $18\n\nThe final answer is \\boxed{18}.",
+  "boxed_answers": [
+    "18"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.196232080459595,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "18",
+    "ground_truth_clean": "24"
+  },
+  "error": null
+}

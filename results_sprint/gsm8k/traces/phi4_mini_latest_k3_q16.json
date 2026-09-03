@@ -1,0 +1,26 @@
+{
+  "sample_id": 16,
+  "dataset": "gsm8k",
+  "question": "Two trains leave San Rafael at the same time. They begin traveling westward, both traveling for 80 miles. The next day, they travel northwards, covering 150 miles. What's the distance covered by each train in the two days?",
+  "ground_truth": "230",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total distance covered by each train in the two days, we will add the distances traveled westward and northward for both days.\n\nFor each day, the distances traveled are:\n- Westward distance: 80 miles\n- Northward distance: 150 miles\n\nTotal distance covered each day:\n\\[ \\text{Total distance per day} = 80 \\text{ miles (westward)} + 150 \\text{ miles (northward)} = 230 \\text{ miles} \\]\n\nSince there are two days, we calculate the total distance for both days combined:\n\\[ \\text{Total distance for both days} = 230 \\text{ miles/day} \\times 2 \\text{ days} = 460 \\text{ miles} \\]\n\nSo, each train covers a total distance of 460 miles over the two days.\n\nThe answer is \\boxed{460}.",
+  "boxed_answers": [
+    "230 \\text{ miles}",
+    "460",
+    "460 \\text{ miles}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 36.99849462509155,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "460",
+    "ground_truth_clean": "230"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 424,
+  "dataset": "math500",
+  "question": "The value of $y$ varies inversely as $\\sqrt x$ and when $x=24$, $y=15$. What is $x$ when $y=3$?",
+  "ground_truth": "600",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to solve for x in the equation y = k / sqrt(x), where k is a constant.\nStep 1: Substitute the values x = 24 and y = 15 into the equation: 15 = k / sqrt(24)\nStep 2: Multiply both sides by sqrt(24): 15 * sqrt(24) = k\nStep 3: Simplify sqrt(24) = sqrt(4 * 6) = 2 * sqrt(6)\nStep 4: Substitute the simplified value back into the equation: 15 * 2 * sqrt(6) = k\nStep 5: Simplify the equation: k = 30 * sqrt(6)\nStep 6: Substitute the value of k back into the original equation: y = (30 * sqrt(6)) / sqrt(x)\nStep 7: Substitute the value y = 3 into the equation: 3 = (30 * sqrt(6)) / sqrt(x)\nStep 8: Multiply both sides by sqrt(x): 3 * sqrt(x) = 30 * sqrt(6)\nStep 9: Divide both sides by 3: sqrt(x) = 10 * sqrt(6)\nStep 10: Square both sides: x = (10 * sqrt(6))^2\nStep 11: Simplify the equation: x = 100 * 6 = 600\n\nThe answer is \\boxed{600}",
+  "boxed_answers": [
+    "600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.596180200576782,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "600",
+    "predicted_normalized": "600",
+    "gt_normalized": "600"
+  },
+  "error": null
+}

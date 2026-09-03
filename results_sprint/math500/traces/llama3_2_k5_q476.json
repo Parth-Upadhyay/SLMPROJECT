@@ -1,0 +1,29 @@
+{
+  "sample_id": 476,
+  "dataset": "math500",
+  "question": "Jim and Martha are standing together at the corner of a rectangular field. Jim walks diagonally across the field. Martha gets to the same location by walking along its length and width. The field is 300 feet wide and 400 feet long. How many feet less than Martha does Jim walk?",
+  "ground_truth": "200",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find the distance Jim walks by using the Pythagorean theorem, and then compare it to the distance Martha walks.\n\nStep 1: The field is 300 feet wide and 400 feet long. We can use the Pythagorean theorem to find the length of the diagonal (Jim's path):\n\nc^2 = a^2 + b^2\nStep 2: c^2 = 300^2 + 400^2 = 90000 + 160000 = 250000\nStep 3: c = sqrt(250000) = 500\n\nThis means Jim walks a total distance of 500 feet.\n\nStep 4: Martha walks along the length and width of the field. Since the field is 300 feet wide and 400 feet long, Martha walks a total distance of 300 + 400 = 700 feet.\n\nStep 5: To find the difference in distance, we subtract Jim's distance from Martha's distance:\n\nDifference = Martha's distance - Jim's distance\nDifference = 700 - 500\nDifference = 200\n\nThe answer is \\boxed{200}.",
+  "boxed_answers": [
+    "-200",
+    "200",
+    "200",
+    "200",
+    "221.34"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 46.43225860595703,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "200",
+    "predicted_normalized": "200",
+    "gt_normalized": "200"
+  },
+  "error": null
+}

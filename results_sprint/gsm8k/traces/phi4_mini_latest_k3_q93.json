@@ -1,0 +1,25 @@
+{
+  "sample_id": 93,
+  "dataset": "gsm8k",
+  "question": "Lee used to be able to run the 400-meter hurdles two seconds faster than Gerald would run the 400-meter hurdles.  But Gerald changed his diet, which improved his speed by 10%.  If Lee runs the 400-meter hurdles in 38 seconds, how fast can Gerald, with his improved diet, run the 400-meter hurdles, in seconds?",
+  "ground_truth": "36",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the original time it took for Gerald to run 400 meters as G seconds. According to the given information, Lee was able to run the 400-meter hurdles two seconds faster than Gerald. This means Lee's time was G - 2 seconds.\n\nWe know that Lee runs the 400-meter hurdles in 38 seconds. Therefore, we have:\n\nG - 2 = 38\n\nSolving for G, we get:\n\nG = 38 + 2\nG = 40 seconds\n\nThis is Gerald's original time before changing his diet. Now, Gerald improved his speed by 10%, which means his time to run 400 meters is reduced by 10%. To find the new time, we calculate 90% of Gerald's original time (since 100% - 10% = 90%).\n\nLet's calculate Gerald's improved time:\n\nImproved time = 90% of G\nImproved time = 0.9 * G\nImproved time = 0.9 * 40\nImproved time = 36 seconds\n\nSo, with his improved diet, Gerald can run the 400-meter hurdles in \\boxed{36} seconds.",
+  "boxed_answers": [
+    "36",
+    "36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.414507150650024,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "36",
+    "ground_truth_clean": "36"
+  },
+  "error": null
+}

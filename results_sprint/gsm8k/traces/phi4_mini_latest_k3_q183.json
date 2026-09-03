@@ -1,0 +1,26 @@
+{
+  "sample_id": 183,
+  "dataset": "gsm8k",
+  "question": "Two track teams are competing against each other in a 4 by 400 meter relay; a race where each competing team has four members that each run 400 meters, or one lap, around a standard track.  One of the two teams is very well-rounded and each of their members will run their 400 meter leg in precisely 55 seconds.  The other team is less well-rounded; their first runner will run their 400 meter leg in 60 seconds then each subsequent runner will be 3 seconds faster than the previous runner.  Using this information, how many seconds will the faster team win by?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's start by calculating the total time taken by the well-rounded team. Since there are 4 members, and each runs in 55 seconds:\n\nTotal time for the well-rounded team = 4 members * 55 seconds/member = 220 seconds\n\nNow, let's calculate the total time taken by the less well-rounded team:\n\n- First runner: 60 seconds\n- Second runner: 60 seconds - 3 seconds = 57 seconds\n- Third runner: 57 seconds - 3 seconds = 54 seconds\n- Fourth runner: 54 seconds - 3 seconds = 51 seconds\n\nTotal time for the less well-rounded team = 60 + 57 + 54 + 51 = 222 seconds\n\nNow, let's find out by how many seconds the faster team wins:\n\nTime difference = Total time for the less well-rounded team - Total time for the well-rounded team\nTime difference = 222 seconds - 220 seconds = 2 seconds\n\nThe well-rounded team wins by \\boxed{2} seconds.",
+  "boxed_answers": [
+    "-2",
+    "2",
+    "2"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 40.42867374420166,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

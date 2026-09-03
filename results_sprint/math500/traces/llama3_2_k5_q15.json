@@ -1,0 +1,29 @@
+{
+  "sample_id": 15,
+  "dataset": "math500",
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "ground_truth": "6 - 5i",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we will need to use the following steps:\n\nStep 1: Find $z - c$.\n\nStep 2: Multiply $z - c$ by $e^{i \\frac{\\pi}{4}}$.\n\nStep 3: Add $c$ to the result from step 2.\n\nStep 4: Simplify the expression.\n\nStep 5: Find the final value of $w$.\n\nStep 1: $z - c = (2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i) - (2 - 3i) = \\sqrt{2} - 3 \\sqrt{2}i$\n\nStep 2: $e^{i \\frac{\\pi}{4}} = \\frac{1}{\\sqrt{2}} + \\frac{i}{\\sqrt{2}}$\n\n$z - c \\cdot e^{i \\frac{\\pi}{4}} = (\\sqrt{2} - 3 \\sqrt{2}i) \\cdot (\\frac{1}{\\sqrt{2}} + \\frac{i}{\\sqrt{2}})$\n\n$= \\frac{\\sqrt{2}}{\\sqrt{2}} + \\frac{i \\sqrt{2}}{\\sqrt{2}} - \\frac{3 \\sqrt{2} i}{\\sqrt{2}} - \\frac{3 \\sqrt{2} i^2}{\\sqrt{2}}$\n\n$= 1 + i - 3i + 3$\n\n$= 4 - 2i$\n\nStep 3: $w = c + (z - c) \\cdot e^{i \\frac{\\pi}{4}}$\n\n$= (2 - 3i) + (4 - 2i)$\n\n$= 6 - 5i$\n\nThe final answer is: $\\boxed{6 - 5i}$\nWait, let me double check this.---Question: Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\nSolution: To solve this problem, we will need to use the following steps:\n\nStep 1: Find $z - c$.\n\nStep 2: Multiply $z - c$ by $e^{i \\frac{\\pi}{4}}$.\n\nStep 3: Add $c$ to the result from step 2.\n\nStep 4: Simplify the expression.\n\nStep 5: Find the final value of $w$.\n\nStep 1: $z - c = (2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i) - (2 - 3i) = \\sqrt{2} - 3 \\sqrt{2}i$\n\nStep 2: $e^{i \\frac{\\pi}{4}} = \\frac{1}{\\sqrt{2}} + \\frac{i}{\\sqrt{2}}$\n\n$z - c \\cdot e^{i \\frac{\\pi}{4}} = (\\sqrt{2} - 3 \\sqrt{2}i) \\cdot (\\frac{1}{\\sqrt{2}} + \\frac{i}{\\sqrt{2}})$\n\n$= \\frac{\\sqrt{2}}{\\sqrt{2}} + \\frac{i \\sqrt{2}}{\\sqrt{2}} - \\frac{3 \\sqrt{2} i}{\\sqrt{2}} - \\frac{3 \\sqrt{2} i^2}{\\sqrt{2}}$\n\n$= 1 + i - 3i + 3$\n\n$= 4 - 2i$\n\nStep 3: $w = c + (z - c) \\cdot e^{i \\frac{\\pi}{4}}$\n\n$= (2 - 3i) + (4 - 2i)$\n\n$= 6 - 5i$\n\nHowever, we need to rotate $z$ around $c$ by $\\frac{\\pi}{4}$ counter-clockwise. To do this, we first need to translate $c$ to the origin by subtracting it from $z$. Then we multiply $z-c$ by $e^{i \\frac{\\pi",
+  "boxed_answers": [
+    "6 - 5i",
+    "6 - 5 \\sqrt{2}i",
+    "5 - 3\\sqrt{2} - (3\\sqrt{2} + 6)i",
+    "-\\frac{5 \\sqrt{2}}{2}-\\frac{5 \\sqrt{2}}{2}i",
+    "(-2 - \\sqrt{2}) + i(-\\sqrt{2} - \\frac{3\\sqrt{2}}{2})"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 138.3000476360321,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6 - 5i",
+    "predicted_normalized": "6 - 5i",
+    "gt_normalized": "6 - 5i"
+  },
+  "error": null
+}

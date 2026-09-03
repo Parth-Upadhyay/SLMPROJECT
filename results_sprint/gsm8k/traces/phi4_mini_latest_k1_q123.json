@@ -1,0 +1,24 @@
+{
+  "sample_id": 123,
+  "dataset": "gsm8k",
+  "question": "Rosie can run 10 miles per hour for 3 hours. After that, she runs 5 miles per hour. How many miles can she run in 7 hours?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to break it down into two parts: the distance Rosie runs at 10 miles per hour for 3 hours, and the distance she runs at 5 miles per hour for the remaining time.\n\nFirst, let's calculate the distance Rosie runs at 10 miles per hour for 3 hours:\n\\[ \\text{Distance}_1 = \\text{Speed}_1 \\times \\text{Time}_1 \\]\n\\[ \\text{Distance}_1 = 10 \\, \\text{miles per hour} \\times 3 \\, \\text{hours} \\]\n\\[ \\text{Distance}_1 = 30 \\, \\text{miles} \\]\n\nNext, we need to determine how much time Rosie has left to run at 5 miles per hour. She runs for a total of 7 hours, and she has already run for 3 hours:\n\\[ \\text{Remaining time} = 7 \\, \\text{hours} - 3 \\, \\text{hours} \\]\n\\[ \\text{Remaining time} = 4 \\, \\text{hours} \\]\n\nNow, let's calculate the distance Rosie runs at 5 miles per hour for the remaining 4 hours:\n\\[ \\text{Distance}_2 = \\text{Speed}_2 \\times \\text{Time}_2 \\]\n\\[ \\text{Distance}_2 = 5 \\, \\text{miles per hour} \\times 4 \\, \\text{hours} \\]\n\\[ \\text{Distance}_2 = 20 \\, \\text{miles} \\]\n\nFinally, we add the two distances together to find the total distance Rosie runs in 7 hours:\n\\[ \\text{Total distance} = \\text{Distance}_1 + \\text{Distance}_2 \\]\n\\[ \\text{Total distance} = 30 \\, \\text{miles} + 20 \\, \\text{miles} \\]\n\\[ \\text{Total distance} = 50 \\, \\text{miles} \\]\n\nThe answer is \\boxed{50}.",
+  "boxed_answers": [
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.94672465324402,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

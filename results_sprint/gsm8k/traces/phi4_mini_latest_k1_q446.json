@@ -1,0 +1,24 @@
+{
+  "sample_id": 446,
+  "dataset": "gsm8k",
+  "question": "Rozanne is making eggnog for her family. She uses 4 dozen eggs that were in cases and another 2 eggs that were loose in the cupboard. She puts out trays that each hold 5 glasses of eggnog. If each glass needs 5 eggs, how many trays can Rozanne put out?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of eggs Rozanne has.\n2. Determine how many glasses of eggnog can be made with the total number of eggs.\n3. Calculate how many trays can be filled with the glasses of eggnog.\n\nLet's go through these steps one by one.\n\n**Step 1: Calculate the total number of eggs.**\n\nRozanne uses 4 dozen eggs and 2 loose eggs.\n\n- 1 dozen = 12 eggs\n- 4 dozen = 4 * 12 = 48 eggs\n- Adding the 2 loose eggs: 48 + 2 = 50 eggs\n\nSo, Rozanne has a total of 50 eggs.\n\n**Step 2: Determine how many glasses of eggnog can be made.**\n\nEach glass of eggnog requires 5 eggs.\n\n- Total number of glasses = Total number of eggs / Number of eggs per glass\n- Total number of glasses = 50 / 5 = 10 glasses\n\n**Step 3: Calculate how many trays can be filled.**\n\nEach tray holds 5 glasses of eggnog.\n\n- Number of trays = Total number of glasses / Number of glasses per tray\n- Number of trays = 10 / 5 = 2 trays\n\nSo, Rozanne can put out \\boxed{2} trays of eggnog.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.909011125564575,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

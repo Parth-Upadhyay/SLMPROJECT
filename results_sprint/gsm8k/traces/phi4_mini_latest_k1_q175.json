@@ -1,0 +1,24 @@
+{
+  "sample_id": 175,
+  "dataset": "gsm8k",
+  "question": "Juan and his brother Carlos are selling lemonade. For each gallon they make it costs $3 for lemons and $2 for sugar. They sell each glass for $0.50 and get 20 glasses per gallon. If they made $25 in profit, how much did they spend on lemons?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\n1. **Determine the total revenue from selling lemonade:**\n   - Each gallon produces 20 glasses.\n   - Each glass sells for $0.50.\n   - Total revenue per gallon = 20 glasses/gallon * $0.50/glass = $10/gallon.\n\n2. **Determine the total cost per gallon:**\n   - Cost for lemons per gallon = $3.\n   - Cost for sugar per gallon = $2.\n   - Total cost per gallon = $3 + $2 = $5/gallon.\n\n3. **Determine the profit per gallon:**\n   - Profit per gallon = Total revenue per gallon - Total cost per gallon.\n   - Profit per gallon = $10 - $5 = $5/gallon.\n\n4. **Determine the total profit:**\n   - Total profit = $25.\n\n5. **Determine the total number of gallons sold:**\n   - Total gallons sold = Total profit / Profit per gallon.\n   - Total gallons sold = $25 / $5/gallon = 5 gallons.\n\n6. **Determine the total cost for lemons:**\n   - Total cost for lemons = Cost for lemons per gallon * Total gallons sold.\n   - Total cost for lemons = $3/gallon * 5 gallons = $15.\n\nTherefore, Juan and Carlos spent \\boxed{15} dollars on lemons.",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.464157581329346,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 162,
+  "dataset": "math500",
+  "question": "What is the probability that a randomly selected integer in the set $$\\{1,2,3,\\ldots,100\\}$$  is divisible by 2 and not divisible by 3? Express your answer as a common fraction.",
+  "ground_truth": "\\dfrac{17}{50}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the number of integers in the set {1, 2, 3, ..., 100} that are divisible by 2 and not divisible by 3.\n\nStep 1: First, let's find the number of integers in the set that are divisible by 2. Since every second integer is divisible by 2, we can divide the total number of integers (100) by 2 to get the number of integers divisible by 2.\n\nNumber of integers divisible by 2 = 100 / 2 = 50\n\nStep 2: Next, let's find the number of integers in the set that are divisible by both 2 and 3. These are the multiples of 6. We can divide the total number of integers (100) by 6 to get the number of integers divisible by 6.\n\nNumber of integers divisible by 6 = 100 / 6 = 16 (round down to 16, since we can't have a fraction of an integer)\n\nStep 3: Now, we need to subtract the number of integers divisible by 6 from the number of integers divisible by 2 to get the number of integers that are divisible by 2 but not by 3.\n\nNumber of integers divisible by 2 but not 3 = 50 - 16 = 34\n\nStep 4: Finally, we can find the probability by dividing the number of integers divisible by 2 but not 3 by the total number of integers in the set.\n\nProbability = 34 / 100 = 17 / 50\n\nThe answer is \\boxed{17/50}.",
+  "boxed_answers": [
+    "17/50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.436624765396118,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "17/50",
+    "predicted_normalized": "17/50",
+    "gt_normalized": "\\dfrac{17}{50}"
+  },
+  "error": null
+}

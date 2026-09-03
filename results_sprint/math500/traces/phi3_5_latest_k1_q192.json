@@ -1,0 +1,25 @@
+{
+  "sample_id": 192,
+  "dataset": "math500",
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "ground_truth": "30",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the length of median $\\overline{QM}$, we first need to understand what a median is. In a triangle, a median is a line segment joining a vertex to the midpoint of the opposite side. Here, $\\overline{QM}$ is the median from vertex Q to the midpoint of $\\overline{PR}$.\n\nStep 1: Find the length of the half of PR.\nSince PR = 32, half of PR = 32/2 = 16.\n\nStep 2: Use Apollonius's theorem to find the length of the median.\nApollonius's theorem states that in any triangle, the sum of the squares of the lengths of any two medians is equal to one-half the sum of the squares of the lengths of the three sides, plus three times the square of the length of the third median.\n\nSo, $QM^2 = \\frac{1}{2}(PQ^2 + QR^2) + \\frac{3}{4}PR^2$\n\nStep 3: Substitute the given lengths into the equation.\n$QM^2 = \\frac{1}{2}(34^2 + 34^2) + \\frac{3}{4}*32^2$\n$QM^2 = \\frac{1}{2}(2116 + 2116) + 819.2$\n$QM^2 = 2116 + 819.2$\n$QM^2 = 2935.2$\n\nStep 4: Take the square root of both sides to solve for QM.\n$QM = \\sqrt{2935.2}$\n\nThe answer is \\boxed{\\sqrt{2935.2}}\n\nNote: The decimal form of the square root can be approximated as 54.2 (rounded to one decimal place). However, the exact answer is given in radical form as above.",
+  "boxed_answers": [
+    "\\sqrt{2935.2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.83916687965393,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{2935.2}",
+    "predicted_normalized": "\\sqrt{2935.2}",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

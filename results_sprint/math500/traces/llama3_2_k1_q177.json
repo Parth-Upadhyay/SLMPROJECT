@@ -1,0 +1,25 @@
+{
+  "sample_id": 177,
+  "dataset": "math500",
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the measure of the smallest angle in triangle PQS.\nStep 1: Since the circles are tangent to each other and to the sides of the triangle, we can see that PQ = QR = RS = SP = 2.\nStep 2: By the properties of isosceles triangles, we know that the base angles of an isosceles triangle are congruent.\nStep 3: Since triangle PQS is isosceles, we know that angle PQS and angle PSQ are congruent.\nStep 4: We also know that the sum of the angles in a triangle is 180 degrees.\nStep 5: Let's call the measure of angle PQS and angle PSQ x.\nStep 6: We can set up the equation: x + x + angle PQS = 180\nStep 7: Since angle PQS is the smallest angle, we know that it is the base angle of the isosceles triangle.\nStep 8: The base angles of an isosceles triangle are congruent, so angle PQS = angle PSQ.\nStep 9: We can simplify the equation to: 2x + angle PQS = 180\nStep 10: Since angle PQS is the smallest angle, we know that it is the base angle of the isosceles triangle.\nStep 11: The base angles of an isosceles triangle are congruent, so angle PQS = angle PSQ.\nStep 12: We can simplify the equation to: 2x + x = 180\nStep 13: Combine like terms: 3x = 180\nStep 14: Divide both sides by 3: x = 60\n\nThe answer is \\boxed{60}.",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.60745358467102,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

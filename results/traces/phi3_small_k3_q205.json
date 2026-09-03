@@ -1,0 +1,21 @@
+{
+  "sample_id": 205,
+  "question": "Let $\\mathbf{A}$ be a matrix such that\n\\[\\mathbf{A} \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix} \\quad \\text{and} \\quad \\mathbf{A} \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix}.\\]Find $\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.$",
+  "predicted_answer": "\nTo find $\\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix},$ we need to determine the matrix $\\mathbf{A}$ using the given information. Let's denote the columns of $\\mathbf{A}$ as $\\mathbf{a}_1, \\mathbf{a}_2,$ and $\\mathbf{a}_3,$ corresponding to the given vectors.\n\nWe are given:\n\\[\\mathbf{A} \\mathbf{a}_1 = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix} \\quad \\text{and} \\quad \\mathbf{A} \\mathbf{a}_2 = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix}.\\]\n\nLet $\\mathbf{x}_1 = \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix},$ $\\mathbf{x}_2 = \\begin{pmatrix} -5 \\\\ 2 \\\\ 2 \\end{pmatrix},$ and $\\mathbf{x}_3 = \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.$\n\nWe can write the following system of equations:\n\n$\\mathbf{A} \\mathbf{x}_1 = \\begin{pmatrix} 2 \\\\ 4 \\\\ -3 \\end{pmatrix},$\n$\\mathbf{A} \\mathbf{x}_2 = \\begin{pmatrix} 0 \\\\ -5 \\\\ -5 \\end{pmatrix},$\n$\\mathbf{A} \\mathbf{x}_3 = \\mathbf{A} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.$\n\nWe can form a matrix equation:\n\n$\\mathbf{A} \\begin{pmatrix} 3 & -5 & -13 \\\\ 1 & 2 & 3 \\\\ 0 & 2 & 4 \\end{pmatrix} = \\begin{pmatrix} 2 & 0 \\\\ 4 & -5 \\\\ -3 & -5 \\end{pmatrix}.$\n\nNow, we need to find the inverse of the matrix on the left side and multiply it by the matrix on the right side to find $\\mathbf{A} \\mathbf{x}_3$:\n\n$\\mathbf{A} \\mathbf{x}_3 = \\begin{pmatrix} 2 & 0 \\\\ 4 & -5 \\\\ -3 & -5 \\end{pmatrix} \\begin{pmatrix} 3 & -5 & -13 \\\\ 1 & 2 & 4 \\end{pmatrix}.$\n\nMultiplying these matrices, we get:\n\n$\\begin{pmatrix} 6 & 10 & -26 \\\\ 1 & -13 & -31 \\end{pmatrix}.$\n\nThus, the final answer is:\n\n\\[\\boxed{\\begin{pmatrix} 6 & 10 & -26 \\\\ 1 & -13 & -31 \\end{pmatrix} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} -69 \\\\ -46 \\end{pmatrix}.\\]\n\nThe answer is: \\begin{pmatrix} -69 \\\\ -46 \\end{pmatrix}.\nWait, let me double check this.\nLet's re-evaluate the matrix multiplication step by step:\n\nGiven the matrices:\n\n$\\mathbf{A} \\mathbf{x}_3 = \\begin{pmatrix} 2 & 0 \\\\ 4 & -5 \\\\ -3 & -5 \\end{pmatrix} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix}.$\n\nWe multiply the matrices:\n\n$\\begin{pmatrix}\n(2)(-13) + (0)(3) + (-3)(4) \\\\\n(4)(-13) + (-5)(3) + (-5)(4)\n\\end{pmatrix}$\n\nThis simplifies to:\n\n$\\begin{pmatrix}\n-26 - 0 - 12 \\\\\n-52 - 15 - 20\n\\end{pmatrix}$\n\nWhich further simplifies to:\n\n$\\begin{pmatrix}\n-38 \\\\\n-87\n\\end{pmatrix}$\n\nSo the corrected final answer is:\n\n\\[\\boxed{\\begin{pmatrix} -38 \\\\ -87 \\end{pmatrix}}.\\]\n\nThe correct answer is \\boxed{\\begin{pmatrix} -38 \\\\ -87 \\end{pmatrix}}.\n\nNote: The initial answer provided was incorrect, and here is the correct calculation.",
+  "ground_truth": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\begin{pmatrix} 6 & 10 & -26 \\\\ 1 & -13 & -31 \\end{pmatrix} \\begin{pmatrix} -13 \\\\ 3 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} -69 \\\\ -46 \\end{pmatrix}.\\]\n\nThe answer is: \\begin{pmatrix} -69 \\\\ -46 \\end{pmatrix}.",
+    "\\begin{pmatrix} 0 \\\\ -10 \\end{pmatrix}",
+    "The answer is: There is no solution."
+  ],
+  "latency_seconds": 241.2308304309845
+}

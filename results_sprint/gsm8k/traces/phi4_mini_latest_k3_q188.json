@@ -1,0 +1,25 @@
+{
+  "sample_id": 188,
+  "dataset": "gsm8k",
+  "question": "A trader buys some bags of wheat from a farmer at a rate of $20 per bag. If it costs $2 to transport each bag from the farm to the warehouse, and the trader made a total profit of $400 after selling all the bags at a rate of $30 each, how many bags did he sell?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of bags bought by the trader as \\( x \\).\n\nThe trader buys each bag at $20 and it costs $2 to transport each bag, so the total cost per bag is \\( 20 + 2 = $22 \\).\n\nThe trader sells each bag at $30, so the profit per bag is \\( 30 - 22 = $8 \\).\n\nThe total profit after selling all the bags is $400. Since the profit per bag is $8, we can set up the following equation to find the number of bags sold:\n\n\\[ 8x = 400 \\]\n\nNow we solve for \\( x \\):\n\nStep 1: Divide both sides by 8:\n\n\\[ x = \\frac{400}{8} \\]\n\nStep 2: Calculate the result:\n\n\\[ x = 50 \\]\n\nSo, the trader sold \\(\\boxed{50}\\) bags of wheat.",
+  "boxed_answers": [
+    "50",
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.029690742492676,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

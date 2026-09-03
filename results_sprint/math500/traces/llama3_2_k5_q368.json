@@ -1,0 +1,26 @@
+{
+  "sample_id": 368,
+  "dataset": "math500",
+  "question": "Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?",
+  "ground_truth": "31",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?\n\nSolution: Let the third side be x. By the Triangle Inequality, we have x + 8 > 8, x + 8 < 8 + x, and 8 + x > 8.\n\nStep 1: Simplifying these inequalities, we get x > 0, x < 16, and x > 0.\n\nStep 2: Since the length of the third side must be a whole number, we need to find the largest whole number less than 16.\n\nStep 3: The largest possible value for x is 15.\n\nStep 4: Now we can calculate the greatest possible perimeter: 8 + 8 + 15 = 31.\n\nThe answer is \\boxed{31}.",
+  "boxed_answers": [
+    "31",
+    "15+8+8=31"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.58355712890625,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "31",
+    "predicted_normalized": "31",
+    "gt_normalized": "31"
+  },
+  "error": null
+}

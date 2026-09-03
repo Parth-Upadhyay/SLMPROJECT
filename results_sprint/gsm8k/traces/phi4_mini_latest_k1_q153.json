@@ -1,0 +1,24 @@
+{
+  "sample_id": 153,
+  "dataset": "gsm8k",
+  "question": "Dave bought a large pack of french fries and ate fourteen before a hungry seagull stole the pack out of his hand. When the seagull landed, he gobbled down half the amount of french fries that Dave ate. Then three pigeons bullied him away from the food, and each pigeon ate three fries. Later, a raccoon stole two thirds of the remaining fries. Ants carried off a final french fry, leaving five behind. How many french fries were in the pack when Dave bought it?",
+  "ground_truth": "48",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the total number of french fries in the pack as \\( F \\).\n\nDave ate 14 fries, so there were \\( F - 14 \\) fries left.\n\nThe seagull ate half the amount Dave ate, which is \\( \\frac{14}{2} = 7 \\) fries. So there were \\( F - 14 - 7 = F - 21 \\) fries left.\n\nThree pigeons ate 3 fries each, so they ate a total of \\( 3 \\times 3 = 9 \\) fries. Now there were \\( F - 21 - 9 = F - 30 \\) fries left.\n\nA raccoon stole two-thirds of the remaining fries, leaving one-third. So, \\( \\frac{1}{3} \\) of the fries were left after the raccoon stole its share. We can write this as \\( \\frac{1}{3} \\times (F - 30) \\).\n\nFinally, ants carried off one fry, leaving five fries. So we have:\n\n\\[ \\frac{1}{3} \\times (F - 30) - 1 = 5 \\]\n\nNow we solve for \\( F \\):\n\n\\[ \\frac{1}{3} \\times (F - 30) = 5 + 1 \\]\n\\[ \\frac{1}{3} \\times (F - 30) = 6 \\]\n\\[ F - 30 = 6 \\times 3 \\]\n\\[ F - 30 = 18 \\]\n\\[ F = 18 + 30 \\]\n\\[ F = 48 \\]\n\nSo, there were 48 french fries in the pack when Dave bought it.\n\nThe answer is \\boxed{48}.",
+  "boxed_answers": [
+    "48"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.046342849731445,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "48",
+    "ground_truth_clean": "48"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 147,
+  "dataset": "gsm8k",
+  "question": "Debra is monitoring a beehive to see how many bees come and go in a day. She sees 30 bees leave the hive in the first 6 hours, and then she sees 1/2 that many bees return in the next 6 hours. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours. Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours. How many bees did Debra see return to the hive in the last 6 hours of the day?",
+  "ground_truth": "75",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Debra sees 30 bees leave the hive in the first 6 hours.\n2. In the next 6 hours, 1/2 as many bees return as left. So, 1/2 * 30 = 15 bees return.\n3. In the following 6 hours, two times as many bees as initially left (30) leave the hive. So, 2 * 30 = 60 bees leave.\n4. Every bee that left before that hadn't already returned returns to the hive in the next 6 hours. This means all 60 bees that left in the third step return.\n\nTherefore, Debra sees 60 bees return to the hive in the last 6 hours of the day.\n\nThe answer is \\boxed{60}.",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.365159034729004,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "ground_truth_clean": "75"
+  },
+  "error": null
+}

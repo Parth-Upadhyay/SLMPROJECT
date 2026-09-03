@@ -1,0 +1,29 @@
+{
+  "sample_id": 276,
+  "dataset": "math500",
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "ground_truth": "11",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Solution: Let's assume that $\\sqrt{120-\\sqrt{x}}$ is an integer, say $n$.\nStep 1: Square both sides to eliminate the outer square root: $120 - \\sqrt{x} = n^2$\nStep 2: Isolate the inner square root: $\\sqrt{x} = 120 - n^2$\nStep 3: Square both sides again to eliminate the inner square root: $x = (120 - n^2)^2$\n\nFor $x$ to be a real number, the expression $(120 - n^2)^2$ must be non-negative.\n\nStep 4: Expand the expression: $x = 14400 - 240n^2 + n^4$\n\nSince $x$ is non-negative, the expression $14400 - 240n^2 + n^4$ must be greater than or equal to zero.\n\nStep 5: Rearrange the expression to form a quadratic equation in terms of $n^2$: $n^4 - 240n^2 + 14400 \\geq 0$\n\nWe can factor out $n^2$ and complete the square:\n\nStep 6: $n^4 - 240n^2 + 14400 = (n^2 - 240)^2 - 14400 \\geq 0$\n\nThis expression is true for all $n^2 \\geq 240$, which means that $n^2 \\leq 240$.\n\nStep 7: Since $n$ is an integer, we have $- \\sqrt{240} \\leq n \\leq \\sqrt{240}$.\n\nStep 8: Evaluate the square roots: $- \\sqrt{240} \\approx -15.49$ and $\\sqrt{240} \\approx 15.49$\n\nStep 9: Count the number of integers in this range: $-15, -14, ..., 15$ \n\nThis range includes 31 integers.\n\nThe answer is \\boxed{31}\nWait, let me double check this.Question: For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?\n\nSolution: Let's assume that $\\sqrt{120-\\sqrt{x}}$ is an integer, say $n$.\nStep 1: Square both sides to eliminate the outer square root: $120 - \\sqrt{x} = n^2$\nStep 2: Isolate the inner square root: $\\sqrt{x} = 120 - n^2$\nStep 3: Square both sides again to eliminate the inner square root: $x = (120 - n^2)^2$\n\nFor $x$ to be a real number, the expression $(120 - n^2)^2$ must be non-negative.\n\nStep 4: Expand the expression: $x = 14400 - 240n^2 + n^4$\n\nSince $x$ is non-negative, the expression $14400 - 240n^2 + n^4$ must be greater than or equal to zero.\n\nStep 5: Rearrange the expression to form a quadratic equation in terms of $n^2$: $n^4 - 240n^2 + 14400 \\geq 0$\n\nWe can factor out $n^2$ and complete the square:\n\nStep 6: $n^4 - 240n^2 + 14400 = (n^2 - 240)^2 - 14400 \\geq 0$\n\nThis expression is true for all $n^2 \\geq 240$, which means that $n^2 \\leq 240$.\n\nStep 7: Since $n$ is an integer, we have $- \\sqrt{240} \\leq n \\leq \\sqrt{240}$.\n\nStep 8: Evaluate the square roots: $- \\sqrt{240} \\approx -15.49$ and $\\sqrt{240} \\approx 15.49$\n\nStep 9: Count the number of integers in this range: $-15, -14, ..., 15$ \n\nThis range includes all integers from -15 to 15, which is a total of 31 integers.\n\nSince we are counting all integers in the range, we have included 0, which is also a valid integer.\n\nTherefore, the correct count is 31.\n\nThe answer is \\boxed{31}",
+  "boxed_answers": [
+    "31",
+    "7",
+    "1",
+    "11",
+    "3"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 116.9962329864502,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "31",
+    "predicted_normalized": "31",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

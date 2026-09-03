@@ -1,0 +1,25 @@
+{
+  "sample_id": 12,
+  "dataset": "gsm8k",
+  "question": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it will grow 7 lemons, which he can sell for $1.5 each. It costs $3 a year to water and feed the tree. How many years will it take before he starts earning money on the lemon tree?",
+  "ground_truth": "13",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To determine how many years it will take for Carlos to start earning money on his lemon tree, we need to calculate the yearly profit and compare it to the initial cost of $90.\n\n1. First, let's calculate the yearly earnings from the lemons:\n   - The tree produces 7 lemons per year.\n   - Each lemon is sold for $1.5.\n   - Therefore, the yearly earnings from lemons are: \\( 7 \\text{ lemons/year} \\times \\$1.5/\\text{lemon} = \\$10.5/\\text{year} \\).\n\n2. Next, calculate the yearly cost of watering and feeding the tree:\n   - The tree costs $3 per year for watering and feeding.\n   - Therefore, the yearly cost is: \\$3/year.\n\n3. Calculate the yearly profit by subtracting the yearly cost from the yearly earnings:\n   - Yearly profit = Yearly earnings - Yearly cost\n   - Yearly profit = \\$10.5/year - \\$3/year = \\$7.5/year.\n\n4. Now, we need to determine how many years it will take to recover the initial cost of $90 through yearly profits:\n   - Let \\( y \\) be the number of years required.\n   - We need to solve: \\( 7.5y = 90 \\)\n   - Divide both sides by 7.5: \\( y = 90 / 7.5 = 12 \\).\n\nTherefore, it will take Carlos 12 years to recover the initial cost and start earning money on the lemon tree.\n\nThe final answer is \\boxed{12}.",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.0600152015686,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "13"
+  },
+  "error": null
+}

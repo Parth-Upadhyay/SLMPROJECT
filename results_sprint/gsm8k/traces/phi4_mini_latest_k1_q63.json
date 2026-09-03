@@ -1,0 +1,24 @@
+{
+  "sample_id": 63,
+  "dataset": "gsm8k",
+  "question": "Aleena subscribed to a streaming service that charges her $140 per month. If the streaming company charged her the initial amount for the first half of the year and then charged her 10% less money on the other half of the year, calculate the total amount she had paid for the streaming service by the end of the year.",
+  "ground_truth": "1596",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total amount Aleena paid for the streaming service over the year, taking into account the different charges for the first and second halves of the year.\n\nFirst, let's break down the charges for each half of the year:\n\n1. **First Half of the Year (6 months):**\n   - Monthly charge: $140\n   - Total for 6 months: \\( 6 \\times 140 = 840 \\) dollars\n\n2. **Second Half of the Year (6 months):**\n   - Monthly charge: 10% less than $140\n   - New monthly charge: \\( 140 \\times (1 - 0.10) = 140 \\times 0.90 = 126 \\) dollars\n   - Total for 6 months: \\( 6 \\times 126 = 756 \\) dollars\n\nNow, let's add the total amounts for both halves of the year to find the total amount Aleena paid for the streaming service by the end of the year:\n\n- Total amount paid: \\( 840 + 756 = 1596 \\) dollars\n\nThe total amount Aleena paid for the streaming service by the end of the year is \\(\\boxed{1596}\\) dollars.",
+  "boxed_answers": [
+    "1596"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.728105783462524,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1596",
+    "ground_truth_clean": "1596"
+  },
+  "error": null
+}

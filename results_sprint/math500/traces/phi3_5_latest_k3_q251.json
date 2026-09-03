@@ -1,0 +1,20 @@
+{
+  "sample_id": 251,
+  "question": "Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nNote that if the first car turns left and the second goes straight, this is considered different from the first car going straight and the second car turning left. In other words, the cars are distinguishable, but pull up to the intersection in a fixed order.",
+  "predicted_answer": "\nTo solve this, we need to consider each lane separately, as each of the six cars can choose from one of the three lanes (left, straight, or right).\n\nStep 1: Choosing the left-turn lane.\n- There are six cars and six choices, so there are 6 ways to pick a car for the left-turn lane.\n\nStep 2: Choosing the straight-going lane.\n- Now, there are five cars left, and again, five choices for the straight-going lane.\n\nStep 3: Choosing the right-turn lane.\n- Lastly, we have four cars left, and there are four choices for the right-turn lane.\n\nAs these are independent events (choosing a car for each lane), we multiply the number of ways to get the total number of ways the cars can line up:\n\nTotal ways = 6 (left-turn lane) * 5 (straight-going lane) * 4 (right-turn lane) = 120 ways\n\nThe answer is \\boxed{120}.\n",
+  "ground_truth": "540",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "120",
+    "120"
+  ],
+  "latency_seconds": 53.86035704612732
+}

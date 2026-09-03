@@ -1,0 +1,24 @@
+{
+  "sample_id": 227,
+  "dataset": "gsm8k",
+  "question": "Chad ordered a build-your-own burrito for lunch.  The base burrito is $6.50.  He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each.  He decides to upgrade his meal for an extra $3.00 which will add chips and a drink.  He has a gift card for $5.00 that he uses at check out.  How much does he still owe?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the cost of Chad's burrito step by step:\n\n1. Base burrito: $6.50\n2. Extra meat: $2.00\n3. Extra cheese: $1.00\n4. Avocado: $1.00\n5. 2 sauces: $0.25 each, so 2 * $0.25 = $0.50\n6. Upgrade (chips and drink): $3.00\n\nNow, let's add up all these costs to find the total cost before applying the gift card:\n\nTotal cost = Base burrito + Extra meat + Extra cheese + Avocado + 2 sauces + Upgrade\nTotal cost = $6.50 + $2.00 + $1.00 + $1.00 + $0.50 + $3.00\nTotal cost = $14.00\n\nChad has a gift card for $5.00, so we subtract this amount from the total cost to find out how much he still owes:\n\nAmount owed = Total cost - Gift card\nAmount owed = $14.00 - $5.00\nAmount owed = $9.00\n\nChad still owes \\boxed{9.00}.",
+  "boxed_answers": [
+    "9.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.649795293807983,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9.00",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 57,
+  "dataset": "gsm8k",
+  "question": "A wooden bridge can carry no more than 5000 pounds. A delivery truck filled with identical boxes, each weighing 15 pounds, will pass over the bridge. The combined weight of the driver and the empty truck is 3755 pounds. What is the maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit?",
+  "ground_truth": "83",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down into steps:\n\nStep 1: Determine the maximum allowable weight for the boxes alone.\nThe bridge's weight limit is 5000 pounds, and the combined weight of the driver and the empty truck is 3755 pounds. So, the maximum weight for the boxes is the bridge's weight limit minus the weight of the driver and the empty truck.\n\nMaximum weight for boxes = Bridge's weight limit - Weight of driver and empty truck\nMaximum weight for boxes = 5000 pounds - 3755 pounds\nMaximum weight for boxes = 1245 pounds\n\nStep 2: Calculate the number of boxes that can be loaded onto the truck.\nEach box weighs 15 pounds. To find out how many boxes can be loaded onto the truck without exceeding the bridge's weight limit, divide the maximum weight for boxes by the weight of one box.\n\nNumber of boxes = Maximum weight for boxes / Weight of one box\nNumber of boxes = 1245 pounds / 15 pounds per box\nNumber of boxes = 83 boxes\n\nHowever, we have to check if adding one more box would exceed the weight limit. If 83 boxes weigh exactly 1245 pounds, then adding another box would exceed the limit. To check, calculate the weight of 83 boxes plus one more box:\n\nWeight of 83 boxes + one more box = (83 * 15 pounds) + 15 pounds\nWeight of 83 boxes + one more box = 1245 pounds + 15 pounds\nWeight of 83 boxes + one more box = 1260 pounds\n\nSince 1260 pounds is less than the bridge's weight limit of 5000 pounds, 83 boxes can indeed be loaded onto the truck without exceeding the limit.\n\nThe answer is \\boxed{83}.\nWait, let me double check this.Let's verify the solution step by step once more to ensure accuracy.\n\nStep 1: Determine the maximum allowable weight for the boxes alone.\nThe bridge's weight limit is 5000 pounds, and the combined weight of the driver and the empty truck is 3755 pounds. So, the maximum weight for the boxes is the bridge's weight limit minus the weight of the driver and the empty truck.\n\nMaximum weight for boxes = 5000 pounds - 3755 pounds\nMaximum weight for boxes = 1245 pounds\n\nStep 2: Calculate the number of boxes that can be loaded onto the truck.\nEach box weighs 15 pounds. To find out how many boxes can be loaded onto the truck without exceeding the bridge's weight limit, divide the maximum weight for boxes by the weight of one box.\n\nNumber of boxes = 1245 pounds / 15 pounds per box\nNumber of boxes = 83 boxes\n\nStep 3: Check if adding one more box would exceed the weight limit.\nIf 83 boxes weigh exactly 1245 pounds, then adding another box would exceed the limit. To check, calculate the weight of 83 boxes plus one more box:\n\nWeight of 83 boxes + one more box = (83 * 15 pounds) + 15 pounds\nWeight of 83 boxes + one more box = 1245 pounds + 15 pounds\nWeight of 83 boxes + one more box = 1260 pounds\n\nSince 1260 pounds is less than the bridge's weight limit of 5000 pounds, 83 boxes can indeed be loaded onto the truck without exceeding the limit.\n\nThus, the final answer is correctly \\boxed{83}.",
+  "boxed_answers": [
+    "83",
+    "82",
+    "0"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 71.19194388389587,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "83",
+    "ground_truth_clean": "83"
+  },
+  "error": null
+}

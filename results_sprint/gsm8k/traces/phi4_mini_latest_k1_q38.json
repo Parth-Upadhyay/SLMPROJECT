@@ -1,0 +1,24 @@
+{
+  "sample_id": 38,
+  "dataset": "gsm8k",
+  "question": "John runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day and half as much the other two days he runs.  How fast does he run?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how fast John runs, we need to determine his average speed in miles per hour (mph). We'll break down the problem step by step.\n\n1. John runs 60 miles a week.\n2. He runs 3 days a week.\n3. He runs 3 hours on the first day.\n4. He runs half as much time on the other two days.\n\nFirst, let's calculate the total time he spends running each day:\n- On the first day, he runs for 3 hours.\n- On the other two days, he runs for half as much time as the first day, which is \\( \\frac{3}{2} = 1.5 \\) hours per day.\n\nNow, let's calculate the total time he spends running in a week:\n- First day: 3 hours\n- Second day: 1.5 hours\n- Third day: 1.5 hours\n\nTotal time spent running in a week:\n\\[ 3 + 1.5 + 1.5 = 6 \\text{ hours} \\]\n\nNext, we need to find his average speed. Average speed is calculated as total distance divided by total time.\n\nTotal distance = 60 miles\nTotal time = 6 hours\n\nAverage speed = Total distance / Total time\n\\[ \\text{Average speed} = \\frac{60 \\text{ miles}}{6 \\text{ hours}} = 10 \\text{ mph} \\]\n\nThe answer is \\boxed{10} mph.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.222686052322388,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

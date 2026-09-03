@@ -1,0 +1,26 @@
+{
+  "sample_id": 192,
+  "dataset": "math500",
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "ground_truth": "30",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can use the Apollonius' Theorem to solve this problem. The theorem states that for a triangle ABC, if M is the midpoint of BC, then $AB^2 + AC^2 = 2(AM^2 + BM^2)$.\n\nIn our case, we have $PQ = QR = 34$ and $PR = 32$. We want to find the length of median QM.\n\nLet's denote the length of QM as x. By the Apollonius' Theorem, we have:\n\n$PQ^2 + PR^2 = 2(QM^2 + QR^2)$\n$34^2 + 32^2 = 2(x^2 + 34^2)$\n\nExpanding and simplifying the equation, we get:\n\n$1156 + 1024 = 2x^2 + 2284$\n$2180 = 2x^2 + 2284$\n\nSubtracting 2284 from both sides gives us:\n\n$-104 = 2x^2$\n\nDividing both sides by 2 gives us:\n\n$-52 = x^2$\n\nTaking the square root of both sides, we get:\n\n$x = \\sqrt{-52}$\nSince the length of a median cannot be negative, we take the positive square root.\n\nx = \\sqrt{52}\nx = \\sqrt{4*13}\nx = 2\\sqrt{13}\n\nThe answer is \\boxed{2\\sqrt{13}}",
+  "boxed_answers": [
+    "2\\sqrt{13}",
+    "2\\sqrt{33}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.729575157165527,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2\\sqrt{13}",
+    "predicted_normalized": "2\\sqrt{13}",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

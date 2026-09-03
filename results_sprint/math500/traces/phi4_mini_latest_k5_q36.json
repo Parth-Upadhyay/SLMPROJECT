@@ -1,0 +1,23 @@
+{
+  "sample_id": 36,
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "predicted_answer": "To solve the equation \\((x - 3)^3 + (x - 7)^3 = (2x - 10)^3\\), let's denote:\n\n\\[ a = x - 3 \\]\n\\[ b = x - 7 \\]\n\\[ c = 2x - 10 \\]\n\nThus, the equation becomes:\n\\[ a^3 + b^3 = c^3 \\]\n\nWe know from the identity for the sum of cubes that:\n\\[ a^3 + b^3 = (a + b)(a^2 - ab + b^2) \\]\n\nGiven:\n\\[ a + b = (x - 3) + (x - 7) = 2x - 10 \\]\n\\[ c = 2x - 10 \\]\n\nThus, \\( a + b = c \\).\n\nSo the equation simplifies to:\n\\[ a^3 + b^3 = c^3 \\]\n\\[ (a + b)(a^2 - ab + b^2) = c^3 \\]\n\nSince \\( a + b = c \\):\n\\[ c(a^2 - ab + b^2) = c^3 \\]\n\nDivide both sides by \\( c \\) (assuming \\( c \\neq 0 \\)):\n\\[ a^2 - ab + b^2 = c^2 \\]\n\nSubstitute back the values of \\( a \\), \\( b \\), and \\( c \\):\n\\[ (x - 3)^2 - (x - 3)(x - 7) + (x - 7)^2 = (2x - 10)^2 \\]\n\nSimplify each term:\n\\[ (x - 3)^2 = x^2 - 6x + 9 \\]\n\\[ (x - 7)^2 = x^2 - 14x + 49 \\]\n\\[ (x - 3)(x - 7) = x^2 - 10x + 21 \\]\n\nThus, the left side becomes:\n\\[ x^2 - 6x + 9 + x^2 - 14x + 49 - (x^2 - 10x + 21) \\]\n\nCombine like terms:\n\\[ x^2 - 6x + 9 + x^2 - 14x + 49 - x^2 + 10x - 21 \\]\n\\[ = x^2 - 6x - 14x + 10x + 9 + 49 - 21 \\]\n\\[ = x^2 - 10x + 37 \\]\n\nThe right side simplifies to:\n\\[ (2x - 10)^2 = 4x^2 - 40x + 100 \\]\n\nSet the simplified left side equal to the simplified right side:\n\\[ x^2 - 10x + 37 = 4x^2 - 40x + 100 \\]\n\nRearrange to form a standard quadratic equation:\n\\[ 0 = 4x^2 - 40x + 100 - x^2 + 10x - 37 \\]\n\\[ 0 = 3x^2 - 30x + 63 \\]\n\nDivide by 3 to simplify:\n\\[ 0 = x^2 - 10x + 21 \\]\n\nSolve for \\( x \\) using the quadratic formula:\n\\[ x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\]\nwhere \\( a = 1 \\), \\( b = -10 \\), and \\( c = 21 \\).\n\n\\[ x = \\frac{10 \\pm \\sqrt{(-10)^2 - 4 \\cdot 1 \\cdot 21}}{2 \\cdot 1} \\]\n\\[ x = \\frac{10 \\pm \\sqrt{100 - 84}}{2} \\]\n\\[ x = \\frac{10 \\pm \\sqrt{16}}{2} \\]\n\\[ x = \\frac{10 \\pm 4}{2} \\]\n\nThus:\n\\[ x = \\frac{10 + 4}{2} = 7 \\]\n\\[ x = \\frac{10 - 4}{2} = 3 \\]\n\nTherefore, the roots of the equation are \\( x = 7 \\) and \\( x = 3 \\).\n\nThe final answers are:\n\\[\n\\boxed{3} \\quad \\text{and} \\quad \\boxed{7}\n\\]",
+  "ground_truth": "3, 5, 7",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "7",
+    "\\frac{10 - \\sqrt{37}}{2}",
+    "x = 3 \\text{ and } x = 7",
+    "3, 7",
+    "5"
+  ],
+  "latency_seconds": 230.3662624359131
+}

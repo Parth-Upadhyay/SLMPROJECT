@@ -1,0 +1,24 @@
+{
+  "sample_id": 119,
+  "dataset": "gsm8k",
+  "question": "Adrien's total salary was 30 percent higher than Lylah's. Four years later, his salary had increased, and he was earning 40% more than what he was making four years ago. If Adrien's and Lylah's salary increased simultaneously, and Adrien earned $40000 four years ago, calculate the total salary the two were receiving four years later?",
+  "ground_truth": "95200",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to find Lylah's salary four years ago. We know Adrien's salary was 30% higher than Lylah's at that time. Let's denote Lylah's salary four years ago as L.\n\nAdrien's salary four years ago = L + 30% of L\nAdrien's salary four years ago = L + 0.30L\nAdrien's salary four years ago = 1.30L\n\nWe are given that Adrien's salary four years ago was $40,000. So we can set up the equation:\n\n1.30L = $40,000\n\nNow we solve for L:\n\nL = $40,000 / 1.30\nL = $30,769.23 (approximately)\n\nNow we need to find Adrien's salary four years later. We know his salary increased by 40% from what it was four years ago.\n\nAdrien's salary four years later = Adrien's salary four years ago + 40% of Adrien's salary four years ago\nAdrien's salary four years later = $40,000 + 0.40 * $40,000\nAdrien's salary four years later = $40,000 + $16,000\nAdrien's salary four years later = $56,000\n\nNow we need to find Lylah's salary four years later. Since both salaries increased simultaneously, we need to find the percentage increase for Lylah's salary. We know Adrien's salary was 30% higher than Lylah's four years ago, and now it's 40% higher than what Adrien was earning four years ago. We need to find the percentage increase for Lylah's salary that would result in her salary being 40% higher than Adrien's salary four years ago.\n\nLet's denote Lylah's salary four years later as L'.\n\nWe know that L' is 40% higher than Adrien's salary four years ago, which was $40,000. So:\n\nL' = $40,000 + 0.40 * $40,000\nL' = $40,000 + $16,000\nL' = $56,000\n\nSince Lylah's salary increased simultaneously with Adrien's, we can assume that the percentage increase for Lylah's salary is the same as Adrien's. Therefore, Lylah's salary four years later is also $56,000.\n\nNow we can find the total salary the two were receiving four years later by adding Adrien's and Lylah's salaries:\n\nTotal salary four years later = Adrien's salary four years later + Lylah's salary four years later\nTotal salary four years later = $56,000 + $56,000\nTotal salary four years later = $112,000\n\nThe total salary the two were receiving four years later is \\boxed{$112,000}.",
+  "boxed_answers": [
+    "$112,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 34.45924496650696,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "112000",
+    "ground_truth_clean": "95200"
+  },
+  "error": null
+}

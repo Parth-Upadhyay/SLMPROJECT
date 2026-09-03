@@ -1,0 +1,25 @@
+{
+  "sample_id": 168,
+  "dataset": "math500",
+  "question": "There is a total of 70 squares of three sizes whose vertices are points on this rectangular $3\\times n$ grid of points. What is the value of $n$?\n\n[asy]\n\nunitsize(0.4 inch);\n\ndot((0,0),linewidth(9bp));\ndot((1,0),linewidth(9bp));\ndot((2,0),linewidth(9bp));\ndot((0,1),linewidth(9bp));\ndot((0,2),linewidth(9bp));\ndot((1,1),linewidth(9bp));\ndot((2,1),linewidth(9bp));\ndot((1,2),linewidth(9bp));\ndot((2,2),linewidth(9bp));\n\nfilldraw((2.95,-0.05)--(3.05,-0.05)--(3.05,0.05)--(2.95,0.05)--cycle,black);\nfilldraw((2.45,-0.05)--(2.55,-0.05)--(2.55,0.05)--(2.45,0.05)--cycle,black);\nfilldraw((3.45,-0.05)--(3.55,-0.05)--(3.55,0.05)--(3.45,0.05)--cycle,black);\n\nfilldraw((2.95,0.95)--(3.05,0.95)--(3.05,1.05)--(2.95,1.05)--cycle,black);\nfilldraw((2.45,0.95)--(2.55,0.95)--(2.55,1.05)--(2.45,1.05)--cycle,black);\nfilldraw((3.45,0.95)--(3.55,0.95)--(3.55,1.05)--(3.45,1.05)--cycle,black);\n\nfilldraw((2.95,1.95)--(3.05,1.95)--(3.05,2.05)--(2.95,2.05)--cycle,black);\nfilldraw((2.45,1.95)--(2.55,1.95)--(2.55,2.05)--(2.45,2.05)--cycle,black);\nfilldraw((3.45,1.95)--(3.55,1.95)--(3.55,2.05)--(3.45,2.05)--cycle,black);\n\ndot((4,0),linewidth(9bp));\ndot((5,0),linewidth(9bp));\ndot((4,1),linewidth(9bp));\ndot((5,1),linewidth(9bp));\ndot((4,2),linewidth(9bp));\ndot((5,2),linewidth(9bp));\n\n[/asy]",
+  "ground_truth": "19",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: There is a total of 70 squares of three sizes whose vertices are points on this rectangular $3\\times n$ grid of points. What is the value of $n$?\n\nSolution: We can count the number of squares of each size.\nStep 1: There are 3 rows of squares of size $1\\times1$, for a total of 3 squares.\nStep 2: There are 6 rows of squares of size $2\\times2$, for a total of 6 squares.\nStep 3: There are 6 rows of squares of size $3\\times3$, for a total of 6 squares.\nStep 4: The total number of squares is 3 + 6 + 6 = 15.\nStep 5: Since there are 70 squares in total, we can set up the equation 3 + 6 + 6 + 6n = 70.\nStep 6: Simplifying the equation, we get 15 + 6n = 70.\nStep 7: Subtracting 15 from both sides, we get 6n = 55.\nStep 8: Dividing both sides by 6, we get n = 55/6.\n\nThe answer is \\boxed{9.17}",
+  "boxed_answers": [
+    "9.17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.306740283966064,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9.17",
+    "predicted_normalized": "9.17",
+    "gt_normalized": "19"
+  },
+  "error": null
+}

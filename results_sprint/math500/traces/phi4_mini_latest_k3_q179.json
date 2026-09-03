@@ -1,0 +1,20 @@
+{
+  "sample_id": 179,
+  "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+  "predicted_answer": "To find the equation of the plane containing the points \\((0, -1, -1)\\), \\((-4, 4, 4)\\), and \\((4, 5, 1)\\), we follow these steps:\n\n1. **Find two vectors in the plane.**\n\nUsing the points given, we can find two vectors in the plane:\n\\[\n\\vec{v_1} = (-4, 4, 4) - (0, -1, -1) = (-4, 5, 5)\n\\]\n\\[\n\\vec{v_2} = (4, 5, 1) - (0, -1, -1) = (4, 6, 2)\n\\]\n\n2. **Find the normal vector to the plane by taking the cross product of \\(\\vec{v_1}\\) and \\(\\vec{v_2}\\).**\n\n\\[\n\\vec{n} = \\vec{v_1} \\times \\vec{v_2}\n\\]\n\nCalculating the cross product:\n\\[\n\\vec{n} = \\begin{vmatrix}\n\\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\\n-4 & 5 & 5 \\\\\n4 & 6 & 2\n\\end{vmatrix} = \\mathbf{i}(5 \\cdot 2 - 5 \\cdot 6) - \\mathbf{j}(-4 \\cdot 2 - 5 \\cdot 4) + \\mathbf{k}(-4 \\cdot 6 - 5 \\cdot 4)\n\\]\n\\[\n= \\mathbf{i}(10 - 30) - \\mathbf{j}(-8 - 20) + \\mathbf{k}(-24 - 20)\n\\]\n\\[\n= \\mathbf{i}(-20) - \\mathbf{j}(-28) + \\mathbf{k}(-44)\n\\]\n\\[\n= -20\\mathbf{i} + 28\\mathbf{j} - 44\\mathbf{k}\n\\]\n\nSo, the normal vector \\(\\vec{n}\\) is \\((-20, 28, -44)\\).\n\n3. **Form the equation of the plane using the normal vector and one of the given points.**\n\nThe general equation of a plane is:\n\\[\nA(x - x_0) + B(y - y_0) + C(z - z_0) = 0\n\\]\n\nUsing point \\((0, -1, -1)\\) and the normal vector components:\n\\[\n-20(x - 0) + 28(y + 1) - 44(z + 1) = 0\n\\]\n\\[\n-20x + 28y + 28 - 44z - 44 = 0\n\\]\n\\[\n-20x + 28y - 44z - 16 = 0\n\\]\n\n4. **Simplify the coefficients to ensure \\(|A| > 0\\) and \\(\\gcd(|A|,|B|,|C|,|D|) = 1\\).**\n\nThe current coefficients are \\(-20\\), \\(28\\), \\(-44\\), and \\(-16\\). We must find the greatest common divisor (gcd) of their absolute values, which is 4.\n\nDividing through by 4:\n\\[\n-5x + 7y - 11z - 4 = 0\n\\]\n\nTherefore, the equation of the plane is:\n\\[\n-5x + 7y - 11z - 4 = 0\n\\]\n\nMultiplying by -1 to make \\(A > 0\\):\n\\[\n5x - 7y + 11z + 4 = 0\n\\]\n\nFinal boxed answer:\n\\[\n\\boxed{5x - 7y + 11z + 4 = 0}\n\\]",
+  "ground_truth": "5x - 7y + 11z + 4 = 0",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5x - 7y + 11z + 4 = 0",
+    "5x - 7y + 11z + 4 = 0"
+  ],
+  "latency_seconds": 85.00553679466248
+}

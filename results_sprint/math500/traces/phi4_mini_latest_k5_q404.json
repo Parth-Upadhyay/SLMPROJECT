@@ -1,0 +1,20 @@
+{
+  "sample_id": 404,
+  "question": "Roslyn has ten boxes. Five of the boxes contain pencils, four of the boxes contain pens, and two of the boxes contain both pens and pencils. How many boxes contain neither pens nor pencils?",
+  "predicted_answer": "To solve this problem, we can use the principle of inclusion and exclusion to determine how many boxes contain neither pens nor pencils.\n\nLet's denote:\n- P as the set of boxes containing pencils.\n- Q as the set of boxes containing pens.\n- \\( |P| = 5 \\) (the number of boxes with pencils)\n- \\( |Q| = 4 \\) (the number of boxes with pens)\n- \\( |P \\cap Q| = 2 \\) (the number of boxes containing both pens and pencils)\n\nWe want to find the number of boxes that contain neither pens nor pencils, which is the total number of boxes minus the number of boxes containing either pens or pencils (or both).\n\nFirst, we calculate the total number of boxes containing either pens or pencils (or both), using the principle of inclusion and exclusion:\n\n\\[\n|P \\cup Q| = |P| + |Q| - |P \\cap Q|\n\\]\n\nSubstitute the given values:\n\n\\[\n|P \\cup Q| = 5 + 4 - 2 = 7\n\\]\n\nSo, there are 7 boxes that contain either pens or pencils (or both).\n\nNow, we find the number of boxes that contain neither pens nor pencils by subtracting this number from the total number of boxes:\n\n\\[\n\\text{Number of boxes with neither pens nor pencils} = 10 - |P \\cup Q| = 10 - 7 = 3\n\\]\n\nThe answer is \\(\\boxed{3}\\).",
+  "ground_truth": "3",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "latency_seconds": 32.461241722106934
+}

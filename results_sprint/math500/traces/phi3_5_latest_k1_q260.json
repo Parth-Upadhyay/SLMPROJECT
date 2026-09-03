@@ -1,0 +1,25 @@
+{
+  "sample_id": 260,
+  "dataset": "math500",
+  "question": "Let $A = (1,-11,2),$ $B = (3,-4,1),$ and $C = (-2,1,-1).$  Compute $\\angle ABC,$ in degrees.",
+  "ground_truth": "120^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the angle between vectors $\\vec{AB}$ and $\\vec{BC}$, we first need to find these vectors.\n\nStep 1: Find $\\vec{AB}$ and $\\vec{BC}$\n\n$\\vec{AB} = B - A = (3 - 1, -4 - (-11), 1 - 2) = (2, 7, -1)$\n\n$\\vec{BC} = C - B = (-2 - 3, 1 - (-4), -1 - 1) = (-5, 5, -2)$\n\nStep 2: Compute the dot product of $\\vec{AB}$ and $\\vec{BC}$\n\n$\\vec{AB} \\cdot \\vec{BC} = (2)(-5) + (7)(5) + (-1)(-2) = -10 + 35 + 2 = 27$\n\nStep 3: Find the magnitudes of $\\vec{AB}$ and $\\vec{BC}$\n\n$|\\vec{AB}| = \\sqrt{(2)^2 + (7)^2 + (-1)^2} = \\sqrt{4 + 49 + 1} = \\sqrt{54}$\n\n$|\\vec{BC}| = \\sqrt{(-5)^2 + (5)^2 + (-2)^2} = \\sqrt{25 + 25 + 4} = \\sqrt{54}$\n\nStep 4: Use the dot product formula to find the cosine of the angle\n\n$\\cos(\\angle ABC) = \\frac{\\vec{AB} \\cdot \\vec{BC}}{|\\vec{AB}| |\\vec{BC}|} = \\frac{27}{\\sqrt{54} \\sqrt{54}} = \\frac{27}{54} = 0.5$\n\nStep 5: Find the angle in degrees\n\n$\\angle ABC = \\cos^{-1}(0.5) = 60$ degrees\n\nThe answer is \\boxed{60}\n\nThe answer is: 60",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.263545036315918,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 88,
+  "dataset": "gsm8k",
+  "question": "Marilyn's first record sold 10 times as many copies as Harald's. If they sold 88,000 copies combined, how many copies did Harald sell?",
+  "ground_truth": "8000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of copies Harald sold as \\( h \\). According to the problem, Marilyn's first record sold 10 times as many copies as Harald's, which means Marilyn sold \\( 10h \\) copies.\n\nThe total number of copies sold by both is given as 88,000. We can write the equation as follows:\n\n\\[ h + 10h = 88,000 \\]\n\nCombine the terms on the left side:\n\n\\[ 11h = 88,000 \\]\n\nTo find the number of copies Harald sold, we need to solve for \\( h \\):\n\n\\[ h = \\frac{88,000}{11} \\]\n\nPerform the division:\n\n\\[ h = 8,000 \\]\n\nTherefore, Harald sold \\(\\boxed{8000}\\) copies.",
+  "boxed_answers": [
+    "8000",
+    "8,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.163061380386353,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8000",
+    "ground_truth_clean": "8000"
+  },
+  "error": null
+}

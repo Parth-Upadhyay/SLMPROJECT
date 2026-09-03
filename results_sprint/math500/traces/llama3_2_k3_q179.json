@@ -1,0 +1,26 @@
+{
+  "sample_id": 179,
+  "dataset": "math500",
+  "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+  "ground_truth": "5x - 7y + 11z + 4 = 0",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the equation of the plane containing the three points, we need to find the normal vector to the plane. We can do this by finding the vectors from one point to the other two points.\n\nLet's call the three points A = (0, -1, -1), B = (-4, 4, 4), and C = (4, 5, 1). We can find the vectors AB and AC as follows:\n\nAB = B - A = (-4 - 0, 4 - (-1), 4 - (-1)) = (-4, 5, 5)\nAC = C - A = (4 - 0, 5 - (-1), 1 - (-1)) = (4, 6, 2)\n\nNow we need to find the normal vector to the plane, which is perpendicular to both AB and AC. We can do this by taking the cross product of AB and AC.\n\nAB \u00d7 AC = |i  j  k|\n|-4 5 5|\n|4 6 2|\n\n= i(10 - 30) - j(-8 - 20) + k(-24 - 20)\n= i(-20) - j(-28) + k(-44)\n= (-20, 28, -44)\n\nNow that we have the normal vector, we can write the equation of the plane. The equation of a plane is given by Ax + By + Cz + D = 0, where (A, B, C) is the normal vector to the plane.\n\nIn our case, A = -20, B = 28, and C = -44. We can plug in any of the three points to find the value of D.\n\nLet's use point A = (0, -1, -1). Plugging in the values, we get:\n\n-20(0) + 28(-1) - 44(-1) + D = 0\n-28 + 44 + D = 0\n16 + D = 0\nD = -16\n\nSo, the equation of the plane is:\n\n-20x + 28y - 44z - 16 = 0\n\nTo make the coefficients of A, B, and C have the same sign, we can multiply the entire equation by -1:\n\n20x - 28y + 44z + 16 = 0\n\nThe answer is \\boxed{20x - 28y + 44z + 16 = 0}.",
+  "boxed_answers": [
+    "20x - 28y + 44z + 16 = 0",
+    "11x_1 - 5x_3 + 0 = 0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 59.233081579208374,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "20x - 28y + 44z + 16 = 0",
+    "predicted_normalized": "20x - 28y + 44z + 16 = 0",
+    "gt_normalized": "5x - 7y + 11z + 4 = 0"
+  },
+  "error": null
+}

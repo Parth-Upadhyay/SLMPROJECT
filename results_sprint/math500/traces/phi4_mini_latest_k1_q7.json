@@ -1,0 +1,25 @@
+{
+  "sample_id": 7,
+  "dataset": "math500",
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "ground_truth": "90^\\circ",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the angle between the two lines given by the equations \\(2x = 3y = -z\\) and \\(6x = -y = -4z\\), we first need to express these lines in vector form.\n\n**Step 1: Express the first line in vector form.**\n\nGiven:\n\\[2x = 3y = -z\\]\n\nLet \\(k\\) be a parameter. Then we can write:\n\\[x = \\frac{k}{2}\\]\n\\[y = \\frac{k}{3}\\]\n\\[z = -k\\]\n\nSo, the direction vector for the first line is:\n\\[\\mathbf{d_1} = \\left( \\frac{1}{2}, \\frac{1}{3}, -1 \\right)\\]\n\n**Step 2: Express the second line in vector form.**\n\nGiven:\n\\[6x = -y = -4z\\]\n\nLet \\(m\\) be a parameter. Then we can write:\n\\[x = \\frac{m}{6}\\]\n\\[y = -m\\]\n\\[z = -\\frac{m}{4}\\]\n\nSo, the direction vector for the second line is:\n\\[\\mathbf{d_2} = \\left( \\frac{1}{6}, -1, -\\frac{1}{4} \\right)\\]\n\n**Step 3: Find the angle between the two direction vectors.**\n\nThe angle \\(\\theta\\) between two vectors \\(\\mathbf{d_1}\\) and \\(\\mathbf{d_2}\\) can be found using the dot product formula:\n\\[\\cos \\theta = \\frac{\\mathbf{d_1} \\cdot \\mathbf{d_2}}{\\|\\mathbf{d_1}\\| \\|\\mathbf{d_2}\\|}\\]\n\nFirst, compute the dot product \\(\\mathbf{d_1} \\cdot \\mathbf{d_2}\\):\n\\[\n\\mathbf{d_1} \\cdot \\mathbf{d_2} = \\left( \\frac{1}{2} \\right) \\left( \\frac{1}{6} \\right) + \\left( \\frac{1}{3} \\right) (-1) + (-1) \\left( -\\frac{1}{4} \\right)\n= \\frac{1}{12} - \\frac{1}{3} + \\frac{1}{4}\n= \\frac{1}{12} - \\frac{4}{12} + \\frac{3}{12}\n= \\frac{1 - 4 + 3}{12}\n= \\frac{0}{12}\n= 0\n\\]\n\nSince the dot product is zero, the vectors are orthogonal, and thus the angle between them is \\(90^\\circ\\).\n\nTherefore, the angle between the two lines is \\(\\boxed{90^\\circ}\\).",
+  "boxed_answers": [
+    "90^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 27.726526975631714,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "90^\\circ",
+    "predicted_normalized": "90",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

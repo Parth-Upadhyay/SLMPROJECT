@@ -1,0 +1,29 @@
+{
+  "sample_id": 115,
+  "dataset": "math500",
+  "question": "Determine the number of ways to arrange the letters of the word ELLIPSE.",
+  "ground_truth": "1260",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Determine the number of ways to arrange the letters of the word ELLIPSE.\n\nSolution: This is a permutation problem with repeated letters. We need to divide the total number of arrangements by the factorials of the repeated letters.\n\nStep 1: Count the total number of letters: 7\nStep 2: Count the number of repeated letters:\n- E appears 3 times\n- L appears 2 times\n- P appears 2 times\n- S appears 2 times\n\nStep 3: Apply the formula for permutations with repeated elements: n! / (k1! * k2! * ... * km!)\nwhere n is the total number of elements, and k1, k2, ..., km are the counts of each repeated element.\n\nStep 4: n! / (k1! * k2! * ... * km!)\n= 7! / (3! * 2! * 2! * 2!)\n= (7 * 6 * 5 * 4 * 3 * 2 * 1) / ((3 * 2 * 1) * (2 * 1) * (2 * 1) * (2 * 1))\n= (7 * 6 * 5 * 4) / (2 * 2 * 2 * 2)\n= 840 / 16\n= 420 / 4\n= 105\n\nThe answer is \\boxed{105}\nWait, let me double check this.To double-check the solution, let's go through the steps again:",
+  "boxed_answers": [
+    "105",
+    "630",
+    "5040",
+    "840",
+    "420"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 43.9119656085968,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "105",
+    "predicted_normalized": "105",
+    "gt_normalized": "1260"
+  },
+  "error": null
+}

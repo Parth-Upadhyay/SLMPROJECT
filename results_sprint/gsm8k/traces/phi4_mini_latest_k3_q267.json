@@ -1,0 +1,25 @@
+{
+  "sample_id": 267,
+  "dataset": "gsm8k",
+  "question": "It takes 20 minutes for the oil to heat up to 300 degrees.  It then takes 40% longer for the oil to heat up to the desired temperature of 400 degrees.  After warming the oil it takes 5 minutes less time to cook than it took to warm up the oil.  How much time passes from starting the oil to having cooked chicken?",
+  "ground_truth": "91",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem into smaller steps:\n\n1. Determine the time it takes for the oil to heat up from 300 degrees to 400 degrees.\n2. Add the time it takes to cook the chicken after warming the oil.\n\n**Step 1:** It takes 20 minutes for the oil to heat up to 300 degrees. We need to find out how long it takes to heat up to 400 degrees, which takes 40% longer than it took to heat up to 300 degrees.\n\nFirst, find 40% of 20 minutes:\n\\( 0.40 \\times 20 = 8 \\) minutes.\n\nAdd this to the original 20 minutes:\n\\( 20 + 8 = 28 \\) minutes.\n\nSo, it takes 28 minutes to heat up the oil to 400 degrees.\n\n**Step 2:** After warming the oil, it takes 5 minutes less time to cook than it took to warm up the oil.\n\nTime to cook after warming: \\( 28 - 5 = 23 \\) minutes.\n\n**Total time from starting to having cooked chicken:**\nTime to heat oil (300 to 400 degrees): 28 minutes.\nTime to cook: 23 minutes.\n\nAdd these times together:\n\\( 28 + 23 = 51 \\) minutes.\n\nThe total time from starting the oil to having cooked chicken is \\(\\boxed{51}\\) minutes.",
+  "boxed_answers": [
+    "51",
+    "51"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.633504629135132,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "51",
+    "ground_truth_clean": "91"
+  },
+  "error": null
+}

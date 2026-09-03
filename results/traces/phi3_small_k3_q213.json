@@ -1,0 +1,21 @@
+{
+  "sample_id": 213,
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "predicted_answer": "\nTo solve this problem, we'll first need to understand some properties of the Fibonacci sequence. The Fibonacci sequence is defined as follows:\n\n\\[F_0 = 0, F_1 = 1\\]\n\\[F_n = F_{n-1} + F_{n-2}\\]\n\nLet's calculate the first few Fibonacci numbers to recognize a pattern:\n\n\\[F_2 = F_1 + F_0 = 1 + 0 = 1\\]\n\\[F_3 = F_2 + F_1 = 1 + 1 = 2\\]\n\\[F_4 = F_3 + F_2 = 2 + 1 = 3\\]\n\\[F_5 = F_4 + F_3 = 3 + 2 = 5\\]\n\nFrom this, we can see that each Fibonacci number is the sum of the two preceding ones, starting from 0 and 1. Now, we can write the series as:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} = \\frac{F_2}{F_1 F_3} + \\frac{F_3}{F_2 F_4} + \\frac{F_4}{F_3 F_5} + \\dots\\]\n\nSubstituting the values we calculated:\n\n\\[\\frac{1}{1 \\cdot 2} + \\frac{2}{1 \\cdot 3} + \\frac{3}{2 \\cdot 5} + \\dots\\]\n\nSimplify the terms:\n\n\\[\\frac{1}{2} + \\frac{1}{3} + \\frac{3}{10} + \\dots\\]\n\nNotice the pattern that the numerator of each term is the same as the previous term's denominator and the denominator of each term is the same as the previous term's numerator.\n\nWe can rewrite this series as a telescoping series:\n\n\\[\\frac{1}{2}(1 - \\frac{1}{2}) + \\frac{1}{3}(1 - \\frac{2}{3}) + \\frac{1}{5}(1 - \\frac{3}{5}) + \\dots\\]\n\nThis telescoping series simplifies to:\n\n\\[\\frac{1}{2} - \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{3} + \\frac{1}{5} - \\frac{1}{5} + \\dots\\]\n\nAll terms cancel out each other, leaving us with only the first term. So, the sum of the infinite series is:\n\n\\[\\boxed{\\frac{1}{2}}\\.\n\nThe answer is: \\frac{1}{2}. \n\n(Note: The original question's answer provided was \\boxed{1}, which seems incorrect given the analysis above. The correct answer should be \\boxed{\\frac{1}{2}}. Please double-check the problem statement and the logic used.)\n\n\n\nWait, let me double check this.\nUpon re-evaluating the problem, let's consider the telescoping nature of the series again:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}\\]\n\nHere's a more careful look at the series:\n\n\\[\\frac{F_2}{F_1 F_3} + \\frac{F_3}{F_2 F_4} + \\frac{F_4}{F_3 F_5} + \\dots\\]\n\nSubstituting the values of the Fibonacci sequence:\n\n\\[\\frac{1}{1 \\cdot 2} + \\frac{2}{1 \\cdot 3} + \\frac{3}{2 \\cdot 5} + \\dots\\]\n\nLet's rewrite this series to make the telescoping property more evident:\n\n\\[\\left(\\frac{1}{2} - \\frac{1}{2}\\right) + \\left(\\frac{2}{3} - \\frac{2}{3}\\right) + \\left(\\frac{3}{5} - \\frac{3}{5}\\right) + \\dots\\]\n\nIn this telescoping series, every term cancels out with the term that follows it, except for the very first term, which is:\n\n\\[\\frac{1}{2}\\]\n\nSince all other terms cancel each other out, the sum of the series is simply the first term that does not get canceled out. Therefore, the sum of the infinite series is:\n\n\\[\\boxed{\\frac{1}{2}}\\]\n\nThe answer is: \\frac{1}{2}. \n\nThe initial assessment was indeed correct, and the final answer is consistent with the analysis provided. The series does telescope to the first term, which is \\(\\frac{1}{2}\\). Thank you for your patience, and I apologize for any confusion caused earlier. The correct final answer is indeed \\(\\boxed{\\frac{1}{2}}\\).",
+  "ground_truth": "2",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1}{2}",
+    "1",
+    "\\frac{1}{4}"
+  ],
+  "latency_seconds": 193.17629218101501
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 145,
+  "question": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+  "predicted_answer": "Let's start by letting \\( z = e^{i\\theta} \\), which means \\( z \\) lies on the unit circle in the complex plane.\n\nWe are given:\n\\[\nz + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}\n\\]\n\nFirst, we rewrite \\( z + \\frac{1}{z} \\) using Euler's formula. Recall that for \\( z = e^{i\\theta} \\):\n\\[\nz = e^{i\\theta} \\quad \\text{and} \\quad \\frac{1}{z} = e^{-i\\theta}\n\\]\nThus,\n\\[\nz + \\frac{1}{z} = e^{i\\theta} + e^{-i\\theta} = 2\\cos(\\theta)\n\\]\n\nWe substitute this into the given equation:\n\\[\n2\\cos(\\theta) = \\frac{1 + \\sqrt{5}}{2}\n\\]\n\nSolving for \\(\\cos(\\theta)\\):\n\\[\n\\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4}\n\\]\n\nNext, we need to find \\( z^{85} + \\frac{1}{z^{85}} \\). Using the exponential form again,\n\\[\nz^{85} = (e^{i\\theta})^{85} = e^{i \\cdot 85\\theta}\n\\]\nand\n\\[\n\\frac{1}{z^{85}} = (e^{-i\\theta})^{85} = e^{-i \\cdot 85\\theta}\n\\]\n\nThus,\n\\[\nz^{85} + \\frac{1}{z^{85}} = e^{i \\cdot 85\\theta} + e^{-i \\cdot 85\\theta} = 2\\cos(85\\theta)\n\\]\n\nWe already know that \\(\\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4}\\). To find \\(\\cos(85\\theta)\\), we need to understand the periodicity and properties of the cosine function. However, a simpler observation is needed: since \\(\\theta\\) is such that \\(\\cos(\\theta)\\) results in a fixed value, we can use the fact that \\(85\\theta\\) will cycle through multiples of \\(2\\pi\\), maintaining the cosine value.\n\nGiven \\(\\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4}\\), we conclude:\n\\[\n\\cos(85\\theta) = \\cos(\\theta) = \\frac{1 + \\sqrt{5}}{4}\n\\]\n\nThus,\n\\[\nz^{85} + \\frac{1}{z^{85}} = 2 \\cos(85\\theta) = 2 \\cos(\\theta) = 2 \\cdot \\frac{1 + \\sqrt{5}}{4} = \\frac{1 + \\sqrt{5}}{2}\n\\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{\\frac{1 + \\sqrt{5}}{2}}\n\\]",
+  "boxed_answer": "\\frac{1 + \\sqrt{5}}{2}",
+  "ground_truth": "-2",
+  "correct": false,
+  "latency_seconds": 31.912031173706055,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

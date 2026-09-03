@@ -1,0 +1,26 @@
+{
+  "sample_id": 230,
+  "dataset": "gsm8k",
+  "question": "Mark buys a fleet of 12 cars for his company.  Each car sells for $20,000.  He pays 10% tax on the cars and then another $1000 for registration on each of them.  How much does he pay for everything?",
+  "ground_truth": "276,000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step to find out how much Mark pays for everything.\n\n1. **Calculate the total cost of the cars before tax and registration:**\n   \\[\n   \\text{Total cost before tax and registration} = 12 \\, \\text{cars} \\times \\$20{,}000 \\, \\text{per car} = \\$240{,}000\n   \\]\n\n2. **Calculate the tax Mark has to pay:**\n   \\[\n   \\text{Tax} = 10\\% \\, \\text{of} \\, \\$240{,}000 = 0.10 \\times \\$240{,}000 = \\$24{,}000\n   \\]\n\n3. **Add the tax to the original total cost:**\n   \\[\n   \\text{Total cost including tax} = \\$240{,}000 + \\$24{,}000 = \\$264{,}000\n   \\]\n\n4. **Calculate the total cost for registration:**\n   \\[\n   \\text{Total cost for registration} = 12 \\, \\text{cars} \\times \\$1{,}000 \\, \\text{per car} = \\$12{,}000\n   \\]\n\n5. **Add the cost for registration to the total cost including tax:**\n   \\[\n   \\text{Total cost including tax and registration} = \\$264{,}000 + \\$12{,}000 = \\$276{,}000\n   \\]\n\nTherefore, Mark pays a total of \\(\\boxed{276000}\\) dollars for everything.",
+  "boxed_answers": [
+    "276000",
+    "\\$276,000",
+    "276000"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 45.76517677307129,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "276000",
+    "ground_truth_clean": "276000"
+  },
+  "error": null
+}

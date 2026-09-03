@@ -1,0 +1,25 @@
+{
+  "sample_id": 192,
+  "dataset": "math500",
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "ground_truth": "30",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given a triangle PQR with PQ = QR = 34 and PR = 32. We need to find the length of median QM.\n\nStep 1: Since PQ = QR, we know that triangle PQR is an isosceles triangle. This means that the median to the base is also an altitude.\n\nStep 2: Let's draw the altitude from Q to PR, which intersects PR at point M. Since QM is a median, it divides PR into two equal parts, so PM = MR = 32/2 = 16.\n\nStep 3: Now, we can use the Pythagorean theorem to find the length of QM. We have QM^2 + PM^2 = QM^2 + 16^2 = 34^2.\n\nStep 4: Simplifying the equation, we get QM^2 = 34^2 - 16^2 = 1156 - 256 = 900.\n\nStep 5: Taking the square root of both sides, we get QM = sqrt(900) = 30.\n\nThe answer is \\boxed{30}.",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.608109712600708,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "30",
+    "predicted_normalized": "30",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

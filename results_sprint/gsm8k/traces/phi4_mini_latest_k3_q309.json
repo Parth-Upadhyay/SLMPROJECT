@@ -1,0 +1,26 @@
+{
+  "sample_id": 309,
+  "dataset": "gsm8k",
+  "question": "Helena is a mad scientist testing her latest creation, the Lots-of-Limbs Serum. The serum will make the drinker grow an extra arm every three days and an extra leg every five days. After fifteen days, how many new limbs will Helena\u2019s serum cause a person to grow if they drink it?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\n1. Determine how many new arms are grown in 15 days:\n   - The serum causes an extra arm every 3 days.\n   - In 15 days: \\( \\frac{15}{3} = 5 \\)\n   - So, 5 new arms are grown.\n\n2. Determine how many new legs are grown in 15 days:\n   - The serum causes an extra leg every 5 days.\n   - In 15 days: \\( \\frac{15}{5} = 3 \\)\n   - So, 3 new legs are grown.\n\n3. Add the number of new arms and legs to get the total number of new limbs:\n   - New limbs = New arms + New legs = 5 + 3 = 8\n\nThe answer is \\boxed{8}.",
+  "boxed_answers": [
+    "3",
+    "8",
+    "8"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 38.117958307266235,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

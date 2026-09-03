@@ -1,0 +1,25 @@
+{
+  "sample_id": 336,
+  "dataset": "gsm8k",
+  "question": "Maria buys 8 shares of a stock for $8 each. The stock price increases 50% the first year Maria holds it, then decreases 25% in the second year. What is the final value of all Maria's shares?",
+  "ground_truth": "72",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\n1. **Initial Purchase:**\n   - Maria buys 8 shares at $8 each.\n   - Initial total value: \\( 8 \\times 8 = 64 \\) dollars.\n\n2. **First Year - 50% Increase:**\n   - The price of each share increases by 50%.\n   - New price per share: \\( 8 \\times 1.5 = 12 \\) dollars.\n   - Total value after the first year: \\( 8 \\times 12 = 96 \\) dollars.\n\n3. **Second Year - 25% Decrease:**\n   - The price of each share decreases by 25%.\n   - New price per share: \\( 12 \\times 0.75 = 9 \\) dollars.\n   - Total value after the second year: \\( 8 \\times 9 = 72 \\) dollars.\n\nThe final value of all Maria's shares is \\(\\boxed{72}\\) dollars.",
+  "boxed_answers": [
+    "72",
+    "72"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.07584309577942,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "72",
+    "ground_truth_clean": "72"
+  },
+  "error": null
+}

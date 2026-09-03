@@ -1,0 +1,27 @@
+{
+  "sample_id": 338,
+  "dataset": "math500",
+  "question": "What is the base six equivalent of $999_{10}$?",
+  "ground_truth": "4343_6",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: What is the base six equivalent of $999_{10}$?\n\nSolution: To convert a number from base 10 to base 6, we repeatedly divide the number by 6 and keep track of the remainders.\n\nStep 1: $999 \u00f7 6 = 166$ remainder 3\nStep 2: $166 \u00f7 6 = 27$ remainder 4\nStep 3: $27 \u00f7 6 = 4$ remainder 3\nStep 4: $4 \u00f7 6 = 0$ remainder 4\n\nNow, read the remainders in reverse order: 3434\n\nThe answer is \\boxed{3434}",
+  "boxed_answers": [
+    "3443",
+    "3434",
+    "3434"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 19.02525520324707,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3434",
+    "predicted_normalized": "3434",
+    "gt_normalized": "4343_6"
+  },
+  "error": null
+}

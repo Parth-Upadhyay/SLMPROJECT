@@ -1,0 +1,24 @@
+{
+  "sample_id": 154,
+  "dataset": "gsm8k",
+  "question": "On Mondays, Wednesdays, and Fridays, college student Kimo has three 1-hour  classes each day.  On Tuesdays and Thursdays, he has two 2-hour classes each day.  In one semester, there are 16 weeks of school.  In one semester, how many hours does Kimo spend attending classes?",
+  "ground_truth": "272",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how many hours Kimo spends attending classes in one semester, we need to calculate the total hours for each type of day and then sum them up for the entire semester.\n\nFirst, let's calculate the hours for Mondays, Wednesdays, and Fridays:\n- Kimo has 3 classes each day, and each class is 1 hour long.\n- So, he spends 3 hours per day on these days.\n- There are 3 such days in a week.\n\nTotal hours per week for these days = 3 days * 3 hours/day = 9 hours/week\n\nNext, let's calculate the hours for Tuesdays and Thursdays:\n- Kimo has 2 classes each day, and each class is 2 hours long.\n- So, he spends 4 hours per day on these days.\n- There are 2 such days in a week.\n\nTotal hours per week for these days = 2 days * 4 hours/day = 8 hours/week\n\nNow, let's sum up the total hours per week for all days:\nTotal hours per week = 9 hours (Mon, Wed, Fri) + 8 hours (Tue, Thu) = 17 hours/week\n\nFinally, let's calculate the total hours for the entire semester:\n- There are 16 weeks in one semester.\n\nTotal hours for the semester = 17 hours/week * 16 weeks = 272 hours\n\nThe answer is \\boxed{272}.",
+  "boxed_answers": [
+    "272"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.92013692855835,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "272",
+    "ground_truth_clean": "272"
+  },
+  "error": null
+}

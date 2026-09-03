@@ -1,0 +1,24 @@
+{
+  "sample_id": 128,
+  "dataset": "gsm8k",
+  "question": "Well's mother sells watermelons, peppers, and oranges at the local store. A watermelon costs three times what each pepper costs. An orange costs 5 less than what a watermelon cost. Dillon is sent to the store to buy 4 watermelons, 20 peppers, and 10 oranges. What's the total amount of money he will spend if each pepper costs 15$?",
+  "ground_truth": "880",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Determine the cost of each item:\n   - Each pepper costs $15.\n   - A watermelon costs three times what each pepper costs: \\( 3 \\times 15 = 45 \\) dollars.\n   - An orange costs $5 less than what a watermelon costs: \\( 45 - 5 = 40 \\) dollars.\n\n2. Calculate the total cost for each type of item Dillon is buying:\n   - Watermelons: Dillon buys 4 watermelons at $45 each.\n     \\[\n     4 \\times 45 = 180 \\text{ dollars}\n     \\]\n   - Peppers: Dillon buys 20 peppers at $15 each.\n     \\[\n     20 \\times 15 = 300 \\text{ dollars}\n     \\]\n   - Oranges: Dillon buys 10 oranges at $40 each.\n     \\[\n     10 \\times 40 = 400 \\text{ dollars}\n     \\]\n\n3. Add up the total amount Dillon will spend:\n   \\[\n   180 + 300 + 400 = 880 \\text{ dollars}\n   \\]\n\nThe total amount of money Dillon will spend is \\(\\boxed{880}\\) dollars.",
+  "boxed_answers": [
+    "880"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.681158065795898,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "880",
+    "ground_truth_clean": "880"
+  },
+  "error": null
+}

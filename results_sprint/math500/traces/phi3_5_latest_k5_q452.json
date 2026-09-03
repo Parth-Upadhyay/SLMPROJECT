@@ -1,0 +1,26 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nStep 1: Let's denote the tens digit as a and the units digit as b. The original number can be expressed as 10a + b, and the reversed number as 10b + a.\n\nStep 2: According to the problem, the sum of the digits a and b is 13. This gives us the equation:\n\na + b = 13\n\nStep 3: The problem also states that the difference between the original number and the reversed number is 27. This can be expressed as:\n\n(10a + b) - (10b + a) = 27\n\nSimplifying this, we get:\n\n9a - 9b = 27\n\nDivide both sides by 9, we get:\n\na - b = 3\n\nStep 4: Now we have a system of two equations:\n\na + b = 13\na - b = 3\n\nAdding these two equations, we get:\n\n2a = 16\na = 8\n\nSubstituting a = 8 into the first equation, we get:\n\n8 + b = 13\nb = 5\n\nSo the original number is 85 and the reversed number is 58.\n\nThe sum of these two numbers is:\n\n85 + 58 = 143\n\nThe answer is \\boxed{143}.",
+  "boxed_answers": [
+    "143",
+    "143"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.54260563850403,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 210,
+  "dataset": "math500",
+  "question": "Twelve 1 by 1 squares form a rectangle, as shown. What is the total area of the shaded region? [asy]\nsize(4cm);defaultpen(linewidth(0.75));\n\n// Filled portions\nfill((0, 4)--(0, 0)--(2, 0)--cycle, gray(0.75));\nfill((0, 4)--(3, 4)--(3, 0)--cycle, gray(0.75));\n\n// grid\nint j;\nfor (j = 0; j < 4; ++j) {draw((j, 0)--(j, 4));}\nfor (j = 0; j < 5; ++j) {draw((0, j)--(3, j));}\n\n//diagonals\ndraw((0, 4)--(3, 0)); draw((0, 4)--(2, 0));\n[/asy]",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the dimensions of the rectangle.\nThe rectangle is formed by 12 1 by 1 squares, so its dimensions are 3 by 4.\n\nStep 2: Calculate the area of the rectangle.\nArea = length \u00d7 width = 3 \u00d7 4 = 12 square units.\n\nStep 3: Calculate the area of the four corner squares.\nEach corner square has an area of 1 square unit (since they are 1 by 1 squares).\n\nStep 4: Calculate the total area of the shaded region.\nThe shaded region consists of the rectangle minus the four corner squares.\nTotal shaded area = Area of rectangle - Area of corner squares\nTotal shaded area = 12 - (4 \u00d7 1) = 12 - 4 = 8 square units.\n\nThe answer is \\boxed{8}.\n\n",
+  "boxed_answers": [
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.559918880462646,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 282,
+  "dataset": "gsm8k",
+  "question": "Maddy is buying pizza for her cousin's soccer game. There are 12 team members and 3 coaches. Each team member brings 2 guests. A pizza will serve 3 people. If each pizza costs $15, how many dollars will Maddy spend?",
+  "ground_truth": "195",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the total number of people Maddy needs to serve and then calculate how many pizzas she needs to buy. Finally, we'll multiply the number of pizzas by the cost per pizza to find the total cost.\n\nStep 1: Calculate the total number of people.\n- There are 12 team members.\n- Each team member brings 2 guests: 12 team members * 2 guests = 24 guests.\n- There are 3 coaches.\n\nTotal number of people = 12 team members + 24 guests + 3 coaches = 39 people.\n\nStep 2: Determine how many pizzas are needed.\n- Each pizza serves 3 people.\n- Total number of pizzas needed = Total number of people / Number of people per pizza = 39 / 3 = 13 pizzas.\n\nStep 3: Calculate the total cost.\n- Each pizza costs $15.\n- Total cost = Number of pizzas * Cost per pizza = 13 pizzas * $15/pizza = $195.\n\nThe total amount Maddy will spend is \\boxed{195}.",
+  "boxed_answers": [
+    "195"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.208667278289795,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "195",
+    "ground_truth_clean": "195"
+  },
+  "error": null
+}

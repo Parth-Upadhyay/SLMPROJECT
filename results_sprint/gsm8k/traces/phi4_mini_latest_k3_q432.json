@@ -1,0 +1,25 @@
+{
+  "sample_id": 432,
+  "dataset": "gsm8k",
+  "question": "Prince Thaddeus slew 100 dragons with his mighty sword, while Prince Arthur, using a spear, slew three quarters as many dragons as Prince Thaddeus.  Using a rusty iron axe, Prince Walter slew twice as many dragons as Prince Arthur.  But Prince Bruce, having forgot his sword at home, slew one-fifth as many dragons as Prince Walter using a nail file.  How many Dragons has Prince Bruce slain?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step:\n\n1. Prince Thaddeus slew 100 dragons.\n   - Number of dragons slain by Thaddeus: \\( T = 100 \\)\n\n2. Prince Arthur slew three quarters as many dragons as Prince Thaddeus.\n   - Number of dragons slain by Arthur: \\( A = \\frac{3}{4} \\times T = \\frac{3}{4} \\times 100 = 75 \\)\n\n3. Prince Walter slew twice as many dragons as Prince Arthur.\n   - Number of dragons slain by Walter: \\( W = 2 \\times A = 2 \\times 75 = 150 \\)\n\n4. Prince Bruce slew one-fifth as many dragons as Prince Walter.\n   - Number of dragons slain by Bruce: \\( B = \\frac{1}{5} \\times W = \\frac{1}{5} \\times 150 = 30 \\)\n\nTherefore, the number of dragons slain by Prince Bruce is \\( B = 30 \\).\n\nThe final answer is: \\(\\boxed{30}\\)",
+  "boxed_answers": [
+    "30",
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.140000343322754,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

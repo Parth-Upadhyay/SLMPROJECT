@@ -1,0 +1,29 @@
+{
+  "sample_id": 429,
+  "dataset": "math500",
+  "question": "Let $a$ and $b$ be positive real numbers such that $ab^2 = 5.$  Find the minimum value of $a^4 + b^8.$",
+  "ground_truth": "50",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: We are given the equation $ab^2 = 5$ and we need to find the minimum value of $a^4 + b^8.$\n\nStep 2: To approach this problem, we can use the AM-GM inequality, which states that for any non-negative real numbers $x$ and $y,$\n\n$$\\frac{x+y}{2} \\geq \\sqrt{xy}.$$\n\nStep 3: We can rewrite the given equation as $a = \\frac{5}{b^2}.$\n\nStep 4: Substituting this into the expression $a^4 + b^8,$ we get\n\n$$a^4 + b^8 = \\left(\\frac{5}{b^2}\\right)^4 + b^8 = \\frac{625}{b^{8}} + b^8.$$\n\nStep 5: Applying AM-GM to this expression, we have\n\n$$\\frac{a^4 + b^8}{2} \\geq \\sqrt{a^4b^8} = a^2b^4.$$\n\nStep 6: Using the fact that $ab^2 = 5,$ we can substitute to get\n\n$$\\frac{a^4 + b^8}{2} \\geq \\sqrt{(ab^2)^2} = 5.$$\n\nStep 7: Therefore, we have\n\n$$a^4 + b^8 \\geq 10.$$\n\nStep 8: To find the equality condition, we need to find the values of $a$ and $b$ such that $a^4 + b^8$ is minimized. This occurs when $a = b^2,$ and we can substitute this back into the original equation to get\n\n$$ab^2 = 5.$$\n\nStep 9: Since $a = b^2,$ we can substitute this into the equation to get\n\n$$b^2 \\cdot b^2 = 5.$$\n\nStep 10: Simplifying, we get\n\n$$b^4 = 5.$$\n\nStep 11: Taking the fourth root of both sides, we get\n\n$$b = \\sqrt[4]{5}.$$\n\nStep 12: Since $a = b^2,$ we can substitute this into the equation to get\n\n$$a = (\\sqrt[4]{5})^2 = \\sqrt{5}.$$\n\nStep 13: Therefore, the minimum value of $a^4 + b^8$ is $\\boxed{10}.$\n\nNote: This solution uses the AM-GM inequality to find the minimum value of the expression. The equality condition is achieved when $a = b^2,$ which corresponds to the values of $a$ and $b$ found in steps 9-12.",
+  "boxed_answers": [
+    "650",
+    "10",
+    "10",
+    "50",
+    "10"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 80.39155292510986,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "50"
+  },
+  "error": null
+}

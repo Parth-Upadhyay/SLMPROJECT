@@ -1,0 +1,27 @@
+{
+  "sample_id": 163,
+  "dataset": "math500",
+  "question": "If $-6\\leq a \\leq -2$ and $3 \\leq b \\leq 5$, what is the greatest possible value of $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) $?  Express your answer as a common fraction.",
+  "ground_truth": "-\\frac{35}{9}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to first find the expression for the product of two terms and then maximize the value of that product.\n\nWe have:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)$$\n\nUsing the difference of squares formula, we can simplify this expression:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = \\left(a+\\frac{1}{b}\\right)^2 - a^2$$\n\nNow, let's expand the squared term:\n\n$$\\left(a+\\frac{1}{b}\\right)^2 = a^2 + 2a\\frac{1}{b} + \\frac{1}{b^2}$$\n\nSo, the expression becomes:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = a^2 + 2a\\frac{1}{b} + \\frac{1}{b^2} - a^2$$\n\nThis simplifies to:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = 2a\\frac{1}{b} + \\frac{1}{b^2}$$\n\nNow, we need to maximize this expression. To do this, we'll take the derivative of the expression with respect to $a$ and set it equal to zero. However, we're given constraints on $a$ and $b$.\n\nInstead, let's try to manipulate the expression to make it easier to work with. We can rewrite the expression as:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = \\frac{2a}{b} + \\frac{1}{b^2}$$\n\nNow, let's try to find the minimum value of $\\displaystyle\\frac{2a}{b}$, as this will maximize the overall expression. Since we're given that $3 \\leq b \\leq 5$, the minimum value of $\\displaystyle\\frac{2a}{b}$ occurs when $b$ is maximum, i.e., when $b = 5$. \n\nNow we want to find the value of a when $b=5$ that maximizes $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)$. This happens at the same value of $a$ that minimizes $\\displaystyle\\frac{2a}{b}$. Since $a \\le -2$, the minimum value of $\\displaystyle\\frac{2a}{b}$ occurs when $a = -2$.\n\nNow, we can substitute $a = -2$ and $b = 5$ into the expression:\n\n$$\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) = \\frac{2(-2)}{5} + \\frac{1}{5^2} = \\frac{-4}{5} + \\frac{1}{25}$$\n\nWe now compute the final value.\n\n$$\\frac{-4}{5} + \\frac{1}{25} = \\frac{-4*5}{5*5}+\\frac{1}{25}$$ \n$$\\frac{-20}{25} + \\frac{1}{25}$$\n$$\\frac{-20+1}{25}$$\n$$\\frac{-19}{25}$$\n\nThe answer is \\boxed{$\\frac{-19}{25}$}",
+  "boxed_answers": [
+    "$\\frac{-19}{25}$",
+    "-\\frac{35}{9}",
+    "-\\frac{19}{25}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 97.37890791893005,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "$\\frac{-19}{25}$",
+    "predicted_normalized": "$\\frac{-19}{25}$",
+    "gt_normalized": "-\\frac{35}{9}"
+  },
+  "error": null
+}

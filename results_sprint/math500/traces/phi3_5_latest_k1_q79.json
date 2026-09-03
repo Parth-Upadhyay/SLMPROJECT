@@ -1,0 +1,25 @@
+{
+  "sample_id": 79,
+  "dataset": "math500",
+  "question": "For what value of $x$ is $2^3\\cdot3^x=72$?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to solve for $x$.\nStep 1: Rewrite the equation as $2^3 \\cdot 3^x = 2^4 \\cdot 3^2$ (since $72 = 2^4 \\cdot 3^2$)\nStep 2: Divide both sides by $2^3$: $3^x = 2^4 / 2^3 = 2^1 = 2$\nStep 3: Since the bases are the same (base 3 on the left and base 2 on the right), we can equate the exponents: $x = 1$\n\nThe answer is \\boxed{1}\n\n\n",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.494566917419434,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

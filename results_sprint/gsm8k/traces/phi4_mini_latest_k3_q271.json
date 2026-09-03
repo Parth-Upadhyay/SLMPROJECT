@@ -1,0 +1,25 @@
+{
+  "sample_id": 271,
+  "dataset": "gsm8k",
+  "question": "John has 2 houses with 3 bedrooms each.  Each bedroom has 2 windows each.  There are an additional 4 windows in each house not connected to bedrooms.  How many total windows are there between the houses?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total number of windows between the houses, we can break the problem into smaller steps and calculate accordingly.\n\n1. Calculate the total number of bedrooms in both houses:\n   Each house has 3 bedrooms, and there are 2 houses.\n   Total bedrooms = 3 bedrooms/house * 2 houses = 6 bedrooms\n\n2. Calculate the number of windows per bedroom:\n   Each bedroom has 2 windows.\n\n3. Calculate the total number of windows in all bedrooms:\n   Total windows in bedrooms = 6 bedrooms * 2 windows/bedroom = 12 windows\n\n4. Calculate the total number of additional windows in the houses:\n   Each house has an additional 4 windows.\n   Total additional windows = 4 windows/house * 2 houses = 8 windows\n\n5. Add the windows from the bedrooms and the additional windows:\n   Total windows = 12 windows (bedrooms) + 8 windows (additional) = 20 windows\n\nThe total number of windows between the houses is \\boxed{20}.",
+  "boxed_answers": [
+    "20",
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.034438133239746,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

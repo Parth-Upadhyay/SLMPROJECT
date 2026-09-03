@@ -1,0 +1,27 @@
+{
+  "sample_id": 290,
+  "dataset": "math500",
+  "question": "Find the value of $r$ such that $$\\frac{6r^2 -19r - 7}{2r-7} = 4r-3.$$",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.To solve the problem, we can start by multiplying both sides of the equation by the denominator, 2r-7, to eliminate the fraction:\n\n$$6r^2 -19r - 7 = (4r-3)(2r-7)$$\n\nStep 1: Expand the right side of the equation:\n\n$$6r^2 -19r - 7 = 8r^2 - 28r - 6r + 21$$\n$$6r^2 -19r - 7 = 8r^2 -34r + 21$$\n\nStep 2: Rearrange the equation to get all terms on one side:\n\n$$6r^2 -19r - 7 - 8r^2 + 34r - 21 = 0$$\n$$-2r^2 + 15r - 28 = 0$$\n\nStep 3: Multiply both sides of the equation by -1 to make the leading coefficient positive:\n\n$$2r^2 - 15r + 28 = 0$$\n\nStep 4: Try to factor the quadratic equation, if possible:\n\nUnfortunately, the quadratic expression does not factor easily. We can use the quadratic formula instead:\n\n$$r = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\nStep 5: Plug in the values a=2, b=-15, and c=28 into the quadratic formula:\n\n$$r = \\frac{-(-15) \\pm \\sqrt{(-15)^2 - 4(2)(28)}}{2(2)}$$\n$$r = \\frac{15 \\pm \\sqrt{225 - 224}}{4}$$\n$$r = \\frac{15 \\pm \\sqrt{1}}{4}$$\n$$r = \\frac{15 \\pm 1}{4}$$\n\nStep 6: Simplify the solutions:\n\n$$r = \\frac{15 + 1}{4} = \\frac{16}{4} = 4$$\n$$r = \\frac{15 - 1}{4} = \\frac{14}{4} = \\frac{7}{2}$$\n\nThe answer is \\boxed{4, \\frac{7}{2}}.",
+  "boxed_answers": [
+    "---",
+    "3 - i\\sqrt{5}",
+    "---"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 33.86390566825867,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4, \\frac{7}{2}",
+    "predicted_normalized": "4, \\frac{7}{2}",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

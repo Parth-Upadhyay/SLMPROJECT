@@ -1,0 +1,29 @@
+{
+  "sample_id": 93,
+  "dataset": "math500",
+  "question": "For what value of $c$ will the circle with equation $x^2 - 10x + y^2 + 6y + c = 0$ have a radius of length 1?",
+  "ground_truth": "33",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can start by completing the square for the x and y terms in the equation.\n\nx^2 - 10x + y^2 + 6y + c = 0\n\nStep 1: Complete the square for x: x^2 - 10x + 25 + y^2 + 6y + c = 25\nStep 2: Complete the square for y: x^2 - 10x + 25 + y^2 + 6y + 9 + c = 25 + 9\nStep 3: Move the constants to the right-hand side: x^2 - 10x + 34 + y^2 + 6y + c - 34 = 0\n\nNow we can write the equation in the standard form of a circle:\n\n(x - 5)^2 + (y + 3)^2 = 34 - c\n\nThe radius of a circle is equal to the square root of the constant term on the right-hand side.\n\n1 = sqrt(34 - c)\n\nStep 1: Square both sides: 1 = sqrt(34 - c)^2\nStep 2: 1 = 34 - c\n\nNow, we can solve for c:\n\n34 - c = 1\nc = 33\n\nThe answer is \\boxed{33}.",
+  "boxed_answers": [
+    "33",
+    "---",
+    "-33",
+    "33",
+    "33"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 41.43134140968323,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "33",
+    "predicted_normalized": "33",
+    "gt_normalized": "33"
+  },
+  "error": null
+}

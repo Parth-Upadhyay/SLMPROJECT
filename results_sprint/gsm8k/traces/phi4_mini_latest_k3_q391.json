@@ -1,0 +1,25 @@
+{
+  "sample_id": 391,
+  "dataset": "gsm8k",
+  "question": "The ratio of popsicles that Betty and Sam have is 5:6. If the total number of popsicles they have together is 165, how many more popsicles does Sam have more than Betty?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many popsicles Betty and Sam each have, we can start by letting the number of popsicles Betty has be \\( 5x \\) and the number of popsicles Sam has be \\( 6x \\). According to the problem, the total number of popsicles they have together is 165. Therefore, we have the equation:\n\n\\[ 5x + 6x = 165 \\]\n\nCombine like terms:\n\n\\[ 11x = 165 \\]\n\nSolve for \\( x \\):\n\n\\[ x = \\frac{165}{11} \\]\n\\[ x = 15 \\]\n\nNow, substitute \\( x \\) back into the expressions for Betty's and Sam's popsicles:\n\nBetty's popsicles:\n\\[ 5x = 5 \\times 15 = 75 \\]\n\nSam's popsicles:\n\\[ 6x = 6 \\times 15 = 90 \\]\n\nTo find out how many more popsicles Sam has compared to Betty:\n\n\\[ 90 - 75 = 15 \\]\n\nSo, Sam has 15 more popsicles than Betty.\n\nThe answer is \\boxed{15}.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.444239854812622,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

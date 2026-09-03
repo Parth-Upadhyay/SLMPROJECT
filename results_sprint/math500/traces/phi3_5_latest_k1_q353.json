@@ -1,0 +1,25 @@
+{
+  "sample_id": 353,
+  "dataset": "math500",
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "ground_truth": "480",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the principle of Inclusion-Exclusion.\n\nStep 1: Calculate the total number of ways to arrange the 6 books without any restrictions.\nTotal arrangements = 6! = 720\n\nStep 2: Calculate the number of ways the 2 math books can be next to each other.\nConsider the 2 math books as a single entity. Now, we have 5 entities to arrange (4 individual books + 1 math book entity).\nArrangements with math books together = 5! = 120\n\nStep 3: Subt0tract the arrangements where the math books are together from the total arrangements.\nArrangements with math books not together = Total arrangements - Arrangements with math books together\n= 720 - 120 = 600\n\nThe answer is \\boxed{600}.\n\nAlternatively, we can solve this problem using the concept of permutations with restrictions.\n\nStep 1: Arrange the 4 non-math books first.\nNumber of ways to arrange 4 books = 4! = 24\n\nStep 2: Insert the 2 math books into the arrangement.\nThere are 5 possible positions for the math books (before the first book, between the first and second, between the second and third, between the third and fourth, and after the fourth book).\nNumber of ways to insert the math books = 5\n\nStep 3: Multiply the number of arrangements of non-math books by the number of ways to insert the math books.\nTotal arrangements with math books not together = 24 * 5 = 120\n\nThe answer is \\boxed{120}.\n\nBoth methods yield the same result, confirming the correctness of the solution.\n\nThe answer is: 120",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 29.404228687286377,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "480"
+  },
+  "error": null
+}

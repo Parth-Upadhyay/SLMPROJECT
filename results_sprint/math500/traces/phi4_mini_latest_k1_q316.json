@@ -1,0 +1,15 @@
+{
+  "sample_id": 316,
+  "question": "The expression $10x^2-x-24$ can be written as $(Ax-8)(Bx+3),$ where $A$ and $B$ are integers. What is $AB + B$?",
+  "predicted_answer": "To factor the quadratic expression $10x^2 - x - 24$, we want to find two binomials of the form $(Ax - 8)(Bx + 3)$ that multiply to give us the original quadratic.\n\nFirst, let's try to factor by grouping. To do this, we'll look for two numbers that multiply to $10 \\times (-24) = -240$ and add up to the coefficient of the $x$ term, which is $-1$.\n\nThe two numbers that meet these criteria are $-16$ and $15$, because $-16 \\times 15 = -240$ and $-16 + 15 = -1$.\n\nNow we rewrite the quadratic expression using these two numbers to split the middle term:\n\n$10x^2 - 16x + 15x - 24$\n\nNext, we group the terms:\n\n$(10x^2 - 16x) + (15x - 24)$\n\nWe can factor out a common factor from each group:\n\n$2x(5x - 8) + 3(5x - 8)$\n\nNow we can see that $(5x - 8)$ is a common factor, so we factor it out:\n\n$(5x - 8)(2x + 3)$\n\nComparing this to our original form $(Ax - 8)(Bx + 3)$, we can see that $A = 5$ and $B = 2$.\n\nNow we can calculate $AB + B$:\n\n$AB + B = (5)(2) + 2 = 10 + 2 = 12$\n\nSo the final answer is $\\boxed{12}$.",
+  "boxed_answer": "12",
+  "ground_truth": "12",
+  "correct": true,
+  "latency_seconds": 17.81586790084839,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

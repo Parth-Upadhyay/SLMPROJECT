@@ -1,0 +1,15 @@
+{
+  "sample_id": 163,
+  "question": "If $-6\\leq a \\leq -2$ and $3 \\leq b \\leq 5$, what is the greatest possible value of $\\displaystyle\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right) $?  Express your answer as a common fraction.",
+  "predicted_answer": "We begin by simplifying the given expression: \\(\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)\\). We can use the distributive property to expand this product:\n\n\\[\n(a + \\frac{1}{b})(\\frac{1}{b} - a) = a \\cdot \\frac{1}{b} - a^2 + \\frac{1}{b^2} - \\frac{a}{b}.\n\\]\n\nNext, we simplify the expression term by term. First, we compute:\n\n\\[\na \\cdot \\frac{1}{b} = \\frac{a}{b}.\n\\]\n\nThen we have:\n\n\\[\n-a^2,\n\\]\n\n\\[\n\\frac{1}{b^2},\n\\]\n\n\\[\n-\\frac{a}{b}.\n\\]\n\nCombining all these terms, we get:\n\n\\[\n\\left(a + \\frac{1}{b}\\right)\\left(\\frac{1}{b} - a\\right) = \\frac{a}{b} - a^2 + \\frac{1}{b^2} - \\frac{a}{b}.\n\\]\n\nNotice that \\(\\frac{a}{b}\\) and \\(-\\frac{a}{b}\\) cancel out:\n\n\\[\n\\left(a + \\frac{1}{b}\\right)\\left(\\frac{1}{b} - a\\right) = -a^2 + \\frac{1}{b^2}.\n\\]\n\nTo find the greatest possible value of \\(-a^2 + \\frac{1}{b^2}\\), we need to evaluate this expression within the given bounds for \\(a\\) and \\(b\\).\n\nSince \\(-6 \\leq a \\leq -2\\), the maximum value of \\(-a^2\\) occurs when \\(a\\) is closest to 0. Thus, we choose \\(a = -2\\):\n\n\\[\n-a^2 = -(-2)^2 = -4.\n\\]\n\nSince \\(3 \\leq b \\leq 5\\), the minimum value of \\(\\frac{1}{b^2}\\) occurs when \\(b = 5\\):\n\n\\[\n\\frac{1}{b^2} = \\frac{1}{5^2} = \\frac{1}{25}.\n\\]\n\nThus, the expression \\(-a^2 + \\frac{1}{b^2}\\) becomes:\n\n\\[\n-4 + \\frac{1}{25}.\n\\]\n\nConverting to a common fraction:\n\n\\[\n-4 + \\frac{1}{25} = -\\frac{100}{25} + \\frac{1}{25} = -\\frac{99}{25}.\n\\]\n\nThus, the greatest possible value of \\(\\left(a+\\frac{1}{b}\\right)\\left(\\frac{1}{b}-a\\right)\\) is:\n\n\\[\n\\boxed{-\\frac{99}{25}}.\n\\]",
+  "boxed_answer": "-\\frac{99}{25}",
+  "ground_truth": "-\\frac{35}{9}",
+  "correct": false,
+  "latency_seconds": 30.88720679283142,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

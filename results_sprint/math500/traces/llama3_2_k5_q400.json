@@ -1,0 +1,29 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The radius of the smaller semicircle can be found using the Pythagorean theorem applied to the triangle formed by the center of the circle Q, the point of tangency of the smaller semicircle with the larger semicircle, and the center of the smaller semicircle. Let's call the radius of the smaller semicircle x.\n\nSince the radii AQ and BQ form a right angle, we have a right triangle with hypotenuse BQ and legs AQ and x. Applying the Pythagorean theorem:\n\nBQ^2 = AQ^2 + x^2\n\nWe know that AQ = x (since it is a radius of the smaller semicircle), and BQ = 14 (given radius of the circle).\n\n14^2 = x^2 + x^2\n196 = 2x^2\n\nDivide both sides by 2:\n98 = x^2\n\nTaking the square root of both sides:\n\nx = sqrt(98)\nx = sqrt(2*49)\nx = sqrt(2)*sqrt(49)\nx = 7*sqrt(2)\n\nSo the radius of the smaller semicircle is \\boxed{7\\sqrt{2}}.",
+  "boxed_answers": [
+    "14",
+    "7\\sqrt{2}",
+    "\\frac{14}{2}",
+    "\\frac{14}{2} = \\frac{7}{1}",
+    "The length of the hypotenuse is 13 inches."
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 54.109389781951904,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7\\sqrt{2}",
+    "predicted_normalized": "7\\sqrt{2}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

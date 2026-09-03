@@ -1,0 +1,29 @@
+{
+  "sample_id": 414,
+  "dataset": "math500",
+  "question": "What is the sum of the values of $a$ that satisfy the equation $$(3)5^2-4(5-a)^2 \\div 3=63?$$",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Expand the left-hand side of the equation $(3)5^2-4(5-a)^2 \\div 3=63$.\n\n$$(3)5^2-4(5-a)^2 \\div 3=63$$\n$$25 - \\frac{4(25-10a+a^2)}{3} = 63$$\n\nStep 2: Multiply both sides of the equation by 3 to eliminate the fraction.\n\n$$25 - \\frac{4(25-10a+a^2)}{3} = 63$$\n$$75 - 4(25-10a+a^2) = 189$$\n\nStep 3: Expand and simplify the equation.\n\n$$75 - 4(25-10a+a^2) = 189$$\n$$75 - 100 + 40a - 4a^2 = 189$$\n$$-25 + 40a - 4a^2 = 189$$\n$$-4a^2 + 40a - 214 = 0$$\n\nStep 4: Rearrange the equation to put it in standard quadratic form.\n\n$$-4a^2 + 40a - 214 = 0$$\n$$4a^2 - 40a + 214 = 0$$\n\nStep 5: Factor the quadratic equation (if possible) or use the quadratic formula.\n\n$$4a^2 - 40a + 214 = 0$$\nThis equation does not factor easily, so we use the quadratic formula:\n$$a = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$$\n\nStep 6: Plug in the values from the quadratic equation into the quadratic formula.\n\n$$a = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$$\n$$a = \\frac{40 \\pm \\sqrt{(-40)^2-4(4)(214)}}{2(4)}$$\n$$a = \\frac{40 \\pm \\sqrt{1600 - 3432}}{8}$$\n$$a = \\frac{40 \\pm \\sqrt{-1832}}{8}$$\n$$a = \\frac{40 \\pm i\\sqrt{1832}}{8}$$\n\nStep 7: Simplify the solutions to find their sum.\n\nWe can see that the two values of a are complex conjugates:\n$$\\frac{40 + i\\sqrt{1832}}{8}$$\n$$\\frac{40 - i\\sqrt{1832}}{8}$$\n\nThe sum of these two complex conjugates is:\n$$\\frac{40 + i\\sqrt{1832}}{8} + \\frac{40 - i\\sqrt{1832}}{8} = \\frac{80}{8}$$\n\n$$\\frac{80}{8} = 10$$\n\nThe answer is \\boxed{10}",
+  "boxed_answers": [
+    "30",
+    "-8",
+    "10",
+    "10",
+    "10"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 73.61121201515198,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

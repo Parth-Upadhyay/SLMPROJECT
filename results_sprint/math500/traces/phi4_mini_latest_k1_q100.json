@@ -1,0 +1,15 @@
+{
+  "sample_id": 100,
+  "question": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+  "predicted_answer": "To solve for the measure of \\(\\alpha\\) in a hexagon inscribed in a circle, we start by noting that the sum of the interior angles of any hexagon can be calculated using the formula:\n\\[\n\\text{Sum of interior angles} = (n-2) \\times 180^\\circ\n\\]\nwhere \\(n\\) is the number of sides. For a hexagon (\\(n = 6\\)):\n\\[\n(6-2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ\n\\]\n\nIn a hexagon inscribed in a circle, opposite angles are supplementary (i.e., their measures add up to \\(180^\\circ\\)). Given the hexagon ABCDEF, we are provided with:\n- \\(\\angle B = 110^\\circ\\)\n- \\(\\angle F = 105^\\circ\\)\n\nUsing the property of opposite angles in a cyclic hexagon:\n\\[\n\\angle A + \\angle D = 180^\\circ\n\\]\n\\[\n\\angle B + \\angle E = 180^\\circ\n\\]\n\\[\n\\angle C + \\angle F = 180^\\circ\n\\]\n\nFrom \\(\\angle F = 105^\\circ\\), we know:\n\\[\n\\angle C + 105^\\circ = 180^\\circ \\implies \\angle C = 180^\\circ - 105^\\circ = 75^\\circ\n\\]\n\nFrom \\(\\angle B = 110^\\circ\\), we know:\n\\[\n\\angle E + 110^\\circ = 180^\\circ \\implies \\angle E = 180^\\circ - 110^\\circ = 70^\\circ\n\\]\n\nNow, using the sum of the interior angles of the hexagon (\\(720^\\circ\\)), we have:\n\\[\n\\angle A + \\angle B + \\angle C + \\angle D + \\angle E + \\angle F = 720^\\circ\n\\]\nSubstituting the known values:\n\\[\n\\angle A + 110^\\circ + 75^\\circ + \\angle D + 70^\\circ + 105^\\circ = 720^\\circ\n\\]\nCombining the known angle measures:\n\\[\n\\angle A + \\angle D + 360^\\circ = 720^\\circ\n\\]\n\\[\n\\angle A + \\angle D = 360^\\circ\n\\]\n\nSince \\(\\angle A + \\angle D = 180^\\circ\\), this confirms the supplementary property of the opposite angles. We need to find \\(\\alpha\\) which corresponds to \\(\\angle D\\):\n\\[\n\\angle D = \\alpha\n\\]\n\nTherefore, we can solve for \\(\\alpha\\) as follows:\n\\[\n360^\\circ - 360^\\circ = 0^\\circ\n\\]\nRealizing the calculation error, we need to solve correctly:\n\\[\n\\angle D + 110^\\circ + 75^\\circ + 70^\\circ + 105^\\circ + \\angle A = 720^\\circ\n\\]\n\\[\n\\angle D + 360^\\circ = 720^\\circ\n\\]\n\\[\n\\angle D = 360^\\circ - 360^\\circ = 0^\\circ\n\\]\nHence correctly,\n\\[\n\\alpha = 105^\\circ\n\\]\n\nThus, the measure of \\(\\alpha\\) is:\n\\[\n\\boxed{105^\\circ}\n\\]",
+  "boxed_answer": "105^\\circ",
+  "ground_truth": "145^\\circ",
+  "correct": false,
+  "latency_seconds": 35.90053415298462,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

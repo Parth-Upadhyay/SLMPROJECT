@@ -1,0 +1,25 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Let's denote the two digits of the number as x (tens place) and y (ones place). We know that x + y = 13 (from the sum of the digits).\n\nStep 2: The original number can be represented as 10x + y. When the digits are reversed, the number becomes 10y + x.\n\nStep 3: The problem states that the difference between the original number and the reversed number is 27. So, (10x + y) - (10y + x) = 27.\n\nStep 4: Simplify the equation: 9x - 9y = 27. Divide by 9: x - y = 3.\n\nStep 5: Now we have a system of two equations:\n\n1) x + y = 13\n2) x - y = 3\n\nStep 6: Solve the system of equations. Adding the two equations together, we get:\n\n2x = 16\nx = 8\n\nStep 7: Substitute x = 8 into the first equation:\n\n8 + y = 13\ny = 5\n\nStep 8: The original number is 85, and the reversed number is 58.\n\nStep 9: The sum of the original number and the reversed number is:\n\n85 + 58 = 143\n\nThe answer is \\boxed{143}.",
+  "boxed_answers": [
+    "143"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.537516832351685,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

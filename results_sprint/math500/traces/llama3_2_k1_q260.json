@@ -1,0 +1,25 @@
+{
+  "sample_id": 260,
+  "dataset": "math500",
+  "question": "Let $A = (1,-11,2),$ $B = (3,-4,1),$ and $C = (-2,1,-1).$  Compute $\\angle ABC,$ in degrees.",
+  "ground_truth": "120^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the angle $\\angle ABC$, we can use the Law of Cosines, which relates the lengths of the sides of a triangle to the cosine of one of its angles.\n\nFirst, we need to find the lengths of the sides of the triangle. We can do this using the distance formula:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$$\n\nLet's find the lengths of the sides $AB$, $BC$, and $AC$.\n\nStep 1: Find the length of side $AB$:\n$$AB = \\sqrt{(3 - 1)^2 + (-4 - (-11))^2 + (1 - 2)^2} = \\sqrt{2^2 + 7^2 + (-1)^2} = \\sqrt{4 + 49 + 1} = \\sqrt{54}$$\n\nStep 2: Find the length of side $BC$:\n$$BC = \\sqrt{(-2 - 3)^2 + (1 - (-4))^2 + (-1 - 1)^2} = \\sqrt{(-5)^2 + 5^2 + (-2)^2} = \\sqrt{25 + 25 + 4} = \\sqrt{54}$$\n\nStep 3: Find the length of side $AC$:\n$$AC = \\sqrt{(-2 - 1)^2 + (1 - (-11))^2 + (-1 - 2)^2} = \\sqrt{(-3)^2 + 12^2 + (-3)^2} = \\sqrt{9 + 144 + 9} = \\sqrt{162}$$\n\nNow that we have the lengths of the sides, we can use the Law of Cosines to find the cosine of angle $\\angle ABC$:\n\n$$\\cos(\\angle ABC) = \\frac{AB^2 + BC^2 - AC^2}{2 \\cdot AB \\cdot BC}$$\n\nStep 1: Plug in the values:\n$$\\cos(\\angle ABC) = \\frac{(\\sqrt{54})^2 + (\\sqrt{54})^2 - (\\sqrt{162})^2}{2 \\cdot \\sqrt{54} \\cdot \\sqrt{54}}$$\n\nStep 2: Simplify:\n$$\\cos(\\angle ABC) = \\frac{54 + 54 - 162}{2 \\cdot 54} = \\frac{-54}{108} = -\\frac{1}{2}$$\n\nStep 3: Find the angle:\n$$\\angle ABC = \\arccos(-\\frac{1}{2})$$\n\nStep 4: Convert to degrees:\n$$\\angle ABC = \\arccos(-\\frac{1}{2}) \\approx 120^\\circ$$\n\nThe answer is \\boxed{120}",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.338297128677368,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

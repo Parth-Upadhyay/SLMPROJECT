@@ -1,0 +1,25 @@
+{
+  "sample_id": 338,
+  "dataset": "math500",
+  "question": "What is the base six equivalent of $999_{10}$?",
+  "ground_truth": "4343_6",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to convert the decimal number 999 to base six.\n\nStep 1: Divide 999 by 6 and find the quotient and remainder.\n999 \u00f7 6 = 166 remainder 3\n\nStep 2: Divide the quotient from the previous step by 6 and find the new quotient and remainder.\n166 \u00f7 6 = 27 remainder 4\n\nStep 3: Repeat the process until the quotient is 0.\n27 \u00f7 6 = 4 remainder 3\n4 \u00f7 6 = 0 remainder 4\n\nStep 4: Write down the remainders in reverse order.\nThe remainders in reverse order are 4, 3, 4, 3.\n\nSo, the base six equivalent of $999_{10}$ is $4343_6$.\n\nThe answer is \\boxed{4343}.\n\n",
+  "boxed_answers": [
+    "4343"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.435695886611938,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "4343",
+    "predicted_normalized": "4343",
+    "gt_normalized": "4343_6"
+  },
+  "error": null
+}

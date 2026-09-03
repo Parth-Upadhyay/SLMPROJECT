@@ -1,0 +1,26 @@
+{
+  "sample_id": 62,
+  "dataset": "gsm8k",
+  "question": "If Marcy works for the same company for 40 years, she gets an annual pension of $50,000/year. Starting after 20 years, she becomes entitled to 5% of the value of the pension per year. If she quits after 30 years, what will her annual pension be?",
+  "ground_truth": "25000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Marcy works for 30 years.\n2. For the first 20 years, she receives $50,000/year without any deductions.\n3. After 20 years, she becomes entitled to 5% of the value of the pension per year for the remaining 10 years.\n\nFirst, let's calculate the total amount Marcy receives for the first 20 years:\n\\[ 20 \\times 50,000 = 1,000,000 \\]\n\nNext, we calculate the value of the pension after 20 years, which is $50,000 per year.\n\nFor the next 10 years, Marcy receives 5% of this value annually:\n\\[ \\text{Annual pension after 20 years} = 0.05 \\times 50,000 = 2,500 \\]\n\nSince this amount ($2,500) is 5% of the original pension ($50,000), she receives $2,500 every year for 10 years.\n\nThus, her total pension received over the last 10 years is:\n\\[ 10 \\times 2,500 = 25,000 \\]\n\nNow, we add the two amounts to get the total pension she will receive over the 30 years:\n\\[ 1,000,000 + 25,000 = 1,025,000 \\]\n\nFinally, to find her annual pension received over the 30 years, we divide the total amount by 30:\n\\[ \\frac{1,025,000}{30} = 34,166.\\overline{66} \\]\n\nHer annual pension will be approximately \\$34,167.\n\nThe final answer is:\n\\[ \\boxed{34,167} \\]\nWait, let me double check this.Let's re-evaluate the calculations to ensure accuracy:\n\n1. Marcy works for 30 years.\n2. For the first 20 years, she receives $50,000/year without any deductions.\n3. For the next 10 years (from year 21 to year 30), she receives 5% of the original annual pension each year.\n\nFirst, let's calculate the total amount Marcy receives for the first 20 years:\n\\[ 20 \\times 50,000 = 1,000,000 \\]\n\nNext, we calculate the annual pension she receives for the next 10 years, which is 5% of $50,000:\n\\[ 0.05 \\times 50,000 = 2,500 \\]\n\nShe receives $2,500 per year for 10 years. The total amount received during these 10 years is:\n\\[ 10 \\times 2,500 = 25,000 \\]\n\nTherefore, the total amount she receives over the entire 30 years is:\n\\[ 1,000,000 + 25,000 = 1,025,000 \\]\n\nFinally, to find her annual pension received over the 30 years, we divide the total amount by 30:\n\\[ \\frac{1,025,000}{30} = 34,166.\\overline{66} \\]\n\nThe final answer, rounded to the nearest dollar, is:\n\\[ \\boxed{34,167} \\]",
+  "boxed_answers": [
+    "34,167",
+    "\\$50,833.33",
+    "\\$34,167"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 86.64030766487122,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "34167",
+    "ground_truth_clean": "25000"
+  },
+  "error": null
+}

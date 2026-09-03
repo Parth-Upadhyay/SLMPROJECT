@@ -1,0 +1,25 @@
+{
+  "sample_id": 1,
+  "dataset": "gsm8k",
+  "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, determine how much white fiber is needed. According to the problem, the white fiber needed is half the amount of blue fiber. The problem states that 2 bolts of blue fiber are used.\n\n   White fiber needed = 1/2 * Blue fiber used\n                      = 1/2 * 2\n                      = 1 bolt\n\n2. Next, add the amount of blue fiber and white fiber to find the total amount of fiber needed.\n\n   Total fiber needed = Blue fiber + White fiber\n                      = 2 + 1\n                      = 3 bolts\n\nTherefore, the total number of bolts needed is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.584018230438232,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 214,
+  "dataset": "math500",
+  "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+  "ground_truth": "110",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Question: There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?\n\nSolution: Let's use a Venn diagram to organize the information:\nLet P be the number of students taking physics, C be the number of students taking chemistry, and C&P be the number of students taking both.\n\nStep 1: We know that 180 students take calculus. Since 15 students take calculus, physics, and chemistry, and 30 students take both physics and calculus, we can set up the following equation:\nC + C&P - 15 = 180\nC + 75 - 15 = 180\nC = 160\n\nStep 2: We know that twice as many students take chemistry as take physics, so we can set up the following equation:\nC = 2P\n160 = 2P\nP = 80\n\nStep 3: We know that 15 students take calculus, physics, and chemistry, and 75 students take both calculus and chemistry, and 75 students take both physics and chemistry. We can set up the following equation:\nP + C - 15 = 75\n80 + 160 - 15 = 225\n\nWait, this doesn't seem right.  Let's try again.\n\nStep 1: We know that 360 - 15 - 15 = 330 students take at least one of the three subjects.  We can set up the following equation:\nC + P + C&P - 15 = 330\nC + P + 75 - 15 = 330\nC + P = 270\n\nStep 2: We know that C = 2P, so we can substitute this into the equation:\n2P + P = 270\n3P = 270\nP = 90\n\nThe answer is \\boxed{90}.",
+  "boxed_answers": [
+    "---",
+    "135",
+    "150",
+    "---",
+    "---"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 49.378175020217896,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "90",
+    "predicted_normalized": "90",
+    "gt_normalized": "110"
+  },
+  "error": null
+}

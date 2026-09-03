@@ -1,0 +1,25 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nLet the original number be 10a + b, where a is the tens digit and b is the units digit.\n\nWe are given that the sum of the digits is 13, so we can write an equation:\n\na + b = 13\n\nWe are also given that the difference between the number and the number with its digits reversed is 27. The number with its digits reversed is 10b + a. So, we can write another equation:\n\n(10a + b) - (10b + a) = 27\n\nSimplifying the equation, we get:\n\n9a - 9b = 27\n\nDividing both sides by 9, we get:\n\na - b = 3\n\nNow we have two equations and two variables. We can solve for a and b by solving these equations simultaneously.\n\nFrom the first equation, we can express a as:\n\na = 13 - b\n\nSubstituting this into the second equation, we get:\n\n(13 - b) - b = 3\n\nSimplifying, we get:\n\n13 - 2b = 3\n\nSubtracting 13 from both sides, we get:\n\n-2b = -10\n\nDividing both sides by -2, we get:\n\nb = 5\n\nNow that we have found b, we can find a:\n\na = 13 - b\n= 13 - 5\n= 8\n\nSo, the original number is 10a + b = 10(8) + 5 = 85.\n\nThe number with its digits reversed is 10b + a = 10(5) + 8 = 58.\n\nThe sum of the original number and the number with its digits reversed is:\n\n85 + 58 = 143\n\nThe answer is \\boxed{143}.",
+  "boxed_answers": [
+    "143"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.865952491760254,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

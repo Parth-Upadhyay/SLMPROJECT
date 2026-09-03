@@ -1,0 +1,25 @@
+{
+  "sample_id": 478,
+  "dataset": "math500",
+  "question": "Find the sum of all complex solutions of the equation\n\\[\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = 2010x - 4.\\]",
+  "ground_truth": "\\frac{2}{1005}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can start by simplifying the left-hand side of the equation.\n\nStep 1: Factor the denominators of the fractions on the left-hand side:\n\\[\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = \\frac{1}{(x-1)(x+1)} + \\frac{2}{(x-1)(x+1)} + \\frac{3}{(x-2)(x+2)} + \\frac{4}{(x-2)(x+2)}.\\]\n\nStep 2: Combine the fractions on the left-hand side:\n\\[\\frac{1}{(x-1)(x+1)} + \\frac{2}{(x-1)(x+1)} + \\frac{3}{(x-2)(x+2)} + \\frac{4}{(x-2)(x+2)} = \\frac{3}{(x-1)(x+1)} + \\frac{7}{(x-2)(x+2)}.\\]\n\nStep 3: Multiply both sides of the equation by the least common multiple of the denominators, which is $(x-1)(x+1)(x-2)(x+2)$, to eliminate the fractions:\n\\[3(x-2)(x+2) + 7(x-1)(x+1) = (2010x - 4)(x-1)(x+1)(x-2)(x+2).\\]\n\nStep 4: Expand both sides of the equation:\n\\[3(x^2 - 4) + 7(x^2 - 1) = (2010x - 4)(x^2 - x - 2).\\]\n\nStep 5: Simplify both sides of the equation:\n\\[3x^2 - 12 + 7x^2 - 7 = 2010x^3 - 2010x^2 - 4020x - 4x^2 + 4x + 8.\\]\n\nStep 6: Combine like terms on both sides of the equation:\n\\[10x^2 - 19 = 2010x^3 - 2014x^2 - 4016x + 8.\\]\n\nStep 7: Move all terms to the left-hand side of the equation:\n\\[2010x^3 - 2014x^2 - 4016x + 27 = 0.\\]\n\nStep 8: The left-hand side of the equation is a cubic equation in $x$. To find the sum of all complex solutions, we can use Vieta's formulas. The sum of the roots of a cubic equation $ax^3 + bx^2 + cx + d = 0$ is given by $-\\frac{b}{a}$.\n\nStep 9: The sum of all complex solutions of the equation is $-\\frac{-2014}{2010} = \\boxed{\\frac{1007}{1005}}.$",
+  "boxed_answers": [
+    "\\frac{1007}{1005}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.003121852874756,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1007}{1005}",
+    "predicted_normalized": "\\frac{1007}{1005}",
+    "gt_normalized": "\\frac{2}{1005}"
+  },
+  "error": null
+}

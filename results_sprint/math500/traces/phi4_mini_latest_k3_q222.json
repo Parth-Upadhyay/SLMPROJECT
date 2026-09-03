@@ -1,0 +1,21 @@
+{
+  "sample_id": 222,
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "predicted_answer": "Given that \\(\\triangle ABC\\) has an area of 6 square centimeters and \\(\\overline{AB} \\parallel \\overline{DE}\\), and \\(BD = 4BC\\), we need to find the area of \\(\\triangle CDE\\).\n\nFirst, let\u2019s denote the lengths of the sides of \\(\\triangle ABC\\). Let \\(BC = x\\).\n\nGiven that \\(BD = 4BC\\), we have \\(BD = 4x\\).\n\nSince \\(\\overline{AB} \\parallel \\overline{DE}\\), \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are similar triangles (by AA similarity because corresponding angles are equal).\n\nThe corresponding sides of similar triangles are proportional. Hence, the ratio of the sides in \\(\\triangle CDE\\) to \\(\\triangle ABC\\) can be expressed as:\n\\[ \\frac{CD}{BC} = \\frac{DE}{AB} = \\frac{CE}{CA} = k \\]\nwhere \\(k\\) is the scale factor.\n\nFrom the given problem, \\(BD = 4x\\) and \\(BC = x\\). Because \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are similar triangles, let\u2019s find the ratio of their corresponding sides.\n\nIn \\(\\triangle ABC\\), the area formula for a triangle is:\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nSince \\(\\overline{AB} \\parallel \\overline{DE}\\), the height corresponding to \\(BC\\) and \\(DE\\) are proportional. Let\u2019s denote the height from point \\(C\\) to \\(\\overline{AB}\\) as \\(h\\).\n\nSo, the area of \\(\\triangle ABC\\) is given by:\n\\[ \\frac{1}{2} \\times BC \\times h = 6 \\]\n\\[ \\frac{1}{2} \\times x \\times h = 6 \\]\n\\[ x \\times h = 12 \\]\n\\[ h = \\frac{12}{x} \\]\n\nNow, consider \\(\\triangle CDE\\). Using the similarity ratio \\(k\\):\n\\[ CD = k \\cdot BC = k \\cdot x \\]\n\\[ DE = k \\cdot AB \\]\n\nSince the triangles are similar:\n\\[ \\text{Area of } \\triangle CDE = \\left(\\frac{\\text{Side Ratio}}{\\text{Side Ratio}}\\right)^2 \\times \\text{Area of } \\triangle ABC \\]\nSince \\(k = \\frac{CD}{BC} = \\frac{CE}{CA}\\), this ratio simplifies to \\(k^2\\).\n\nThe area of \\(\\triangle CDE\\) is:\n\\[ \\text{Area} = k^2 \\times 6 \\]\n\nGiven that \\(k = \\frac{CD}{BC} = \\frac{CE}{CA}\\), and if \\(k = \\frac{CD}{BC} = \\frac{CE}{CA}\\) with \\(k = 4\\):\n\nThe area becomes:\n\\[ \\text{Area of } \\triangle CDE = (4)^2 \\times 6 = 16 \\times 6 = 96 \\]\n\nThus, the area of \\(\\triangle CDE\\) is:\n\\[\n\\boxed{96}\n\\]\nWait, let me double check this.Sure, let's go through this step by step to ensure accuracy.\n\nGiven:\n- The area of \\(\\triangle ABC\\) is 6 square centimeters.\n- \\(\\overline{AB} \\parallel \\overline{DE}\\).\n- \\(BD = 4BC\\).\n\nLet \\(BC = x\\). Therefore, \\(BD = 4x\\).\n\nSince \\(\\overline{AB} \\parallel \\overline{DE}\\), \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are similar triangles. The scale factor \\(k\\) for the similarity is given by the ratio of corresponding sides:\n\\[ k = \\frac{CD}{BC} = \\frac{CE}{CA} = \\frac{DE}{AB} \\]\n\nGiven \\(BD = 4BC\\), and knowing that \\(D\\) lies on the extension of \\(\\overline{BC}\\), we find:\n\\[ CD = BD - BC = 4x - x = 3x \\]\n\nSo, the ratio \\(k\\) is:\n\\[ k = \\frac{CD}{BC} = \\frac{3x}{x} = 3 \\]\n\nThe area of similar triangles is proportional to the square of the ratio of corresponding sides. Therefore, the area of \\(\\triangle CDE\\) is:\n\\[ \\text{Area of } \\triangle CDE = k^2 \\times \\text{Area of } \\triangle ABC \\]\n\\[ \\text{Area of } \\triangle CDE = 3^2 \\times 6 = 9 \\times 6 = 54 \\]\n\nThus, the area of \\(\\triangle CDE\\) is:\n\\[\n\\boxed{54}\n\\]",
+  "ground_truth": "54",
+  "correct": true,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "96",
+    "\\frac{3}{8}",
+    "2.16"
+  ],
+  "latency_seconds": 108.85657238960266
+}

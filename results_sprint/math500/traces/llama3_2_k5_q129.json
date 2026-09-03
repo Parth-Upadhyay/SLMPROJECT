@@ -1,0 +1,29 @@
+{
+  "sample_id": 129,
+  "dataset": "math500",
+  "question": "In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.",
+  "ground_truth": "\\frac{3840}{289}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the area of triangle ACD, we need to use the formula for the area of a triangle, which is 1/2 * base * height.\n\nFirst, we need to find the length of the altitude CD. We can use the Pythagorean theorem on triangle ABC to find the length of CD.\n\nBy the Pythagorean theorem, AD^2 + CD^2 = AC^2.\n\nStep 1: Since D is the foot of the altitude from C to AB, CD is the height of triangle ACD. We know that AD = AB - BD. We also know that BD = BC - CD.\n\nStep 2: Apply the Pythagorean theorem on triangle ABC: AB^2 = AD^2 + BD^2.\nStep 3: Find BD: BC = BD + CD.\nStep 4: Calculate BD: BD = BC - CD = 15 - CD.\n\nNow, we can plug in the known values:\n17^2 = (AB - BD)^2 + BD^2.\n289 = (17 - BD)^2 + (15 - CD)^2.\n\nSince BD = 15 - CD, we can rewrite the equation as:\n\n289 = (17 - (15 - CD))^2 + (15 - CD)^2.\n289 = (2 + CD)^2 + (15 - CD)^2.\n\nNow, expand and simplify:\n\n289 = 4 + 4CD + CD^2 + 225 - 30CD + CD^2.\n\nCombine like terms:\n\n289 = 229 + CD^2 - 26CD.\n\nNow, solve for CD:\n\nCD^2 - 26CD - 60 = 0.\n\nThis is a quadratic equation. Solve for CD:\n\nCD = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a\n= (26 \u00b1 sqrt(676 - 4(1)(-60))) / 2(1)\n= (26 \u00b1 sqrt(676 + 240)) / 2\n= (26 \u00b1 sqrt(916)) / 2\n\nCD = (26 + sqrt(916)) / 2 or CD = (26 - sqrt(916)) / 2.\n\nCD = (26 + 30.26) / 2 or CD = (26 - 30.26) / 2.\n\nCD = 28.13 or CD = -2.13\n\nSince CD is a length, we can't have a negative value, so CD = 28.13.\n\nNow, we can find the length of AD:\nAD = AB - BD\n= 17 - (15 - 28.13)\n= 17 - 13.13\n= 3.87\n\nNow that we have the lengths of AD and CD, we can find the area of triangle ACD:\nArea = 1/2 * base * height\n= 1/2 * AD * CD\n= 1/2 * 3.87 * 28.13\n= 54.55\n\nThe answer is \\boxed{54.55}.\nWait, let me double check this.Question: In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.\n\nSolution: We need to find the area of triangle ACD. First, we need to find the length of the altitude CD. We can use the Pythagorean theorem on triangle ABC to find the length of CD.\n\nStep 1: Since D is the foot of the altitude from C to AB, CD is the height of triangle ACD. We know that AD = AB - BD. We also know that BD = BC - CD.\n\nStep 2: Apply the Pythagorean theorem on triangle ABC: AB^2 = AD^2 + BD^2.\nAB^2 = (AD + BD)^2 + CD^2\n289 = (AD + BD)^2 + CD^2\n\nStep 3: Find BD: BC = BD + CD.\n15 = BD + CD\n\nStep 4: Calculate BD: BD = BC - CD = 15 - CD.\n\nNow, we can plug in the known values:\n289 = (17 - BD)^2 + BD^2.\n289 = (17 - (15 - CD))^2 + (15 - CD)^2.\n\nSince BD = 15 - CD, we can rewrite the equation as:\n\n289 = (2 + CD)^2 + (15 - CD)^2.\n\nNow, expand and simplify:\n\n289 = 4 + 4CD + CD^2 + 225 - 30CD + CD^2.\n\nCombine like terms:\n\n289 = 229 + CD^2 - 26CD.\n\nNow, solve for CD:\n\nCD^2 - 26CD - 60 = 0.\n\nThis is a quadratic equation. Solve for CD:\n\nCD = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a\n= (26 \u00b1 sqrt(676 - 4(1)(-60))) / 2(1)\n= (26 \u00b1 sqrt(676 + 240)) / 2\n= (26 \u00b1 sqrt(916)) / 2\n\nCD = (26 + sqrt(916)) / 2 or CD = (26 - sqrt(916)) / 2.\n\nCD = (26 + 30.26) / 2 or CD = (26 - 30.26) / 2.\n\nCD = 28",
+  "boxed_answers": [
+    "54.55",
+    "4 \\sqrt{161}",
+    "15.56",
+    "30",
+    "14.118"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 101.7470293045044,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "54.55",
+    "predicted_normalized": "54.55",
+    "gt_normalized": "\\frac{3840}{289}"
+  },
+  "error": null
+}

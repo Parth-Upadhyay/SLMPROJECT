@@ -1,0 +1,29 @@
+{
+  "sample_id": 139,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2},\\]where $-1 \\le x,$ $y \\le 1.$",
+  "ground_truth": "1",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the maximum value of the function \\(f(x,y) = x \\sqrt{1 - y^2} + y \\sqrt{1 - x^2}\\), we can analyze the function by considering its symmetry and critical points.\n\nStep 1: Notice that the function is symmetric with respect to the line \\(y = x\\). This means that we only need to analyze one quadrant and multiply the result by 4.\n\nStep 2: Consider the first quadrant, where \\(x \\ge 0\\) and \\(y \\ge 0\\). The critical points occur when the partial derivatives of the function with respect to \\(x\\) and \\(y\\) are both zero.\n\nStep 3: Calculate the partial derivatives of \\(f(x,y)\\) with respect to \\(x\\) and \\(y\\):\n\\[\\frac{\\partial f}{\\partial x} = \\sqrt{1 - y^2} - \\frac{x^2}{\\sqrt{1 - y^2}}\\]\n\\[\\frac{\\partial f}{\\partial y} = \\frac{y}{\\sqrt{1 - y^2}} - \\frac{x}{\\sqrt{1 - x^2}}\\]\n\nStep 4: Set both partial derivatives equal to zero and solve for \\(x\\) and \\(y\\):\n\n\\[\\sqrt{1 - y^2} - \\frac{x^2}{\\sqrt{1 - y^2}} = 0 \\Rightarrow x^2 = 1 - y^2\\]\n\\[\\frac{y}{\\sqrt{1 - y^2}} - \\frac{x}{\\sqrt{1 - x^2}} = 0 \\Rightarrow y^2 = x^2\\]\n\nFrom the second equation, we get \\(x = y\\). Substitute this into the first equation:\n\\[x^2 = 1 - x^2 \\Rightarrow 2x^2 = 1 \\Rightarrow x^2 = \\frac{1}{2}\\]\n\nSince we are in the first quadrant, \\(x = y = \\frac{1}{\\sqrt{2}}\\).\n\nStep 5: Now, find the maximum value of \\(f(x,y)\\) at the critical point \\((x, y) = \\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)\\):\n\n\\[f\\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right) = \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{1 - \\frac{1}{2}} + \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{1 - \\frac{1}{2}} = \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{\\frac{1}{2}} + \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{\\frac{1}{2}} = \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} = \\frac{1}{2} + \\frac{1}{2} = 1\\]\n\nSince the function is symmetric with respect to the line \\(y = x\\), and we are only analyzing one quadrant, the maximum value is the same for all other quadrants.\n\nThe answer is \\boxed{1}.\n\nThe answer is: 1.",
+  "boxed_answers": [
+    "2",
+    "1",
+    "1",
+    "\\sqrt{2}",
+    "1"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 365.40792775154114,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

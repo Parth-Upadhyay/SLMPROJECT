@@ -1,0 +1,15 @@
+{
+  "sample_id": 226,
+  "question": "How many ways are there to put 5 balls in 2 boxes if the balls are not distinguishable and neither are the boxes?",
+  "predicted_answer": "To solve this problem, we need to consider the different ways to distribute 5 indistinguishable balls into 2 indistinguishable boxes.\n\nFirst, let's list out the possible distributions of the balls between the two boxes:\n- 5 balls in one box and 0 balls in the other.\n- 4 balls in one box and 1 ball in the other.\n- 3 balls in one box and 2 balls in the other.\n- 2 balls in one box and 3 balls in the other.\n- 1 ball in one box and 4 balls in the other.\n- 0 balls in one box and 5 balls in the other.\n\nSince the boxes are indistinguishable, we can't treat (5,0) and (0,5) as different distributions. Therefore, we only count the unique combinations once for each of them.\n\nSo, we have the unique combinations as:\n- (5,0)\n- (4,1)\n- (3,2)\n\nThere are 3 unique ways to distribute 5 indistinguishable balls into 2 indistinguishable boxes.\n\n\\boxed{3}",
+  "boxed_answer": "3",
+  "ground_truth": "3",
+  "correct": true,
+  "latency_seconds": 12.062530994415283,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

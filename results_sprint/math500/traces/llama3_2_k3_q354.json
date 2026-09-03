@@ -1,0 +1,27 @@
+{
+  "sample_id": 354,
+  "dataset": "math500",
+  "question": "The sum of 27 consecutive positive integers is $3^7$. What is their median?",
+  "ground_truth": "81",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can start by using the formula for the sum of an arithmetic series:\n\nSum = (n/2)(a + l)\n\nwhere n is the number of terms, a is the first term, and l is the last term.\n\nSince we are given that the sum is $3^7$ and there are 27 consecutive positive integers, we can let the first term be a and the last term be a + 26 (since there are 27 terms in total).\n\nStep 1: Write the equation for the sum:\n\nSum = (27/2)(a + a + 26)\nSum = (27/2)(2a + 26)\n$3^7$ = (27/2)(2a + 26)\n\nStep 2: Multiply both sides by 2 to eliminate the fraction:\n\n$3^7$ * 2 = 27(2a + 26)\n$3^7$ * 2 = 54a + 702\n\nStep 3: Now, we can simplify the left-hand side of the equation:\n\n$3^7$ * 2 = $3^7$ * 2\n$2187$ * 2 = 54a + 702\n$4374$ = 54a + 702\n\nStep 4: Subtract 702 from both sides:\n\n$4374$ - $702$ = 54a + $702$ - $702$\n$3672$ = 54a\n\nStep 5: Divide both sides by 54:\n\n$3672$ / 54 = 54a / 54\n$68$ = a\n\nStep 6: Now that we know the first term (a), we can find the median of the 27 consecutive integers. Since there are 27 terms, the median will be the 14th term. To find the median, we can add 13 to the first term (since the median is the middle value):\n\nMedian = a + 13\n= 68 + 13\n= 81\n\nThe answer is \\boxed{81}.",
+  "boxed_answers": [
+    "81",
+    "We will solve the problem step by step.",
+    "81"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 27.094753742218018,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "81",
+    "predicted_normalized": "81",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

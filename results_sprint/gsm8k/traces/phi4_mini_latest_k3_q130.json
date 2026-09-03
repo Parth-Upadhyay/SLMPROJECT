@@ -1,0 +1,25 @@
+{
+  "sample_id": 130,
+  "dataset": "gsm8k",
+  "question": "Nissa hires 60 seasonal workers to play elves in her department store's Santa village. A third of the elves quit after children vomit on them, then 10 of the remaining elves quit after kids kick their shins. How many elves are left?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step:\n\n1. Nissa hires 60 seasonal workers (elves).\n2. A third of the elves quit after children vomit on them:\n   - Number of elves who quit: \\( \\frac{60}{3} = 20 \\)\n   - Number of elves remaining: \\( 60 - 20 = 40 \\)\n\n3. Then, 10 of the remaining elves quit after kids kick their shins:\n   - Number of elves remaining: \\( 40 - 10 = 30 \\)\n\nThe number of elves left is \\(\\boxed{30}\\).",
+  "boxed_answers": [
+    "30",
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.429915189743042,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

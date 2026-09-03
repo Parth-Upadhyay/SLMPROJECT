@@ -1,0 +1,25 @@
+{
+  "sample_id": 264,
+  "dataset": "math500",
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "ground_truth": "1\\frac{4}{5}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given a square $CDEG$ with $CD = 3$, and a rectangle $BEFH$ with $BE = 5$. We need to find the length of $BH$.\n\nStep 1: Since $CDEG$ is a square, we know that $DE = CD = 3$.\n\nStep 2: Since $BEFH$ is a rectangle, we know that $EF = FH = BE = 5$.\n\nStep 3: We can draw a diagonal line from $B$ to $H$, which intersects $DE$ at point $F$. This creates two similar triangles: $\\triangle BHF$ and $\\triangle EFD$.\n\nStep 4: Since the triangles are similar, we can set up a proportion using the corresponding sides: $\\frac{BH}{BF} = \\frac{EF}{ED}$.\n\nStep 5: Plugging in the values, we get: $\\frac{BH}{5} = \\frac{5}{3}$.\n\nStep 6: Solving for $BH$, we get: $BH = \\frac{5}{3} \\cdot 5 = \\frac{25}{3}$.\n\nStep 7: Converting the improper fraction to a mixed number, we get: $BH = 8\\frac{1}{3}$.\n\nThe answer is \\boxed{8\\frac{1}{3}}.",
+  "boxed_answers": [
+    "8\\frac{1}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.640790700912476,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8\\frac{1}{3}",
+    "predicted_normalized": "8\\frac{1}{3}",
+    "gt_normalized": "1\\frac{4}{5}"
+  },
+  "error": null
+}

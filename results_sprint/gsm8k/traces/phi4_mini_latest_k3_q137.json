@@ -1,0 +1,26 @@
+{
+  "sample_id": 137,
+  "dataset": "gsm8k",
+  "question": "Rory orders 2 subs for $7.50 each, 2 bags of chips for $1.50 each and 2 cookies for $1.00 each for delivery.  There\u2019s a 20% delivery fee added at check out and she wants to add a $5.00 tip.  What will her delivery order cost?",
+  "ground_truth": "29",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down Rory's order step by step.\n\n1. Cost of subs:\n   \\( 2 \\times \\$7.50 = \\$15.00 \\)\n\n2. Cost of chips:\n   \\( 2 \\times \\$1.50 = \\$3.00 \\)\n\n3. Cost of cookies:\n   \\( 2 \\times \\$1.00 = \\$2.00 \\)\n\n4. Subtotal (before fees and tip):\n   \\( \\$15.00 + \\$3.00 + \\$2.00 = \\$20.00 \\)\n\n5. Delivery fee (20% of subtotal):\n   \\( 20\\% \\times \\$20.00 = 0.20 \\times \\$20.00 = \\$4.00 \\)\n\n6. Tip:\n   \\( \\$5.00 \\)\n\n7. Total cost:\n   \\( \\$20.00 + \\$4.00 + \\$5.00 = \\$29.00 \\)\n\nThe total cost of Rory's delivery order is \\boxed{\\$29.00}.",
+  "boxed_answers": [
+    "\\$29.00",
+    "$29.00",
+    "\\$29.00"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 47.734822511672974,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "29.00",
+    "ground_truth_clean": "29"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 252,
+  "dataset": "gsm8k",
+  "question": "Last night Rick killed ten wolves and 15 cougars while hunting. Today Rick killed three times as many wolves as cougars and three fewer cougars than the previous night. How many animals did Rick kill?",
+  "ground_truth": "73",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Last night Rick killed 10 wolves and 15 cougars.\n2. Today Rick killed three times as many wolves as cougars.\n3. Rick killed three fewer cougars than the previous night.\n\nFirst, let's determine how many cougars Rick killed today:\n- Last night Rick killed 15 cougars.\n- Today Rick killed three fewer cougars than the previous night.\n- Therefore, today Rick killed \\( 15 - 3 = 12 \\) cougars.\n\nNext, let's determine how many wolves Rick killed today:\n- Today Rick killed three times as many wolves as cougars.\n- Therefore, today Rick killed \\( 3 \\times 12 = 36 \\) wolves.\n\nNow, let's sum up the total number of animals Rick killed over the two days:\n- Last night Rick killed 10 wolves and 15 cougars, totaling \\( 10 + 15 = 25 \\) animals.\n- Today Rick killed 36 wolves and 12 cougars, totaling \\( 36 + 12 = 48 \\) animals.\n\nFinally, let's add the totals from both days:\n- Total animals killed = 25 (last night) + 48 (today) = 73 animals.\n\nThe answer is \\boxed{73}.",
+  "boxed_answers": [
+    "73"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.39616847038269,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "73",
+    "ground_truth_clean": "73"
+  },
+  "error": null
+}

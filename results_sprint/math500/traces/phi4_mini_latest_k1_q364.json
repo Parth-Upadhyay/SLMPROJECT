@@ -1,0 +1,15 @@
+{
+  "sample_id": 364,
+  "question": "If each point of the circle $x^2 + y^2 = 25$ is reflected in the point $(4,1),$ the set of image points satisfies the equation\n\\[x^2 + ay^2 + bx + cy + d = 0.\\]Compute the ordered quadruple $(a,b,c,d)$ of real numbers.",
+  "predicted_answer": "To find the reflected image points of a circle's points over a given point, we'll start with the basic reflection formula for a point \\((x_1, y_1)\\) reflected across another point \\((x_0, y_0)\\):\n\n\\[\n(x', y') = (2x_0 - x_1, 2y_0 - y_1)\n\\]\n\nGiven the circle equation \\(x^2 + y^2 = 25\\) and the reflection point \\( (4, 1) \\), we need to reflect every point \\((x, y)\\) on the circle across \\((4, 1)\\). \n\nUsing the reflection formula:\n\\[\n(x', y') = (2 \\cdot 4 - x, 2 \\cdot 1 - y) = (8 - x, 2 - y)\n\\]\n\nWe need to find the new equation satisfied by the reflected points \\((x', y')\\).\n\nFirst, substitute \\(x' = 8 - x\\) and \\(y' = 2 - y\\) into the original circle equation \\(x^2 + y^2 = 25\\):\n\n1. Substitute \\(x = 8 - x'\\) and \\(y = 2 - y'\\):\n\n\\[\nx = 8 - x' \\quad \\text{and} \\quad y = 2 - y'\n\\]\n\n2. Substitute these expressions back into the original circle equation \\(x^2 + y^2 = 25\\):\n\n\\[\n(8 - x')^2 + (2 - y')^2 = 25\n\\]\n\n3. Expand and simplify:\n\n\\[\n(8 - x')^2 = 64 - 16x' + x'^2\n\\]\n\\[\n(2 - y')^2 = 4 - 4y' + y'^2\n\\]\n\nAdding these together:\n\n\\[\n64 - 16x' + x'^2 + 4 - 4y' + y'^2 = 25\n\\]\n\nCombine like terms:\n\n\\[\nx'^2 + y'^2 - 16x' - 4y' + 68 = 25\n\\]\n\nSubtract 25 from both sides:\n\n\\[\nx'^2 + y'^2 - 16x' - 4y' + 43 = 0\n\\]\n\nThus, the transformed equation is:\n\n\\[\nx^2 + y^2 - 16x - 4y + 43 = 0\n\\]\n\nComparing this with the given equation format \\(x^2 + ay^2 + bx + cy + d = 0\\), we identify the coefficients:\n\n\\[\na = 1, \\quad b = -16, \\quad c = -4, \\quad d = 43\n\\]\n\nThus, the ordered quadruple \\((a, b, c, d)\\) is:\n\n\\[\n\\boxed{(1, -16, -4, 43)}\n\\]",
+  "boxed_answer": "(1, -16, -4, 43)",
+  "ground_truth": "(1,-16,-4,43)",
+  "correct": true,
+  "latency_seconds": 30.56284260749817,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

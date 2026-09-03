@@ -1,0 +1,24 @@
+{
+  "sample_id": 150,
+  "dataset": "gsm8k",
+  "question": "Steve and Tim decide to see who can get home from school the fastest. Steve lives further away than Tim, so he is allowed to ride his bike. Steve lives 3 miles from the school and can bike at 440 feet per minute. Tim lives 2 miles away from the school. If Tim can ride his skateboard at 264 feet per minute, how long will the winner be waiting at their house before the loser finishes the race?",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the time it takes for both Steve and Tim to get home from school and then find the difference between their times.\n\nFirst, let's convert the distances from miles to feet since the speeds are given in feet per minute.\n\n1 mile = 5280 feet\n\nSteve's distance: 3 miles = 3 * 5280 feet = 15840 feet\nTim's distance: 2 miles = 2 * 5280 feet = 10560 feet\n\nNext, we'll calculate the time it takes for each of them to get home.\n\nSteve's speed: 440 feet per minute\nTim's speed: 264 feet per minute\n\nTime = Distance / Speed\n\nSteve's time: 15840 feet / 440 feet per minute = 36 minutes\nTim's time: 10560 feet / 264 feet per minute = 40 minutes\n\nNow, we find the difference between their times to see how long the winner will be waiting at their house before the loser finishes the race.\n\nDifference in time = Tim's time - Steve's time = 40 minutes - 36 minutes = 4 minutes\n\nThe winner will be waiting at their house for 4 minutes before the loser finishes the race.\n\nThe answer is \\boxed{4} minutes.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.306738138198853,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

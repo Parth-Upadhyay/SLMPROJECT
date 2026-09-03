@@ -1,0 +1,24 @@
+{
+  "sample_id": 144,
+  "dataset": "gsm8k",
+  "question": "Kim has started his own housekeeping business and is calculating how much profit he will make from his clients. He already has 3 clients, but is talking to another 5 potential clients and feels confident enough to include them in his calculations. Each client\u2019s home will need 2 bottles of bleach and a pack of cloths to clean. Bottles of bleach will cost $2 each and packs of cloths will cost $5 each. These are his only expenses. He calculates that his total income each week will be $92. Profit is the difference between total income and total expenses, so how much profit, in dollars, will Lucas make each week?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Calculate the total number of clients Kim will have:\n   - Current clients: 3\n   - Potential clients: 5\n   - Total clients: 3 + 5 = 8\n\n2. Determine the total expenses for cleaning each client's home:\n   - Each client needs 2 bottles of bleach and 1 pack of cloths.\n   - Cost of 2 bottles of bleach: 2 bottles * $2/bottle = $4\n   - Cost of 1 pack of cloths: $5\n   - Total cost per client: $4 + $5 = $9\n\n3. Calculate the total expenses for all clients:\n   - Total clients: 8\n   - Total expenses: 8 clients * $9/client = $72\n\n4. Calculate the total income:\n   - Total income per week: $92\n\n5. Calculate the profit:\n   - Profit = Total income - Total expenses\n   - Profit = $92 - $72 = $20\n\nThe profit Kim will make each week is \\boxed{20} dollars.",
+  "boxed_answers": [
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.808607339859009,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

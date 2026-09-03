@@ -1,0 +1,29 @@
+{
+  "sample_id": 422,
+  "dataset": "math500",
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we can start by factoring the given equation $x^4+2x^3+2=0$. We notice that the constant term 2 can be written as $2 = 1 \\cdot 2 = 2 \\cdot 1$, so we can factor the equation as $x^4+2x^3+2 = (x^4 + 2x^3) + 2 = x^3(x + 2) + 2 = x^3(x + 2) + 2$. Unfortunately, we can't factor the expression further.\n\nNow, we can apply Vieta's formulas to the equation. Vieta's formulas provide relationships between the coefficients of a polynomial and its roots. For a polynomial of degree $n$ with roots $r_1, r_2, ..., r_n$, Vieta's formulas state that:\n\n* $r_1 + r_2 + ... + r_n = -\\frac{a_{n-1}}{a_n}$\n* $r_1r_2 + r_1r_3 + ... + r_{n-1}r_n = \\frac{a_{n-2}}{a_n}$\n* $r_1r_2...r_n = (-1)^n\\frac{a_0}{a_n}$\n\nIn this case, we have a polynomial of degree 4, so we can apply Vieta's formulas for a polynomial of degree 4. The equation can be written in the form $x^4+2x^3+2=0$, so we can identify the coefficients of the polynomial as $a_4=1$, $a_3=2$, $a_2=0$, $a_1=0$, and $a_0=2$. We can now apply Vieta's formulas to find the relationships between the roots of the polynomial:\n\n* $\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -\\frac{a_3}{a_4} = -\\frac{2}{1} = -2$\n* $\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = \\frac{a_2}{a_4} = \\frac{0}{1} = 0$\n* $\\alpha_1\\alpha_2\\alpha_3 + \\alpha_1\\alpha_2\\alpha_4 + \\alpha_1\\alpha_3\\alpha_4 + \\alpha_2\\alpha_3\\alpha_4 = -\\frac{a_1}{a_4} = -\\frac{0}{1} = 0$\n* $\\alpha_1\\alpha_2\\alpha_3\\alpha_4 = (-1)^4\\frac{a_0}{a_4} = \\frac{2}{1} = 2$\n\nNow, we need to determine the unordered set $\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}$. To do this, let's express this set using the roots of the polynomial. We can do this by substituting the relationships we found using Vieta's formulas:\n\n* $\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) - (\\alpha_1 + \\alpha_3 + \\alpha_4 + \\alpha_2) - (\\alpha_1 + \\alpha_2 + \\alpha_4 + \\alpha_3) + (\\alpha_1 + \\alpha_3 + \\alpha_2 + \\alpha_4) = -2 - (-2) - (-2) + (-2) = \\boxed{-2}$\n\nSimilarly, we can express the other two terms in the unordered set as:\n\n* $\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) - (\\alpha_1 + \\alpha_2 + \\alpha_4 + \\alpha_3) - (\\alpha_1 + \\alpha_3 + \\alpha_2 + \\alpha_4) + (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) = -2 - (-2) - (-2) + (-2) = \\boxed{-2}$\n\n* $\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) - (\\alpha_1 + \\alpha_3 + \\alpha_4 + \\alpha_2) - (\\alpha_1 + \\alpha_2 + \\alpha_4 + \\alpha_3) + (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) = -2 - (-2) - (-2) + (-2) = \\boxed{-2}$\nWait, let me double check this.The problem asks for the unordered set $\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}$.\n\n* $\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) - (\\alpha_1 + \\alpha_3 + \\alpha_4 + \\alpha_2) - (\\alpha_1 + \\alpha_2 + \\alpha_4 + \\alpha_3) + (\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4) = -2 - (-2) - (-2) + (-2)$\nStep 1: This simplifies to $\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = -2$\n\nHowever, the problem statement was unclear. The problem asks to solve for the unordered set, so we need to re-evaluate the steps and correct the previous steps.\n\nWe can re-evaluate the expression and apply Vieta's formulas to the polynomial:\n\n$- (\\alpha_1 \\alpha_2 + \\alpha_1 \\alpha_3 + \\alpha_1 \\alpha_4 + \\alpha_2 \\alpha_3 + \\alpha_2 \\alpha_4 + \\alpha_3 \\alpha_4) = \\alpha_1 \\alpha_2 + \\alpha_3 \\alpha_4 + \\alpha_1 \\alpha_3 + \\alpha_2 \\alpha_4 + \\alpha_1 \\alpha_4 + \\alpha_2 \\alpha_3$\n\nWe can use this relationship and Vieta's formulas to express the desired set in terms of the roots of the polynomial:\n\n* $\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = - (\\alpha_1 \\alpha_2 + \\alpha_1 \\alpha_3 + \\alpha_1 \\alpha_4 + \\alpha_2 \\alpha_3 + \\alpha_2 \\alpha_4 + \\alpha_3 \\alpha_4)$\nStep 1: Using Vieta's formulas, we have $\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha",
+  "boxed_answers": [
+    "-2",
+    "0",
+    "\\{0, 1, -1\\}",
+    "(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 +",
+    "2, -4, 2"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 205.18425726890564,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-2",
+    "predicted_normalized": "-2",
+    "gt_normalized": "\\{1\\pm\\sqrt{5},-2\\}"
+  },
+  "error": null
+}

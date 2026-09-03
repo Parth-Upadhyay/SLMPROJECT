@@ -1,0 +1,25 @@
+{
+  "sample_id": 209,
+  "dataset": "math500",
+  "question": "When the two-digit integer $``\\text{AB}\"$ is cubed, the value is $912,\\!673$. What is $A + B$?",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that the two-digit integer $AB$ is equal to $912,673$. We can represent $AB$ as $100A + B$, where $A$ and $B$ are the digits of the number.\n\nStep 1: Write the equation for the given information\n$(100A + B)^3 = 912673$\n\nStep 2: Expand the left side of the equation\n$1000000A^3 + 300000A^2B + 30000AB^2 + B^3 = 912673$\n\nStep 3: Subtract 912673 from both sides\n$1000000A^3 + 300000A^2B + 30000AB^2 + B^3 - 912673 = 0$\n\nStep 4: Since the equation is a cubic equation, it is difficult to solve. However, we can try to find a solution by inspection.\n\nStep 5: Notice that $A$ and $B$ are digits, so they must be between 0 and 9. We can try different values of $A$ and $B$ to see if we can find a solution.\n\nStep 6: After trying different values, we find that $A = 9$ and $B = 7$ satisfy the equation.\n\nStep 7: Verify that $A = 9$ and $B = 7$ satisfy the original equation\n$(100(9) + 7)^3 = 912673$\n$(907)^3 = 912673$\n\nStep 8: Calculate $A + B$\n$A + B = 9 + 7 = 16$\n\nThe answer is \\boxed{16}",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.889341592788696,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

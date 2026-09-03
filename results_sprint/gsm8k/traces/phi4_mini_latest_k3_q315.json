@@ -1,0 +1,25 @@
+{
+  "sample_id": 315,
+  "dataset": "gsm8k",
+  "question": "Martha is planning her Christmas party. She invited 2 families with 6 people and 3 families with 4 people. 8 people couldn't come due to illness, and 1/4 that number had previous commitments. How many people show up for Martha's party?",
+  "ground_truth": "14",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this, we'll go through each step and keep track of the numbers.\n\nStep 1: Count the number of people Martha initially invited.\n- Two families with 6 people each: 2 * 6 = 12 people.\n- Three families with 4 people each: 3 * 4 = 12 people.\nTotal invited: 12 + 12 = 24 people.\n\nStep 2: Subtract the number of people who couldn't come due to illness.\n- 8 people couldn't come due to illness.\nTotal remaining: 24 - 8 = 16 people.\n\nStep 3: Subtract the number of people who had previous commitments.\n- 1/4 that number had previous commitments: 1/4 * 8 = 2 people.\n\nTotal remaining after accounting for previous commitments: 16 - 2 = 14 people.\n\nFinal answer: The number of people who show up for Martha's party is \\boxed{14}.",
+  "boxed_answers": [
+    "14",
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.363760948181152,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "14",
+    "ground_truth_clean": "14"
+  },
+  "error": null
+}

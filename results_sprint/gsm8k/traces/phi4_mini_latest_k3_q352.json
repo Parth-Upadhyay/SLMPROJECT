@@ -1,0 +1,25 @@
+{
+  "sample_id": 352,
+  "dataset": "gsm8k",
+  "question": "After Andrea saved some money, she then spent the rest of her money on an $11 sweater and gave her brother $4. If she had $36 in the beginning, how much did Andrea save?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the amount Andrea saved as \\( S \\).\n\nAccording to the problem, Andrea spent the amount she saved on an $11 sweater and gave her brother $4. This means that her savings plus the sweater cost plus the money she gave her brother equals the amount she had initially.\n\nSo we can write the equation as follows:\n\\[ S + 11 + 4 = 36 \\]\n\nNow let's solve for \\( S \\):\n\nStep 1: Combine the constant terms on the left side of the equation.\n\\[ S + 15 = 36 \\]\n\nStep 2: Subtract 15 from both sides to isolate \\( S \\).\n\\[ S = 36 - 15 \\]\n\\[ S = 21 \\]\n\nThe amount Andrea saved is \\( \\boxed{21} \\).",
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.149786710739136,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 452,
+  "dataset": "gsm8k",
+  "question": "A car is on a road trip and drives 60 mph for 2 hours, and then 30 mph for 1 hour. What is the car's average speed in mph during this trip?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the car's average speed during the trip, we need to use the formula for average speed, which is the total distance traveled divided by the total time taken.\n\nStep 1: Calculate the distance traveled at each speed.\n- Distance at 60 mph for 2 hours: \\( 60 \\text{ mph} \\times 2 \\text{ hours} = 120 \\text{ miles} \\)\n- Distance at 30 mph for 1 hour: \\( 30 \\text{ mph} \\times 1 \\text{ hour} = 30 \\text{ miles} \\)\n\nStep 2: Calculate the total distance traveled.\n- Total distance = 120 miles + 30 miles = 150 miles\n\nStep 3: Calculate the total time taken.\n- Total time = 2 hours + 1 hour = 3 hours\n\nStep 4: Calculate the average speed.\n- Average speed = Total distance / Total time = 150 miles / 3 hours = 50 mph\n\nThe car's average speed during this trip is \\(\\boxed{50}\\) mph.",
+  "boxed_answers": [
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.178631067276001,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 435,
+  "dataset": "math500",
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the domain of the function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$, we need to determine the values of $x$ for which the function is defined. The function is undefined when the denominator is zero or when the expression inside the square root is negative (since we are dealing with real numbers and the square root of a negative number is not real).\n\nStep 1: Find the values of $x$ for which the denominator is zero.\nThe denominator is $\\sqrt{x^2-5x+6}$. To find when this is zero, we set the expression inside the square root equal to zero and solve for $x$:\n$x^2 - 5x + 6 = 0$\n\nThis is a quadratic equation, which can be factored:\n$(x - 2)(x - 3) = 0$\n\nSo, the values of $x$ that make the denominator zero are $x = 2$ and $x = 3$. These values are not in the domain of $f(x)$.\n\nStep 2: Find the values of $x$ for which the expression inside the square root is negative.\nWe need to find the values of $x$ for which $x^2 - 5x + 6 < 0$. We already factored the quadratic as $(x - 2)(x - 3) = 0$. The roots of the equation are $x = 2$ and $x = 3$. The quadratic will be negative between these two roots because the parabola opens upwards (the coefficient of $x^2$ is positive).\n\nSo, the expression inside the square root is negative for $2 < x < 3$.\n\nCombining both steps, the domain of $f(x)$ is all real numbers except for $x = 2$, $x = 3$, and the interval $(2, 3)$.\n\nIn interval notation, the domain is $(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)$.\n\nThe answer is \\boxed{(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)}.",
+  "boxed_answers": [
+    "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.96243667602539,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)",
+    "predicted_normalized": "(-\\infty, 2) \\cup (2, 3) \\cup (3, \\infty)",
+    "gt_normalized": "(-\\infty, 2) \\cup (3, \\infty)"
+  },
+  "error": null
+}

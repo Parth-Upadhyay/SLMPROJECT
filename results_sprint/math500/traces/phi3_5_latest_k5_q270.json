@@ -1,0 +1,26 @@
+{
+  "sample_id": 270,
+  "dataset": "math500",
+  "question": "One ticket to a show costs $\\$20$ at full price. Susan buys $4$ tickets using a coupon that gives her a $25\\%$ discount. Pam buys $5$ tickets using a coupon that gives her a $30\\%$ discount. How many more dollars does Pam pay than Susan?",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution:\n\nStep 1: Calculate Susan's total cost\n- Full price for one ticket is $20$\n- Susan gets a $25\\%$ discount, so she pays $75\\%$ of the full price\n- Total cost for Susan: $20 * 0.75 = \\$15$\n- Susan buys $4$ tickets, so her total cost is $15 * 4 = \\$60$\n\nStep 2: Calculate Pam's total cost\n- Full price for one ticket is $20$\n- Pam gets a $30\\%$ discount, so she pays $70\\%$ of the full price\n- Total cost for Pam: $20 * 0.70 = \\$14$\n- Pam buys $5$ tickets, so her total cost is $14 * 5 = \\$70$\n\nStep 3: Calculate how much more Pam pays than Susan\n- Difference: $70 - 60 = \\$10$\n\nThe answer is \\boxed{10}\n\n\n",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.842947006225586,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

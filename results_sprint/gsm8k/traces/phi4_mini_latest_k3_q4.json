@@ -1,0 +1,26 @@
+{
+  "sample_id": 4,
+  "dataset": "gsm8k",
+  "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate meals. In the morning, she gives her flock of chickens 15 cups of feed.  In the afternoon, she gives her chickens another 25 cups of feed.  How many cups of feed does she need to give her chickens in the final meal of the day if the size of Wendi's flock is 20 chickens?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many cups of feed Wendi needs for the final meal of the day, we need to calculate the total amount of feed she gives to her chickens in the morning and afternoon and then subtract this from the total amount of feed required for the day.\n\nWe know that each chicken needs 3 cups of feed per meal and there are 3 meals per day. So, for 20 chickens, the total amount of feed needed per day is:\n\n20 chickens * 3 cups/chicken/meal * 3 meals = 60 cups/meal * 3 meals = 180 cups/day\n\nWe also know that Wendi gives her chickens 15 cups in the morning and 25 cups in the afternoon. So the total amount of feed given in the morning and afternoon is:\n\n15 cups (morning) + 25 cups (afternoon) = 40 cups\n\nNow, we subtract this from the total daily feed requirement to find out how much is needed for the final meal:\n\n180 cups/day (total needed) - 40 cups (morning and afternoon) = 140 cups\n\nTherefore, Wendi needs to give her chickens 140 cups of feed in the final meal of the day.\n\nThe answer is \\boxed{140}.",
+  "boxed_answers": [
+    "80",
+    "140",
+    "140"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 51.54583120346069,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "140",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

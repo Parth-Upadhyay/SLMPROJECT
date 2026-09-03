@@ -1,0 +1,29 @@
+{
+  "sample_id": 255,
+  "dataset": "math500",
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "ground_truth": "\\text{(E)}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to analyze the equation and determine the type of curve it represents.\n\nThe equation is: \n\\[r^2 \\cos 2 \\theta = 4\\]\n\nStep 1: \nUsing the double-angle identity for cosine, we can rewrite the equation as:\n\\[r^2 (2 \\cos^2 \\theta - 1) = 4\\]\nStep 2: \nSimplifying the equation further, we get:\n\\[2 r^2 \\cos^2 \\theta - r^2 = 4\\]\nStep 3: \nRearranging the equation, we can isolate the $r^2$ term:\n\\[2 r^2 \\cos^2 \\theta = 4 + r^2\\]\nStep 4: \nDividing both sides by $2 \\cos^2 \\theta$, we get:\n\\[r^2 = \\frac{4}{2 \\cos^2 \\theta} + \\frac{r^2}{2 \\cos^2 \\theta}\\]\nStep 5: \nRearranging the equation again, we can express $r^2$ as:\n\\[r^2 = \\frac{4}{2 \\cos^2 \\theta} + r^2 \\left( \\frac{1}{2 \\cos^2 \\theta} \\right)\\]\nStep 6: \nSubtracting $r^2$ from both sides, we get:\n\\[0 = \\frac{4}{2 \\cos^2 \\theta} - r^2 \\left( \\frac{1}{2 \\cos^2 \\theta} \\right)\\]\nStep 7: \nMultiplying both sides by $2 \\cos^2 \\theta$, we get:\n\\[0 = 4 - r^2\\]\nStep 8: \nRearranging the equation again, we can express $r^2$ as:\n\\[r^2 = 4\\]\nStep 9: \nTaking the square root of both sides, we get:\n\\[r = \\pm 2\\]\nStep 10: \nSince $r$ is the radius of a polar curve, we can rewrite the equation as:\n\\[x^2 + y^2 = 4\\]\nThe equation represents a circle with a radius of $2$.\n\nThe answer is \\boxed{(B)}\nWait, let me double check this.Question: Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\]\n\nSolution: To solve this problem, we need to analyze the equation and determine the type of curve it represents.\n\nThe equation is: \n\\[r^2 \\cos 2 \\theta = 4\\]\n\nStep 1: \nUsing the double-angle identity for cosine, we can rewrite the equation as:\n\\[r^2 (2 \\cos^2 \\theta - 1) = 4\\]\nStep 2: \nSimplifying the equation further, we get:\n\\[2 r^2 \\cos^2 \\theta - r^2 = 4\\]\nStep 3: \nRearranging the equation, we can isolate the $r^2$ term:\n\\[2 r^2 \\cos^2 \\theta = 4 + r^2\\]\nStep 4: \nDividing both sides by $2 \\cos^2 \\theta$, we get:\n\\[r^2 = \\frac{4}{2 \\cos^2 \\theta} + \\frac{r^2}{2 \\cos^2 \\theta}\\]\nStep 5: \nRearranging the equation again, we can express $r^2$ as:\n\\[r^2 = \\frac{4}{2 \\cos^2 \\theta} + r^2 \\left( \\frac{1}{2 \\cos^2 \\theta} \\right)\\]\nStep 6: \nSubtracting $r^2$ from both sides, we get:\n\\[0 = \\frac{4}{2 \\cos^2 \\theta} - r^2 \\left( \\frac{1}{2 \\cos^2 \\theta} \\right)\\]\nStep 7: \nMultiplying both sides by $2 \\cos^2 \\theta$, we get:\n\\[0 = 4 - r^2\\]\nStep 8: \nRearranging the equation again, we can express $r^2$ as:\n\\[r^2 = 4\\]\nStep 9: \nTaking the square root of both sides, we get:\n\\[r = \\pm 2\\]\nStep 10: \nSince $r$ is the radius of a polar curve, we can rewrite the equation as:\n\\[x^2 + y^2 = 4\\]\nThe equation represents a circle with a radius of $2$.\n\nThe answer is \\",
+  "boxed_answers": [
+    "(B)",
+    "(E)",
+    "(A)",
+    "The answer is (B) Circle.",
+    "(B)"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 96.84238529205322,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(B)",
+    "predicted_normalized": "(B)",
+    "gt_normalized": "E"
+  },
+  "error": null
+}

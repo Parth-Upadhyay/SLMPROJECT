@@ -1,0 +1,24 @@
+{
+  "sample_id": 499,
+  "dataset": "gsm8k",
+  "question": "Mark is trying to choose between two venues for a surprise party for his wife.  The first venue charges a flat fee of $200, regardless of how many guests attend.  While the second charges, $25 per person who attends.  However, the first venue does not include food, which Mark estimates will cost $5 for each person who attends.  At the second venue, food for each guest is already included in the price.  How many guests are necessary for the two venues to be equal in cost?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of guests as \\( n \\).\n\nFor the first venue, the total cost is the flat fee plus the cost of food for each guest. So the total cost for the first venue is:\n\\[ \\text{Cost}_1 = 200 + 5n \\]\n\nFor the second venue, the total cost is simply the per-person charge since food is included. So the total cost for the second venue is:\n\\[ \\text{Cost}_2 = 25n \\]\n\nWe want to find the number of guests \\( n \\) for which the two costs are equal, so we set \\( \\text{Cost}_1 \\) equal to \\( \\text{Cost}_2 \\):\n\\[ 200 + 5n = 25n \\]\n\nNow we solve for \\( n \\):\nStep 1: Subtract \\( 5n \\) from both sides to get all the \\( n \\) terms on one side:\n\\[ 200 = 25n - 5n \\]\n\nStep 2: Combine like terms:\n\\[ 200 = 20n \\]\n\nStep 3: Divide both sides by 20 to solve for \\( n \\):\n\\[ n = \\frac{200}{20} \\]\n\nStep 4: Simplify the fraction:\n\\[ n = 10 \\]\n\nSo, the number of guests necessary for the two venues to be equal in cost is \\( \\boxed{10} \\).",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.18367028236389,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

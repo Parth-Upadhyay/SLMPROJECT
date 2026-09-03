@@ -1,0 +1,27 @@
+{
+  "sample_id": 483,
+  "dataset": "math500",
+  "question": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$",
+  "ground_truth": "\\frac{8}{15}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given that the area of triangle $ABC$ is equal to $a^2 - (b - c)^2.$\n\nStep 1: Apply the law of cosines: $b^2 = a^2 + c^2 - 2ac \\cos B$\n\nStep 2: Rearrange the law of cosines to isolate $\\cos B$: $\\cos B = \\frac{a^2 + c^2 - b^2}{2ac}$\n\nStep 3: Note that $b - c = 2 \\sqrt{\\frac{(b - c)(a^2 + c^2 - b^2)}{2ac}}$\n\nStep 4: Plug in the expressions from steps 2 and 3 into the area formula: $Area = a^2 - (b - c)^2 = a^2 - \\frac{(b - c)(a^2 + c^2 - b^2)}{2ac}$\n\nStep 5: Since $Area = \\frac{bc}{2}$, we have $\\frac{bc}{2} = a^2 - \\frac{(b - c)(a^2 + c^2 - b^2)}{2ac}$\n\nStep 6: Simplify the equation: $\\frac{bc}{2} = \\frac{a^2c - bc(a^2 + c^2 - b^2)}{2ac}$\n\nStep 7: Multiply both sides of the equation by $2ac$ to get rid of the denominators: $abc = a^2c - bc(a^2 + c^2 - b^2)$\n\nStep 8: Expand the right-hand side of the equation: $abc = a^3 + ac^2 - abc - bc^2$\n\nStep 9: Move terms around and group like terms: $2abc = a^3 + ac^2 - bc^2$\n\nStep 10: Factor out common terms: $2abc = a^2(a + c) - bc^2$\n\nStep 11: Divide both sides of the equation by $bc$: $\\frac{2a}{b} = \\frac{a^2}{c} + \\frac{a}{c}$\n\nStep 12: Subtract $\\frac{a}{c}$ from both sides of the equation: $\\frac{2a}{b} - \\frac{a}{c} = \\frac{a^2}{c}$\n\nStep 13: Factor out $\\frac{a}{c}$ from the left-hand side of the equation: $\\frac{a}{c}(\\frac{2c - b}{b}) = \\frac{a^2}{c}$\n\nStep 14: Divide both sides of the equation by $\\frac{a}{c}$: $\\frac{2c - b}{b} = \\frac{a}{c}$\n\nStep 15: Solve for $\\frac{b}{a}$: $\\frac{b}{a} = \\frac{c}{2c - b}$\n\nStep 16: Note that $tan A = \\frac{b}{a} * \\frac{c}{b}$\n\nStep 17: Substitute the expression from step 15 into the equation from step 16: $tan A = \\frac{c}{2c - \\frac{c}{b}}$\n\nStep 18: Simplify the expression for $tan A$: $tan A = \\frac{b}{2b - 1}$\n\nThe answer is $\\boxed{\\frac{b}{2b - 1}}$\nWait, let me double check this.Question: Compute $\\tan A.$We are given that the area of triangle $ABC$ is equal to $a^2 - (b - c)^2.$\n\nSolution: We can start by expanding the expression for the area.\n\nStep 1: Expand the expression for the area: $Area = a^2 - (b - c)^2 = a^2 - (b^2 - 2bc + c^2)$\n\nStep 2: Simplify the expression: $Area = a^2 - b^2 + 2bc - c^2$\n\nStep 3: Since $Area = \\frac{bc}{2}$, we have $\\frac{bc}{2} = a^2 - b^2 + 2bc - c^2$\n\nStep 4: Simplify the equation: $\\frac{bc}{2} + b^2 - 2bc = a^2 - c^2$\n\nStep 5: Combine like terms: $\\frac{bc}{2} - bc + b^2 = a^2 - c^2$\n\nStep 6: Simplify the left-hand side: $\\frac{bc}{2} - bc = -\\frac{bc}{2}$\n\nStep 7: Simplify the left-hand side: $\\frac{bc}{2} - bc = -\\frac{bc}{2}$\n\nStep 8: Simplify the left-hand side: $-\\frac{bc}{2} + b^2 = a^2 - c^2$\n\nStep 9: Factor out common terms: $b^2 - c^2 = a^2 - \\frac{bc}{2}$\n\nStep 10: Factor the left-hand side: $(b + c)(b - c) = a^2 - \\frac{bc}{2}$\n\nStep 11: Expand the right-hand side: $(b + c)(b - c) = \\frac{2a^2 - bc}{2}$\n\nStep 12: Multiply both sides of the equation by $2$: $2(b + c)(b - c) = 2a^2 - bc$\n\nStep 13: Expand the left-hand side: $2b^2 - 2c^2 = 2a^2 - bc$\n\nStep 14: Add $bc$ to both sides of the equation: $2b^2 - bc - 2c^2 = 2a^2$\n\nStep 15:",
+  "boxed_answers": [
+    "\\frac{b}{2b - 1}",
+    "Simplifying further, we get",
+    "\\frac{1}{2}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 171.8176679611206,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{b}{2b - 1}",
+    "predicted_normalized": "\\frac{b}{2b - 1}",
+    "gt_normalized": "\\frac{8}{15}"
+  },
+  "error": null
+}

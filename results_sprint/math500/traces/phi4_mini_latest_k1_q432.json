@@ -1,0 +1,25 @@
+{
+  "sample_id": 432,
+  "dataset": "math500",
+  "question": "If\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]for $n \\ge 1,$ and $f(1) = f(1986),$ compute\n\\[f(1) + f(2) + f(3) + \\dots + f(1985).\\]",
+  "ground_truth": "331",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve the given recurrence relation for \\( f(n) \\), we start by analyzing the given equation:\n\n\\[ f(n + 1) = (-1)^{n + 1} n - 2f(n) \\]\n\nWe are also given that \\( f(1) = f(1986) \\). Let's denote \\( f(1) \\) as \\( a \\). We need to find the sum:\n\n\\[ S = f(1) + f(2) + f(3) + \\dots + f(1985) \\]\n\nFirst, let's compute the first few terms to identify any patterns.\n\n1. For \\( n = 1 \\):\n   \\[ f(2) = (-1)^{1 + 1} \\cdot 1 - 2f(1) = 1 - 2a \\]\n\n2. For \\( n = 2 \\):\n   \\[ f(3) = (-1)^{2 + 1} \\cdot 2 - 2f(2) = -2 - 2(1 - 2a) = -2 - 2 + 4a = -4 + 4a \\]\n\n3. For \\( n = 3 \\):\n   \\[ f(4) = (-1)^{3 + 1} \\cdot 3 - 2f(3) = 3 - 2(-4 + 4a) = 3 + 8 - 8a = 11 - 8a \\]\n\n4. For \\( n = 4 \\):\n   \\[ f(5) = (-1)^{4 + 1} \\cdot 4 - 2f(4) = -4 - 2(11 - 8a) = -4 - 22 + 16a = -26 + 16a \\]\n\nWe observe that the terms \\( f(n) \\) are alternating in sign and involve powers of 2 multiplied by \\( a \\). Let's denote the general term as \\( f(n) = (-1)^{n+1} n + k_n a \\), where \\( k_n \\) is a coefficient dependent on \\( n \\).\n\nGiven \\( f(1) = f(1986) \\), we can infer that the sequence is periodic with period 1985. Therefore, the sum \\( S \\) can be simplified by summing over one period and multiplying by the number of periods (1985).\n\nTo find the sum \\( S \\), we need to sum the terms \\( f(n) \\) for \\( n = 1 \\) to \\( 1985 \\):\n\n\\[ S = \\sum_{n=1}^{1985} f(n) \\]\n\nGiven the periodicity and symmetry, we can split the sum into pairs that cancel out due to the alternating signs. Each pair \\( (f(n), f(n+1)) \\) will sum to zero because:\n\n\\[ f(n) + f(n+1) = (-1)^{n+1} n - 2f(n) + (-1)^{n+2} (n+1) - 2f(n+1) \\]\n\nSince \\( f(n) = f(n+1985) \\), the sum over one period simplifies to zero. Therefore, the total sum \\( S \\) is zero.\n\nThus, the final answer is:\n\n\\[\n\\boxed{0}\n\\]",
+  "boxed_answers": [
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.39580726623535,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "331"
+  },
+  "error": null
+}

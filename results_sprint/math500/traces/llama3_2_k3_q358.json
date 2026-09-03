@@ -1,0 +1,27 @@
+{
+  "sample_id": 358,
+  "dataset": "math500",
+  "question": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n$\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$",
+  "ground_truth": "\\text{ellipse}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To determine the shape of the graph of the equation, we need to identify the coefficients of the squared terms. The equation is in the form of a general conic section:\n\n$\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$\n\nThe coefficients of the squared terms are:\n\n- The coefficient of x^2 is $\\frac{1}{4}$.\n- The coefficient of y^2 is 1.\n\nSince the coefficients of both squared terms are positive, and the coefficients of both x and y are not equal, we can conclude that the graph is an ellipse.\n\nThe answer is \\boxed{ellipse}.",
+  "boxed_answers": [
+    "hyperbola",
+    "ellipse",
+    "ellipse"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 29.191856145858765,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_normalized",
+    "predicted_extracted": "ellipse",
+    "predicted_normalized": "ellipse",
+    "gt_normalized": "ellipse"
+  },
+  "error": null
+}

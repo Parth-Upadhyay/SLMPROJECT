@@ -1,0 +1,25 @@
+{
+  "sample_id": 346,
+  "dataset": "math500",
+  "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+  "ground_truth": "66",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to isolate x.\nStep 1: Cube both sides: x^2 - 4x + 4 = 16^3\nStep 2: Simplify the right side: x^2 - 4x + 4 = 4096\nStep 3: Subtract 4 from both sides: x^2 - 4x = 4092\nStep 4: Add 4x to both sides: x^2 = 4096 + 4x\nStep 5: Rearrange the equation: x^2 - 4x - 4092 = 0\nStep 6: Solve the quadratic equation using the quadratic formula: x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a\nStep 7: Plug in the values: x = (4 \u00b1 sqrt((-4)^2 - 4(1)(-4092))) / 2(1)\nStep 8: Simplify: x = (4 \u00b1 sqrt(16 + 16368)) / 2\nStep 9: Simplify: x = (4 \u00b1 sqrt(16384)) / 2\nStep 10: Simplify: x = (4 \u00b1 128) / 2\n\nThe positive value of x is: x = (4 + 128) / 2 = 132 / 2 = 66\n\nThe answer is \\boxed{66}",
+  "boxed_answers": [
+    "66"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.505921363830566,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "66",
+    "predicted_normalized": "66",
+    "gt_normalized": "66"
+  },
+  "error": null
+}

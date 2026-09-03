@@ -1,0 +1,25 @@
+{
+  "sample_id": 372,
+  "dataset": "math500",
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "ground_truth": "90^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$\n\nStep 1: Since $AD=BD=CD$, we know that $\\triangle ABD$ and $\\triangle BCD$ are isosceles triangles.\n\nStep 2: In an isosceles triangle, the base angles are congruent. Therefore, $\\angle BAD = \\angle BDA$ and $\\angle BCD = \\angle CDB$.\n\nStep 3: We also know that the sum of the angles in a triangle is $180^\\circ$. So, in $\\triangle ABC$, we have $\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ$.\n\nStep 4: Since $\\angle BCA = 40^\\circ$, we know that $\\angle ACB = 40^\\circ$.\n\nStep 5: In $\\triangle BCD$, we have $\\angle BCD = \\angle CDB$. Since $\\angle BCD$ is an exterior angle of $\\triangle ABD$, we have $\\angle BCD = \\angle BAD + \\angle BDA$. But we know that $\\angle BAD = \\angle BDA$, so $\\angle BCD = 2\\angle BAD$.\n\nStep 6: Since $\\angle BCD = 2\\angle BAD$, we have $\\angle BCD = 2\\angle BAC$.\n\nStep 7: Now, we can use the fact that the sum of the angles in a triangle is $180^\\circ$. So, in $\\triangle ABC$, we have $\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ$. We know that $\\angle ACB = 40^\\circ$, so we have $\\angle BAC + \\angle ABC = 140^\\circ$.\n\nStep 8: Since $\\angle BCD = 2\\angle BAC$, we have $\\angle BCD = 2\\angle BAC = 2\\angle ABC$. Therefore, $\\angle ABC = \\frac{1}{2}\\angle BCD$.\n\nStep 9: Since $\\angle BCD = 2\\angle BAC$, we have $\\angle BCD = 2\\angle BAC = 2\\angle ABC$. Therefore, $\\angle ABC = \\frac{1}{2}\\angle BCD = \\frac{1}{2}(2\\angle BAC) = \\angle BAC$.\n\nStep 10: Now, we have $\\angle BAC + \\angle ABC = 140^\\circ$. But we know that $\\angle ABC = \\angle BAC$, so we have $\\angle BAC + \\angle BAC = 140^\\circ$.\n\nStep 11: Therefore, we have $2\\angle BAC = 140^\\circ$, so $\\angle BAC = \\frac{140^\\circ}{2} = 70^\\circ$.\n\nThe answer is \\boxed{70}",
+  "boxed_answers": [
+    "70"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.9051194190979,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "70",
+    "predicted_normalized": "70",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

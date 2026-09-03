@@ -1,0 +1,23 @@
+{
+  "sample_id": 422,
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "predicted_answer": "To solve the problem, we start with the given polynomial equation whose roots are \\(\\alpha_1, \\alpha_2, \\alpha_3,\\) and \\(\\alpha_4\\):\n\n\\[\nx^4 + 2x^3 + 2 = 0\n\\]\n\nSince \\(\\alpha_1, \\alpha_2, \\alpha_3,\\) and \\(\\alpha_4\\) are the roots of this polynomial, Vieta's formulas relate the coefficients of the polynomial to sums and products of its roots. Specifically, for a polynomial \\(x^4 + ax^3 + bx^2 + cx + d = 0\\), Vieta\u2019s formulas give us:\n\n- \\(\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -a\\)\n- \\(\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = b\\)\n- \\(\\alpha_1\\alpha_2\\alpha_3 + \\alpha_1\\alpha_2\\alpha_4 + \\alpha_1\\alpha_3\\alpha_4 + \\alpha_2\\alpha_3\\alpha_4 = -c\\)\n- \\(\\alpha_1\\alpha_2\\alpha_3\\alpha_4 = d\\)\n\nFrom the given polynomial \\(x^4 + 2x^3 + 2 = 0\\), we can directly read off the coefficients:\n- \\(a = 2\\)\n- \\(b = 0\\)\n- \\(c = 0\\)\n- \\(d = 2\\)\n\nUsing Vieta\u2019s formulas:\n1. \\(\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -2\\)\n2. \\(\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\\)\n3. \\(\\alpha_1\\alpha_2\\alpha_3 + \\alpha_1\\alpha_2\\alpha_4 + \\alpha_1\\alpha_3\\alpha_4 + \\alpha_2\\alpha_3\\alpha_4 = 0\\)\n4. \\(\\alpha_1\\alpha_2\\alpha_3\\alpha_4 = 2\\)\n\nWe need to find the unordered set:\n\n\\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}\n\\]\n\nUsing Vieta\u2019s second formula, the sum of all products of roots taken two at a time is 0:\n\n\\[\n\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\n\\]\n\nWe can rewrite the required expressions in terms of this sum:\n\n\\[\n\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = (\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4) - (\\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4) = 0 - (\\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4)\n\\]\n\nSince all these terms are combinations involving pairs of roots taken two at a time, we need to consider the symmetrical terms:\n\n\\[\n\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = - (\\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4) = 0\n\\]\n\nSimilarly,\n\\[\n\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = 0\n\\]\n\\[\n\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = 0\n\\]\n\nThus, all the required expressions are zero:\n\n\\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\} = \\{0, 0, 0\\}\n\\]\n\nThe unordered set is \\(\\{0, 0, 0\\}\\), which simplifies to:\n\n\\[\n\\boxed{0}\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "correct": false,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0",
+    "\\{0\\}",
+    "\\{0, 0, 0\\}",
+    "\\{0, 0, 0\\}",
+    "\\{0, 0, 0\\}"
+  ],
+  "latency_seconds": 225.10308718681335
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 242,
+  "dataset": "gsm8k",
+  "question": "Mike was a pen pal with 5 people.  He stopped being penpals with 2 of them.  They each send 2 letters a week that are 5 pages long.  He responds in kind.  He can write a page every 6 minutes.  How many hours does he spend writing a week?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Mike stopped being pen pals with 2 people, so he is now pen pals with 3 people.\n2. Each of these 3 people sends 2 letters a week, and each letter is 5 pages long. So, each person sends 2 * 5 = 10 pages a week.\n3. Mike responds in kind, so he also sends 10 pages a week.\n4. Mike can write a page every 6 minutes. So, to write 10 pages, it would take him 10 * 6 = 60 minutes.\n\nNow, let's convert the minutes into hours. There are 60 minutes in an hour, so:\n\n60 minutes / 60 = 1 hour\n\nTherefore, Mike spends 1 hour writing a week.\n\nThe answer is \\boxed{1}.",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.075742959976196,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

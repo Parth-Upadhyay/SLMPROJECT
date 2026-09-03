@@ -1,0 +1,27 @@
+{
+  "sample_id": 352,
+  "dataset": "math500",
+  "question": "Triangle $ABC$ is isosceles, with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$  Find the perimeter of triangle $ABC.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, C, D, M;\n\nA = (0,11);\nD = (0,1);\nB = (-11/2,0);\nC = (11/2,0);\nM = (B + C)/2;\n\ndraw(A--B--C--cycle);\ndraw(A--M);\ndraw(B--D--C);\n\nlabel(\"$A$\", A, N);\nlabel(\"$B$\", B, SW);\nlabel(\"$C$\", C, SE);\nlabel(\"$D$\", D, NW);\nlabel(\"$M$\", M, S);\n[/asy]",
+  "ground_truth": "11 \\sqrt{5} + 11",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given an isosceles triangle $ABC$ with $AB=AC$ and altitude $AM=11.$ Suppose that there is a point $D$ on $\\overline{AM}$ with $AD=10$ and $\\angle BDC=3\\angle BAC.$\n\nLet $x$ be the measure of $\\angle BAC.$ Then $\\angle BDC = 3x,$ and since $\\angle BDC$ and $\\angle BAC$ are vertical angles, we have that $\\angle BCA = 3x$ as well. Since $\\angle BAC = \\angle BCA,$ we know that $x+3x = 180^\\circ,$ which gives $x = 45^\\circ.$\n\nStep 1: Since $AB=AC,$ we can let $x = \\angle BAC = \\angle BCA = 45^\\circ$ and $y = \\angle ABC.$ Then $\\angle BAD = 45^\\circ$ and $\\angle ADB = 45^\\circ + y.$\n\nStep 2: We also have that $\\angle BDC = 3x = 3\\cdot 45^\\circ = 135^\\circ.$\n\nStep 3: Since $\\angle BDC$ and $\\angle BCA$ are supplementary, we know that $\\angle BDC + \\angle BCA = 180^\\circ,$ which gives $135^\\circ + 3x = 180^\\circ.$\n\nStep 4: Solve for x: $135^\\circ + 3x = 180^\\circ \\Rightarrow 3x = 45^\\circ \\Rightarrow x = 15^\\circ.$\n\nStep 5: Since $\\angle BDC = 135^\\circ,$ we can use the Law of Sines to find $\\frac{BD}{\\sin 135^\\circ} = \\frac{AD}{\\sin 45^\\circ},$ which gives $\\frac{BD}{\\frac{\\sqrt{2}}{2}} = \\frac{10}{\\frac{\\sqrt{2}}{2}},$ or $BD = 10.$\n\nStep 6: Since $\\angle BDC = 135^\\circ,$ we can use the Law of Sines to find $\\frac{DC}{\\sin 45^\\circ} = \\frac{AD}{\\sin 135^\\circ},$ which gives $\\frac{DC}{\\frac{\\sqrt{2}}{2}} = \\frac{10}{\\frac{\\sqrt{2}}{2}},$ or $DC = 10.$\n\nStep 7: Since $\\angle BAC = 45^\\circ,$ we know that $\\triangle ABD$ is an isosceles right triangle. Therefore, we can find that $AB = AD \\sqrt{2} = 10 \\sqrt{2}.$\n\nStep 8: We can use the fact that $AB=AC$ to find that $AC = 10\\sqrt{2}.$\n\nStep 9: We can use the Pythagorean Theorem to find that $BC^2 = AB^2 + AC^2 = (10\\sqrt{2})^2 + (10\\sqrt{2})^2 = 200 + 200 = 400,$ so $BC = 20.$\n\nStep 10: The perimeter of triangle $ABC$ is given by $AB + BC + AC = 10 \\sqrt{2} + 20 + 10 \\sqrt{2} = 20 + 20 \\sqrt{2}.$\n\nThe answer is \\boxed{20 + 20 \\sqrt{2}}.\nWait, let me double check this.Step 1: Since $AB=AC,$ we can let $x = \\angle BAC = \\angle BCA = 45^\\circ$ and $y = \\angle ABC.$ Then $\\angle BAD = 45^\\circ$ and $\\angle ADB = 45^\\circ + y.$\n\nStep 2: We also have that $\\angle BDC = 3x = 3\\cdot 45^\\circ = 135^\\circ.$\n\nStep 3: Since $\\angle BDC$ and $\\angle BCA$ are supplementary, we know that $\\angle BDC + \\angle BCA = 180^\\circ,$ which gives $135^\\circ + 3x = 180^\\circ.$\n\nStep 4: Solve for x: $135^\\circ + 3x = 180^\\circ \\Rightarrow 3x = 45^\\circ \\Rightarrow x = 15^\\circ.$\n\nStep 5: Since $\\angle BDC = 135^\\circ,$ we can use the Law of Sines to find $\\frac{BD}{\\sin 135^\\circ} = \\frac{AD}{\\sin 45^\\circ},$ which gives $\\frac{BD}{\\frac{\\sqrt{2}}{2}} = \\frac{10}{\\frac{\\sqrt{2}}{2}},$ or $BD = 10.$\n\nStep 6: Since $\\angle BDC = 135^\\circ,$ we can use the Law of Sines to find $\\frac{DC}{\\sin 45^\\circ} = \\frac{AD}{\\sin 135^\\circ},$ which gives $\\frac{DC}{\\frac{\\sqrt{2}}{2}} = \\frac{10}{\\frac{\\sqrt{2}}{2}},$ or $DC = 10.$\n\nStep 7: Since $\\angle BAC = 45^\\circ,$ we know that $\\triangle ABD$ is an isosceles right triangle. Therefore, we can find that $AB = AD \\sqrt{2} = 10 \\sqrt{2}.$\n\nStep 8: We can use the fact that $AB=AC$ to find that $AC = 10\\sqrt{2}.$\n\nStep 9: We can use the Pythagorean Theorem to find that $BC^2 = AB^2 + AC^2 = (10\\sqrt{2})^2 + (10\\sqrt{2})^2 = ",
+  "boxed_answers": [
+    "20 + 20 \\sqrt{2}",
+    "23",
+    "60"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 112.19754767417908,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "20 + 20 \\sqrt{2}",
+    "predicted_normalized": "20 + 20 \\sqrt{2}",
+    "gt_normalized": "11 \\sqrt{5} + 11"
+  },
+  "error": null
+}

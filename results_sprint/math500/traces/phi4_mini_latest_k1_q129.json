@@ -1,0 +1,15 @@
+{
+  "sample_id": 129,
+  "question": "In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.",
+  "predicted_answer": "We can start by noticing that $\\triangle ABC$ is a right triangle.  We can use the Pythagorean Theorem to find $AD$. We have $AD^2 + DC^2 = AC^2$, so $AD^2 + DC^2 = 8^2 = 64$. But we also know that $AD + DC = AB = 17$. Squaring the second equation, we have $(AD + DC)^2 = 17^2 = 289$. Expanding, we have $AD^2 + 2 \\cdot AD \\cdot DC + DC^2 = 289$. We can subtract the first equation from the second equation to get $AD^2 + 2 \\cdot AD \\cdot DC + DC^2 - AD^2 - DC^2 = 289 - 64$. Canceling the terms in the numerator, we have $2 \\cdot AD \\cdot DC = 225$. Dividing both sides by 2, we have $AD \\cdot DC = 112.5$. We also know that $AD + DC = 17$, so solving for $DC$, we have $DC = 17 - AD$. Substituting this into the previous equation, we have $AD \\cdot (17 - AD) = 112.5$. Expanding, we have $AD^2 - 17 \\cdot AD + 112.5 = 0$. Solving for $AD$, we have $AD = 10.5$. Substituting this back into the equation $DC = 17 - AD$, we have $DC = 6.5$. So $\\triangle ACD$ is similar to $\\triangle ABC$ with $AD = 10.5$ and $DC = 6.5$. Thus, the ratio of the areas of $\\triangle ACD$ to $\\triangle ABC$ is $\\left( \\frac{DC}{AC} \\right)^2 = \\left( \\frac{6.5}{8} \\right)^2 = \\left( \\frac{13}{16} \\right)^2 = \\frac{169}{256}$. Therefore, the area of $\\triangle ACD$ is $\\frac{169}{256}$ times the area of $\\triangle ABC$. Using Heron's Formula, the area of $\\triangle ABC$ is $\\sqrt{s(s-a)(s-b)(s-c)}$, where $s = \\frac{a+b+c}{2} = \\frac{17+8+15}{2} = 20$. So the area of $\\triangle ABC$ is $\\sqrt{20(20-17)(20-8)(20-15)} = \\sqrt{20 \\cdot 3 \\cdot 12 \\cdot 5} = \\sqrt{3600} = 60$. Therefore, the area of $\\triangle ACD$ is $\\frac{169}{256} \\cdot 60 = \\frac{5070}{256} = \\boxed{\\frac{2535}{128}}$. The answer is: \\frac{2535}{128}",
+  "boxed_answer": "\\frac{2535}{128}",
+  "ground_truth": "\\frac{3840}{289}",
+  "correct": false,
+  "latency_seconds": 34.664146423339844,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

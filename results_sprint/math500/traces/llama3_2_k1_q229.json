@@ -1,0 +1,25 @@
+{
+  "sample_id": 229,
+  "dataset": "math500",
+  "question": "Yann and Camille go to a restaurant.  If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish? (It does matter who orders what---Yann ordering chicken and Camille ordering fish is different from Yann ordering fish and Camille ordering chicken.)",
+  "ground_truth": "90",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: Yann and Camille go to a restaurant. If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish?\n\nSolution: This is a permutation problem, since the order of the dishes matters.\nStep 1: Yann has 10 options for his meal.\nStep 2: After Yann orders, Camille has 9 options left for her meal.\nStep 3: The total number of combinations is the product of the number of options for Yann and Camille: 10 * 9 = 90\n\nThe answer is \\boxed{90}",
+  "boxed_answers": [
+    "90"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 6.339604139328003,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "90",
+    "predicted_normalized": "90",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

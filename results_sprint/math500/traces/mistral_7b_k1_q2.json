@@ -1,0 +1,25 @@
+{
+  "sample_id": 2,
+  "dataset": "math500",
+  "question": "If $f(x) = \\frac{3x-2}{x-2}$, what is the value of $f(-2) +f(-1)+f(0)$? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To solve this problem, we first need to find the values of $f(-2)$, $f(-1)$, and $f(0)$ and then add them up.\n\nStep 1: Find $f(-2)$:\nSubstitute $x = -2$ into the function:\n$f(-2) = \\frac{3(-2)-2}{-2-2} = \\frac{-6-2}{-4} = \\frac{-8}{-4} = 2$\n\nStep 2: Find $f(-1)$:\nSubstitute $x = -1$ into the function:\n$f(-1) = \\frac{3(-1)-2}{-1-2} = \\frac{-3-2}{-3} = \\frac{-5}{-3} = \\frac{5}{3}$\n\nStep 3: Find $f(0)$:\nSubstitute $x = 0$ into the function:\n$f(0) = \\frac{3(0)-2}{0-2} = \\frac{-2}{-2} = 1$\n\nStep 4: Add the values:\n$f(-2) + f(-1) + f(0) = 2 + \\frac{5}{3} + 1 = \\frac{11}{3} + 1 = \\frac{12}{3} = \\boxed{4}$\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 38.0330924987793,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

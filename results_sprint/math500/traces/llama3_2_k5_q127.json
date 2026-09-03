@@ -1,0 +1,29 @@
+{
+  "sample_id": 127,
+  "dataset": "math500",
+  "question": "Express $555_{10}$ in base $5$.",
+  "ground_truth": "4210_{5}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To express 555 in base 5, we need to repeatedly divide 555 by 5 and keep track of the remainders.\n\nStep 1: 555 \u00f7 5 = 111 with remainder 0\nStep 2: 111 \u00f7 5 = 22 with remainder 1\nStep 3: 22 \u00f7 5 = 4 with remainder 2\nStep 4: 4 \u00f7 5 = 0 with remainder 4\n\nNow, read the remainders from bottom to top to get the base 5 representation: 4200_5\n\nThe answer is \\boxed{4200}",
+  "boxed_answers": [
+    "4210_5",
+    "4200",
+    "4200_5",
+    "4210_5",
+    "4200_5"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 31.748048067092896,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4200",
+    "predicted_normalized": "4200",
+    "gt_normalized": "4210_{5}"
+  },
+  "error": null
+}

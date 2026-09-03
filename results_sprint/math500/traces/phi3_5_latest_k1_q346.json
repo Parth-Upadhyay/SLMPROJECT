@@ -1,0 +1,25 @@
+{
+  "sample_id": 346,
+  "dataset": "math500",
+  "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+  "ground_truth": "66",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We need to isolate $x$.\nStep 1: Cube both sides to remove the cube root: (x^2 - 4x + 4) = 16^3 = 4096\nStep 2: Simplify the equation: x^2 - 4x - 4092 = 0\nStep 3: Solve the quadratic equation: (x - 64)(x + 65) = 0\nStep 4: Set each factor equal to zero and solve for $x$: x - 64 = 0 or x + 65 = 0\nStep 5: Solve each equation: x = 64 or x = -65\n\nSince we are looking for the positive value of $x$, the answer is \\boxed{64}.\n\nThe answer is: 64.",
+  "boxed_answers": [
+    "64"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.15669298171997,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "64",
+    "predicted_normalized": "64",
+    "gt_normalized": "66"
+  },
+  "error": null
+}

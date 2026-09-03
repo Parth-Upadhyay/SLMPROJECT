@@ -1,0 +1,25 @@
+{
+  "sample_id": 452,
+  "dataset": "math500",
+  "question": "The sum of the digits of a two-digit number is $13.$ The difference between the number and the number with its digits reversed is $27.$ What is the sum of the original number and the number with its digits reversed?",
+  "ground_truth": "143",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the two-digit number as \\( 10a + b \\), where \\( a \\) is the tens digit and \\( b \\) is the units digit. We are given two pieces of information:\n\n1. The sum of the digits is 13:\n   \\[\n   a + b = 13\n   \\]\n\n2. The difference between the number and the number with its digits reversed is 27:\n   \\[\n   (10a + b) - (10b + a) = 27\n   \\]\n\nLet's simplify the second equation:\n\\[\n10a + b - 10b - a = 27\n\\]\n\\[\n9a - 9b = 27\n\\]\n\\[\na - b = 3\n\\]\n\nNow we have a system of linear equations:\n1. \\( a + b = 13 \\)\n2. \\( a - b = 3 \\)\n\nWe can solve this system by adding the two equations:\n\\[\n(a + b) + (a - b) = 13 + 3\n\\]\n\\[\n2a = 16\n\\]\n\\[\na = 8\n\\]\n\nSubstitute \\( a = 8 \\) back into the first equation:\n\\[\n8 + b = 13\n\\]\n\\[\nb = 5\n\\]\n\nSo, the original number is \\( 10a + b = 10 \\cdot 8 + 5 = 85 \\), and the number with its digits reversed is \\( 10b + a = 10 \\cdot 5 + 8 = 58 \\).\n\nThe sum of the original number and the number with its digits reversed is:\n\\[\n85 + 58 = 143\n\\]\n\nThe answer is \\boxed{143}.",
+  "boxed_answers": [
+    "143"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.380685091018677,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "143",
+    "predicted_normalized": "143",
+    "gt_normalized": "143"
+  },
+  "error": null
+}

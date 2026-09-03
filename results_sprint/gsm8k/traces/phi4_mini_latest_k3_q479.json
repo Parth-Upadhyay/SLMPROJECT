@@ -1,0 +1,26 @@
+{
+  "sample_id": 479,
+  "dataset": "gsm8k",
+  "question": "Tom decides to give his wife an anniversary getaway.  The plane tickets cost $5000 each.  The hotel is 20% more expensive than normal because it is a busy weekend.  The normal price is $1500 per day.  If they are there for 3 days how much did the trip cost?",
+  "ground_truth": "15400",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the cost calculations step by step.\n\n1. **Plane tickets cost:**\n   - Tom needs to buy 2 plane tickets (one for himself and one for his wife).\n   - Each ticket costs $5000.\n   - Total cost for plane tickets = 2 * $5000 = $10000.\n\n2. **Hotel cost:**\n   - Normal price per day = $1500.\n   - During a busy weekend, the hotel is 20% more expensive.\n   - Increased cost per day = $1500 + 0.20 * $1500 = $1500 + $300 = $1800.\n   - They will stay for 3 days.\n   - Total cost for hotel = $1800 * 3 = $5400.\n\n3. **Total trip cost:**\n   - Add the cost of plane tickets and the cost of the hotel.\n   - Total trip cost = $10000 (plane tickets) + $5400 (hotel) = $15400.\n\nSo the total cost for Tom's anniversary getaway is $\\boxed{15400}$.",
+  "boxed_answers": [
+    "15400",
+    "\\$15400",
+    "15400"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 38.695812940597534,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15400",
+    "ground_truth_clean": "15400"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 206,
+  "dataset": "math500",
+  "question": "A line is parameterized by\n\\[\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}.\\]The equation of the line can be expressed in the form $y = mx + b.$  Enter the ordered pair $(m,b).$",
+  "ground_truth": "\\left( \\frac{3}{2}, -13 \\right)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given the parameterized equation of a line, which is given by \\[\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}.\\]\n\nThis equation can be expanded as\n\n\\[x = 8 + 2t,\\]\n\\[y = -1 + 3t.\\]\n\nSolving the first equation for $t$, we obtain\n\n\\[t = \\frac{x-8}{2}.\\]\n\nSubstituting this into the second equation, we get\n\n\\[y = -1 + 3\\left(\\frac{x-8}{2}\\right).\\]\n\nSimplifying this equation, we get\n\n\\[y = -1 + \\frac{3}{2}x - 12.\\]\n\nCombining the constants, we obtain\n\n\\[y = \\frac{3}{2}x - 13.\\]\n\nComparing this to the standard form of a line, we see that the slope is $\\frac{3}{2}$ and the y-intercept is $-13$. Therefore, the equation of the line is\n\n\\[y = \\frac{3}{2}x - 13,\\]\n\nwhich is equivalent to\n\n\\[(m,b) = \\left(\\frac{3}{2}, -13\\right).\\]\n\n\\boxed{\\left(\\frac{3}{2}, -13\\right)}",
+  "boxed_answers": [
+    "(3,11)",
+    "\\left(\\frac{3}{2}, -13\\right)",
+    "\\left(\\frac{3}{2},-13\\right)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 37.94896149635315,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\left(\\frac{3}{2}, -13\\right)",
+    "predicted_normalized": "\\left(\\frac{3}{2}, -13\\right)",
+    "gt_normalized": "\\left( \\frac{3}{2}, -13 \\right)"
+  },
+  "error": null
+}

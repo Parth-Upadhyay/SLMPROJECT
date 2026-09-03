@@ -1,0 +1,26 @@
+{
+  "sample_id": 440,
+  "dataset": "math500",
+  "question": "Simplify $(u+4)(u-1) - (u-3)(u+6)$.",
+  "ground_truth": "14",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to follow the order of operations (PEMDAS) and expand the expressions:\n\nStep 1: Expand the first expression:\n$(u+4)(u-1) = u^2 - u + 4u - 4 = u^2 + 3u - 4$\n\nStep 2: Expand the second expression:\n$(u-3)(u+6) = u^2 + 6u - 3u - 18 = u^2 + 3u - 18$\n\nStep 3: Subtract the second expression from the first expression:\n$(u^2 + 3u - 4) - (u^2 + 3u - 18) = u^2 + 3u - 4 - u^2 - 3u + 18$\n\nStep 4: Simplify the expression:\n$= u^2 - u^2 + 3u - 3u - 4 + 18$\n$= 0 + 0 - 4 + 18$\n$= 14$\n\nThe answer is \\boxed{14}",
+  "boxed_answers": [
+    "14",
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.394301414489746,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

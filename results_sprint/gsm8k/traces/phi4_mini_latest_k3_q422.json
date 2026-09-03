@@ -1,0 +1,26 @@
+{
+  "sample_id": 422,
+  "dataset": "gsm8k",
+  "question": "Bill is signing up for a new streaming service. He got a special introductory deal where the first 6 months were $8 a month, then it went up to the normal price of $12 a month. After 8 months of the normal rate, the service increased its price to $14 a month. How much do 2 years of the service cost him?",
+  "ground_truth": "284",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the cost calculation step by step:\n\n**Step 1: Cost for the first 6 months at $8 per month.**\n\\[ \\text{Cost} = 6 \\text{ months} \\times \\$8/\\text{month} = \\$48 \\]\n\n**Step 2: Cost for the next 2 months (months 7 and 8) at $12 per month.**\n\\[ \\text{Cost} = 2 \\text{ months} \\times \\$12/\\text{month} = \\$24 \\]\n\n**Step 3: Cost for the remaining 12 months (months 9 to 20) at $14 per month.**\n\\[ \\text{Cost} = 12 \\text{ months} \\times \\$14/\\text{month} = \\$168 \\]\n\n**Total Cost: Adding up all the costs.**\n\\[ \\text{Total Cost} = \\$48 + \\$24 + \\$168 = \\$240 \\]\n\nThe total cost for Bill to use the streaming service for 2 years is \\boxed{240}.",
+  "boxed_answers": [
+    "284",
+    "240",
+    "240"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 37.06708788871765,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "240",
+    "ground_truth_clean": "284"
+  },
+  "error": null
+}

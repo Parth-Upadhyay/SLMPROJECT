@@ -1,0 +1,24 @@
+{
+  "sample_id": 376,
+  "dataset": "gsm8k",
+  "question": "There are 40 pupils in a class. Half of the class likes blue. One-fourth of the remaining likes green and the rest likes yellow. How many pupils like the color yellow?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Total number of pupils in the class = 40.\n\n2. Half of the class likes blue:\n   Number of pupils who like blue = 40 / 2 = 20.\n\n3. Remaining pupils after accounting for those who like blue:\n   Remaining pupils = 40 - 20 = 20.\n\n4. One-fourth of the remaining pupils like green:\n   Number of pupils who like green = 20 / 4 = 5.\n\n5. The rest of the pupils like yellow:\n   Number of pupils who like yellow = Remaining pupils - Number of pupils who like green\n   Number of pupils who like yellow = 20 - 5 = 15.\n\nThe answer is \\boxed{15}.",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.772729873657227,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

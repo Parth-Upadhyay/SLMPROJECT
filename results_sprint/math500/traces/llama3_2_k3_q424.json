@@ -1,0 +1,27 @@
+{
+  "sample_id": 424,
+  "dataset": "math500",
+  "question": "The value of $y$ varies inversely as $\\sqrt x$ and when $x=24$, $y=15$. What is $x$ when $y=3$?",
+  "ground_truth": "600",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The value of $y$ varies inversely as $\\sqrt x$. This means that $y=\\frac{k}{\\sqrt x}$, where $k$ is a constant.\n\nGiven that when $x=24$, $y=15$, we can substitute these values into the equation to find the value of $k$:\n\n$15=\\frac{k}{\\sqrt{24}}$\n\nWe can simplify the denominator of the right-hand side:\n\n$15=\\frac{k}{2\\sqrt{6}}$\n\nTo solve for $k$, we can multiply both sides by $2\\sqrt{6}$:\n\n$15(2\\sqrt{6})=k$\n\n$30\\sqrt{6}=k$\n\nNow that we have found the value of $k$, we can substitute $y=3$ into the original equation to find the value of $x$:\n\n$3=\\frac{30\\sqrt{6}}{\\sqrt x}$\n\nWe can simplify the left-hand side by multiplying both the numerator and denominator by $\\sqrt x$:\n\n$3\\sqrt x=30\\sqrt{6}$\n\nWe can now divide both sides by $3\\sqrt x$ to solve for $x$:\n\n$\\frac{3\\sqrt x}{3\\sqrt x}=\\frac{30\\sqrt{6}}{3\\sqrt x}$\n\n$1=\\frac{10\\sqrt{6}}{\\sqrt x}$\n\nWe can now multiply both sides by $\\sqrt x$ to get:\n\n$\\sqrt x=10\\sqrt{6}$\n\nWe can square both sides to get:\n\n$x=600$\n\nThe answer is \\boxed{600}.",
+  "boxed_answers": [
+    "1200",
+    "600",
+    "600"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 32.72640633583069,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "600",
+    "predicted_normalized": "600",
+    "gt_normalized": "600"
+  },
+  "error": null
+}

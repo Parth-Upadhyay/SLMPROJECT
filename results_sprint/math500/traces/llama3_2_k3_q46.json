@@ -1,0 +1,26 @@
+{
+  "sample_id": 46,
+  "dataset": "math500",
+  "question": "What is the smallest positive integer $n$ such that all the roots of $z^4 + z^2 + 1 = 0$ are $n^{\\text{th}}$ roots of unity?",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the equation $z^4 + z^2 + 1 = 0$, we need to find the roots of unity for $z^4 + z^2 + 1 = 0$. \n\nWe note that we can rewrite this as $(z^2)^2 + z^2 + 1 = 0$.\n\nThis can be factored as $(z^2 + 1)^2 - z^2 = 0$.\n\nFurther factoring gives $(z^2 + z + 1)(z^2 - z + 1) = 0$.\n\nNow setting each factor to equal zero gives the equations $z^2 + z + 1 = 0$ and $z^2 - z + 1 = 0$.\n\nSolving $z^2 + z + 1 = 0$ with the quadratic formula gives $z = \\frac{-1 \\pm i \\sqrt{3}}{2}$.\n\nSolving $z^2 - z + 1 = 0$ with the quadratic formula gives $z = \\frac{1 \\pm i \\sqrt{3}}{2}$.\n\nTherefore, the roots of $z^4 + z^2 + 1 = 0$ are the 12th roots of unity.\n\nThis means the smallest positive integer $n$ such that all the roots of $z^4 + z^2 + 1 = 0$ are $n^{\\text{th}}$ roots of unity is $\\boxed{12}$.",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.796488046646118,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

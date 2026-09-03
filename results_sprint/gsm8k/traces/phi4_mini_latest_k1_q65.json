@@ -1,0 +1,24 @@
+{
+  "sample_id": 65,
+  "dataset": "gsm8k",
+  "question": "Jim spends 2 hours watching TV and then decides to go to bed and reads for half as long.  He does this 3 times a week.  How many hours does he spend on TV and reading in 4 weeks?",
+  "ground_truth": "36",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Jim spends 2 hours watching TV each time.\n2. He reads for half as long as he watches TV, which is \\( \\frac{2}{2} = 1 \\) hour.\n3. He does this routine 3 times a week.\n\nFirst, let's calculate the total hours Jim spends on TV and reading in one week:\n- TV: \\( 2 \\text{ hours} \\times 3 \\text{ times} = 6 \\text{ hours} \\)\n- Reading: \\( 1 \\text{ hour} \\times 3 \\text{ times} = 3 \\text{ hours} \\)\n\nTotal hours per week = \\( 6 \\text{ hours} + 3 \\text{ hours} = 9 \\text{ hours} \\)\n\nNext, we need to find out how many hours he spends in 4 weeks:\n- Total hours in 4 weeks = \\( 9 \\text{ hours/week} \\times 4 \\text{ weeks} = 36 \\text{ hours} \\)\n\nThe final answer is \\boxed{36}.",
+  "boxed_answers": [
+    "36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.345461368560791,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "36",
+    "ground_truth_clean": "36"
+  },
+  "error": null
+}

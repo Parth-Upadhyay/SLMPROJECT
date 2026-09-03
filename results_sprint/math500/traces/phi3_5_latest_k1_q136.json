@@ -1,0 +1,25 @@
+{
+  "sample_id": 136,
+  "dataset": "math500",
+  "question": "Let $(a_1, a_2, \\dots, a_n)$ be a sequence of positive real numbers, such that\n\\[\\sum_{i = 1}^n a_i = 96, \\quad \\sum_{i = 1}^n a_i^2 = 144, \\quad \\sum_{i = 1}^n a_i^3 = 216.\\]Find the sum of all possible values of $n.$",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we will use the Cauchy-Schwarz inequality, which states that for any sequences of real numbers $(x_1, x_2, \\dots, x_n)$ and $(y_1, y_2, \\dots, y_n)$, the following inequality holds:\n\n\\[(x_1^2 + x_2^2 + \\dots + x_n^2)(y_1^2 + y_2^2 + \\dots + y_n^2) \\geq (x_1y_1 + x_2y_2 + \\dots + x_ny_n)^2.\\]\n\nLet's set $x_i = a_i$ and $y_i = 1$ for all $i$. Then, the inequality becomes:\n\n\\[(a_1^2 + a_2^2 + \\dots + a_n^2)(1^2 + 1^2 + \\dots + 1^2) \\geq (a_1 + a_2 + \\dots + a_n)^2.\\]\n\nWe are given that $\\sum_{i = 1}^n a_i = 96$ and $\\sum_{i = 1}^n a_i^2 = 144$. Plugging these values into the inequality, we get:\n\n\\[144(n) \\geq 96^2.\\]\n\nNow, we need to find the possible values of $n$. We can rewrite the inequality as:\n\n\\[n \\geq \\frac{96^2}{144} = \\frac{9216}{144} = 65.\\]\n\nSince $n$ must be a positive integer, the smallest possible value of $n$ is 66. However, we need to check if there are any other possible values of $n$ that satisfy the given conditions.\n\nNotice that if $n = 66$, then $\\sum_{i = 1}^n a_i^3 = (66)^3 = 287496$, which is greater than the given value of 216. Therefore, there are no other possible values of $n$ that satisfy the given conditions.\n\nThe sum of all possible values of $n$ is just 66.\n\nThe answer is \\boxed{66}.",
+  "boxed_answers": [
+    "66"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 38.715386152267456,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "66",
+    "predicted_normalized": "66",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

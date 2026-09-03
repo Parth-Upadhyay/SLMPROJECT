@@ -1,0 +1,25 @@
+{
+  "sample_id": 153,
+  "dataset": "math500",
+  "question": "A set of three points is chosen randomly from the grid shown. Each three-point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?\n\n[asy]\nsize(50);\nfor (int i=0; i<3; ++i) {\nfor (int j=0; j<3; ++j) {\ndot((i,j));};}\n[/asy]",
+  "ground_truth": "\\frac{2}{21}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the structure of the grid and the concept of linearity.\n\nStep 1: Identify the grid structure\nThe grid is a 3x3 square, containing 9 points in total.\n\nStep 2: Determine the total number of possible three-point sets\nThe total number of ways to choose 3 points from 9 is given by the combination formula C(9, 3).\nC(9, 3) = 9! / (3!(9-3)!) = (9 * 8 * 7) / (3 * 2 * 1) = 84\n\nStep 3: Identify the linear sets\nIn a 3x3 grid, there are only two straight lines that can contain 3 points:\n1. The horizontal line at the top (points (1,1), (2,1), (3,1))\n2. The vertical line at the left (points (1,1), (1,2), (1,3))\n\nStep 4: Calculate the probability\nThe probability of choosing a three-point set that lies on a straight line is the number of linear sets divided by the total number of possible three-point sets.\nProbability = Number of linear sets / Total number of sets = 2 / 84 = 1 / 42\n\nThe answer is \\boxed{\\frac{1}{42}}",
+  "boxed_answers": [
+    "\\frac{1}{42}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.71149969100952,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{42}",
+    "predicted_normalized": "\\frac{1}{42}",
+    "gt_normalized": "\\frac{2}{21}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 172,
+  "dataset": "gsm8k",
+  "question": "There are four birds at the Caboose. Sally Two is three years older than Granny Red. Granny Red is two times as old as Sally Four. If Sally Four is the same age as Sally Thirtytwo, and Sally Thirtytwo is 8 years old, what's the total age of the four birds?",
+  "ground_truth": "51",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the given information step by step:\n\n1. Sally Thirtytwo is 8 years old.\n2. Sally Two is three years older than Granny Red.\n3. Granny Red is two times as old as Sally Four.\n4. Sally Four is the same age as Sally Thirtytwo (8 years old).\n\nSince Sally Four is 8 years old and Granny Red is two times as old as Sally Four:\nGranny Red = 2 * 8 = 16 years old.\n\nSince Sally Two is three years older than Granny Red:\nSally Two = 16 + 3 = 19 years old.\n\nWe now have the ages of all four birds:\n- Sally Thirtytwo: 8 years old\n- Granny Red: 16 years old\n- Sally Two: 19 years old\n- Sally Four: 8 years old (same as Sally Thirtytwo)\n\nThe total age of the four birds is:\n8 (Sally Thirtytwo) + 16 (Granny Red) + 19 (Sally Two) + 8 (Sally Four) = 51 years.\n\nThe answer is \\boxed{51}.",
+  "boxed_answers": [
+    "51",
+    "51"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.232059240341187,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "51",
+    "ground_truth_clean": "51"
+  },
+  "error": null
+}

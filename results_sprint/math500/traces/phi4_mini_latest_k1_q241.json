@@ -1,0 +1,15 @@
+{
+  "sample_id": 241,
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "predicted_answer": "Let's consider the graph of $y=\\frac{1}{2}x^2-9$ and a point $(x,y)$ on this graph. We want to find the point $(x,y)$ closest to the origin, or $(0,0)$.\n\nThe distance formula gives us $D=\\sqrt{x^2+y^2}$. Substituting the equation of the graph, we get $D=\\sqrt{x^2+(\\frac{1}{2}x^2-9)^2}$.\n\nNext, we want to minimize the distance. We can square this distance to eliminate the square root: $D^2=x^2+(\\frac{1}{2}x^2-9)^2$.\n\nExpanding and simplifying, we have $D^2=x^2+(\\frac{1}{4}x^4-9x^2+81)$.\n\nNext, we'll differentiate $D^2$ with respect to $x$ and set the derivative equal to zero to find the minimum distance.\n\n$\\frac{d(D^2)}{dx}=2x+(\\frac{1}{4}*4x^3-18x) = 2x+ x^3-18x = x^3-16x$.\n\nSetting this derivative equal to zero gives us $x^3-16x=0$.\n\nSolving for $x$, we find $x(x^2-16)=0$, which gives us $x=0$ or $x=\\pm4$.\n\nWe can see that $x=0$ doesn't give us the minimum distance because the distance to the origin is zero and the graph is not centered at the origin.\n\nSo we have two possible values for $x$: $x=4$ and $x=-4$. Substituting these values back into the equation $D^2=x^2+(\\frac{1}{2}x^2-9)^2$, we can find the corresponding values for $D^2$.\n\nFor $x=4$, we have $D^2=4^2+(\\frac{1}{2}*4^2-9)^2 = 16+(-5)^2 = 16+25 = 41$.\n\nFor $x=-4$, we have $D^2=(-4)^2+(\\frac{1}{2}*(-4)^2-9)^2 = 16+(-5)^2 = 16+25 = 41$.\n\nTherefore, the smallest distance between the origin and a point on the graph is $\\sqrt{41}$ and $a=\\sqrt{41}$.\n\nThe final answer, squared, is $\\boxed{41}$.\n\nThe answer is: 41",
+  "boxed_answer": "41",
+  "ground_truth": "17",
+  "correct": false,
+  "latency_seconds": 28.328142881393433,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

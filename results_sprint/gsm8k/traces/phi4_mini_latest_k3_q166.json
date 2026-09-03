@@ -1,0 +1,25 @@
+{
+  "sample_id": 166,
+  "dataset": "gsm8k",
+  "question": "Sandra's neighbor gives her a basket of 9 eggs every time she babysits their daughter. To make a Spanish flan, she needs 3 eggs. If Sandra has been tasked to make 15 Spanish flans for her school fundraiser, how many times does Sandra have to babysit?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many times Sandra needs to babysit, we'll start by determining the total number of eggs she needs to make 15 Spanish flans, and then find out how many batches of 9 eggs she needs to collect.\n\nFirst, calculate the total number of eggs needed:\n- Each Spanish flan requires 3 eggs.\n- Sandra needs to make 15 flans.\n\nTotal number of eggs = Number of flans \u00d7 Eggs per flan\nTotal number of eggs = 15 \u00d7 3\nTotal number of eggs = 45\n\nNext, we need to find out how many batches of 9 eggs Sandra needs to collect to get 45 eggs:\n- Each batch contains 9 eggs.\n- Total number of eggs needed is 45.\n\nNumber of batches needed = Total number of eggs / Eggs per batch\nNumber of batches needed = 45 / 9\nNumber of batches needed = 5\n\nTherefore, Sandra needs to babysit 5 times to collect 45 eggs.\n\nThe answer is \\boxed{5}.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.7040913105011,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

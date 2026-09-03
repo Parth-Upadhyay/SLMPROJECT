@@ -1,0 +1,21 @@
+{
+  "sample_id": 330,
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "predicted_answer": "\nTo solve this problem, we have to consider the different combinations of Republicans and Democrats that can be selected, ensuring at least one member from each party:\n\n1. One Republican and four Democrats\n2. Two Republicans and three Democrats\n3. Three Republicans and two Democrats\n4. Four Republicans and one Democrat\n\nWe will use combination formula C(n, k) = n! / (k!(n-k)!) for each case:\n\n1. C(8, 1) * C(6, 4)\nStep 1: C(8, 1) = 8! / (1!(8-1)!) = 8\nStep 2: C(6, 4) = 6! / (4!(6-4)!) = 15\nTotal ways for this case: 8 * 15 = 120\n\n2. C(8, 2) * C(6, 3)\nStep 1: C(8, 2) = 8! / (2!(8-2)!) = 28\nStep 2: C(6, 3) = 6! / (3!(6-3)!) = 20\nTotal ways for this case: 28 * 20 = 560\n\n3. C(8, 3) * C(6, 2)\nStep 1: C(8, 3) = 8! / (3!(8-3)!) = 56\nStep 2: C(6, 2) = 6! / (2!(6-2)!) = 15\nTotal ways for this case: 56 * 15 = 840\n\n4. C(8, 4) * C(6, 1)\nStep 1: C(8, 4) = 8! / (4!(8-4)!) = 70\nStep 2: C(6, 1) = 6! / (1!(6-1)!) = 6\nTotal ways for this case: 70 * 6 = 420\n\nAdding all these cases up gives us:\n\nTotal ways = 120 + 560 + 840 + 420 = 1940\n\nThe answer is \\boxed{1940} \n\n\n\nWait, let me double check this.\nLet's re-evaluate the problem step by step to ensure accuracy:\n\nWe have a Senate committee with 8 Republicans and 6 Democrats, and we want to form a subcommittee of 5 members with at least one member from each party. We can approach this by considering all possible combinations of Republicans and Democrats:\n\n1. One Republican and four Democrats (R, D, D, D, D)\n2. Two Republicans and three Democrats (R, R, D, D, D)\n3. Three Republicans and two Democrats (R, R, R, D, D)\n4. Four Republicans and one Democrat (R, R, R, R, D)\n\nNow, let's calculate the number of ways for each case:\n\n1. One Republican and four Democrats:\nC(8, 1) * C(6, 4\n\nStep 1: C(8, 1) = 8 (choosing 1 Republican out of 8)\nStep 2: C(6, 4) = 15 (choosing 4 Democrats out of 6)\nTotal ways for this case: 8 * 15 = 120\n\n2. Two Republicans and three Democrats:\nC(8, 2) * C(6, 3\n\nStep 1: C(8, 2) = 28 (choosing 2 Republicans out of 8)\nStep 2: C(6, 3) = 20 (choosing 3 Democrats out of 6)\nTotal ways for this case: 28 * 20 = 560\n\n3. Three Republicans and two Democrats:\nC(8, 3) * C(6, 2\n\nStep 1: C(8, 3) = 56 (choosing 3 Republicans out of 8)\nStep 2: C(6, 2) = 15 (choosing 2 Democrats out of 6)\nTotal ways for this case: 56 * 15 = 840\n\n4. Four Republicans and one Democrat:\nC(8, 4) * C(6, 1\n\nStep 1: C",
+  "ground_truth": "1940",
+  "correct": true,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1940",
+    "1820",
+    "1336"
+  ],
+  "latency_seconds": 143.17635202407837
+}

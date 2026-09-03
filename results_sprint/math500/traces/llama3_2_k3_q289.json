@@ -1,0 +1,26 @@
+{
+  "sample_id": 289,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the minimum value of the expression \\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]\nStep 1: By the AM-HM inequality, we have\n\\[(a + b + c + d) \\geq 4 \\sqrt[4]{abcd}.\\]\nStep 2: Similarly, we have\n\\[\\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\geq 4 \\sqrt[4]{\\frac{1}{abcd}}.\\]\nStep 3: Multiplying these two inequalities together, we get\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\geq 16 \\sqrt[4]{\\frac{1}{abcd}}.\\]\nStep 4: To minimize the expression, we need to minimize the value of \\[abcd.\\]\nSince $a,$ $b,$ $c,$ $d$ are positive real numbers, the minimum value of $abcd$ is 1, which occurs when $a=b=c=d=1.$\nStep 5: Substituting $a=b=c=d=1$ into the expression, we get\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\geq 16 \\sqrt[4]{\\frac{1}{1 \\cdot 1 \\cdot 1 \\cdot 1}} = 16.\n\nThe answer is \\boxed{16}",
+  "boxed_answers": [
+    "16",
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.818824768066406,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

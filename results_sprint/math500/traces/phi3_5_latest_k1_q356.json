@@ -1,0 +1,25 @@
+{
+  "sample_id": 356,
+  "dataset": "math500",
+  "question": "For what real values of $x$ is $-4<x^{4}+4x^{2}<21$ satisfied? Express your answer in interval notation.",
+  "ground_truth": "(-\\sqrt{3}, \\sqrt{3})",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this inequality, we first need to rewrite it in a more standard form:\n\n$-4 < x^{4} + 4x^{2} < 21$\n\nNow, let's isolate the quadratic expression:\n\n$x^{4} + 4x^{2} > -4$ and $x^{4} + 4x^{2} < 21$\n\nLet's solve each inequality separately:\n\n1) $x^{4} + 4x^{2} > -4$\n\nSince $x^{4}$ and $4x^{2}$ are always non-negative for real values of $x$, their sum will always be greater than -4. So, this inequality is always true for real values of $x$.\n\n2) $x^{4} + 4x^{2} < 21$\n\nLet's rewrite this inequality as:\n\n$x^{4} + 4x^{2} - 21 < 0$\n\nThis is a quadratic inequality in terms of $x^{2}$. Let's solve it:\n\n$(x^{2} - 4)(x^{2} + 5) < 0$\n\nThe roots of the quadratic expression are $x = 2$ and $x = -2$. However, since $x^{2} + 5$ is always positive, the inequality is only satisfied when $x^{2} - 4 < 0$, which means $x \\in (-2, 2)$.\n\nCombining the results from both inequalities, the solution for the original inequality is $x \\in (-2, 2)$.\n\nThe answer is \\boxed{Interval(-2, 2)}.\n\nThe answer is: Interval(-2, 2).",
+  "boxed_answers": [
+    "Interval(-2, 2)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.29130268096924,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Interval(-2, 2)",
+    "predicted_normalized": "Interval(-2, 2)",
+    "gt_normalized": "(-\\sqrt{3}, \\sqrt{3})"
+  },
+  "error": null
+}

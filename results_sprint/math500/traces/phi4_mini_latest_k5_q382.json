@@ -1,0 +1,20 @@
+{
+  "sample_id": 382,
+  "question": "A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\n[asy]\nunitsize(1 cm);\n\nfilldraw((0,0)--(3,0)--(3,2)--(0,2)--cycle,lightgreen);\ndraw((0,0)--(3,0),linewidth(2*bp));\ndraw((0,2)--(3,2),linewidth(2*bp));\ndraw(arc((3,1),1,-90,90),linewidth(2*bp));\ndraw(arc((0,1),1,90,270),linewidth(2*bp));\n[/asy]",
+  "predicted_answer": "To find the largest possible area of the rectangular field enclosed within an athletic track consisting of two edges of the field and two semicircles, we need to set up and solve an optimization problem.\n\nLet's denote:\n- The length of the rectangular field as \\( l \\)\n- The width of the rectangular field as \\( w \\)\n\nThe total length of the track around the field is 400 meters, which includes the straight lengths \\( l \\) and \\( w \\), and the circumferences of the two semicircles. The total length can be expressed as:\n\n\\[ 2l + 2 \\pi \\left(\\frac{w}{2}\\right) = 400 \\]\n\nSimplify this equation:\n\n\\[ 2l + \\pi w = 400 \\]\n\nWe want to maximize the area \\( A \\) of the rectangular field:\n\n\\[ A = l \\times w \\]\n\nFrom the perimeter equation, we can solve for \\( l \\):\n\n\\[ l = \\frac{400 - \\pi w}{2} \\]\n\nSubstitute this expression for \\( l \\) into the area equation:\n\n\\[ A = \\left(\\frac{400 - \\pi w}{2}\\right) w \\]\n\\[ A = \\frac{400w - \\pi w^2}{2} \\]\n\\[ A = 200w - \\frac{\\pi w^2}{2} \\]\n\nTo find the maximum area, we need to take the derivative of \\( A \\) with respect to \\( w \\) and set it to zero:\n\n\\[ \\frac{dA}{dw} = 200 - \\pi w = 0 \\]\n\nSolve for \\( w \\):\n\n\\[ \\pi w = 200 \\]\n\\[ w = \\frac{200}{\\pi} \\]\n\nNow substitute \\( w \\) back into the expression for \\( l \\):\n\n\\[ l = \\frac{400 - \\pi \\left(\\frac{200}{\\pi}\\right)}{2} \\]\n\\[ l = \\frac{400 - 200}{2} \\]\n\\[ l = \\frac{200}{2} \\]\n\\[ l = 100 \\]\n\nThus, the dimensions of the rectangular field that maximize the area are:\n- Length \\( l = 100 \\) meters\n- Width \\( w = \\frac{200}{\\pi} \\) meters\n\nThe maximum area \\( A \\) is:\n\n\\[ A = l \\times w = 100 \\times \\frac{200}{\\pi} \\]\n\\[ A = \\frac{20000}{\\pi} \\]\n\nThus, the largest possible area of the field is:\n\n\\[ \\boxed{\\frac{20000}{\\pi}} \\] square meters.",
+  "ground_truth": "\\frac{20000}{\\pi}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{20000}{\\pi}",
+    "\\frac{20000}{\\pi}"
+  ],
+  "latency_seconds": 74.28372955322266
+}

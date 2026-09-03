@@ -1,0 +1,20 @@
+{
+  "sample_id": 247,
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "predicted_answer": "\nStep 1: Since $p(x)$ is a quadratic polynomial with integer coefficients and it has $4-\\sqrt{11}$ as a root, then its conjugate $4+\\sqrt{11}$ must also be a root. This is due to the fact that the coefficients of the polynomial are integers, and for every irrational root, its conjugate must also be a root to ensure these coefficients remain integers.\n\nStep 2: Represent the polynomial $p(x)$ in its factored form: $p(x) = k(x - (4-\\sqrt{11}))(x - (4+\\sqrt{11}))$ where k is the leading coefficient.\n\nStep 3: Expand the factored form to get $p(x)$ in the standard form: $p(x) = k[x^2 - (8+\\sqrt{11}x) + (16-11)]$\n\nStep 4: Simplify the above to get $p(x) = k[x^2 - 8x +5]$\n\nStep 5: To find k, we know that the sum of roots of a quadratic equation is equal to the negative coefficient of x divided by the leading coefficient. Here, it's $(4-\\sqrt{11}) + (4+\\sqrt{11}) = -8/k$, which simplifies to $8 = -8/k$, hence $k = -1$.\n\nStep 6: So, the polynomial is $p(x) = -x^2 + 8x - 5$.\n\nStep 7: Now we find $p(3)$ and $p(4)$. Plugging in these values:\n\n$p(3) = -3^2 + 8*3 - 5 = -9 + 24 - 5 = 10$.\n\n$p(4) = -4^2 + 8*4 - 5 = -16 + 32 - 5 = 11$.\n\nStep 8: Finally, compute $\\frac{p(3)}{p(4)} = \\frac{10}{11}$.\n\nThe final answer is \\boxed{\\frac{10}{11}}.\n\nNote: The final answer is a fraction because the inputs of the polynomial at 3 and 4 resulted in integers, and the division of these integers gives a fraction.\n\nThe answer is: \\frac{10}{11}.\n",
+  "ground_truth": "\\frac{10}{11}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{10}{11}",
+    "\\frac{10}{11}"
+  ],
+  "latency_seconds": 64.81035304069519
+}

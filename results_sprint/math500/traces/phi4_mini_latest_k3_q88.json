@@ -1,0 +1,21 @@
+{
+  "sample_id": 88,
+  "question": "Consider the function \\[ f(x) =\n\\begin{cases}\nax^2 & \\text{if } x \\geq a,\\\\\nax +2a& \\text{if } x <a,\n\\end{cases}\n\\]where $a$ is some number.\n\nWhat is the largest value of $a$ such that the graph of $y=f(x)$ intersects every horizontal line at least once?",
+  "predicted_answer": "To solve this problem, we need to determine the conditions under which the function \\( f(x) \\) intersects every horizontal line at least once. This means that for any value \\( y \\), there exists an \\( x \\) such that \\( f(x) = y \\).\n\nLet's consider the two cases for \\( f(x) \\):\n\n1. When \\( x \\geq a \\):\n\\[ f(x) = ax^2 \\]\n\n2. When \\( x < a \\):\n\\[ f(x) = ax + 2a \\]\n\nFor \\( f(x) \\) to intersect every horizontal line \\( y = c \\), both parts of the function must cover all possible values of \\( y \\). \n\n**Case 1: \\( x \\geq a \\)**\n\nThe quadratic function \\( ax^2 \\) must cover all real numbers \\( y \\geq 0 \\) for some \\( x \\geq a \\). Since a quadratic function can take on both positive and negative values, but we need it to cover all positive values, we need \\( a > 0 \\).\n\n**Case 2: \\( x < a \\)**\n\nThe linear function \\( ax + 2a \\) must cover all real numbers \\( y \\). If we solve \\( ax + 2a = y \\) for \\( x \\), we get:\n\n\\[ ax + 2a = y \\]\n\\[ x = \\frac{y - 2a}{a} \\]\n\nTo ensure the function \\( y = ax + 2a \\) intersects every horizontal line for \\( x < a \\), we need \\( y \\) to range through all real numbers. The coefficient \\( a \\) does not restrict \\( y \\); it just shifts the function vertically.\n\nHowever, we need to ensure continuity at \\( x = a \\):\n\nWhen \\( x = a \\):\n\\[ f(a) = aa^2 = a^3 \\quad \\text{(from the quadratic part)} \\]\n\\[ f(a) = aa + 2a = a^2 + 2a \\quad \\text{(from the linear part)} \\]\n\nFor these expressions to be equal (continuity at \\( x = a \\)):\n\\[ a^3 = a^2 + 2a \\]\n\\[ a^3 - a^2 - 2a = 0 \\]\n\\[ a(a^2 - a - 2) = 0 \\]\n\nSolving the quadratic equation:\n\\[ a^2 - a - 2 = 0 \\]\n\\[ (a - 2)(a + 1) = 0 \\]\n\nSo, the solutions are:\n\\[ a = 0, \\quad a = 2, \\quad a = -1 \\]\n\nSince \\( a \\) must be positive for the quadratic part \\( ax^2 \\geq 0 \\), we discard \\( a = 0 \\) and \\( a = -1 \\). Thus, the largest positive value for \\( a \\) is:\n\n\\[ \\boxed{2} \\]",
+  "ground_truth": "2",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "\\infty",
+    "2"
+  ],
+  "latency_seconds": 103.07872152328491
+}

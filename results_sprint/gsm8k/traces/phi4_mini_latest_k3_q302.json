@@ -1,0 +1,25 @@
+{
+  "sample_id": 302,
+  "dataset": "gsm8k",
+  "question": "Annika brought $50 to the town fair. She spent half of it on food and snacks, and an additional $10 for rides. How much, in dollars, is left?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\nStep 1: Annika spent half of $50 on food and snacks.\n\\[\n\\frac{50}{2} = 25 \\text{ dollars}\n\\]\n\nStep 2: Annika also spent $10 on rides.\n\\[\n25 + 10 = 35 \\text{ dollars}\n\\]\n\nStep 3: Subtract the total amount spent from the initial amount.\n\\[\n50 - 35 = 15 \\text{ dollars}\n\\]\n\nThe amount left is \\boxed{15} dollars.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.008679151535034,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

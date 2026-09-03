@@ -1,0 +1,26 @@
+{
+  "sample_id": 334,
+  "dataset": "math500",
+  "question": "If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?",
+  "ground_truth": "-120",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We need to find the values of a, b and c to calculate the product.\n\nStep 1: Solve for one variable in terms of the other two. Using the first equation, a = 8 - b.\n\nStep 2: Substitute a into the other two equations:\n\nSubstituting a into the second equation, we get (8 - b) + b = -3. Simplifying, we get 8 = -3, which is not possible.\n\nLet's try a different approach.\n\nStep 1: Solve for a in terms of b and c using the third equation: a = -5 - c.\n\nStep 2: Substitute a into the first equation: (-5 - c) + b = 8. Simplifying, we get b = 13 + c.\n\nStep 3: Substitute b into the second equation: (13 + c) + c = -3. Simplifying, we get 2c = -16, so c = -8.\n\nStep 4: Substitute c = -8 back into b = 13 + c to find b: b = 13 - 8 = 5.\n\nStep 5: Substitute b = 5 and c = -8 back into a = -5 - c to find a: a = -5 - (-8) = 3.\n\nNow we have a = 3, b = 5, and c = -8.\n\nStep 6: Calculate the product abc: abc = 3 * 5 * (-8) = -120.\n\nThe answer is \\boxed{-120}.",
+  "boxed_answers": [
+    "-120",
+    "-120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 46.45798587799072,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-120",
+    "predicted_normalized": "-120",
+    "gt_normalized": "-120"
+  },
+  "error": null
+}

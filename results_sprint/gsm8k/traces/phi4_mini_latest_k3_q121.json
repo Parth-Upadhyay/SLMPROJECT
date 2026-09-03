@@ -1,0 +1,25 @@
+{
+  "sample_id": 121,
+  "dataset": "gsm8k",
+  "question": "Morisette and Kael were asked to bring fruits. Morisette brought 5 apples and 8 oranges, while Kael brought twice the amount of apples and half the number of oranges than Morisette. How many fruits do they have in total?",
+  "ground_truth": "27",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. **Morisette's fruits:**\n   - Morisette brought 5 apples.\n   - Morisette also brought 8 oranges.\n\n   Total fruits Morisette brought:\n   \\[\n   5 \\text{ apples} + 8 \\text{ oranges} = 13 \\text{ fruits}\n   \\]\n\n2. **Kael's fruits:**\n   - Kael brought twice the amount of apples Morisette brought. So, Kael brought:\n     \\[\n     2 \\times 5 = 10 \\text{ apples}\n     \\]\n   - Kael brought half the number of oranges Morisette brought. So, Kael brought:\n     \\[\n     \\frac{8}{2} = 4 \\text{ oranges}\n     \\]\n\n   Total fruits Kael brought:\n   \\[\n   10 \\text{ apples} + 4 \\text{ oranges} = 14 \\text{ fruits}\n   \\]\n\n3. **Total fruits Morisette and Kael have together:**\n   \\[\n   13 \\text{ fruits (Morisette)} + 14 \\text{ fruits (Kael)} = 27 \\text{ fruits}\n   \\]\n\nThe final answer is \\(\\boxed{27}\\).",
+  "boxed_answers": [
+    "27",
+    "27"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.163074731826782,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "27",
+    "ground_truth_clean": "27"
+  },
+  "error": null
+}

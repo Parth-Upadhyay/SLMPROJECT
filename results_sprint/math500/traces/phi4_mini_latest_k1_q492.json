@@ -1,0 +1,25 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to understand the concept of the projection of a vector onto another vector. The projection of a vector \\(\\mathbf{v}\\) onto another vector \\(\\mathbf{u}\\) is given by:\n\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}\n\\]\n\nGiven that:\n\n\\[\n\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\n\\]\n\nThis implies that the projection of \\(\\mathbf{v}\\) onto \\(\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\) is the zero vector. For this to be true, \\(\\mathbf{v}\\) must be orthogonal to \\(\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\). \n\nLet \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\). The dot product \\(\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\) is given by:\n\n\\[\n\\begin{pmatrix} x \\\\ y \\end{pmatrix} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 2x + y\n\\]\n\nFor \\(\\mathbf{v}\\) to be orthogonal to \\(\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\), we must have:\n\n\\[\n2x + y = 0\n\\]\n\nThis equation represents a line in the \\(xy\\)-plane. To express this in the form \\(y = mx + b\\), we solve for \\(y\\):\n\n\\[\ny = -2x\n\\]\n\nThus, the equation of the line is:\n\n\\[\ny = -2x\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{y = -2x}\n\\]",
+  "boxed_answers": [
+    "y = -2x"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.794421672821045,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

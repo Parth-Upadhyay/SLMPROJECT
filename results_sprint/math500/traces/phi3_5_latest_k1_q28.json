@@ -1,0 +1,25 @@
+{
+  "sample_id": 28,
+  "dataset": "math500",
+  "question": "A $90^\\circ$ rotation around the origin in the counter-clockwise direction is applied to $7 + 2i.$  What is the resulting complex number?",
+  "ground_truth": "-2 + 7i",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: A $90^\\circ$ rotation counter-clockwise around the origin in the complex plane corresponds to multiplying the complex number by the complex number representing a $90^\\circ$ rotation, which is -i.\n\nStep 1: Multiply the complex number by -i: (-i)(7 + 2i)\n\nStep 2: Distribute -i: -i*7 + (-i)*2i\n\nStep 3: Simplify: -7i - 2i^2\n\nStep 4: Remember that i^2 = -1, so: -7i - 2*(-1) = -7i + 2\n\nThe resulting complex number is \\boxed{2 - 7i}.\n\nThe answer is: 2 - 7i.",
+  "boxed_answers": [
+    "2 - 7i"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.573384046554565,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2 - 7i",
+    "predicted_normalized": "2 - 7i",
+    "gt_normalized": "-2 + 7i"
+  },
+  "error": null
+}

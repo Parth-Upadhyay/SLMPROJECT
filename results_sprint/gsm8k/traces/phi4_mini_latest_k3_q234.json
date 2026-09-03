@@ -1,0 +1,26 @@
+{
+  "sample_id": 234,
+  "dataset": "gsm8k",
+  "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes.  He eats twice as much as his girlfriend.  He eats 6 per day.  If a vine can produce 3 tomatoes per week how many vines does he need?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Steve eats twice as much as his girlfriend. So, if Steve eats 6 tomatoes per day, his girlfriend eats half that amount.\n\n\\[ \\text{Tomatoes eaten by girlfriend per day} = \\frac{6}{2} = 3 \\]\n\n2. Therefore, Steve eats 6 tomatoes per day, and his girlfriend eats 3 tomatoes per day.\n\n3. Combine both quantities to find the total number of tomatoes eaten by both Steve and his girlfriend per day.\n\n\\[ \\text{Total tomatoes eaten per day} = 6 + 3 = 9 \\]\n\n4. Calculate how many tomatoes are eaten per week.\n\n\\[ \\text{Total tomatoes eaten per week} = 9 \\text{ tomatoes/day} \\times 7 \\text{ days/week} = 63 \\text{ tomatoes/week} \\]\n\n5. Each vine produces 3 tomatoes per week.\n\n6. To find out how many vines Steve needs, divide the total number of tomatoes eaten per week by the number of tomatoes each vine produces per week.\n\n\\[ \\text{Number of vines needed} = \\frac{63 \\text{ tomatoes/week}}{3 \\text{ tomatoes/vine/week}} = 21 \\text{ vines} \\]\n\nSo, Steve needs \\(\\boxed{21}\\) vines.",
+  "boxed_answers": [
+    "21",
+    "14",
+    "21"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 47.078019857406616,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

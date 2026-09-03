@@ -1,0 +1,27 @@
+{
+  "sample_id": 177,
+  "dataset": "math500",
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the measure of angle PQS.\nStep 1: First, notice that the sides of triangle PQS are made up of the radii of the circles. This means that PQ = PS = 2.\nStep 2: Since PQ = PS, the triangle PQS is an isosceles triangle.\nStep 3: In an isosceles triangle, the angles opposite the equal sides are also equal. Let's call the measure of angle PQS \"x\".\nStep 4: Since the sum of the measures of the angles in a triangle is 180\u00b0, we can set up the equation: x + x + PSQ = 180\u00b0\nStep 5: We know that PSQ is a straight line, so the measure of angle PSQ is 180\u00b0.\nStep 6: Now we can solve for x: 2x + 180\u00b0 = 180\u00b0\nStep 7: Subtract 180\u00b0 from both sides: 2x = 0\nStep 8: Divide both sides by 2: x = 0\n\nThe answer is \\boxed{0}",
+  "boxed_answers": [
+    "0",
+    "45",
+    "0"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 31.776766061782837,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 91,
+  "dataset": "gsm8k",
+  "question": "Jan has three times the number of pets as Marcia. Marcia has two more pets than Cindy. If Cindy has four pets, how many total pets do the three have?",
+  "ground_truth": "28",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, we know Cindy has 4 pets.\n   \\[\n   \\text{Cindy's pets} = 4\n   \\]\n\n2. Marcia has 2 more pets than Cindy.\n   \\[\n   \\text{Marcia's pets} = \\text{Cindy's pets} + 2 = 4 + 2 = 6\n   \\]\n\n3. Jan has three times the number of pets as Marcia.\n   \\[\n   \\text{Jan's pets} = 3 \\times \\text{Marcia's pets} = 3 \\times 6 = 18\n   \\]\n\n4. Now, we add up the total number of pets the three have.\n   \\[\n   \\text{Total pets} = \\text{Cindy's pets} + \\text{Marcia's pets} + \\text{Jan's pets} = 4 + 6 + 18 = 28\n   \\]\n\nThe total number of pets the three have is \\boxed{28}.",
+  "boxed_answers": [
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.45809531211853,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "28",
+    "ground_truth_clean": "28"
+  },
+  "error": null
+}

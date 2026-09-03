@@ -1,0 +1,21 @@
+{
+  "sample_id": 402,
+  "question": "A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?",
+  "predicted_answer": "To solve this problem, we need to rotate the complex number \\(3\\) by \\(90^\\circ\\) clockwise around the complex number \\(-4 - 5i\\). We can break this down into a few steps.\n\n1. **Translate the complex plane so that \\(-4 - 5i\\) becomes the origin**:\n   Let \\(z = 3\\) and \\(a = -4 - 5i\\). We translate \\(z\\) by subtracting \\(a\\) from it:\n   \\[\n   z' = z - a = 3 - (-4 - 5i) = 3 + 4 + 5i = 7 + 5i\n   \\]\n\n2. **Rotate \\(z'\\) by \\(90^\\circ\\) clockwise**:\n   A \\(90^\\circ\\) clockwise rotation in the complex plane corresponds to multiplying by \\(-i\\). So,\n   \\[\n   z'' = (7 + 5i) \\cdot (-i)\n   \\]\n   Let's compute this product:\n   \\[\n   (7 + 5i)(-i) = 7(-i) + 5i(-i) = -7i - 5i^2 = -7i - 5(-1) = -7i + 5 = 5 - 7i\n   \\]\n\n3. **Translate back to the original position**:\n   We now need to translate back by adding \\(a\\) (which is \\(-4 - 5i\\)) to \\(z''\\):\n   \\[\n   z_{\\text{final}} = z'' + a = (5 - 7i) + (-4 - 5i) = 5 - 4 - 7i - 5i = 1 - 12i\n   \\]\n\nThe resulting complex number after the \\(90^\\circ\\) clockwise rotation around \\(-4 - 5i\\) is:\n\\[\n\\boxed{1 - 12i}\n\\]",
+  "ground_truth": "1 - 12i",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1 - 12i",
+    "\\frac{15\\sqrt{41}}{41} - i \\frac{12\\sqrt{41}}{41}",
+    "-9 - 12i"
+  ],
+  "latency_seconds": 76.70678567886353
+}

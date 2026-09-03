@@ -1,0 +1,26 @@
+{
+  "sample_id": 345,
+  "dataset": "math500",
+  "question": "If $t(x) = 3-g(x)$ and $g(x) = \\sqrt{x}$, then what is $t(g(16))$?",
+  "ground_truth": "1",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution: First, we need to find the value of $g(16)$.\nStep 1: $g(16) = \\sqrt{16} = 4$\n\nNow, substitute this into the function $t(x)$:\nStep 2: $t(g(16)) = t(4) = 3 - g(4)$\n\nSince $g(x) = \\sqrt{x}$, we find that:\nStep 3: $g(4) = \\sqrt{4} = 2$\n\nNow substitute this into the function $t(x)$:\nStep 4: $t(4) = 3 - 2 = 1$\n\nThe answer is \\boxed{1}\n\n\n",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.422407865524292,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 17,
+  "dataset": "gsm8k",
+  "question": "Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach, what's her annual salary?",
+  "ground_truth": "57500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find Jill's annual salary, we need to calculate her earnings from teaching and coaching separately and then sum them up.\n\nFirst, let's calculate her earnings from teaching:\n- Jill teaches for 35 hours per week.\n- She gets paid $20 per hour.\n- She works 50 weeks a year.\n\nEarnings from teaching per week = 35 hours/week * $20/hour = $700/week\nEarnings from teaching per year = $700/week * 50 weeks/year = $35,000/year\n\nNext, let's calculate her earnings from coaching:\n- Jill coaches for 15 hours per week.\n- She gets paid $30 per hour.\n- She works 50 weeks a year.\n\nEarnings from coaching per week = 15 hours/week * $30/hour = $450/week\nEarnings from coaching per year = $450/week * 50 weeks/year = $22,500/year\n\nFinally, let's sum up her annual earnings from both teaching and coaching:\nTotal annual salary = $35,000/year (teaching) + $22,500/year (coaching) = $57,500/year\n\nThe answer is \\boxed{57500}",
+  "boxed_answers": [
+    "57500"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.920846700668335,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "57500",
+    "ground_truth_clean": "57500"
+  },
+  "error": null
+}

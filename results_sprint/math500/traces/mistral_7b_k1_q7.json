@@ -1,0 +1,25 @@
+{
+  "sample_id": 7,
+  "dataset": "math500",
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "ground_truth": "90^\\circ",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To find the angle between two lines, we first need to find the direction vectors of each line and then use the dot product to calculate the cosine of the angle between them.\n\n1. For the first line, let's call the direction vector D1 = (2, 3, -1).\n\n2. For the second line, let's call the direction vector D2 = (6, -1, -4).\n\n3. The dot product of two vectors A and B is given by A.B = |A| * |B| * cos(\u03b8), where \u03b8 is the angle between A and B.\n\n4. To calculate the dot product, we have:\n\n   D1.D2 = (2)(6) + (3)(-1) + (-1)(-4) = 12 - 3 + 4 = 13\n\n5. Now, we need to find the magnitudes of the direction vectors:\n\n   |D1| = sqrt((2)^2 + (3)^2 + (-1)^2) = sqrt(4 + 9 + 1) = sqrt(14)\n   |D2| = sqrt((6)^2 + (-1)^2 + (-4)^2) = sqrt(36 + 1 + 16) = sqrt(53)\n\n6. Finally, we can calculate the cosine of the angle between the lines:\n\n   cos(\u03b8) = D1.D2 / (|D1| * |D2|) = 13 / (sqrt(14) * sqrt(53))\n\n7. To find the angle \u03b8 in degrees, we use the inverse cosine function:\n\n   \u03b8 = acos(cos(\u03b8)) * (180/\u03c0)\n\n8. However, since the direction vectors are not normalized (i.e., they are not of unit length), we need to normalize them first by dividing each vector by its magnitude:\n\n   D1_norm = (2/sqrt(14), 3/sqrt(14), -1/sqrt(14))\n   D2_norm = (6/sqrt(53), -1/sqrt(53), -4/sqrt(53))\n\n9. Now, we can calculate the dot product and cosine of the angle between the normalized direction vectors:\n\n   cos(\u03b8) = (D1_norm . D2_norm) = ((2/sqrt(14)) * (6/sqrt(53)) + (3/sqrt(14)) * (-1/sqrt(53)) + (-1/sqrt(14)) * (-4/sqrt(53)))\n\n10. After simplifying, we get:\n\n    cos(\u03b8) = (12/sqrt(714))\n\n11. Finally, we can find the angle \u03b8 in degrees:\n\n    \u03b8 = acos(cos(\u03b8)) * (180/\u03c0) = acos((12/sqrt(714))) * (180/\u03c0)\n\nThe answer is \\boxed{acos((12/sqrt(714))) * (180/\u03c0) degrees}.",
+  "boxed_answers": [
+    "acos((12/sqrt(714))) * (180/\u03c0) degrees"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 103.41670155525208,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "acos((12/sqrt(714))) * (180/\u03c0) degrees",
+    "predicted_normalized": "acos((12/sqrt(714))) * (180/\\pi) degrees",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

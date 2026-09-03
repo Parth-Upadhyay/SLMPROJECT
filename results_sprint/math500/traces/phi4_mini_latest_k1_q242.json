@@ -1,0 +1,15 @@
+{
+  "sample_id": 242,
+  "question": "An investment of $\\$24,\\!000$ is made in a government bond that will pay $1\\%$ bi-monthly interest (meaning that the investment will increase by $1\\%$ every two months). At the end of five years, what is the total number of dollars in this investment?\n\nExpress your answer to the nearest whole number.",
+  "predicted_answer": "To solve this problem, we need to use the formula for compound interest. The formula for compound interest is given by:\n\n\\[ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} \\]\n\nwhere:\n- \\( A \\) is the amount of money accumulated after n years, including interest.\n- \\( P \\) is the principal amount (the initial amount of money, which is $24,000).\n- \\( r \\) is the annual interest rate (expressed as a decimal, which is 0.01 since 1% bi-monthly interest compounded bi-monthly for 5 years translates into an effective annual rate of 0.01*2 = 0.02, but we will break it down bi-monthly).\n- \\( n \\) is the number of times interest is compounded per year (since the interest is compounded bi-monthly, \\( n = 6 \\) times per year).\n- \\( t \\) is the time the money is invested for in years.\n\nGiven the problem's conditions, we have:\n- \\( P = 24000 \\)\n- \\( r = 0.01 \\) (per compounding period, which is every 2 months)\n- \\( n = 6 \\) (compounded bi-monthly)\n- \\( t = 5 \\) years\n\nFirst, we substitute the values into the compound interest formula:\n\\[ A = 24000 \\left(1 + \\frac{0.01}{1}\\right)^{6 \\times 5} \\]\n\nSimplify inside the parentheses:\n\\[ A = 24000 \\left(1 + 0.01\\right)^{30} \\]\n\\[ A = 24000 \\left(1.01\\right)^{30} \\]\n\nNow we calculate \\( (1.01)^{30} \\):\nUsing a calculator or computational tool to find \\( (1.01)^{30} \\approx 1.34885 \\).\n\nNext, multiply this value by the principal amount \\( P \\):\n\\[ A \\approx 24000 \\times 1.34885 \\]\n\nPerform the multiplication:\n\\[ A \\approx 24000 \\times 1.34885 = 32332.4 \\]\n\nRounding to the nearest whole number:\n\\[ A \\approx 32332 \\]\n\nTherefore, the total number of dollars in this investment at the end of five years is \\boxed{32332}.",
+  "boxed_answer": "32332",
+  "ground_truth": "\\$32,\\!348",
+  "correct": false,
+  "latency_seconds": 26.32428526878357,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

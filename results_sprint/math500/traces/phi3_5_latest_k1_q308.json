@@ -1,0 +1,25 @@
+{
+  "sample_id": 308,
+  "dataset": "math500",
+  "question": "Let $ABCD$ be a regular tetrahedron with side length 2. The plane parallel to edges $AB$ and $CD$ and lying halfway between them cuts $ABCD$ into two pieces. Find the surface area of one of these pieces.",
+  "ground_truth": "1+2\\sqrt{3}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to understand the structure of a regular tetrahedron and how the plane cuts it.\n\nA regular tetrahedron has four equilateral triangular faces. When the plane cuts the tetrahedron parallel to the base and halfway between the base and the opposite vertex, it divides the tetrahedron into two parts: a smaller tetrahedron and a frustum (the truncated portion).\n\nThe surface area of the smaller tetrahedron can be found by calculating the area of one of its equilateral triangular faces and then multiplying by 4 (since all faces are identical).\n\nStep 1: Calculate the area of one face of the smaller tetrahedron.\nThe side length of the smaller tetrahedron is half that of the original, so it's 1. The area of an equilateral triangle with side length 1 is (sqrt(3)/4) * side^2 = (sqrt(3)/4) * 1^2 = sqrt(3)/4.\n\nStep 2: Multiply the area of one face by 4 to get the total surface area of the smaller tetrahedron.\nTotal surface area = 4 * (sqrt(3)/4) = sqrt(3).\n\nThe answer is \\boxed{\\sqrt{3}}.\n\nNote: The surface area of the frustum is not required for this question, but if needed, it can be calculated by finding the difference in surface areas between the original tetrahedron and the smaller tetrahedron.\n\n",
+  "boxed_answers": [
+    "\\sqrt{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.326722621917725,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{3}",
+    "predicted_normalized": "\\sqrt{3}",
+    "gt_normalized": "1+2\\sqrt{3}"
+  },
+  "error": null
+}

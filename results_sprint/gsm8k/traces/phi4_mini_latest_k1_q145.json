@@ -1,0 +1,24 @@
+{
+  "sample_id": 145,
+  "dataset": "gsm8k",
+  "question": "John has 10 hectares of a pineapple field. There are 100 pineapples per hectare. John can harvest his pineapples every 3 months. How many pineapples can John harvest within a year?",
+  "ground_truth": "4000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of pineapples in John's field.\n2. Determine how many harvests John can have in a year.\n3. Calculate the total number of pineapples John can harvest in a year.\n\nStep 1: Calculate the total number of pineapples in John's field.\n- John has 10 hectares of land.\n- There are 100 pineapples per hectare.\nTotal pineapples = 10 hectares * 100 pineapples/hectare = 1000 pineapples.\n\nStep 2: Determine how many harvests John can have in a year.\n- John can harvest every 3 months.\n- There are 12 months in a year.\nNumber of harvests per year = 12 months / 3 months/harvest = 4 harvests.\n\nStep 3: Calculate the total number of pineapples John can harvest in a year.\n- Total pineapples per harvest = 1000 pineapples.\n- Number of harvests per year = 4 harvests.\nTotal pineapples harvested per year = 1000 pineapples/harvest * 4 harvests/year = 4000 pineapples.\n\nThe answer is \\boxed{4000}.",
+  "boxed_answers": [
+    "4000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.279746294021606,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4000",
+    "ground_truth_clean": "4000"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 438,
+  "dataset": "gsm8k",
+  "question": "Antoine's french onion soup recipe calls for 2 pounds of onions. He likes to double that amount. His soup serves 6 people. The onions are currently on sale for $2.00 a pound. He also needs 2 boxes of beef stock, that are also on sale for $2.00 a box.  What is the cost per serving? (Round to the nearest integer.)",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Antoine's recipe calls for 2 pounds of onions.\n2. He likes to double that amount, so he uses 2 * 2 = 4 pounds of onions.\n3. Onions are on sale for $2.00 per pound, so the cost for 4 pounds of onions is 4 * $2.00 = $8.00.\n4. He needs 2 boxes of beef stock, and each box costs $2.00, so the total cost for the beef stock is 2 * $2.00 = $4.00.\n5. The total cost for the onions and beef stock combined is $8.00 + $4.00 = $12.00.\n6. The soup serves 6 people.\n\nTo find the cost per serving, we divide the total cost by the number of servings:\n\\[ \\text{Cost per serving} = \\frac{\\text{Total cost}}{\\text{Number of servings}} = \\frac{12.00}{6} = 2.00 \\]\n\nRounding to the nearest integer, the cost per serving is $2.\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.321967601776123,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

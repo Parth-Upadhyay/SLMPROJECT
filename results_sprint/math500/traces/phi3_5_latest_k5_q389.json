@@ -1,0 +1,26 @@
+{
+  "sample_id": 389,
+  "dataset": "math500",
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we can use the fact that for any triangle, the sum of the angles is always 180 degrees, and the sine function satisfies the identity $\\sin^2{A} + \\cos^2{A} = 1$.\n\nStep 1: Find $\\cos{R}$ using the Pythagorean identity.\nWe are given that $\\sin{R} = \\frac{2}{5}$. We can find $\\cos{R}$ by rearranging the Pythagorean identity:\n$\\cos^2{R} = 1 - \\sin^2{R} = 1 - \\left(\\frac{2}{5}\\right)^2 = 1 - \\frac{4}{25} = \\frac{21}{25}$\n\nSince $R$ is an acute angle (an angle less than 90 degrees in a right triangle), we take the positive square root:\n$\\cos{R} = \\sqrt{\\frac{21}{25}} = \\frac{\\sqrt{21}}{5}$\n\nStep 2: Use the fact that $\\sin{T} = \\cos{R}$ in a right triangle.\nIn a right triangle, the sine of one angle is equal to the cosine of its complement:\n$\\sin{T} = \\cos{R} = \\frac{\\sqrt{21}}{5}$\n\nThe answer is \\boxed{\\frac{\\sqrt{21}}{5}}.",
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 52.38544964790344,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{21}}{5}",
+    "predicted_normalized": "\\frac{\\sqrt{21}}{5}",
+    "gt_normalized": "\\frac{\\sqrt{21}}{5}"
+  },
+  "error": null
+}

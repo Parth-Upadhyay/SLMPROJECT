@@ -1,0 +1,25 @@
+{
+  "sample_id": 366,
+  "dataset": "gsm8k",
+  "question": "To be promoted to the next school year, Jane takes 3 tests that together must total at least 42 points. On her first test, Jane scored 15 points, on the second test she scored 18 points. What is the minimum number of points she must score on the third test to pass?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\n1. Determine the total points Jane has scored on the first two tests.\n   Jane scored 15 points on the first test and 18 points on the second test.\n   So, the total points scored on the first two tests is:\n   \\[\n   15 + 18 = 33 \\text{ points}\n   \\]\n\n2. Calculate the minimum number of points Jane needs on the third test to meet the requirement of at least 42 points.\n   Let the points Jane needs on the third test be \\( x \\).\n\n   We want the sum of the points from the three tests to be at least 42:\n   \\[\n   33 + x \\geq 42\n   \\]\n\n3. Solve for \\( x \\):\n   Subtract 33 from both sides of the inequality:\n   \\[\n   x \\geq 42 - 33\n   \\]\n   \\[\n   x \\geq 9\n   \\]\n\nTherefore, the minimum number of points Jane must score on the third test to pass is \\( \\boxed{9} \\).",
+  "boxed_answers": [
+    "9",
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.946736812591553,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

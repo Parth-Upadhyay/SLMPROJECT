@@ -1,0 +1,24 @@
+{
+  "sample_id": 296,
+  "dataset": "gsm8k",
+  "question": "Each person in a certain household consumes 0.2 kg of rice every meal. Supposing 5 members of the household eat rice every lunch and dinner, how many weeks will a 42 kg bag of rice last?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the total amount of rice consumed per day by the household.\n2. Calculate the total amount of rice consumed per week.\n3. Divide the total amount of rice in the bag by the weekly consumption to find out how many weeks the bag will last.\n\nLet's go through these steps one by one.\n\n**Step 1: Determine the total amount of rice consumed per day by the household.**\n\n- Each person consumes 0.2 kg of rice per meal.\n- There are 5 members in the household.\n- Each member eats rice twice a day (lunch and dinner).\n\nTotal rice consumed per meal by the household = 0.2 kg/person * 5 people = 1 kg per meal.\nTotal rice consumed per day = 1 kg/meal * 2 meals/day = 2 kg/day.\n\n**Step 2: Calculate the total amount of rice consumed per week.**\n\n- There are 7 days in a week.\n\nTotal rice consumed per week = 2 kg/day * 7 days/week = 14 kg/week.\n\n**Step 3: Divide the total amount of rice in the bag by the weekly consumption to find out how many weeks the bag will last.**\n\n- The bag contains 42 kg of rice.\n\nNumber of weeks the bag will last = Total rice in the bag / Weekly consumption\n= 42 kg / 14 kg/week\n= 3 weeks.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.43335199356079,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

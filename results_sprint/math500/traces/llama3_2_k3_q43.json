@@ -1,0 +1,27 @@
+{
+  "sample_id": 43,
+  "dataset": "math500",
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "ground_truth": "70 \\sqrt{2}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The problem asks for the minimum value of the expression \\(\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\) for $0 \\le x \\le 40$ and $0 \\le y \\le 50$.\n\nStep 1: Rewrite the expression using Cauchy-Schwarz inequality.\n\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100} \\ge \\sqrt{ \\frac{(x^2 + 400) + (y^2 + 900) + (x^2 + y^2 - 80x - 100y + 4100)}{3}}\\]\n\nStep 2: Simplify the numerator.\n\n\\[x^2 + 400 + y^2 + 900 + x^2 + y^2 - 80x - 100y + 4100 = 2(x^2 + y^2) - 80x - 100y + 5400.\\]\n\nStep 3: Substitute the simplified numerator back into the inequality.\n\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100} \\ge \\sqrt{\\frac{2(x^2 + y^2) - 80x - 100y + 5400}{3}}\\]\n\nStep 4: Rewrite the expression under the square root.\n\n\\[\\frac{2(x^2 + y^2) - 80x - 100y + 5400}{3} = \\frac{2((x-40)^2 + (y-50)^2 - 1600 + 5400)}{3} = \\frac{2(x-40)^2 + 2(y-50)^2 + 3200}{3}.\\]\n\nStep 5: Take the square root of the expression.\n\n\\[\\sqrt{\\frac{2(x-40)^2 + 2(y-50)^2 + 3200}{3}} = \\frac{\\sqrt{2(x-40)^2 + 2(y-50)^2 + 3200}}{\\sqrt{3}}\\]\n\nStep 6: Note that the square root of the sum of squares is less than or equal to the sum of the square roots. Thus, the minimum value is \\(\\sqrt{\\frac{2(x-40)^2 + 2(y-50)^2 + 3200}{3}} \\ge \\sqrt{\\frac{2(0+400)^2 + 2(0+900)^2 + 3200}{3}} = \\sqrt{\\frac{2 \\times 160000 + 2 \\times 810000 + 3200}{3}} = \\sqrt{\\frac{320000 + 1620000 + 3200}{3}} = \\sqrt{\\frac{1721000}{3}} = \\sqrt{571333.33}\\]\n\nStep 7: The expression is minimized when x = 40 and y = 50, and the minimum value is \\(\\sqrt{571333.33} = \\boxed{751}\\).\n\nNote: The minimum value is attained when x = 40 and y = 50, because that is when the expression under the square root is smallest.\nWait, let me double check this.---\nQuestion: For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]The problem asks for the minimum value of the expression \\(\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}\\) for $0 \\le x \\le 40$ and $0 \\le y \\le 50$.\n\nSolution: We can apply the Cauchy-Schwarz inequality to this problem.\nStep 1: Rewrite the expression using the Cauchy-Schwarz inequality.\n\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100} \\ge \\sqrt{ \\frac{(x^2 + 400) + (y^2 + 900) + (x^2 + y^2 - 80x - 100y + 4100)}{3}}\\]\n\nStep 2: Simplify the numerator.\n\n\\[x^2 + 400 + y^2 + 900 + x^2 + y^2 - 80x - 100y + 4100 = 2(x^2 + y^2) - 80x - 100y + 5400.\\]\n\nStep 3: Substitute the simplified numerator back into the inequality.\n\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100} \\ge \\sqrt{\\frac{2(x^2 + y^2) - 80x - 100y + 5400}{3}}\\]\n\nStep 4: Rewrite the expression under the square root.\n\n\\[\\frac{2(x^2 + y^2) - 80x - 100y + 5400}{3} = \\frac{2((x-40)^2 + (y-50)^2 - 1600 + 5400)}{3}",
+  "boxed_answers": [
+    "751",
+    "60\\sqrt{5} + 0 + 0 = 60\\sqrt{5}.",
+    "\\sqrt{6750}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 89.77375674247742,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "751",
+    "predicted_normalized": "751",
+    "gt_normalized": "70 \\sqrt{2}"
+  },
+  "error": null
+}

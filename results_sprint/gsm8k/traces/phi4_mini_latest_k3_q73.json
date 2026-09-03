@@ -1,0 +1,25 @@
+{
+  "sample_id": 73,
+  "dataset": "gsm8k",
+  "question": "Shiela bought five cell phones for $150 each for a 3-month installment. A 2% interest will be charged for each unit. How much will Shiela pay each month for 3 months?",
+  "ground_truth": "255",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost including interest, and then divide that cost by the number of months (3) to find the monthly payment.\n\nStep 1: Calculate the cost for one cell phone including interest.\nOriginal cost of one cell phone = $150\nInterest rate per unit = 2%\n\nInterest for one cell phone = 2% of $150 = 0.02 * $150 = $3\n\nCost of one cell phone after interest = $150 + $3 = $153\n\nStep 2: Calculate the total cost for five cell phones.\nTotal cost for five cell phones = 5 * $153 = $765\n\nStep 3: Divide the total cost by the number of months to get the monthly payment.\nMonthly payment = Total cost / Number of months = $765 / 3 = $255\n\nSo, Shiela will pay \\boxed{255} dollars each month for 3 months.",
+  "boxed_answers": [
+    "255",
+    "255"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.288681268692017,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "255",
+    "ground_truth_clean": "255"
+  },
+  "error": null
+}

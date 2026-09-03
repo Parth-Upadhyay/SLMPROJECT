@@ -1,0 +1,25 @@
+{
+  "sample_id": 393,
+  "dataset": "math500",
+  "question": "It's a well-known physics formula that force equals mass times acceleration.  Jen wants to throw a softball with the same force as Jack throws a baseball.  If the softball has a mass of $200$ g and the baseball has a mass of $150$ g, what is the ratio of acceleration of Jen's ball to Jack's?  Answer as a fraction in lowest terms.",
+  "ground_truth": "\\frac 34",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the ratio of acceleration of Jen's ball to Jack's, we first need to understand that the force exerted by both Jen and Jack is the same. We can use the formula:\n\nForce = mass \u00d7 acceleration\n\nStep 1: Convert the masses from grams to kilograms (since the standard unit of mass in physics is kilograms).\n\nJen's softball: 200 g = 0.2 kg\nJack's baseball: 150 g = 0.15 kg\n\nStep 2: Set up the equation for the force exerted by Jen and Jack.\n\nForce_Jen = Force_Jack\n(0.2 kg) \u00d7 acceleration_Jen = (0.15 kg) \u00d7 acceleration_Jack\n\nStep 3: Solve for the ratio of acceleration (acceleration_Jen / acceleration_Jack).\n\nacceleration_Jen / acceleration_Jack = (0.15 kg) / (0.2 kg)\n\nStep 4: Simplify the fraction.\n\nacceleration_Jen / acceleration_Jack = 0.75\n\nThe ratio of acceleration of Jen's ball to Jack's is 0.75, which can be written as a fraction in lowest terms:\n\nThe answer is \\boxed{\\frac{3}{4}}\n\nNote: The ratio is less than 1 because Jen's softball is heavier than Jack's baseball, so it requires less acceleration to exert the same force.",
+  "boxed_answers": [
+    "\\frac{3}{4}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.217463970184326,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{3}{4}",
+    "predicted_normalized": "\\frac{3}{4}",
+    "gt_normalized": "\\frac{3}{4}"
+  },
+  "error": null
+}

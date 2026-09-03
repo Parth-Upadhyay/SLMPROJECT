@@ -1,0 +1,24 @@
+{
+  "sample_id": 30,
+  "dataset": "gsm8k",
+  "question": "Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now.",
+  "ground_truth": "109",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, let's denote Darrell's age as \\( D \\) and Allen's age as \\( A \\). According to the problem, their ages are in the ratio of 7:11. This can be written as:\n\n\\[\n\\frac{D}{A} = \\frac{7}{11}\n\\]\n\nWe also know that their total age is 162:\n\n\\[\nD + A = 162\n\\]\n\nFirst, we can express \\( D \\) in terms of \\( A \\) using the ratio:\n\n\\[\nD = \\frac{7}{11}A\n\\]\n\nNext, substitute this expression for \\( D \\) into the total age equation:\n\n\\[\n\\frac{7}{11}A + A = 162\n\\]\n\nCombine the terms on the left side:\n\n\\[\n\\frac{7}{11}A + \\frac{11}{11}A = 162\n\\]\n\n\\[\n\\frac{18}{11}A = 162\n\\]\n\nTo solve for \\( A \\), multiply both sides by \\(\\frac{11}{18}\\):\n\n\\[\nA = 162 \\times \\frac{11}{18}\n\\]\n\nSimplify the right side:\n\n\\[\nA = 162 \\times \\frac{11}{18} = 162 \\times \\frac{11}{18} = 9 \\times 11 = 99\n\\]\n\nSo, Allen's current age is 99 years. To find Allen's age 10 years from now:\n\n\\[\n99 + 10 = 109\n\\]\n\nThe answer is \\(\\boxed{109}\\).",
+  "boxed_answers": [
+    "109"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.285818815231323,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "109",
+    "ground_truth_clean": "109"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 74,
+  "dataset": "math500",
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "ground_truth": "\\cot x",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: We can start by rewriting the expression using trigonometric identities. \n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1/\\cos x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]\n\nStep 2: Now we simplify the expression further by multiplying out the fractions.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1}{\\sin x \\cos x} - \\frac{\\sin x}{\\cos x}.\\]\n\nStep 3: Next, we can use a common denominator to combine the fractions.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1}{\\sin x \\cos x} - \\frac{\\sin^2 x}{\\sin x \\cos x} = \\frac{1 - \\sin^2 x}{\\sin x \\cos x}.\\]\n\nStep 4: Now we can use the Pythagorean identity, \\sin^2 x + \\cos^2 x = 1, to simplify the numerator.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{\\cos^2 x}{\\sin x \\cos x}.\\]\n\nStep 5: Finally, we can simplify the expression further by cancelling out the common term of \\(\\cos x\\) in the numerator and denominator.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{\\cos x}{\\sin x}.\\]\n\nStep 6: We also know that \\(\\sec x = \\frac{1}{\\cos x}\\), so we can simplify further.\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x} = \\frac{1}{\\sin x}.\\]\n\nStep 7: We can also simplify this expression to \\(\\csc x\\).\n\nThe answer is \\boxed{\\csc x}.",
+  "boxed_answers": [
+    "\\csc x",
+    "\\cot x",
+    "\\csc x"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 40.25026893615723,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\csc x",
+    "predicted_normalized": "\\csc x",
+    "gt_normalized": "\\cot x"
+  },
+  "error": null
+}

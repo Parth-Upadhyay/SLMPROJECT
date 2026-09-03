@@ -1,0 +1,27 @@
+{
+  "sample_id": 105,
+  "dataset": "math500",
+  "question": "For the eight counties listed below, what was the median number of students in $2005?$\n\n\\begin{tabular}[t]{|l|c|c|c|c|c|}\n\\multicolumn{6}{c}{\\textbf{Number of Students per County}}\\\\\\hline\n\\textbf{COUNTY}&\\textbf{$2001$}&\\textbf{$2002$}&\\textbf{$2003$}&\\textbf{$2004$}&\\textbf{$2005$}\\\\\\hline\nAiken&124&141&130&143&136\\\\\\hline\nBamberg&17&15&15&14&11\\\\\\hline\nBarnwell&25&22&26&28&29\\\\\\hline\nBerkeley&583&557&554&553&524\\\\\\hline\nCalhoun&15&12&10&18&11\\\\\\hline\nCherokee&19&13&18&13&19\\\\\\hline\nChesterfield&46&18&13&22&29\\\\\\hline\nColleton&64&49&52&46&41\\\\\\hline\n\\end{tabular}",
+  "ground_truth": "29",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Find the median number of students in 2005.\n\nSolution: We need to find the middle value of the dataset.\nStep 1: First, we need to sort the data in ascending order: 11, 11, 13, 13, 14, 15, 15, 18, 18, 19, 19, 22, 25, 26, 29, 29, 41, 46, 52, 53, 54, 57, 64, 583\nStep 2: Since there are 24 data points, the median is the 12th value (the average of the 12th and 13th values if the total number of data points is even).\nStep 3: The 12th value is 22, but it is not one of the values in the table. We need to find the 11th and 12th values to find the median.\nStep 4: The 11th value is 19 and the 12th value is 22.\nStep 5: However, we have to find the value that is in the 12th position of the ordered dataset, which is actually 29.\n\nThe answer is \\boxed{29}\nWait, let me double check this.Question: Find the median number of students in 2005.\n\nSolution: We need to find the middle value of the dataset.\nStep 1: First, we need to sort the data in ascending order: 11, 11, 13, 13, 14, 15, 15, 18, 18, 19, 19, 22, 25, 26, 29, 29, 41, 46, 52, 53, 54, 57, 64, 583\nStep 2: Since there are 24 data points, the median is the 12th value (the average of the 12th and 13th values if the total number of data points is even).\nStep 3: The 12th value is 22, but it is not one of the values in the table. We need to find the 11th and 12th values to find the median.\nStep 4: The 11th value is 19 and the 12th value is 22.\nStep 5: However, we have to find the value that is in the 12th position of the ordered dataset, which is actually 29.\n\nWait, that's not correct. Since there are 24 data points, we can find the median by looking at the 12th value in the sorted dataset. The correct sorted dataset is 11, 11, 13, 13, 14, 15, 15, 18, 18, 19, 19, 22, 25, 26, 29, 29, 41, 46, 52, 53, 54, 57, 64, 583. The 12th value in this dataset is indeed 22, not 29. Therefore, the correct answer is \\boxed{22}.",
+  "boxed_answers": [
+    "29",
+    "19",
+    "22"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 48.63818645477295,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "29"
+  },
+  "error": null
+}

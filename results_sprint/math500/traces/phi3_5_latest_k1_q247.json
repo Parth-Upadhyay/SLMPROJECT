@@ -1,0 +1,25 @@
+{
+  "sample_id": 247,
+  "dataset": "math500",
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "ground_truth": "\\frac{10}{11}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: If $4-\\sqrt{11}$ is a root of the quadratic polynomial $p(x)$, then its conjugate $4+\\sqrt{11}$ must also be a root because the coefficients of the polynomial are integers.\n\nStep 2: The quadratic polynomial can be expressed as:\n\\[ p(x) = a(x - (4-\\sqrt{11}))(x - (4+\\sqrt{11})) \\]\nwhere $a$ is the leading coefficient.\n\nStep 3: Expand the expression:\n\\[ p(x) = a(x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11}) \\]\n\\[ p(x) = a((x - 4)^2 - (\\sqrt{11})^2) \\]\n\\[ p(x) = a(x^2 - 8x + 16 - 11) \\]\n\\[ p(x) = a(x^2 - 8x + 5) \\]\n\nStep 4: Since the leading coefficient $a$ is an integer, we can choose $a = 1$ for simplicity (as it won't affect the roots or the value of the expression we're interested in).\n\nStep 5: The polynomial simplifies to:\n\\[ p(x) = x^2 - 8x + 5 \\]\n\nStep 6: Now, we compute $p(3)$ and $p(4)$:\n\\[ p(3) = (3)^2 - 8(3) + 5 = 9 - 24 + 5 = -10 \\]\n\\[ p(4) = (4)^2 - 8(4) + 5 = 16 - 32 + 5 = -11 \\]\n\nStep 7: Finally, we compute $\\frac{p(3)}{p(4)}$:\n\\[ \\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11} \\]\n\nThe answer is \\boxed{\\frac{10}{11}}\n\nNote: The final answer is a rational number, not an integer, because the roots of the polynomial are irrational numbers, and the leading coefficient is chosen to be 1 for simplicity. The division of the polynomial values at $x=3$ and $x=4$ results in a rational number.\n\n\n",
+  "boxed_answers": [
+    "\\frac{10}{11}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.62615394592285,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{10}{11}",
+    "predicted_normalized": "\\frac{10}{11}",
+    "gt_normalized": "\\frac{10}{11}"
+  },
+  "error": null
+}

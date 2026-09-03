@@ -1,0 +1,24 @@
+{
+  "sample_id": 169,
+  "dataset": "gsm8k",
+  "question": "Pancho walks 20 miles a day. Except on weekends when he walks 10 miles. How many miles does he walk in a week?",
+  "ground_truth": "120",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how many miles Pancho walks in a week, we need to consider the number of miles he walks on weekdays and weekends separately.\n\nStep 1: Calculate the total miles walked on weekdays.\nPancho walks 20 miles a day for 5 days (Monday to Friday).\nTotal miles on weekdays = 20 miles/day * 5 days = 100 miles\n\nStep 2: Calculate the total miles walked on weekends.\nPancho walks 10 miles a day for 2 days (Saturday and Sunday).\nTotal miles on weekends = 10 miles/day * 2 days = 20 miles\n\nStep 3: Add the miles walked on weekdays and weekends to get the total miles walked in a week.\nTotal miles in a week = 100 miles (weekdays) + 20 miles (weekends) = 120 miles\n\nThe answer is \\boxed{120}",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.145463466644287,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "120",
+    "ground_truth_clean": "120"
+  },
+  "error": null
+}

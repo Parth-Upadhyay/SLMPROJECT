@@ -1,0 +1,26 @@
+{
+  "sample_id": 8,
+  "dataset": "gsm8k",
+  "question": "John drives for 3 hours at a speed of 60 mph and then turns around because he realizes he forgot something very important at home.  He tries to get home in 4 hours but spends the first 2 hours in standstill traffic.  He spends the next half-hour driving at a speed of 30mph, before being able to drive the remaining time of the 4 hours going at 80 mph.  How far is he from home at the end of those 4 hours?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step:\n\n1. John initially drives for 3 hours at a speed of 60 mph:\n   Distance = Speed \u00d7 Time\n   Distance = 60 mph \u00d7 3 hours = 180 miles\n\n2. He turns around and drives back for 4 hours in total. He spends the first 2 hours in standstill traffic, so he effectively drives for 2 hours back to his starting point (home). In those 2 hours, he covers 0 miles (because the speed is 0 mph).\n\n3. Then he drives for half an hour at 30 mph:\n   Distance = Speed \u00d7 Time\n   Distance = 30 mph \u00d7 0.5 hours = 15 miles\n\n4. He has 1.5 hours left (since he spent 2 hours standing still and half an hour driving at 30 mph), and he drives at 80 mph:\n   Distance = Speed \u00d7 Time\n   Distance = 80 mph \u00d7 1.5 hours = 120 miles\n\n5. To find out how far he is from home after 4 hours, we need to subtract the distance he traveled back towards home from the distance he initially drove away from home:\n   Distance = Initial Distance - Distance Back Towards Home - Distance Driven Back Home\n   Distance = 180 miles - 15 miles - 120 miles\n   Distance = 45 miles\n\nSo, John is 45 miles away from home at the end of those 4 hours.\n\nThe final answer is \\boxed{45}.",
+  "boxed_answers": [
+    "45",
+    "-85 \\text{ miles}",
+    "45"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 56.89528203010559,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 172,
+  "dataset": "math500",
+  "question": "If the fourth term of an arithmetic sequence is $200$ and the eighth term is $500$, what is the sixth term?",
+  "ground_truth": "350",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the properties of an arithmetic sequence. In an arithmetic sequence, the difference between consecutive terms is constant. This difference is known as the common difference, denoted by 'd'.\n\nStep 1: Find the common difference 'd'.\nWe know the fourth term (a4) is 200 and the eighth term (a8) is 500. The common difference can be found by subtracting the fourth term from the eighth term and dividing by the number of terms between them, which is 4.\n\nd = (a8 - a4) / 4\nd = (500 - 200) / 4\nd = 300 / 4\nd = 75\n\nSo, the common difference 'd' is 75.\n\nStep 2: Find the first term 'a1'.\nWe can use the formula for the nth term of an arithmetic sequence, which is:\n\nan = a1 + (n - 1)d\n\nWe know the fourth term (a4) is 200, so we can substitute these values into the formula:\n\n200 = a1 + (4 - 1)75\n200 = a1 + 225\na1 = 200 - 225\na1 = -25\n\nSo, the first term 'a1' is -25.\n\nStep 3: Find the sixth term (a6).\nNow that we have the first term and the common difference, we can find the sixth term using the same formula:\n\na6 = a1 + (6 - 1)d\na6 = -25 + (5 * 75)\na6 = -25 + 375\na6 = 350\n\nThe sixth term of the arithmetic sequence is 350.\n\nThe answer is \\boxed{350}.",
+  "boxed_answers": [
+    "350"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.51018261909485,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "350",
+    "predicted_normalized": "350",
+    "gt_normalized": "350"
+  },
+  "error": null
+}

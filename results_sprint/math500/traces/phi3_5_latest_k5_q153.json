@@ -1,0 +1,29 @@
+{
+  "sample_id": 153,
+  "dataset": "math500",
+  "question": "A set of three points is chosen randomly from the grid shown. Each three-point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?\n\n[asy]\nsize(50);\nfor (int i=0; i<3; ++i) {\nfor (int j=0; j<3; ++j) {\ndot((i,j));};}\n[/asy]",
+  "ground_truth": "\\frac{2}{21}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: To solve this problem, we need to recognize that on a 3x3 grid of points, there are only a few straight lines that can contain exactly three points. We'll first identify these lines and then determine the total number of possible combinations of three points.\n\nStep 1: Identify the straight lines containing exactly three points\nThere are 4 horizontal lines and 4 vertical lines within the 3x3 grid. Each horizontal line and each vertical line has exactly one combination of three points.\n\nStep 2: Calculate the total combinations of three points\nThe total number of ways to choose three points from nine (3x3 grid) is given by the combination formula: C(9, 3) = 9! / (3!(9-3)!)\n\nStep 3: Calculate the probability\nProbability = (Number of favorable outcomes) / (Total possible outcomes)\n\nNow we plug in the numbers:\n\nProbability = (4 horizontal lines + 4 vertical lines) / C(9, 3)\n= 8 / (9! / (3! * 6!))\n= 8 / (9 * 8 * 7 / (3 * 2 * 1))\n= 8 / 84\n= 2 / 21\n\nThe answer is \\boxed{\\frac{2}{21}}.\n\nThe answer is: \\frac{2}{21}.",
+  "boxed_answers": [
+    "\\frac{11}{84}",
+    "\\frac{2}{21}",
+    "\\frac{2}{21}",
+    "\\frac{2}{21}",
+    "\\frac{5}{14}"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 119.52931261062622,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{2}{21}",
+    "predicted_normalized": "\\frac{2}{21}",
+    "gt_normalized": "\\frac{2}{21}"
+  },
+  "error": null
+}

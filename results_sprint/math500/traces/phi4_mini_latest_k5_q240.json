@@ -1,0 +1,20 @@
+{
+  "sample_id": 240,
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "predicted_answer": "We are given a diagram with parallel lines \\( PT \\parallel QR \\) and need to find the measure of \\( \\angle PQR \\).\n\nFirst, observe that since \\( PT \\parallel QR \\), the alternate interior angles formed by the transversal \\( PR \\) are congruent. This gives us:\n\n1. \\( \\angle PQR \\) is congruent to \\( \\angle PTR \\) because they are alternate interior angles. Thus, we have:\n   \\[\n   \\angle PQR = \\angle PTR\n   \\]\n\n2. The sum of the angles in triangle \\( PQR \\) is \\( 180^\\circ \\). Denote \\( \\angle PQR \\) as \\( x^\\circ \\) and \\( \\angle PTR \\) as \\( 2x^\\circ \\). Then:\n   \\[\n   x^\\circ + 2x^\\circ + 128^\\circ = 180^\\circ\n   \\]\n\n3. Combine like terms to form a single equation:\n   \\[\n   3x^\\circ + 128^\\circ = 180^\\circ\n   \\]\n\n4. Subtract \\( 128^\\circ \\) from both sides to solve for \\( x \\):\n   \\[\n   3x^\\circ = 180^\\circ - 128^\\circ\n   \\]\n   \\[\n   3x^\\circ = 52^\\circ\n   \\]\n\n5. Divide both sides by 3 to find \\( x \\):\n   \\[\n   x^\\circ = \\frac{52^\\circ}{3}\n   \\]\n   \\[\n   x^\\circ = 17.33^\\circ\n   \\]\n\nThus, the measure of \\( \\angle PQR \\) is \\( \\boxed{17.33^\\circ} \\).",
+  "ground_truth": "116",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "17.33^\\circ",
+    "17.33^\\circ"
+  ],
+  "latency_seconds": 42.43796968460083
+}

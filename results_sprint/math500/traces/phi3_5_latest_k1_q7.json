@@ -1,0 +1,25 @@
+{
+  "sample_id": 7,
+  "dataset": "math500",
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "ground_truth": "90^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the angle between the two lines, we first need to find the direction vectors of these lines.\n\nFor the first line, we can rewrite the equation as:\n\\[x = \\frac{3}{2}y = \\frac{1}{2}z\\]\n\nThis means that the direction vector of the first line is \\( \\vec{v_1} = \\left(\\frac{3}{2}, 1, 2\\right) \\).\n\nFor the second line, we can rewrite the equation as:\n\\[6x = -y = -4z\\]\n\nThis means that the direction vector of the second line is \\( \\vec{v_2} = (1, -1, 4) \\).\n\nNow, we can use the dot product formula to find the angle between the two lines:\n\n\\[ \\cos{\\theta} = \\frac{\\vec{v_1} \\cdot \\vec{v_2}}{|\\vec{v_1}| |\\vec{v_2}|} \\]\n\nFirst, let's find the dot product:\n\n\\[ \\vec{v_1} \\cdot \\vec{v_2} = \\left(\\frac{3}{2}\\right)(1) + (1)(-1) + (2)(4) = \\frac{3}{2} - 1 + 8 = \\frac{13}{2} \\]\n\nNow, let's find the magnitudes of the vectors:\n\n\\[ |\\vec{v_1}| = \\sqrt{\\left(\\frac{3}{2}\\right)^2 + 1^2 + 2^2} = \\sqrt{\\frac{9}{4} + 1 + 4} = \\sqrt{\\frac{29}{4}} \\]\n\n\\[ |\\vec{v_2}| = \\sqrt{1^2 + (-1)^2 + 4^2} = \\sqrt{1 + 1 + 16} = \\sqrt{18} \\]\n\nNow, we can find the cosine of the angle:\n\n\\[ \\cos{\\theta} = \\frac{\\frac{13}{2}}{\\sqrt{\\frac{29}{4}} \\sqrt{18}} = \\frac{\\frac{13}{2}}{\\frac{3}{2}\\sqrt{18}} = \\frac{13}{3\\sqrt{18}} \\]\n\nTo find the angle in degrees, we take the inverse cosine and convert to degrees:\n\n\\[ \\theta = \\arccos{\\left(\\frac{13}{3\\sqrt{18}}\\right)} \\times \\frac{180}{\\pi} \\]\n\n\\[ \\theta \\approx 33.56^\\circ \\]\n\nThe angle between the two lines is approximately 33.56 degrees.\n\nThe answer is \\boxed{33.56}\n\nNote: The answer is rounded to two decimal places.",
+  "boxed_answers": [
+    "33.56"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 45.43554401397705,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "33.56",
+    "predicted_normalized": "33.56",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

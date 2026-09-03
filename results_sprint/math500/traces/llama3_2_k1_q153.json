@@ -1,0 +1,25 @@
+{
+  "sample_id": 153,
+  "dataset": "math500",
+  "question": "A set of three points is chosen randomly from the grid shown. Each three-point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?\n\n[asy]\nsize(50);\nfor (int i=0; i<3; ++i) {\nfor (int j=0; j<3; ++j) {\ndot((i,j));};}\n[/asy]",
+  "ground_truth": "\\frac{2}{21}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to count the number of ways to choose three points that lie on the same straight line and divide it by the total number of ways to choose three points from the grid.\n\nThere are three types of lines that can be formed with three points: horizontal lines, vertical lines, and diagonal lines.\n\n1. Horizontal lines: There are 3 horizontal lines, and each line has 3 points. So, there are 3 ways to choose three points on a horizontal line.\n\n2. Vertical lines: There are 3 vertical lines, and each line has 3 points. So, there are 3 ways to choose three points on a vertical line.\n\n3. Diagonal lines: There are 2 diagonal lines, and each line has 3 points. So, there are 2 ways to choose three points on a diagonal line.\n\nIn total, there are 3 + 3 + 2 = 8 ways to choose three points that lie on the same straight line.\n\nNow, let's count the total number of ways to choose three points from the grid. There are 3 x 3 = 9 points in the grid, and we need to choose 3 points. This can be done in 9C3 = 84 ways.\n\nTherefore, the probability that the points lie on the same straight line is:\n\n8 (favorable outcomes) / 84 (total outcomes) = 8/84 = 2/21\n\nThe answer is \\boxed{2/21}.",
+  "boxed_answers": [
+    "2/21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.726962327957153,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2/21",
+    "predicted_normalized": "2/21",
+    "gt_normalized": "\\frac{2}{21}"
+  },
+  "error": null
+}

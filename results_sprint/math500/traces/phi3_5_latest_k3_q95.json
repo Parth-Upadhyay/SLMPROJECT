@@ -1,0 +1,20 @@
+{
+  "sample_id": 95,
+  "question": "The projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\\]Find $y.$",
+  "predicted_answer": "\nTo find the value of $y$, we need to use the formula for the projection of a vector onto another vector. The projection of vector $\\vec{a}$ onto $\\vec{b}$ is given by:\n\n\\[\\text{proj}_{\\vec{b}}(\\vec{a}) = \\frac{\\vec{a} \\cdot \\vec{b}}{\\|\\vec{b}\\|^2} \\vec{b}\\]\n\nwhere $\\vec{a} \\cdot \\vec{b}$ represents the dot product of the two vectors and $\\|\\vec{b}\\|$ represents the magnitude of vector $\\vec{b}$.\n\nIn our case, we are given the projection:\n\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\]\n\nLet $\\vec{a} = \\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ and $\\vec{b} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$.\n\nFirst, we find the dot product of $\\vec{a}$ and $\\vec{b}$:\n\n$\\vec{a} \\cdot \\vec{b} = (2)(1) + (y)(-2) + (-5)(1) = 2 - 2y - 5 = -3 - 2y$\n\nNext, we find the magnitude of vector $\\vec{b}$:\n\n$\\|\\vec{b}\\| = \\sqrt{(1)^2 + (-2)^2 + (1)^2} = \\sqrt{1 + 4 + 1} = \\sqrt{6}$\n\nNow, we can set up the equation:\n\n$\\frac{-3 - 2y}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\n\nEquating the corresponding components, we get:\n\n$-3 - 2y = 5$\n\nSolving for $y$, we have:\n\n$-2y = 5 + 3$\n\n$-2y = 8$\n\n$y = -4$\n\nThe answer is \\boxed{-4}.",
+  "ground_truth": "-4",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-4",
+    "-4"
+  ],
+  "latency_seconds": 65.18154525756836
+}

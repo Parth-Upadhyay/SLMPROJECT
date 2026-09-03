@@ -1,0 +1,15 @@
+{
+  "sample_id": 118,
+  "question": "Find the number of ordered pairs $(a,b)$ of integers such that $|a + bi| \\le 5.$",
+  "predicted_answer": "We start with the given inequality:\n\\[\n|a + bi| \\le 5\n\\]\nRecall that the modulus of a complex number \\( a + bi \\) is given by:\n\\[\n|a + bi| = \\sqrt{a^2 + b^2}\n\\]\nTherefore, we need to find the number of integer pairs \\((a, b)\\) such that:\n\\[\n\\sqrt{a^2 + b^2} \\le 5\n\\]\n\nSquaring both sides of the inequality gives:\n\\[\na^2 + b^2 \\le 25\n\\]\n\nWe now need to count all pairs of integers \\((a, b)\\) that satisfy this inequality. We will consider the possible integer values for \\(a\\) and \\(b\\) within the range \\([-5, 5]\\) because \\(a^2\\) and \\(b^2\\) must be less than or equal to 25.\n\nLet\u2019s break down the possible values of \\(a\\) and count corresponding values of \\(b\\):\n\n1. \\(a = 0\\):\n   \\[\n   b^2 \\le 25 \\implies -5 \\le b \\le 5\n   \\]\n   There are 11 values for \\(b\\).\n\n2. \\(a = \\pm 1\\):\n   \\[\n   1 + b^2 \\le 25 \\implies b^2 \\le 24 \\implies -\\sqrt{24} \\le b \\le \\sqrt{24} \\implies b \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}\n   \\]\n   There are 9 values for \\(b\\) for each \\(a\\), giving 18 pairs in total.\n\n3. \\(a = \\pm 2\\):\n   \\[\n   4 + b^2 \\le 25 \\implies b^2 \\le 21 \\implies -\\sqrt{21} \\le b \\le \\sqrt{21} \\implies b \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}\n   \\]\n   There are 9 values for \\(b\\) for each \\(a\\), giving 36 pairs in total.\n\n4. \\(a = \\pm 3\\):\n   \\[\n   9 + b^2 \\le 25 \\implies b^2 \\le 16 \\implies -\\sqrt{16} \\le b \\le \\sqrt{16} \\implies b \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}\n   \\]\n   There are 9 values for \\(b\\) for each \\(a\\), giving 72 pairs in total.\n\n5. \\(a = \\pm 4\\):\n   \\[\n   16 + b^2 \\le 25 \\implies b^2 \\le 9 \\implies -\\sqrt{9} \\le b \\le \\sqrt{9} \\implies b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}\n   \\]\n   There are 7 values for \\(b\\) for each \\(a\\), giving 56 pairs in total.\n\n6. \\(a = \\pm 5\\):\n   \\[\n   25 + b^2 \\le 25 \\implies b^2 \\le 0 \\implies b = 0\n   \\]\n   There is 1 value for \\(b\\) for each \\(a\\), giving 2 pairs in total.\n\nAdding up all the pairs, we get:\n\\[\n11 + 18 + 36 + 72 + 56 + 2 = 195\n\\]\n\nTherefore, the total number of ordered pairs \\((a, b)\\) such that \\(|a + bi| \\le 5\\) is:\n\\[\n\\boxed{195}\n\\]",
+  "boxed_answer": "195",
+  "ground_truth": "81",
+  "correct": false,
+  "latency_seconds": 42.863407611846924,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

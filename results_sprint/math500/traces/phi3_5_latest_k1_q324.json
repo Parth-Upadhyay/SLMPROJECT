@@ -1,0 +1,25 @@
+{
+  "sample_id": 324,
+  "dataset": "math500",
+  "question": "In the diagram, two circles, each with center $D$, have radii of $1$ and $2$. The total area of the shaded region is $\\frac5{12}$ of the area of the larger circle. How many degrees are in the measure of (the smaller) $\\angle ADC$?\n[asy]\nsize(4cm);\ndefaultpen(linewidth(0.75));\nreal adc = 100;\npair d = (0, 0); pair a = 2 * dir(100); pair c = (2, 0);\npath inner = arc(d, a/2, c/2, CW);\n\npath outer = arc(d, c, a, CCW);\nguide region1 = (a--a/2)..inner..(c/2--c)..outer..cycle;\nguide region2 = arc(d, a/2, c/2, CCW)..(c/2--d--a/2)..cycle;\nfill(region1, gray(0.75));\nfill(region2, gray(0.75));\ndraw(unitcircle); draw(scale(2) * unitcircle);\ndraw(a--d--c);\nlabel(\"$A$\", a, N); label(\"$C$\", c, E); label(\"$D$\", d, NE);\n[/asy]",
+  "ground_truth": "120",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Calculate the area of the larger circle.\nThe radius of the larger circle is 2, so its area (A) is given by the formula A = \u03c0r^2.\nA = \u03c0(2)^2 = 4\u03c0\n\nStep 2: Calculate the area of the shaded region.\nThe problem states that the area of the shaded region is 5/12 of the area of the larger circle.\nShaded area = (5/12) * 4\u03c0 = (5/3)\u03c0\n\nStep 3: Calculate the area of the smaller circle.\nThe radius of the smaller circle is 1, so its area (a) is given by the formula a = \u03c0r^2.\na = \u03c0(1)^2 = \u03c0\n\nStep 4: Calculate the area of the sector of the smaller circle.\nThe area of the sector (sector_a) is the difference between the area of the smaller circle and the shaded region.\nsector_a = a - shaded area = \u03c0 - (5/3)\u03c0 = (3/3)\u03c0 - (5/3)\u03c0 = -(2/3)\u03c0\n\nStep 5: Calculate the central angle of the sector.\nThe area of a sector is given by the formula (\u03b8/360) * \u03c0r^2, where \u03b8 is the central angle in degrees.\n-(2/3)\u03c0 = (\u03b8/360) * \u03c0(1)^2\n\nSolving for \u03b8, we get:\n\u03b8 = -(2/3) * 360 = -240 degrees\n\nHowever, since the angle of a sector cannot be negative, we take the absolute value:\n\u03b8 = 240 degrees\n\nThe measure of the smaller angle (angle ADC) is half of the central angle, so:\nangle ADC = \u03b8/2 = 240/2 = 120 degrees\n\nThe answer is \\boxed{120} degrees.\n\nNote: The negative sign in the calculation of the sector area indicates that the sector is outside the smaller circle, which is not possible in this context. The correct approach is to consider the positive area of the sector and then divide by 2 to find the measure of the smaller angle. The final answer should be positive, as angles are typically measured as positive values.\n\nThe correct final answer is \\boxed{120} degrees.\n\nNote: The initial answer provided was incorrect due to the misinterpretation of the sector area calculation. The correct approach is to consider the positive area of the sector and then divide by 2 to find the measure of the smaller angle. The final answer should be positive, as angles are typically measured as positive values.\n\nThe correct final answer is \\boxed{120} degrees.\n\nAnswer: 120.",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 36.629844427108765,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

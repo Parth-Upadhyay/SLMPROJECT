@@ -1,0 +1,25 @@
+{
+  "sample_id": 109,
+  "dataset": "gsm8k",
+  "question": "A local gas station is selling gas for $3.00 a gallon.  An app company is offering $.20 cashback per gallon if you fill up at this station.  If someone buys 10 gallons of gas, how much with their gas be, after the cashback rewards?",
+  "ground_truth": "28",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, we calculate the total cost of 10 gallons of gas without any cashback:\n   Cost per gallon = $3.00\n   Total gallons = 10\n   Total cost = Cost per gallon * Total gallons\n   Total cost = $3.00 * 10 = $30.00\n\n2. Next, we calculate the total cashback rewards for 10 gallons of gas:\n   Cashback per gallon = $0.20\n   Total gallons = 10\n   Total cashback = Cashback per gallon * Total gallons\n   Total cashback = $0.20 * 10 = $2.00\n\n3. Finally, we subtract the total cashback from the total cost to find out how much the person will actually pay:\n   Net cost = Total cost - Total cashback\n   Net cost = $30.00 - $2.00 = $28.00\n\nTherefore, after receiving the cashback rewards, the person will pay \\boxed{$28.00}.",
+  "boxed_answers": [
+    "$28.00",
+    "28.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.643568754196167,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "28.00",
+    "ground_truth_clean": "28"
+  },
+  "error": null
+}

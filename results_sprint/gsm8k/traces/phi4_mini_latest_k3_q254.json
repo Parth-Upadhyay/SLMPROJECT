@@ -1,0 +1,25 @@
+{
+  "sample_id": 254,
+  "dataset": "gsm8k",
+  "question": "Shelly's 3 kids spent all day at the water park.  Mitchel went down the water slide 30 times.  Anne went down the slide 30% less than Mitchel and Robert went down 4 times as much as Anne.  How many times did Robert go down the water slide?",
+  "ground_truth": "84",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how many times Robert went down the water slide, we need to follow these steps:\n\n1. Find out how many times Anne went down the slide.\n2. Find out how many times Robert went down the slide based on Anne's count.\n\nStep 1: Calculate Anne's slide counts.\nMitchel went down the slide 30 times. Anne went down 30% less than Mitchel.\n\nFirst, calculate 30% of 30:\n\\[ 30\\% \\times 30 = 0.30 \\times 30 = 9 \\]\n\nAnne went down the slide 9 times less than Mitchel:\n\\[ 30 - 9 = 21 \\]\nSo, Anne went down the slide 21 times.\n\nStep 2: Calculate Robert's slide counts.\nRobert went down the slide 4 times as much as Anne.\n\nMultiply Anne's slide counts by 4:\n\\[ 21 \\times 4 = 84 \\]\n\nTherefore, Robert went down the slide 84 times.\n\nThe answer is \\boxed{84}.",
+  "boxed_answers": [
+    "84",
+    "84"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.662678480148315,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "84",
+    "ground_truth_clean": "84"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 38,
+  "dataset": "gsm8k",
+  "question": "John runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day and half as much the other two days he runs.  How fast does he run?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, let's denote John's running speed as \\( v \\) (in miles per hour).\n\nJohn runs 3 hours the first day, so the distance he covers on the first day is:\n\\[\n\\text{Distance}_1 = v \\times 3\n\\]\n\nHe runs half as much time the other two days he runs, so he runs for \\( \\frac{3}{2} \\) hours the other two days. Therefore, the distance he covers on the other two days combined is:\n\\[\n\\text{Distance}_2 = v \\times \\frac{3}{2} + v \\times \\frac{3}{2} = v \\times \\frac{3}{2} + v \\times \\frac{3}{2} = v \\times \\frac{3 + 3}{2} = v \\times \\frac{6}{2} = v \\times 3\n\\]\n\nSo the total distance John runs in the week is:\n\\[\n\\text{Total Distance} = \\text{Distance}_1 + \\text{Distance}_2 = v \\times 3 + v \\times 3 = v \\times 6\n\\]\n\nWe know that John runs a total of 60 miles a week, so we can set up the equation:\n\\[\nv \\times 6 = 60\n\\]\n\nSolving for \\( v \\):\n\\[\nv = \\frac{60}{6} = 10\n\\]\n\nTherefore, John's running speed is \\( \\boxed{10} \\) miles per hour.",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.5731680393219,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 405,
+  "dataset": "gsm8k",
+  "question": "Tyson decided to make muffaletta sandwiches for the big game.  Each sandwich required 1 pound each of meat and cheese and would serve 4 people.  There would be 20 people in total watching the game.  The meat cost $7.00 per pound and the cheese cost $3.00 per pound.  How much money would he spend on the meat and cheese to make enough sandwiches to serve 20 people?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine how many sandwiches Tyson needs to make.\n2. Calculate the total amount of meat and cheese required.\n3. Compute the total cost for the meat and cheese.\n\nLet's go through each step in detail:\n\n**Step 1: Determine how many sandwiches Tyson needs to make.**\n\nEach sandwich serves 4 people. There are 20 people in total.\n\nNumber of sandwiches needed = Total number of people / Number of people served per sandwich\nNumber of sandwiches needed = 20 / 4 = 5 sandwiches\n\n**Step 2: Calculate the total amount of meat and cheese required.**\n\nEach sandwich requires 1 pound of meat and 1 pound of cheese.\n\nTotal pounds of meat needed = Number of sandwiches * Pounds of meat per sandwich\nTotal pounds of meat needed = 5 * 1 = 5 pounds\n\nTotal pounds of cheese needed = Number of sandwiches * Pounds of cheese per sandwich\nTotal pounds of cheese needed = 5 * 1 = 5 pounds\n\n**Step 3: Compute the total cost for the meat and cheese.**\n\nCost of meat per pound = $7.00\nCost of cheese per pound = $3.00\n\nTotal cost for meat = Total pounds of meat needed * Cost per pound of meat\nTotal cost for meat = 5 * $7.00 = $35.00\n\nTotal cost for cheese = Total pounds of cheese needed * Cost per pound of cheese\nTotal cost for cheese = 5 * $3.00 = $15.00\n\nTotal cost for meat and cheese = Total cost for meat + Total cost for cheese\nTotal cost for meat and cheese = $35.00 + $15.00 = $50.00\n\nThe total amount of money Tyson would spend on the meat and cheese to make enough sandwiches to serve 20 people is \\boxed{$50.00}.",
+  "boxed_answers": [
+    "$50.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.3148672580719,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50.00",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

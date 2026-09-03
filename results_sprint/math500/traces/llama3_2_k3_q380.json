@@ -1,0 +1,27 @@
+{
+  "sample_id": 380,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]",
+  "ground_truth": "(0,9) \\cup (9,36)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to solve the inequality\n\\[\\frac{|x^2 - 81|}{x^2 - 36x} < 0.\\]\n\nStep 1: Factor the numerator and denominator.\n\\[\\frac{|x + 9||x - 9|}{x(x - 36)} < 0.\\]\n\nStep 2: Consider different cases for the absolute value in the numerator:\n\\[\\frac{(x - 9)(x + 9)}{x(x - 36)} < 0 \\quad \\text{or} \\quad \\frac{(x + 9)(x - 9)}{x(x - 36)} < 0.\\]\n\nStep 3: Now consider the different cases for the signs of the factors in the numerator and denominator:\nCase 1: $x < -9$ or $x < 0$:\nBoth $x + 9$ and $x$ are negative, and both $x - 9$ and $x - 36$ are negative.\n\\[\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0.\\]\n\nCase 2: $-9 < x < 0$:\n$x + 9$ is positive, $x$ is negative, and both $x - 9$ and $x - 36$ are negative.\n\\[\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0.\\]\n\nCase 3: $0 < x < 9$:\n$x + 9$ is positive, $x$ is positive, and both $x - 9$ and $x - 36$ are negative.\n\\[\\frac{(x + 9)(x - 9)}{x(x - 36)} < 0.\\]\n\nCase 4: $9 < x < 36$:\n$x + 9$ is positive, $x$ is positive, and both $x - 9$ and $x - 36$ are positive.\n\\[\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0.\\]\n\nStep 4: Analyze the signs of the numerator and denominator in each of the cases.\nCase 1: $x < -9$ or $x < 0$:\nNumerator and denominator are both negative, so $\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0$.\n\nCase 2: $-9 < x < 0$:\nNumerator and denominator are both positive, so $\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0$.\n\nCase 3: $0 < x < 9$:\nNumerator is positive, and denominator is negative, so $\\frac{(x + 9)(x - 9)}{x(x - 36)} < 0$.\n\nCase 4: $9 < x < 36$:\nNumerator is positive, and denominator is positive, so $\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0$.\n\nStep 5: Analyze the signs of the numerator and denominator in the original inequality to find when it is less than 0.\nFrom Case 3: $0 < x < 9$, we have $\\frac{(x + 9)(x - 9)}{x(x - 36)} < 0$.\n\nFrom Case 4: $9 < x < 36$, we have $\\frac{(x + 9)(x - 9)}{x(x - 36)} > 0$.\n\nSince $\\frac{(x + 9)(x - 9)}{x(x - 36)} < 0$, we have\n\\[0 < x < 9.\\]\n\nStep 6: Convert this inequality into interval notation.\n\\[0 < x < 9 \\Rightarrow (0, 9).\\]\n\nThe answer is $\\boxed{(0, 9)}$.",
+  "boxed_answers": [
+    "(-9, 0) \\cup (9, 36)",
+    "(0, 9)",
+    "(-9, 9)\\cup(36, \\infty)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 60.237959146499634,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(0, 9)",
+    "predicted_normalized": "(0, 9)",
+    "gt_normalized": "(0,9) \\cup (9,36)"
+  },
+  "error": null
+}

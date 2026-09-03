@@ -1,0 +1,25 @@
+{
+  "sample_id": 207,
+  "dataset": "gsm8k",
+  "question": "Joe's bag of Halloween candy has 25 chocolate bars and 80 candied apples. Each chocolate bar weighs twice as much as each candied apple. If each chocolate bar weighs 40g, how much does Joe's bag of candy weigh, in grams?",
+  "ground_truth": "2600",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine the total weight of Joe's bag of candy, we need to find the weight of both the chocolate bars and the candied apples.\n\n1. First, we know that each chocolate bar weighs 40g. Joe has 25 chocolate bars.\n\n   Total weight of chocolate bars = Number of chocolate bars * Weight per chocolate bar\n   = 25 * 40g\n   = 1000g\n\n2. Next, we need to determine the weight of each candied apple. Since each chocolate bar weighs twice as much as each candied apple, we can set up the following relationship:\n   \n   Weight of each chocolate bar = 2 * Weight of each candied apple\n   40g = 2 * Weight of each candied apple\n   Weight of each candied apple = 40g / 2\n   = 20g\n\n3. Joe has 80 candied apples.\n\n   Total weight of candied apples = Number of candied apples * Weight per candied apple\n   = 80 * 20g\n   = 1600g\n\n4. Finally, we add the total weights of the chocolate bars and the candied apples to find the total weight of Joe's bag of candy:\n\n   Total weight of Joe's bag of candy = Total weight of chocolate bars + Total weight of candied apples\n   = 1000g + 1600g\n   = 2600g\n\nTherefore, Joe's bag of candy weighs \\boxed{2600} grams.",
+  "boxed_answers": [
+    "2600",
+    "2600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.017847061157227,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2600",
+    "ground_truth_clean": "2600"
+  },
+  "error": null
+}

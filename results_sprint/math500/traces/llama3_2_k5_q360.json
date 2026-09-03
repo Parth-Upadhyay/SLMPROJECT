@@ -1,0 +1,29 @@
+{
+  "sample_id": 360,
+  "dataset": "math500",
+  "question": "The following line is parameterized, so that its direction vector is of the form $\\begin{pmatrix} -7 \\\\ b \\end{pmatrix}.$  Find $b.$\n\n[asy]\nunitsize(0.4 cm);\n\npair A, B, L, R;\nint i, n;\n\nfor (i = -8; i <= 8; ++i) {\n  draw((i,-8)--(i,8),gray(0.7));\n  draw((-8,i)--(8,i),gray(0.7));\n}\n\ndraw((-8,0)--(8,0),Arrows(6));\ndraw((0,-8)--(0,8),Arrows(6));\n\nA = (-5,4);\nB = (-1,3);\nL = extension(A, B, (-8,0), (-8,1));\nR = extension(A, B, (8,0), (8,1));\n\ndraw(L--R, red);\n\nlabel(\"$x$\", (8,0), E);\nlabel(\"$y$\", (0,8), N);\n[/asy]",
+  "ground_truth": "\\frac{7}{4}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to find the slope of the line.  The slope can be calculated using the formula m=(y2-y1)/(x2-x1). From the graph, we see that the line passes through points (-5,4) and (-1,3). Therefore, we have the following:\n\nStep 1: m=(3-4)/(-1+5)=(-1)/4=-1/4\n\nThe direction vector is proportional to the slope.  Since the direction vector is of the form $\\begin{pmatrix} -7 \\\\ b \\end{pmatrix}$ and its slope is -1/4, we can write:\n\nStep 2: b/(-7)=-1/4\n\nStep 3: b=(-1/4)*(-7)=7/4\n\nThe answer is \\boxed{7/4}.",
+  "boxed_answers": [
+    "7/4",
+    "-1",
+    "\\frac{23}{4}",
+    "b=\\frac{7}{4}",
+    "\\frac{7}{4}"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 47.85848903656006,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "7/4",
+    "predicted_normalized": "7/4",
+    "gt_normalized": "\\frac{7}{4}"
+  },
+  "error": null
+}

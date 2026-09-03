@@ -1,0 +1,29 @@
+{
+  "sample_id": 342,
+  "dataset": "math500",
+  "question": "What integer $x$ satisfies $\\frac{1}{4}<\\frac{x}{7}<\\frac{1}{3}$?",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to isolate x.\nStep 1: Multiply all parts of the inequality by 84 (the least common multiple of 4, 7, and 3): 21 < 12x < 28\nStep 2: Divide all parts of the inequality by 12: 1.75 < x < 2.33\n\nThe answer is \\boxed{2}",
+  "boxed_answers": [
+    "2",
+    "---",
+    "2",
+    "2",
+    "1"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 28.361042976379395,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

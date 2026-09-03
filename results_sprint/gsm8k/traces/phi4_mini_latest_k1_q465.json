@@ -1,0 +1,24 @@
+{
+  "sample_id": 465,
+  "dataset": "gsm8k",
+  "question": "Miss Maria is a middle school teacher, and she loves to collect sports cards. She has six decks with 25 basketball cards in each deck and five boxes with 40 baseball cards in each box. She keeps 50 cards and gives the remaining cards to her students. If her students got ten cards each, how many students does Miss Maria have?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of basketball cards Miss Maria has.\n2. Calculate the total number of baseball cards Miss Maria has.\n3. Add the total number of basketball and baseball cards to get the total number of cards Miss Maria has.\n4. Subtract the number of cards Miss Maria keeps from the total number of cards to find out how many cards she gives to her students.\n5. Divide the number of cards given to students by the number of cards each student receives to find out how many students Miss Maria has.\n\nLet's go through these steps one by one:\n\n1. Total number of basketball cards:\n   Miss Maria has 6 decks with 25 basketball cards in each deck.\n   Total basketball cards = 6 * 25 = 150\n\n2. Total number of baseball cards:\n   Miss Maria has 5 boxes with 40 baseball cards in each box.\n   Total baseball cards = 5 * 40 = 200\n\n3. Total number of cards Miss Maria has:\n   Total cards = Total basketball cards + Total baseball cards\n   Total cards = 150 + 200 = 350\n\n4. Number of cards given to students:\n   Miss Maria keeps 50 cards.\n   Cards given to students = Total cards - Cards kept\n   Cards given to students = 350 - 50 = 300\n\n5. Number of students Miss Maria has:\n   Each student receives 10 cards.\n   Number of students = Cards given to students / Cards per student\n   Number of students = 300 / 10 = 30\n\nThe answer is \\boxed{30}. Miss Maria has 30 students.",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.17688751220703,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

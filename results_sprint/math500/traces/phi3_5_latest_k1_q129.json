@@ -1,0 +1,25 @@
+{
+  "sample_id": 129,
+  "dataset": "math500",
+  "question": "In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.",
+  "ground_truth": "\\frac{3840}{289}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the area of triangle $ACD$, we first need to find the length of $CD$. Since $D$ is the foot of the altitude from $C$ to $AB$, triangle $ACD$ is a right triangle with $CD$ as the height and $AD$ as the base.\n\nStep 1: Use the Pythagorean theorem to find $AD$.\nSince $ABC$ is a right triangle, we have $AB^2 = AC^2 + BC^2$.\n$17^2 = 8^2 + 15^2$\n$289 = 64 + 225$\n$289 = 289$\n\nThe equation holds true, confirming that $ABC$ is a right triangle with $AB$ as the hypotenuse.\n\nStep 2: Find $AD$ using the Pythagorean theorem.\n$AD^2 = AB^2 - AC^2$\n$AD^2 = 289 - 64$\n$AD^2 = 225$\n$AD = sqrt(225) = 15$\n\nNow we know that $AD = 15$.\n\nStep 3: Find the area of triangle $ACD$.\nThe area of a right triangle is given by the formula: Area = (1/2) * base * height.\nArea($ACD$) = (1/2) * $AD$ * $CD$\n\nSince $D$ is the foot of the altitude from $C$ to $AB$, $CD$ is the same as $BC$, which is 15.\n\nArea($ACD$) = (1/2) * 15 * 15\nArea($ACD$) = (1/2) * 225\nArea($ACD$) = 112.5\n\nThe answer is \\boxed{112.5}.",
+  "boxed_answers": [
+    "112.5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 33.80431938171387,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "112.5",
+    "predicted_normalized": "112.5",
+    "gt_normalized": "\\frac{3840}{289}"
+  },
+  "error": null
+}

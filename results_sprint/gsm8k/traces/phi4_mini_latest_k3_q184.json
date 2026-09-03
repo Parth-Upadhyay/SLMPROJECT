@@ -1,0 +1,26 @@
+{
+  "sample_id": 184,
+  "dataset": "gsm8k",
+  "question": "Jerry is rolling a six-sided die. How much more likely is it (expressed as a percentage) that he rolls a number greater than 3 than that he rolls two even numbers in a row?",
+  "ground_truth": "25",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we calculate the probability that Jerry rolls a number greater than 3 on a six-sided die.\n\nThe numbers greater than 3 are 4, 5, and 6. So there are 3 favorable outcomes.\n\nThe probability of rolling a number greater than 3 is:\n\\[ P(A) = \\frac{\\text{Number of favorable outcomes}}{\\text{Total number of outcomes}} = \\frac{3}{6} = \\frac{1}{2} = 0.5 \\]\n\nNext, we calculate the probability that Jerry rolls two even numbers in a row.\n\nThe even numbers on a six-sided die are 2, 4, and 6. So there are 3 favorable outcomes for each roll.\n\nThe probability of rolling an even number is:\n\\[ P(B) = \\frac{3}{6} = \\frac{1}{2} = 0.5 \\]\n\nThe probability of rolling two even numbers in a row is:\n\\[ P(B \\text{ and } B) = P(B) \\times P(B) = 0.5 \\times 0.5 = 0.25 \\]\n\nNow, we need to find how much more likely it is to roll a number greater than 3 than to roll two even numbers in a row.\n\nThe difference in probabilities is:\n\\[ P(A) - P(B \\text{ and } B) = 0.5 - 0.25 = 0.25 \\]\n\nTo express this difference as a percentage, we multiply by 100:\n\\[ 0.25 \\times 100 = 25\\% \\]\n\nTherefore, it is 25% more likely that Jerry rolls a number greater than 3 than that he rolls two even numbers in a row.\n\nThe final answer is:\n\\[ \\boxed{25\\%} \\]",
+  "boxed_answers": [
+    "100",
+    "25\\%",
+    "25\\%"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 66.05072379112244,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "25",
+    "ground_truth_clean": "25"
+  },
+  "error": null
+}

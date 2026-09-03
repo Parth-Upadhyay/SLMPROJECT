@@ -1,0 +1,29 @@
+{
+  "sample_id": 358,
+  "dataset": "math500",
+  "question": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n$\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$",
+  "ground_truth": "\\text{ellipse}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The given equation is in the form of a general equation for an ellipse: $\\left(\\frac x2\\right)^2 + y^2 = a^2$, where $a$ is a constant.\n\nStep 1: Identify the value of $a$. In this case, $a = \\sqrt{10}$.\n\nStep 2: The equation represents an ellipse centered at $(3, 0)$, with a horizontal axis of length $2\\sqrt{10}$.\n\nStep 3: There are no imaginary numbers in the equation, and there are real solutions to the equation.\n\nStep 4: There are no asymptotes for this equation.\n\nThe answer is $\\boxed{ellipse}$.\nWait, let me double check this.Question: Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\nSolution: To determine the type of graph, let's analyze the equation.\n\nThe equation is $\\left(\\frac x2 - 3\\right)^2 + y^2 = 10$. \n\nStep 1: Comparing this with the general form of an ellipse, $\\left(\\frac x2\\right)^2 + y^2 = a^2$, we can see that it is similar. However, the given equation is not in the standard form of an ellipse.\n\nStep 2: To rewrite it in standard form, we can start by expanding the squared term: $\\left(\\frac x2 - 3\\right)^2 = \\frac x2 - 3)^2 = \\frac x2 - 6 + 9 = \\frac x2 + 3$\n\nNow the equation becomes $\\frac x2 + 3 + y^2 = 10$. We can isolate the $y^2$ term by subtracting 3 from both sides: $y^2 = 10 - \\frac x2 - 3 = 7 - \\frac x2$\n\nThis is not in standard form for an ellipse, so we cannot conclude that it is an ellipse based on this equation alone.\n\nStep 3: We can complete the square for the $y^2$ term: $y^2 = 7 - \\frac x2$. We can rewrite it as $y^2 = \\left(\\sqrt{7 - \\frac x2}\\right)^2$. Comparing this to the standard form of a hyperbola, $\\frac y^2 - \\frac x2 = a^2$, we can see that it is similar. However, the given equation is not in the standard form of a hyperbola.\n\nStep 4: We can rewrite the equation as $\\frac{\\left(\\frac x2 - 3\\right)^2}{10} + \\frac{y^2}{10} = 1$. Comparing this to the standard form of an ellipse or hyperbola, we can see that it is a hyperbola.\n\nThe answer is \\boxed{hyperbola}.",
+  "boxed_answers": [
+    "circle",
+    "ellipse",
+    "ellipse",
+    "hyperbola",
+    "empty"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 76.46536636352539,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "hyperbola",
+    "predicted_normalized": "hyperbola",
+    "gt_normalized": "ellipse"
+  },
+  "error": null
+}

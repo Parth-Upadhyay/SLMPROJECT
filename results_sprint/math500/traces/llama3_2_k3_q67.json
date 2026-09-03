@@ -1,0 +1,27 @@
+{
+  "sample_id": 67,
+  "dataset": "math500",
+  "question": "The lengths of two opposite sides of a square are decreased by $40\\%$ while the lengths of the other two sides are increased by $50\\%$ to form a rectangle. By what percent does the square's area decrease?",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nQuestion: The lengths of two opposite sides of a square are decreased by $40\\%$ while the lengths of the other two sides are increased by $50\\%$ to form a rectangle. By what percent does the square's area decrease?\n\nSolution: Let the side length of the square be s. The original area of the square is A = s^2.\n\nStep 1: Decrease two sides by 40%: A new side length is 0.6s\nStep 2: Increase two sides by 50%: A new side length is 1.5s\nStep 3: Calculate the new area of the rectangle: \n    New area = 0.6s * 1.5s = 0.9s^2\n\nStep 4: Calculate the percent decrease of the square's area:\n    Percent decrease = ((A - new area)/ A) * 100\n    Percent decrease = ((s^2 - 0.9s^2) / s^2) * 100\n    Percent decrease = (0.1s^2 / s^2) * 100\n    Percent decrease = 0.1 * 100 = 10\n\nThe answer is \\boxed{10}",
+  "boxed_answers": [
+    "10",
+    "---",
+    "10"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 21.783885717391968,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

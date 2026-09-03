@@ -1,0 +1,27 @@
+{
+  "sample_id": 82,
+  "dataset": "math500",
+  "question": "Point $A$ lies somewhere within or on the square which has opposite corners at $(0,0)$ and $(2,2)$. Point $B$ lies somewhere within or on the square which has opposite corners at points $(4,2)$ and $(5,3)$. What is the greatest possible value of the slope of the line containing points $A$ and $B$? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{3}{2}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine the possible locations of point A and point B on their respective squares and then find the line that contains points A and B.\n\nSquare 1:\nThe square has opposite corners at (0, 0) and (2, 2). This means that the maximum x-coordinate of point A is 2 and the maximum y-coordinate of point A is 2.\n\nSquare 2:\nThe square has opposite corners at (4, 2) and (5, 3). This means that the minimum x-coordinate of point B is 4 and the maximum y-coordinate of point B is 3.\n\nTo maximize the slope of the line, we want to maximize the difference in y-coordinates and minimize the difference in x-coordinates.\n\nStep 1: Find the maximum difference in y-coordinates.\nThe maximum difference in y-coordinates occurs when point A is at (0, 2) and point B is at (4, 3). The difference is 3 - 2 = 1.\n\nStep 2: Find the minimum difference in x-coordinates.\nThe minimum difference in x-coordinates occurs when point A is at (2, 2) and point B is at (4, 3). The difference is 4 - 2 = 2.\n\nStep 3: Find the slope of the line.\nThe slope of the line is (3 - 2) / (4 - 2) = 1 / 2 = 0.5\n\nThe answer is \\boxed{\\frac{1}{2}}\nWait, let me double check this.Question: Point $A$ lies somewhere within or on the square which has opposite corners at $(0,0)$ and $(2,2)$. Point $B$ lies somewhere within or on the square which has opposite corners at points $(4,2)$ and $(5,3)$. What is the greatest possible value of the slope of the line containing points $A$ and $B$? Express your answer as a common fraction.\n\nSolution: To maximize the slope of the line, we want to maximize the difference in y-coordinates and minimize the difference in x-coordinates.\n\nStep 1: Find the maximum difference in y-coordinates.\nThe maximum difference in y-coordinates occurs when point A is at (0, 2) and point B is at (4, 3) or (0, 2) and point B is at (5, 3). The difference is 3 - 2 = 1.\n\nStep 2: Find the minimum difference in x-coordinates.\nThe minimum difference in x-coordinates occurs when point A is at (2, 2) and point B is at (4, 2) or point A is at (2, 2) and point B is at (2, 3). The difference is 4 - 2 = 2 or 2 - 2 = 0.\n\nStep 3: Find the slope of the line.\nThe slope of the line is (3 - 2) / (4 - 2) = 1 / 2 = 0.5 when point A is at (0, 2) and point B is at (4, 3). \n\nTo find the greatest possible value of the slope, we need to check the slope when point A is at (0, 0) and point B is at (5, 3). The slope of the line is (3 - 0) / (5 - 0) = 3/5.\n\nThe answer is \\boxed{\\frac{3}{5}}",
+  "boxed_answers": [
+    "\\frac{1}{2}",
+    "1",
+    "\\frac{3}{5}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 64.98026490211487,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{3}{5}",
+    "predicted_normalized": "\\frac{3}{5}",
+    "gt_normalized": "\\frac{3}{2}"
+  },
+  "error": null
+}

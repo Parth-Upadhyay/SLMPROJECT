@@ -1,0 +1,25 @@
+{
+  "sample_id": 89,
+  "dataset": "math500",
+  "question": "Find the greatest common divisor of $3339$, $2961$, and $1491$.",
+  "ground_truth": "21",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the greatest common divisor (GCD) of three numbers, we can find the GCD of two numbers first and then find the GCD of the result with the third number.\n\nStep 1: Find the GCD of 3339 and 2961.\n\nWe can use the Euclidean algorithm:\n\n3339 = 2961 * 1 + 378\n2961 = 378 * 8 + 0\n\nThe remainder is 0, so the GCD of 3339 and 2961 is 378.\n\nStep 2: Find the GCD of the result (378) and the third number (1491).\n\nAgain, we use the Euclidean algorithm:\n\n1491 = 378 * 3 + 377\n378 = 377 * 1 + 1\n377 = 1 * 377 + 0\n\nThe remainder is 1, so the GCD of 378 and 1491 is 1.\n\nSince the GCD of 3339 and 2961 is 378, and the GCD of 378 and 1491 is 1, the GCD of all three numbers (3339, 2961, and 1491) is 1.\n\nThe answer is \\boxed{1}",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.783414602279663,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "21"
+  },
+  "error": null
+}

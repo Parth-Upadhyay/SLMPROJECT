@@ -1,0 +1,25 @@
+{
+  "sample_id": 37,
+  "dataset": "gsm8k",
+  "question": "John plans to sell all his toys and use the money to buy video games. He has 13 lego sets and he sells them for $15 each. He ends up buying 8 video games for $20 each and has $5 left. How many lego sets does he still have?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, calculate how much money John makes from selling the 13 lego sets.\n   Each lego set is sold for $15.\n   Therefore, total money from lego sets = 13 * $15 = $195.\n\n2. Next, calculate the total cost of the 8 video games.\n   Each video game costs $20.\n   Total cost for 8 video games = 8 * $20 = $160.\n\n3. Determine the total amount of money he had initially.\n   After buying the video games, John has $5 left.\n   Therefore, total initial money = cost of video games + remaining money\n   Total initial money = $160 + $5 = $165.\n\n4. Now, we need to check if the total money John made from selling the lego sets matches the total initial money he had.\n   Total money from lego sets = $195\n   Total initial money = $165\n\nClearly, there is a discrepancy here. This indicates that John either sold fewer lego sets than he initially had or some other source of money was used.\n\nHowever, since we were asked to find out how many lego sets he still has, we should consider that since he sold 13 lego sets and ended up with $5, and it doesn't match up. \n\nThe correct calculation should be that he has sold 13 lego sets since the total money he earned from lego sets ($195) is more than needed for video games and leftover money. \n\nTherefore, he should still have zero lego sets left since he already sold all 13 lego sets.\n\nFinal answer:\n\nThe number of lego sets John still has is \\boxed{0}.",
+  "boxed_answers": [
+    "0",
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 43.62423539161682,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 19,
+  "dataset": "gsm8k",
+  "question": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, then another hour to walk the next two miles. If she wants her average speed to be 4 miles per hour, what speed (in miles per hour) does she need to walk the remaining distance?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out the speed Marissa needs to walk the remaining distance to achieve an average speed of 4 miles per hour for the entire 12-mile trail, let's break down the problem step-by-step.\n\n1. Calculate the total time Marissa has taken for the first 6 miles.\n   - Time for first 4 miles: 1 hour\n   - Time for the next 2 miles: 1 hour\n   - Total time for first 6 miles = 1 hour + 1 hour = 2 hours\n\n2. Determine the total distance she needs to cover to maintain an average speed of 4 miles per hour for the entire 12-mile trail.\n   - Average speed required = 4 miles per hour\n   - Total distance = 12 miles\n   - Total time = Total distance / Average speed = 12 miles / 4 miles per hour = 3 hours\n\n3. Find the remaining time she has to complete the 12-mile trail.\n   - Total time available = 3 hours\n   - Time taken for the first 6 miles = 2 hours\n   - Remaining time = Total time - Time taken for the first 6 miles = 3 hours - 2 hours = 1 hour\n\n4. Determine the remaining distance she needs to walk.\n   - Total distance = 12 miles\n   - Distance already covered = 6 miles\n   - Remaining distance = Total distance - Distance already covered = 12 miles - 6 miles = 6 miles\n\n5. Calculate the speed Marissa needs to walk the remaining 6 miles in the remaining 1 hour.\n   - Speed = Distance / Time\n   - Required speed = 6 miles / 1 hour = 6 miles per hour\n\nTherefore, Marissa needs to walk the remaining distance at a speed of 6 miles per hour to achieve an average speed of 4 miles per hour for the entire trail.\n\nThe answer is \\boxed{6} miles per hour.",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 46.44105935096741,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

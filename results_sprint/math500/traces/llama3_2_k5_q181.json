@@ -1,0 +1,29 @@
+{
+  "sample_id": 181,
+  "dataset": "math500",
+  "question": "Simplify and write the result with a rational denominator: $$\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}$$",
+  "ground_truth": "\\frac{\\sqrt{3}}{3}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to simplify the expression step by step.\n\nStep 1: Simplify the innermost square root:\n$\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{\\sqrt{9^3}} = \\frac{1}{3^3}$\n\nStep 2: Simplify the cube root:\n$\\sqrt[3]{\\frac{1}{3^3}} = \\frac{1}{\\sqrt[3]{3^3}} = \\frac{1}{3}$\n\nStep 3: Simplify the outermost square root:\n$\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}}$\n\nTo rationalize the denominator, we multiply the numerator and denominator by $\\sqrt{3}$:\n$\\frac{1}{\\sqrt{3}} \\times \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$\n\nThe answer is \\boxed{\\frac{\\sqrt{3}}{3}}\nWait, let me double check this.Question: Simplify and write the result with a rational denominator: $$\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}$$We need to simplify the expression step by step.\n\nStep 1: Simplify the innermost square root:\n$\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{\\sqrt{9^3}} = \\frac{1}{3^3}$\n\nStep 2: Simplify the cube root:\n$\\sqrt[3]{\\frac{1}{3^3}} = \\frac{1}{\\sqrt[3]{3^3}} = \\frac{1}{3}$\n\nStep 3: Simplify the outermost square root:\n$\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}}$\n\nTo rationalize the denominator, we multiply the numerator and denominator by $\\sqrt{3}$:\n$\\frac{1}{\\sqrt{3}} \\times \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$\n\nStep 4: Notice that $\\frac{\\sqrt{3}}{3}$ is already in simplest form, and the final answer can be written with a rational denominator.\n\nThe answer is \\boxed{\\frac{\\sqrt{3}}{3}}",
+  "boxed_answers": [
+    "\\frac{\\sqrt{3}}{3}",
+    "1",
+    "\\frac{1}{\\sqrt[3]{9}}",
+    "\\frac{\\sqrt{3}}{3}",
+    "\\frac{1}{\\sqrt[3]{9}}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 95.22562456130981,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{3}}{3}",
+    "predicted_normalized": "\\frac{\\sqrt{3}}{3}",
+    "gt_normalized": "\\frac{\\sqrt{3}}{3}"
+  },
+  "error": null
+}

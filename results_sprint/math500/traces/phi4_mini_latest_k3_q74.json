@@ -1,0 +1,20 @@
+{
+  "sample_id": 74,
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "predicted_answer": "Sure, let's break down and simplify the given expression step by step:\n\nGiven expression:\n\\[\n\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}\n\\]\n\nRecall the trigonometric identities:\n\\[\n\\sec x = \\frac{1}{\\cos x} \\quad \\text{and} \\quad \\sin x = \\sin x.\n\\]\n\nSubstitute \\(\\sec x\\):\n\\[\n\\frac{\\frac{1}{\\cos x}}{\\sin x} - \\frac{\\sin x}{\\cos x}\n\\]\n\nSimplify the first term:\n\\[\n\\frac{1}{\\cos x \\sin x} - \\frac{\\sin x}{\\cos x}\n\\]\n\nNotice that \\(\\cos x\\) is common in the denominators for both terms. Combine them over a common denominator:\n\\[\n\\frac{1 - \\sin^2 x}{\\cos x \\sin x}\n\\]\n\nRecall the Pythagorean identity:\n\\[\n\\sin^2 x + \\cos^2 x = 1 \\quad \\Rightarrow \\quad 1 - \\sin^2 x = \\cos^2 x\n\\]\n\nTherefore:\n\\[\n\\frac{\\cos^2 x}{\\cos x \\sin x}\n\\]\n\nCancel \\(\\cos x\\) in the numerator and denominator:\n\\[\n\\frac{\\cos x}{\\sin x}\n\\]\n\nRecall the definition of cotangent:\n\\[\n\\cot x = \\frac{\\cos x}{\\sin x}\n\\]\n\nSo, the simplified form of the given expression is:\n\\[\n\\boxed{\\cot x}\n\\]",
+  "ground_truth": "\\cot x",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\cot x",
+    "\\cot x"
+  ],
+  "latency_seconds": 40.4878454208374
+}

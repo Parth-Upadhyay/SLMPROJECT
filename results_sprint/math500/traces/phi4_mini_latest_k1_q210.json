@@ -1,0 +1,15 @@
+{
+  "sample_id": 210,
+  "question": "Twelve 1 by 1 squares form a rectangle, as shown. What is the total area of the shaded region? [asy]\nsize(4cm);defaultpen(linewidth(0.75));\n\n// Filled portions\nfill((0, 4)--(0, 0)--(2, 0)--cycle, gray(0.75));\nfill((0, 4)--(3, 4)--(3, 0)--cycle, gray(0.75));\n\n// grid\nint j;\nfor (j = 0; j < 4; ++j) {draw((j, 0)--(j, 4));}\nfor (j = 0; j < 5; ++j) {draw((0, j)--(3, j));}\n\n//diagonals\ndraw((0, 4)--(3, 0)); draw((0, 4)--(2, 0));\n[/asy]",
+  "predicted_answer": "Let's analyze the problem step by step:\n\n1. The rectangle is composed of 12 smaller squares, each with an area of 1 square unit (since each square side is 1 unit long).\n2. The total area of the rectangle formed by the 12 squares is \\(12 \\times 1 = 12\\) square units.\n3. The shaded regions are composed of two rectangular regions and one triangular region.\n\nFirst, let's calculate the area of the two rectangular regions:\n\n- The first rectangle has dimensions 3 units by 4 units (as determined from the diagram), so its area is \\(3 \\times 4 = 12\\) square units.\n- The second rectangle has dimensions 2 units by 4 units, so its area is \\(2 \\times 4 = 8\\) square units.\n\nNext, let's calculate the area of the triangular region:\n\n- The triangle formed by the overlapping diagonals has a base of 3 units (from the length of one side of the first rectangle) and a height of 4 units (from the width of the first rectangle).\n- The area of a triangle is \\(\\frac{1}{2} \\times \\text{base} \\times \\text{height}\\), so the area of this triangle is \\(\\frac{1}{2} \\times 3 \\times 4 = 6\\) square units.\n\nFinally, we sum the areas of the two rectangles and subtract the area of the triangle to find the total shaded area:\n\n- Total shaded area = (Area of first rectangle) + (Area of second rectangle) - (Area of triangle)\n- Total shaded area = 12 + 8 - 6 = 14 square units.\n\nThus, the total area of the shaded region is \\(\\boxed{14}\\) square units.",
+  "boxed_answer": "14",
+  "ground_truth": "10",
+  "correct": false,
+  "latency_seconds": 19.254642009735107,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

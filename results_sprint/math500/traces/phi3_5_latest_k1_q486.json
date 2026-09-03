@@ -1,0 +1,25 @@
+{
+  "sample_id": 486,
+  "dataset": "math500",
+  "question": "A steel sphere with a 3-inch radius is made by removing metal from the corners of a cube that has the shortest possible side lengths. How many cubic inches are in the volume of the cube?",
+  "ground_truth": "216",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the side length of the cube that would just enclose the sphere. Since the sphere is made by removing metal from the corners of the cube, the diameter of the sphere is equal to the side length of the cube.\n\nStep 1: Find the diameter of the sphere.\nThe diameter of the sphere is twice its radius, so:\nDiameter = 2 * Radius = 2 * 3 inches = 6 inches\n\nStep 2: The side length of the cube is equal to the diameter of the sphere.\nSide length of the cube = Diameter = 6 inches\n\nStep 3: Calculate the volume of the cube.\nVolume of a cube = Side length^3\nVolume = 6^3 = 216 cubic inches\n\nThe answer is \\boxed{216} cubic inches.",
+  "boxed_answers": [
+    "216"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.55199933052063,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "216",
+    "predicted_normalized": "216",
+    "gt_normalized": "216"
+  },
+  "error": null
+}

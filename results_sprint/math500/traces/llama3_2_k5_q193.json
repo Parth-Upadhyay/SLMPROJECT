@@ -1,0 +1,26 @@
+{
+  "sample_id": 193,
+  "dataset": "math500",
+  "question": "A polynomial with integer coefficients is of the form\n\\[2x^4 + a_3 x^3 + a_2 x^2 + a_1 x + 1 = 0.\\]Find the number of different possible rational roots of this polynomial.",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given a polynomial equation of the form $2x^4 + a_3 x^3 + a_2 x^2 + a_1 x + 1 = 0.$\n\nAccording to the Rational Root Theorem, any rational root p/q of this polynomial must be such that p is a factor of the constant term 1, and q is a factor of the leading coefficient 2.\n\nStep 1: Factors of 1 are \u00b11.\nStep 2: Factors of 2 are \u00b11, \u00b12.\n\nStep 3: The possible rational roots are all the combinations of the factors of 1 and 2.\n\nStep 4: Possible rational roots are \u00b11, \u00b11/2.\n\nThere are a total of 4 possible rational roots.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.948714017868042,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

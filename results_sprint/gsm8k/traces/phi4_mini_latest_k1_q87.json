@@ -1,0 +1,24 @@
+{
+  "sample_id": 87,
+  "dataset": "gsm8k",
+  "question": "A company pays each of its employees $600 in a month. The company has a policy of increasing the salaries of each of its employees by 10% of the initial salary every year for those who've stayed in the company for five years. If Sylvie just clocked 5 years in the company last December, what's her annual salary after three more years of service?",
+  "ground_truth": "9360",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Sylvie's initial monthly salary is $600.\n2. The company increases the salary by 10% of the initial salary every year for those who've stayed in the company for five years.\n3. Sylvie has already worked for 5 years, so she qualifies for the salary increase.\n4. We need to calculate her annual salary after three more years of service.\n\nFirst, let's calculate the annual salary increase:\n\nInitial annual salary = $600 * 12 = $7200\n\nAnnual salary increase = 10% of $7200 = 0.10 * $7200 = $720\n\nNow, let's calculate her salary after three more years of service:\n\nYear 1: $7200 + $720 = $7920\nYear 2: $7920 + $720 = $8640\nYear 3: $8640 + $720 = $9360\n\nSo, Sylvie's annual salary after three more years of service will be $9360.\n\nThe answer is \\boxed{9360}.",
+  "boxed_answers": [
+    "9360"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.540513753890991,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9360",
+    "ground_truth_clean": "9360"
+  },
+  "error": null
+}

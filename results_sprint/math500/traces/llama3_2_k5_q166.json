@@ -1,0 +1,29 @@
+{
+  "sample_id": 166,
+  "dataset": "math500",
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The problem can be solved as follows:\n\nWe are given a regular heptagon and a square that share a common side AD. We need to find the degree measure of angle BAC.\n\nStep 1: Since the heptagon is regular, all its interior angles are equal. The sum of the interior angles of a heptagon is (7-2) * 180 = 900 degrees. Since all angles are equal, each interior angle is 900 / 7 = 128.57 degrees (approximately).\n\nStep 2: Since the square and the heptagon share a common side AD, angle BAD is a right angle, i.e., 90 degrees.\n\nStep 3: Since the heptagon is regular, angle BAD is also an interior angle of the heptagon. Therefore, angle BAD = 128.57 degrees (approximately).\n\nStep 4: We can now find angle BAC using the fact that the sum of the angles in a triangle is 180 degrees. Angle BAC = 180 - (angle BAD + angle CAD) = 180 - (128.57 + 90) = 180 - 218.57 = -38.57 (approximately).\n\nHowever, since the angle BAC cannot be negative, we need to use a different approach.\n\nStep 5: Consider the central angle BOD of the heptagon. This angle is equal to 360 / 7 = 51.43 degrees (approximately).\n\nStep 6: Since angle BAC and angle BOD are supplementary angles, angle BAC = 180 - angle BOD = 180 - 51.43 = 128.57 degrees (approximately).\n\nThe answer is \\boxed{128.57}\nWait, let me double check this.We are given a regular heptagon and a square that share a common side AD. We need to find the degree measure of angle BAC.\n\nStep 1: Since the heptagon is regular, all its interior angles are equal. The sum of the interior angles of a heptagon is (7-2) * 180 = 900 degrees. Since all angles are equal, each interior angle is 900 / 7 = 128.57 degrees (approximately).\n\nStep 2: Since the square and the heptagon share a common side AD, angle BAD is a right angle, i.e., 90 degrees.\n\nStep 3: Since the heptagon is regular, angle BAD is also an interior angle of the heptagon. Therefore, angle BAD = 128.57 degrees (approximately).\n\nStep 4: We can now find angle BAC using the fact that the sum of the angles in a triangle is 180 degrees. Angle BAC = 180 - (angle BAD + angle CAD) = 180 - (90 + 128.57) = 180 - 218.57 = -38.57 (approximately).\n\nHowever, since the angle BAC cannot be negative, we need to use a different approach.\n\nStep 5: Consider the central angle BOD of the heptagon. This angle is equal to 360 / 7 = 51.43 degrees (approximately).\n\nStep 6: Since angle BOD and angle BAD are supplementary angles, we can use the fact that the sum of the central angle and the exterior angle of the same triangle is 180 degrees. \n\nStep 7: The interior angle at point D is 128.57 degrees, and the central angle BOD is 51.43 degrees. The exterior angle at point D is equal to the sum of the central angle and the interior angle at point D. This exterior angle is equal to angle BAD. However, we are trying to find angle BAC. We can find angle BAC by adding the exterior angle at point D to angle BOD.\n\nStep 8: Angle BAC = angle BOD + exterior angle at point D = 51.43 + (180 - 128.57) = 51.43 + 51.43 = 102.86 degrees\n\nThe answer is \\boxed{102.86}",
+  "boxed_answers": [
+    "128.57",
+    "\\frac{873}{4}",
+    "2790/7",
+    "360/7",
+    "\\frac{1800}{7}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 72.30006551742554,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "102.86",
+    "predicted_normalized": "102.86",
+    "gt_normalized": "\\frac{270}{7}"
+  },
+  "error": null
+}

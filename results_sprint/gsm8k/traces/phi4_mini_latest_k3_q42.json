@@ -1,0 +1,25 @@
+{
+  "sample_id": 42,
+  "dataset": "gsm8k",
+  "question": "Grandma Jones baked 5 apple pies for the fireman's luncheon.  She cut each pie into 8 pieces and set the five pies out on the buffet table for the guests to serve themselves.  At the end of the evening, after the guests had taken and eaten their pieces of pie, there were 14 pieces of pie remaining.  How many pieces were taken by the guests?",
+  "ground_truth": "26",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "We know that Grandma Jones baked 5 pies, and each pie was cut into 8 pieces. \n\nStep 1: Calculate the total number of pieces of pie.\nTotal pieces = Number of pies \u00d7 Number of pieces per pie\nTotal pieces = 5 pies \u00d7 8 pieces per pie = 40 pieces\n\nStep 2: Determine how many pieces were taken by the guests.\nTotal pieces remaining = 14 pieces\nPieces taken by guests = Total pieces - Total pieces remaining\nPieces taken by guests = 40 pieces - 14 pieces = 26 pieces\n\nTherefore, the guests took \\boxed{26} pieces of pie.",
+  "boxed_answers": [
+    "26",
+    "26"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.6300528049469,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "26",
+    "ground_truth_clean": "26"
+  },
+  "error": null
+}

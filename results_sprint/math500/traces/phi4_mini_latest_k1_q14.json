@@ -1,0 +1,25 @@
+{
+  "sample_id": 14,
+  "dataset": "math500",
+  "question": "Suppose $\\sin D = 0.7$ in the diagram below. What is $DE$? [asy]\npair D,E,F;\nF = (0,0);\nD = (sqrt(51),7);\nE = (0,7);\ndraw(D--E--F--D);\ndraw(rightanglemark(D,E,F,15));\nlabel(\"$D$\",D,NE);\nlabel(\"$E$\",E,NW);\nlabel(\"$F$\",F,SW);\nlabel(\"$7$\",(E+F)/2,W);\n[/asy]",
+  "ground_truth": "\\sqrt{51}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve for \\( DE \\) given that \\( \\sin D = 0.7 \\) in the right triangle \\( DEF \\), we can follow these steps:\n\n1. Recall the definition of sine in a right triangle: \\(\\sin D = \\frac{\\text{opposite}}{\\text{hypotenuse}}\\).\n2. In this triangle, \\( D \\) is the angle opposite side \\( EF \\), and the hypotenuse is \\( DE \\).\n3. Given \\(\\sin D = 0.7\\), we have:\n   \\[\n   \\sin D = \\frac{EF}{DE} = 0.7\n   \\]\n4. We also know that \\( EF = 7 \\) (as given in the diagram).\n\n5. Substitute \\( EF = 7 \\) into the sine equation:\n   \\[\n   0.7 = \\frac{7}{DE}\n   \\]\n\n6. Solve for \\( DE \\):\n   \\[\n   DE = \\frac{7}{0.7}\n   \\]\n\n7. Perform the division:\n   \\[\n   DE = \\frac{7}{0.7} = 10\n   \\]\n\nTherefore, the length of \\( DE \\) is \\(\\boxed{10}\\).",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.944515228271484,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "\\sqrt{51}"
+  },
+  "error": null
+}

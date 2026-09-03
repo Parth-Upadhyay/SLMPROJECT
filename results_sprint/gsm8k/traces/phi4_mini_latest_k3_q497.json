@@ -1,0 +1,26 @@
+{
+  "sample_id": 497,
+  "dataset": "gsm8k",
+  "question": "Paul is driving a car twice a day: in the morning, and in the afternoon. He did that for 14 days. Each morning ride cost him about $6, and each afternoon ride, about $2. How much money did he spend on driving his car during these two weeks?",
+  "ground_truth": "112",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much money Paul spent on driving his car during these two weeks, we need to calculate the total cost for both his morning and afternoon rides and then sum them up.\n\nFirst, let's determine the number of rides Paul made:\n- Paul drives twice a day (once in the morning and once in the afternoon) for 14 days.\n- Number of rides = 2 rides per day \u00d7 14 days = 28 rides.\n\nNext, we calculate the cost for each type of ride:\n- Morning rides: Each morning ride costs $6, and there are 14 morning rides.\n  Total cost for morning rides = $6 per ride \u00d7 14 rides = $84.\n\n- Afternoon rides: Each afternoon ride costs $2, and there are 14 afternoon rides.\n  Total cost for afternoon rides = $2 per ride \u00d7 14 rides = $28.\n\nFinally, we sum the costs of the morning and afternoon rides to find the total amount spent:\n- Total cost = Cost of morning rides + Cost of afternoon rides\n  Total cost = $84 + $28 = $112.\n\nTherefore, Paul spent a total of \\boxed{112} dollars on driving his car during these two weeks.",
+  "boxed_answers": [
+    "112",
+    "224",
+    "112"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 39.313074827194214,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "112",
+    "ground_truth_clean": "112"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 164,
+  "dataset": "math500",
+  "question": "Simplify $\\tan 100^\\circ + 4 \\sin 100^\\circ.$",
+  "ground_truth": "-\\sqrt{3}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To simplify the expression $\\tan 100^\\circ + 4 \\sin 100^\\circ,$ we can use the identity $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$.\n\nStep 1: Rewrite $\\tan 100^\\circ$ as $\\frac{\\sin 100^\\circ}{\\cos 100^\\circ}$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Factor out $\\sin 100^\\circ$ from both terms:\n\n$\\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}$\n\nStep 3: Use the identity $\\sin 2\\theta = 2 \\sin \\theta \\cos \\theta$ to rewrite the numerator:\n\n$\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ = \\sin 100^\\circ + 2 \\sin 200^\\circ$\n\nHowever, this is not the simplest form of the expression. We can use the fact that $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$ to rewrite the expression as:\n\n$\\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ} = \\frac{\\sin 100^\\circ (1 + 4 \\cos 100^\\circ)}{\\cos 100^\\circ}$\n\nStep 4: Use the Pythagorean identity $\\sin^2 \\theta + \\cos^2 \\theta = 1$ to rewrite $\\sin^2 100^\\circ$:\n\n$\\sin^2 100^\\circ = 1 - \\cos^2 100^\\circ$\n\nStep 5: Rewrite $\\sin 100^\\circ$ as $\\sqrt{1 - \\cos^2 100^\\circ}$:\n\n$\\sin 100^\\circ = \\sqrt{1 - \\cos^2 100^\\circ}$\n\nHowever, we cannot proceed further with this simplification. To simplify $\\tan 100^\\circ + 4 \\sin 100^\\circ$, we can use a different approach.\n\nStep 1: Use the identity $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Rewrite $\\frac{\\sin 100^\\circ}{\\cos 100^\\circ}$ as $\\tan 100^\\circ$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\tan 100^\\circ + 4 \\sin 100^\\circ$\n\nHowever, this approach also doesn't simplify the expression.\n\nStep 1: Use the identity $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Factor out $\\sin 100^\\circ$ from both terms:\n\n$\\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ (1 + 4 \\cos 100^\\circ)}{\\cos 100^\\circ}$\n\nStep 3: Use the identity $\\sin 2\\theta = 2 \\sin \\theta \\cos \\theta$ to rewrite the expression:\n\nHowever, we can't use this identity here.\n\nStep 1: Use the identity $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Use the identity $\\sin 2\\theta = 2 \\sin \\theta \\cos \\theta$ to rewrite the expression:\n\n$\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ = 2 \\sin 200^\\circ + 2 \\sin 100^\\circ$\n\nHowever, we can't use this identity here.\n\nStep 1: Use the identity $\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}$:\n\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Use the identity $\\sin 2\\theta = 2 \\sin \\theta \\cos \\theta$ to rewrite the expression:\n\nWe cannot simplify this expression further. \n\nThe final answer is $\\boxed{\\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}}$.",
+  "boxed_answers": [
+    "\\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}",
+    "-1 - 4 \\sin 100^\\circ"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 56.81225919723511,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}",
+    "predicted_normalized": "\\frac{\\sin 100 + 4 \\sin 100 \\cos 100}{\\cos 100}",
+    "gt_normalized": "-\\sqrt{3}"
+  },
+  "error": null
+}

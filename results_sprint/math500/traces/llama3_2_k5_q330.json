@@ -1,0 +1,29 @@
+{
+  "sample_id": 330,
+  "dataset": "math500",
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "ground_truth": "1940",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Let's solve the problem step by step.\n\nTo form a subcommittee of 5 members with at least one member from each party, we can count the number of ways to choose one member from each party and then add the number of ways to choose the remaining two members.\n\nStep 1: Choose one Republican from 8 Republicans and one Democrat from 6 Democrats:\nC(8, 1) = 8! / (1! * 7!) = 8\nC(6, 1) = 6! / (1! * 5!) = 6\n\nThe number of ways to choose one member from each party is 8 * 6 = 48.\n\nStep 2: Choose the remaining two members from the remaining 7 Republicans and 5 Democrats:\nC(7, 2) = 7! / (2! * 5!) = 21\nC(5, 2) = 5! / (2! * 3!) = 10\n\nThe number of ways to choose the remaining two members is 21 * 10 = 210.\n\nStep 3: However, we counted the cases where the subcommittee only has one member from each party twice. To correct this, we need to subtract the number of ways to choose two members from one party:\n\nThe number of ways to choose two Republicans from 7 Republicans is C(7, 2) = 21.\nThe number of ways to choose two Democrats from 5 Democrats is C(5, 2) = 10.\n\nThe number of ways to choose two members from one party is 21 + 10 = 31.\n\nTo avoid double counting, we subtract 31 from the total number of ways: 210 - 31 = 179.\n\nTherefore, the total number of ways to form a subcommittee of 5 members with at least one member from each party is 48 + 179 = 227.\n\nThe answer is \\boxed{227}.",
+  "boxed_answers": [
+    "1940",
+    "---",
+    "---",
+    "560",
+    "2002"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 49.72259068489075,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "227",
+    "predicted_normalized": "227",
+    "gt_normalized": "1940"
+  },
+  "error": null
+}

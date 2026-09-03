@@ -1,0 +1,25 @@
+{
+  "sample_id": 222,
+  "dataset": "math500",
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "ground_truth": "54",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Understand the problem\n\nWe are given a triangle ABC with area 6 square centimeters. We also know that DE is parallel to AB and that BD is four times the length of BC. We are asked to find the area of triangle CDE.\n\nStep 2: Use the properties of similar triangles\n\nSince DE is parallel to AB, triangle CDE is similar to triangle CAB (AA similarity criterion). This means that the ratios of their corresponding sides are equal.\n\nStep 3: Set up the ratio of the sides\n\nLet's denote the length of BC as x. Then, BD is 4x. Since the triangles are similar, the ratio of the sides of triangle CDE to triangle CAB is (DE/AB) = (BD/BC) = (4x/x) = 4.\n\nStep 4: Use the ratio to find the area of triangle CDE\n\nThe ratio of the areas of two similar figures is the square of the ratio of their corresponding sides. Therefore, the ratio of the areas of triangle CDE to triangle CAB is (4)^2 = 16.\n\nStep 5: Calculate the area of triangle CDE\n\nThe area of triangle CDE is 16 times the area of triangle CAB, which is 6 square centims. So, the area of triangle CDE is 16 * 6 = 96 square centimeters.\n\nThe answer is \\boxed{96}.\n\nNote: The given code snippet seems to be unrelated to the problem at hand. It appears to be a Python code for calculating combinations, which is not applicable to this geometry problem. The solution provided here is a step-by-step mathematical solution to the given problem.",
+  "boxed_answers": [
+    "96"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.14396023750305,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "96",
+    "predicted_normalized": "96",
+    "gt_normalized": "54"
+  },
+  "error": null
+}

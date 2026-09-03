@@ -1,0 +1,25 @@
+{
+  "sample_id": 145,
+  "dataset": "math500",
+  "question": "Let $z$ be a complex number such that\n\\[z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.\\]Find\n\\[z^{85} + \\frac{1}{z^{85}}.\\]",
+  "ground_truth": "-2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $z + \\frac{1}{z} = \\frac{1 + \\sqrt{5}}{2}.$\n\nStep 1: Multiply both sides by $z$ to get $z^2 + 1 = \\frac{z + 1}{2} \\cdot z.$\n\nStep 2: Multiply both sides by $2$ to get $2z^2 + 2 = z^2 + z.$\n\nStep 3: Subtract $z^2 + z$ from both sides to get $z^2 - z + 2 = 0.$\n\nStep 4: Use the quadratic formula to solve for $z$: $z = \\frac{-(-1) \\pm \\sqrt{(-1)^2 - 4(1)(2)}}{2(1)} = \\frac{1 \\pm \\sqrt{-7}}{2}.$\n\nStep 5: Write $z$ in terms of complex exponentials: $z = \\frac{1 + \\sqrt{-7}}{2} = \\frac{1 + i\\sqrt{7}}{2} = e^{\\frac{i\\pi}{4}}.$\n\nStep 6: Use De Moivre's theorem to find $z^{85}$: $z^{85} = (e^{\\frac{i\\pi}{4}})^{85} = e^{\\frac{85i\\pi}{4}} = e^{\\frac{21i\\pi}{4} + \\frac{64i\\pi}{4}} = e^{\\frac{3i\\pi}{4}}.$\n\nStep 7: Use De Moivre's theorem to find $\\frac{1}{z^{85}}$: $\\frac{1}{z^{85}} = \\frac{1}{e^{\\frac{3i\\pi}{4}}} = e^{-\\frac{3i\\pi}{4}}.$\n\nStep 8: Use Euler's formula to simplify $z^{85} + \\frac{1}{z^{85}}$: $z^{85} + \\frac{1}{z^{85}} = e^{\\frac{3i\\pi}{4}} + e^{-\\frac{3i\\pi}{4}} = \\cos\\left(\\frac{3\\pi}{4}\\right) + i\\sin\\left(\\frac{3\\pi}{4}\\right) + \\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right) = \\cos\\left(\\frac{3\\pi}{4}\\right) + i\\sin\\left(\\frac{3\\pi}{4}\\right) + \\cos\\left(\\frac{3\\pi}{4}\\right) - i\\sin\\left(\\frac{3\\pi}{4}\\right) = 2\\cos\\left(\\frac{3\\pi}{4}\\right) = 2\\left(-\\frac{\\sqrt{2}}{2}\\right) = -\\sqrt{2}.$\n\nThe answer is $\\boxed{-\\sqrt{2}}$.",
+  "boxed_answers": [
+    "-\\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.63744807243347,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-\\sqrt{2}",
+    "predicted_normalized": "-\\sqrt{2}",
+    "gt_normalized": "-2"
+  },
+  "error": null
+}

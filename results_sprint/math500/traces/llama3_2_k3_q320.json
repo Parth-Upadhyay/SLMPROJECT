@@ -1,0 +1,27 @@
+{
+  "sample_id": 320,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "ground_truth": "-\\frac{24}{25}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1:  The problem presents us with the information that $\\sin \\angle RPQ = \\frac{7}{25}$. We are asked to find $\\cos \\angle RPS$.\nStep 2:  Looking at the diagram, we see that $\\angle RPS$ is a right angle, meaning it measures $90^\\circ$. We also know that $\\sin \\angle RPQ$ is the ratio of the side opposite $\\angle RPQ$ to the hypotenuse, which in this case is $RS$.\nStep 3:  Since $\\sin \\angle RPQ = \\frac{7}{25}$, this means that the ratio of the length of the side opposite $\\angle RPQ$ to the length of $RS$ is $\\frac{7}{25}$. However, we need to find the length of the side adjacent to $\\angle RPS$ to be able to calculate $\\cos \\angle RPS$.\nStep 4:  Since $S$ is on the line segment opposite $\\angle RPQ$ and $RPS$ is a right angle, we can use the information given to find the length of the adjacent side. By the Pythagorean theorem, the length of the adjacent side is given by $SR^2 - 7^2 = 25^2 - 7^2 = 25^2 - 7^2 = 576$.\nStep 5:  We now know that the length of the adjacent side to $\\angle RPS$ is $16$.\nStep 6:  To find $\\cos \\angle RPS$, we use the definition of cosine: $\\cos \\angle RPS = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$.\nStep 7:  Substituting the lengths we know, we get $\\cos \\angle RPS = \\frac{16}{25}$.\n\nThe answer is \\boxed{\\frac{16}{25}}.\nWait, let me double check this.The problem states that angle RPS is a right angle. This means that the cosine of angle RPS is the ratio of the adjacent side to the hypotenuse. \n\nStep 1:  We know that the adjacent side is 7 units long, since it is the side opposite angle RPQ.\n\nStep 2:  We can use the Pythagorean theorem to find the length of the hypotenuse. Since the triangle is a right triangle, we have: \n\nc^2 = a^2 + b^2\nc^2 = 7^2 + 16^2\nc^2 = 49 + 256\nc^2 = 305\nc = sqrt(305)\n\nStep 3:  Now that we know the lengths of the adjacent side and the hypotenuse, we can calculate the cosine of angle RPS:\n\ncos(angle RPS) = adjacent/hypotenuse \n= 7/sqrt(305)\n\nStep 4:  To simplify the expression, we can rationalize the denominator by multiplying both the numerator and the denominator by sqrt(305):\n\ncos(angle RPS) = 7/sqrt(305) \n= (7*sqrt(305))/(sqrt(305)*sqrt(305)) \n= (7*sqrt(305))/(305) \n\nThe answer is \\boxed{\\frac{7\\sqrt{305}}{305}}.",
+  "boxed_answers": [
+    "\\frac{16}{25}",
+    "\\frac{24}{25}",
+    "-\\frac{24}{25}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 45.61164426803589,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{7\\sqrt{305}}{305}",
+    "predicted_normalized": "\\frac{7\\sqrt{305}}{305}",
+    "gt_normalized": "-\\frac{24}{25}"
+  },
+  "error": null
+}

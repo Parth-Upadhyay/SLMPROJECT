@@ -1,0 +1,29 @@
+{
+  "sample_id": 247,
+  "dataset": "math500",
+  "question": "Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$",
+  "ground_truth": "\\frac{10}{11}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Since $4-\\sqrt{11}$ is a root of the polynomial $p(x)$, the conjugate $4+\\sqrt{11}$ is also a root. This is because the coefficients of $p(x)$ are integers.\n\nThe polynomial $p(x)$ can be written in factored form as:\n\n$$p(x) = a(x - (4-\\sqrt{11}))(x - (4+\\sqrt{11}))$$\n\nwhere $a$ is an integer.\n\nExpanding the product, we get:\n\n$$p(x) = a(x^2 - 8x + 15)$$\n\nNow, we can compute the value of $\\frac{p(3)}{p(4)}$:\n\n$$\\frac{p(3)}{p(4)} = \\frac{a(3^2 - 8(3) + 15)}{a(4^2 - 8(4) + 15)}$$\n\nSimplifying, we get:\n\n$$\\frac{p(3)}{p(4)} = \\frac{a(9 - 24 + 15)}{a(16 - 32 + 15)}$$\n\n$$= \\frac{a(0)}{a(-1)}$$\n\n$$= 0$$\n\nThe answer is \\boxed{0}.\nWait, let me double check this.Question: Let $p(x)$ be a quadratic polynomial with integer coefficients which has $4-\\sqrt{11}$ as a root. Compute $\\frac{p(3)}{p(4)}.$\n\nSolution: Since $4-\\sqrt{11}$ is a root of the polynomial $p(x)$, the conjugate $4+\\sqrt{11}$ is also a root. This is because the coefficients of $p(x)$ are integers.\n\nThe polynomial $p(x)$ can be written in factored form as:\n\n$$p(x) = a(x - (4-\\sqrt{11}))(x - (4+\\sqrt{11}))$$\n\nwhere $a$ is an integer.\n\nExpanding the product, we get:\n\n$$p(x) = a(x^2 - 8x + 15)$$\n\nNow, we can compute the value of $\\frac{p(3)}{p(4)}$:\n\n$$\\frac{p(3)}{p(4)} = \\frac{a(3^2 - 8(3) + 15)}{a(4^2 - 8(4) + 15)}$$\n\nStep 1: Calculate the numerator and denominator separately.\nNumerator: $a(3^2 - 8(3) + 15) = a(9 - 24 + 15) = a(0)$\nDenominator: $a(4^2 - 8(4) + 15) = a(16 - 32 + 15) = a(-1)$\n\nStep 2: Simplify the fraction by dividing both numerator and denominator by a. Note that we should not divide by zero.\nSince we can't divide by a, the fraction is undefined. However, we can observe that the numerator is zero.\n\nStep 3: Write the final answer.\n\nThe answer is \\boxed{0}.",
+  "boxed_answers": [
+    "0",
+    "\\frac{26}{25}",
+    "0",
+    "\\frac{10}{11}",
+    "\\frac{9}{16}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 65.73145389556885,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "\\frac{10}{11}"
+  },
+  "error": null
+}

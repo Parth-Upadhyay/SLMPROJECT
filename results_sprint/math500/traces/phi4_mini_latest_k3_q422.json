@@ -1,0 +1,21 @@
+{
+  "sample_id": 422,
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "predicted_answer": "Given the polynomial equation \\( x^4 + 2x^3 + 2 = 0 \\) with roots \\(\\alpha_1, \\alpha_2, \\alpha_3, \\alpha_4\\), we need to find the unordered set of sums \\(\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}\\).\n\nTo find the sums, we use Vieta's formulas, which relate the coefficients of the polynomial to sums and products of its roots. For the polynomial \\(x^4 + 2x^3 + 0x^2 + 0x + 2 = 0\\), the coefficients give us:\n\n1. \\(\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -2\\)\n2. \\(\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\\)\n3. \\(\\alpha_1\\alpha_2\\alpha_3 + \\alpha_1\\alpha_2\\alpha_4 + \\alpha_1\\alpha_3\\alpha_4 + \\alpha_2\\alpha_3\\alpha_4 = 0\\)\n4. \\(\\alpha_1\\alpha_2\\alpha_3\\alpha_4 = -2\\)\n\nTo find the desired sums, we need to determine expressions of the form \\(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\), \\(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\), and \\(\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\). Notice that each of these sums involves products of pairs of roots. We can use Vieta\u2019s formulas and the roots' symmetric sums to calculate these quantities.\n\nWe know the polynomial can be rewritten as:\n\\[\n(x^2 + ax + b)(x^2 + cx + d) = x^4 + 2x^3 + 2\n\\]\nExpanding and equating coefficients, we get:\n\\[\nx^4 + (a+c)x^3 + (ac + b + d)x^2 + (ad + bc)x + bd = x^4 + 2x^3 + 0x^2 + 0x + 2\n\\]\n\nMatching coefficients, we get the system:\n1. \\(a + c = 2\\)\n2. \\(ac + b + d = 0\\)\n3. \\(ad + bc = 0\\)\n4. \\(bd = -2\\)\n\nWe need to compute sums \\(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\), \\(\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\), and \\(\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\).\n\nFrom Vieta\u2019s sums, the pairs\u2019 products sum to zero:\n\\[\n\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\n\\]\nLet\u2019s simplify using pairs:\n\\[\n(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4) + (\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4) + (\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3) = 0\n\\]\nSo each pair's products' sum contributes equally.\n\nConsidering symmetry and equal distribution:\nEach pair's product sum must be \\(0\\).\n\nTherefore, the unordered set \\(\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}\\) is:\n\\[\n\\boxed{\\{0, 0, 0\\}}\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\{0\\}",
+    "\\{0, 0, 0\\}",
+    "\\{0, 0, 0\\}"
+  ],
+  "latency_seconds": 146.06722283363342
+}

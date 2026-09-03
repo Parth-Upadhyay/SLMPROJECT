@@ -1,0 +1,27 @@
+{
+  "sample_id": 201,
+  "dataset": "math500",
+  "question": "A group of $N$ students, where $N < 50$, is on a field trip. If their teacher puts them in groups of 8, the last group has 5 students. If their teacher instead puts them in groups of 6, the last group has 3 students. What is the sum of all possible values of $N$?",
+  "ground_truth": "66",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---Question: Solve for N: N = 8a + 5 and N = 6b + 3, where a and b are integers.\n\nSolution: We need to find values of N that satisfy both equations.\nStep 1: Since N < 50, we can list possible values for N by considering N = 6b + 3.\nStep 2: List values for N: N = 3, 9, 15, 21, 27, 33, 39, 45\nStep 3: For each N, check if N = 8a + 5.\nStep 4: N = 3: 8a + 5 = 3 => 8a = -2 (no integer solution)\nStep 5: N = 9: 8a + 5 = 9 => 8a = 4 => a = 1/2 (no integer solution)\nStep 6: N = 15: 8a + 5 = 15 => 8a = 10 => a = 5/4 (no integer solution)\nStep 7: N = 21: 8a + 5 = 21 => 8a = 16 => a = 2\nStep 8: N = 27: 8a + 5 = 27 => 8a = 22 => a = 11/4 (no integer solution)\nStep 9: N = 33: 8a + 5 = 33 => 8a = 28 => a = 7/2 (no integer solution)\nStep 10: N = 39: 8a + 5 = 39 => 8a = 34 => a = 17/4 (no integer solution)\nStep 11: N = 45: 8a + 5 = 45 => 8a = 40 => a = 5\nStep 12: The possible values of N are 21 and 45.\n\nThe answer is \\boxed{66}",
+  "boxed_answers": [
+    "66",
+    "Step 2: Divide both sides by 8: x = 6/8 = 0.75",
+    "66"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 92.51925253868103,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "66",
+    "predicted_normalized": "66",
+    "gt_normalized": "66"
+  },
+  "error": null
+}

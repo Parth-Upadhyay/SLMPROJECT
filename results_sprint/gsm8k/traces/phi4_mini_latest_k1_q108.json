@@ -1,0 +1,24 @@
+{
+  "sample_id": 108,
+  "dataset": "gsm8k",
+  "question": "Henry is making cookies for a local baking competition. He wants to make twice as many as he did last year. When he finishes baking, he realizes he actually baked 15 more cookies than he meant to. He drops 5 of his cookies as he is putting them out to cool, and now has a total of 110 cookies. How many cookies did Henry bake last year?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of cookies Henry baked last year as \\( x \\).\n\nAccording to the problem, Henry wants to make twice as many cookies as he did last year, so he planned to bake \\( 2x \\) cookies.\n\nHowever, he actually baked 15 more cookies than he planned, so he baked \\( 2x + 15 \\) cookies.\n\nAfter dropping 5 cookies, he has 110 cookies left. So before dropping the 5 cookies, he had \\( 110 + 5 = 115 \\) cookies.\n\nNow we can set up the equation:\n\n\\[ 2x + 15 = 115 \\]\n\nTo find \\( x \\), we need to solve for it step by step:\n\nStep 1: Subtract 15 from both sides of the equation:\n\n\\[ 2x + 15 - 15 = 115 - 15 \\]\n\n\\[ 2x = 100 \\]\n\nStep 2: Divide both sides by 2:\n\n\\[ \\frac{2x}{2} = \\frac{100}{2} \\]\n\n\\[ x = 50 \\]\n\nHenry baked 50 cookies last year.\n\nThe answer is \\boxed{50}.",
+  "boxed_answers": [
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.242432594299316,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

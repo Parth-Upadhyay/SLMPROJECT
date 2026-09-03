@@ -1,0 +1,15 @@
+{
+  "sample_id": 78,
+  "question": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$",
+  "predicted_answer": "We start by expanding the right-hand side of the equation:\n\\[(x - a)^2 (x - b) = (x - a)(x - a)(x - b).\\]\nExpanding further,\n\\[(x - a)(x - a)(x - b) = (x - a)^2 (x - b).\\]\nExpanding this, we get\n\\[(x - a)^2 (x - b) = (x^2 - 2ax + a^2)(x - b) = x^3 - (2a + b)x^2 + (a^2 + 2ab)x - a^2b.\\]\nSo, we have the equation\n\\[f(x) - f(a) = x^3 - (2a + b)x^2 + (a^2 + 2ab)x - a^2b.\\]\nSince $f(x) = x^3 + 3x^2 + 1$, we can rewrite this as\n\\[f(x) - f(a) = x^3 + 3x^2 + 1 - (a^3 + 3a^2 + 1).\\]\nExpanding this, we get\n\\[f(x) - f(a) = x^3 + 3x^2 + 1 - a^3 - 3a^2 - 1.\\]\nSimplifying this expression, we find\n\\[f(x) - f(a) = x^3 + 3x^2 - a^3 - 3a^2.\\]\nComparing the coefficients of $x^3$, $x^2$, $x$, and the constant term on both sides, we get the following equations:\n\\begin{align*}\n- (2a + b) &= 3, \\\\\na^2 + 2ab &= 0, \\\\\n-a^2b &= 0.\n\\end{align*}\nFrom the third equation, we know that $a^2b = 0$. Since $a \\neq 0$, it follows that $b = 0$.\nFrom the second equation, we have $a^2 + 2ab = a^2 + 0 = a^2 = 0$. Therefore, $a = 0$.\nHowever, we are given that $a \\neq 0$. Therefore, there is no solution.\nHence, the ordered pair $(a,b)$ is $\\boxed{(0,0)}$.\nThe answer is: (0,0)",
+  "boxed_answer": "(0,0)",
+  "ground_truth": "(-2,1)",
+  "correct": false,
+  "latency_seconds": 26.065119981765747,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

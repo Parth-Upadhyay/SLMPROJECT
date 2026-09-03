@@ -1,0 +1,25 @@
+{
+  "sample_id": 276,
+  "dataset": "math500",
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "ground_truth": "11",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the values of x for which $\\sqrt{120-\\sqrt{x}}$ is an integer.\n\nStep 1: Let $\\sqrt{120-\\sqrt{x}} = n$, where n is an integer.\nStep 2: Then, $120 - \\sqrt{x} = n^2$.\nStep 3: Rearranging, we get $\\sqrt{x} = 120 - n^2$.\nStep 4: Squaring both sides, we get $x = (120 - n^2)^2$.\n\nStep 5: Since $x$ is a real number, $(120 - n^2)^2$ must be non-negative.\nStep 6: This means that $120 - n^2 \\geq 0$, which implies $n^2 \\leq 120$.\nStep 7: Since $n$ is an integer, we have $n^2 \\leq 120$ implies $n \\leq 10$.\n\nStep 8: Now, we need to find the number of values of $n$ such that $x = (120 - n^2)^2$ is a perfect square.\n\nStep 9: Since $x$ is a perfect square, $120 - n^2$ must also be a perfect square.\n\nStep 10: We can list the possible values of $n$ such that $120 - n^2$ is a perfect square:\n- $n = 0$: $120 - n^2 = 120$, which is a perfect square.\n- $n = 1$: $120 - n^2 = 119$, which is not a perfect square.\n- $n = 2$: $120 - n^2 = 116$, which is not a perfect square.\n- $n = 3$: $120 - n^2 = 111$, which is not a perfect square.\n- $n = 4$: $120 - n^2 = 104$, which is not a perfect square.\n- $n = 5$: $120 - n^2 = 95$, which is not a perfect square.\n- $n = 6$: $120 - n^2 = 84$, which is not a perfect square.\n- $n = 7$: $120 - n^2 = 69$, which is not a perfect square.\n- $n = 8$: $120 - n^2 = 48$, which is not a perfect square.\n- $n = 9$: $120 - n^2 = 21$, which is not a perfect square.\n- $n = 10$: $120 - n^2 = 0$, which is a perfect square.\n\nStep 11: Therefore, there are 3 values of $n$ such that $x = (120 - n^2)^2$ is a perfect square.\n\nStep 12: Since there are 3 values of $n$ that satisfy the condition, there are 3 real values of $x$ for which $\\sqrt{120-\\sqrt{x}}$ is an integer.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.549802780151367,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

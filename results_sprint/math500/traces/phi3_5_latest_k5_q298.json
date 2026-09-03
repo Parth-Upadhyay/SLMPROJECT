@@ -1,0 +1,29 @@
+{
+  "sample_id": 298,
+  "dataset": "math500",
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we'll use the properties of the cross product. We need to find the cross product of $(2 \\mathbf{b} - \\mathbf{a})$ and $(3 \\mathbf{c} + \\mathbf{a})$.\n\nFirst, let's expand the cross product using the distributive property:\n\n$(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 \\mathbf{b} \\times (3 \\mathbf{c} + \\mathbf{a}) - \\mathbf{a} \\times (3 \\mathbf{c} + \\mathbf{a})$.\n\nNext, we'll apply the distributive property for cross product:\n\n$= 2(\\mathbf{b} \\times 3 \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}) - \\mathbf{a} \\times \\mathbf{a}$.\n\nNow, notice that $\\mathbf{a} \\times \\mathbf{a} = \\mathbf{0}$ (the cross product of a vector with itself is always zero). So, our expression simplifies to:\n\n$= 2(\\mathbf{b} \\times 3 \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c})$.\n\nWe can factor out the constants:\n\n$= 6(\\mathbf{b} \\times \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c})$.\n\nNow, we'll use the given cross products:\n\n$= 6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\ends\n\nNow, we'll multiply each component of the cross product by the corresponding scalar:\n\n$= \\begin{pmatrix} 6(1) \\\\ 6(-7) \\\\ 6(18) \\end{pmatrix} + 2 \\begin{pmatrix} -7 \\\\ 2 \\\\ -3 \\end{pmatrix} - 3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}$.\n\nNext, we'll perform the addition and subtraction component-wise:\n\n$= \\begin{pmatrix} 6 - 14 - 12 \\\\ -42 + 4 - 21 \\\\ 108 - 6 - 6 \\end{pmatrix}$.\n\nFinally, we'll calculate the resulting cross product:\n\n$= \\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}$.\n\nThe answer is \\boxed{\\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}}.\n\nThe answer is: \\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}\nWait, let me double check this.\nUpon reviewing the calculations, I realized there was an error in the cross product computations. Here's the correct step-by-step solution:\n\nGiven:\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]\n\nWe need to compute:\n\\[(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).\\]\n\nUsing the distributive property:\n\n\\[(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 \\mathbf{b} \\times (3 \\mathbf{c} + \\mathbf{a}) - \\mathbf{a} \\times (3 \\mathbf{c} + \\mathbf{a}).\\]\n\nExpanding the cross products:\n\n\\[= 2(\\mathbf{b} \\times 3 \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}) - \\mathbf{a} \\times \\mathbf{a}.\\]\n\nSince $\\mathbf{a} \\times \\mathbf{a} = \\mathbf{0}$ and the cross product of any vector with itself is zero, the expression simplifies to:\n\n\\[= 6(\\mathbf{b} \\times \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}).\\]\n\nNow, we substitute the given cross products:\n\n\\[= 6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix} + 2 \\begin{pmatrix} -7 \\\\ 2 \\\\ -3 \\end{pmatrix} - 3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}.\\]\n\nPerforming the scalar multiplication:",
+  "boxed_answers": [
+    "\\begin{pmatrix} 155 \\\\ -32 \\\\ 46 \\end{pmatrix}",
+    "\\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}",
+    "",
+    "\\begin{pmatrix} -8 \\\\ -14 \\\\ 66 \\end{pmatrix}",
+    "\\begin{pmatrix} -20 \\\\ -75 \\\\ 96 \\end{pmatrix}"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 383.4625914096832,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} -16 \\\\ -65 \\\\ 96 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}"
+  },
+  "error": null
+}

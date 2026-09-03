@@ -1,0 +1,26 @@
+{
+  "sample_id": 64,
+  "dataset": "math500",
+  "question": "There exist constants $a$, $b$, $c$, and $d$ such that\n\\[(\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\]for all angles $x$.  Find $d$.",
+  "ground_truth": "\\frac{35}{64}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can use the identity $\\sin (n\\theta) = \\sin \\theta \\cos n\\theta + \\cos \\theta \\sin n\\theta$ to expand $(\\sin x)^7$.\n\nStep 1: Expand $(\\sin x)^7$ using the identity:\n$(\\sin x)^7 = (\\sin x)(\\sin x)^6 = (\\sin x)(\\sin 6x + \\sin 4x + \\sin 2x + \\sin x)$\n\nStep 2: Distribute $(\\sin x)$:\n$(\\sin x)^7 = \\sin x \\sin 6x + \\sin x \\sin 4x + \\sin x \\sin 2x + \\sin x \\sin x$\n\nStep 3: Simplify the expression:\n$(\\sin x)^7 = \\sin 7x + \\sin 5x + \\sin 3x + \\sin x$\n\nStep 4: Compare with the given expression:\n$a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x = \\sin 7x + \\sin 5x + \\sin 3x + \\sin x$\n\nStep 5: Identify $d$:\n$d = \\boxed{1}$",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.294661283493042,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "\\frac{35}{64}"
+  },
+  "error": null
+}

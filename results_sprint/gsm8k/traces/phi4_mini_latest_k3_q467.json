@@ -1,0 +1,25 @@
+{
+  "sample_id": 467,
+  "dataset": "gsm8k",
+  "question": "Bob is in charge of doing laundry for a large hotel. Each room has two sheets, one comforter, twice as many pillow cases as sheets and twice as many towels as pillow cases. How many pieces of laundry are there in 80 rooms?",
+  "ground_truth": "1200",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine the total number of pieces of laundry in 80 rooms, let's break down the laundry items per room and then calculate for 80 rooms.\n\n**Number of sheets per room:**\n- Each room has 2 sheets.\n- Total sheets for 80 rooms: \\( 2 \\times 80 = 160 \\) sheets.\n\n**Number of pillow cases per room:**\n- Each room has twice as many pillow cases as sheets.\n- Number of pillow cases per room: \\( 2 \\times 2 = 4 \\) pillow cases.\n- Total pillow cases for 80 rooms: \\( 4 \\times 80 = 320 \\) pillow cases.\n\n**Number of towels per room:**\n- Each room has twice as many towels as pillow cases.\n- Number of towels per room: \\( 2 \\times 4 = 8 \\) towels.\n- Total towels for 80 rooms: \\( 8 \\times 80 = 640 \\) towels.\n\n**Number of comforters per room:**\n- Each room has 1 comforter.\n- Total comforters for 80 rooms: \\( 1 \\times 80 = 80 \\) comforters.\n\nNow we sum up all the pieces of laundry for 80 rooms:\n- Total pieces of laundry = Total sheets + Total pillow cases + Total towels + Total comforters\n- Total pieces of laundry = \\( 160 + 320 + 640 + 80 = 1200 \\)\n\nThe total number of pieces of laundry in 80 rooms is \\(\\boxed{1200}\\).",
+  "boxed_answers": [
+    "1200",
+    "1200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.495108127593994,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1200",
+    "ground_truth_clean": "1200"
+  },
+  "error": null
+}

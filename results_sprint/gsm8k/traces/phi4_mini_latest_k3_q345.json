@@ -1,0 +1,25 @@
+{
+  "sample_id": 345,
+  "dataset": "gsm8k",
+  "question": "A restaurant has 40 tables with 4 legs and 50 tables with 3 legs. Calculate the total number of legs the restaurant's tables have.",
+  "ground_truth": "310",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to calculate the total number of legs for the 40 tables with 4 legs and the 50 tables with 3 legs separately, and then sum the results.\n\n1. Calculate the total number of legs for the 40 tables with 4 legs each:\n   \\[\n   40 \\times 4 = 160\n   \\]\n\n2. Calculate the total number of legs for the 50 tables with 3 legs each:\n   \\[\n   50 \\times 3 = 150\n   \\]\n\n3. Sum the total number of legs from both types of tables:\n   \\[\n   160 + 150 = 310\n   \\]\n\nThe total number of legs the restaurant's tables have is \\boxed{310}.",
+  "boxed_answers": [
+    "310",
+    "310"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.384294748306274,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "310",
+    "ground_truth_clean": "310"
+  },
+  "error": null
+}

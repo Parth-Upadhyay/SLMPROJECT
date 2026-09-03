@@ -1,0 +1,20 @@
+{
+  "sample_id": 114,
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "predicted_answer": "\nTo solve this problem, we first observe that the denominator of the right-hand side expression, $x^2 + 5x - 24$, factors to $(x-3)(x+8)$. This means that we can rewrite the equation as:\n\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{(x-3)(x+8)}\\]\n\nNow, we can equate the numerators of the left side to the numerator of the right side:\n\n\\[C(x+8) + D(x-3) = 4x - 23\\]\n\nExpanding and simplifying, we get:\n\n\\[Cx + 8C + Dx - 3D = 4x - 23\\]\n\nCombining like terms, we have:\n\n\\[(C + D)x + (8C - 3D) = 4x - 23\\]\n\nTo satisfy this equation for all values of $x$, the coefficients of $x$ on both sides must be equal, and the constant terms must also be equal:\n\nC + D = 4 \n\nand\n\n8C - 3D = -23\n\nNow we have a system of two linear equations in two variables, C and D. We can solve it using substitution or elimination. Here, we'll use elimination:\n\nMultiplying the first equation by 3 and subtracting the second equation from it:\n\n3(C + D) - (8C - 3D) = 3(4) - (-23)\n\n3C + 3D - 8C + 3D = 12 + 23\n\n-5C + 6D = 35\n\nNext, we multiply the first original equation by 5 and add it to the new equation:\n\n5(C + D) + (-5C + 6D) = 5(4) + 35\n\n5C + 5D - 5C + 6D = 20 + 35\n\n11D = 55\n\nD = 5\n\nNow we substitute D back into the first original equation:\n\nC + 5 = 4\n\nC = -1\n\nSo, we have C = -1 and D = 5. The product CD is:\n\nCD = -1 * 5 = -5\n\nThe answer is \\boxed{-5}.\n\nNote: The problem asks for the product of $C$ and $D$, not the sum. The sum would be -1 + 5 = 4, which is not the same as -5. There may be a misunderstanding in the question, or it might imply to find the difference (which is indeed -5). \n\nIn this way, the step-by-step solution process for this problem is:\n\n\\[\\begin{aligned}\n&\\text{Multiply the first equation by 3 and subtract the second:} & 3(C + D) - (8C - 3D) &= 3(4) - (-23) \\\\\n&\\text{Simplify:} & -5C + 6D &= 35 \\\\\n&\\text{Multiply the first equation by 5 and add it to the new equation:} & 5(C + D) + (-5C + 6D) &= 5(4) + 35 \\\\\n&\\text{Simplify:} & 11D &= 55 \\\\\n&\\text{Divide by 11:} & D &= 5 \\\\\n&\\text{Substitute D back into the first equation:} & C + 5 = 4 \\\\\n&\\text{Solve for C:} & C = -1 \\\\\n&\\text{Calculate the product CD:} & CD = -1 * 5 = -5 \\\\\n\\end{aligned}\n\\]\n\nThe final answer is -5.\n",
+  "ground_truth": "-5",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-5",
+    "-5"
+  ],
+  "latency_seconds": 125.23268938064575
+}

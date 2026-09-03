@@ -1,0 +1,29 @@
+{
+  "sample_id": 100,
+  "dataset": "math500",
+  "question": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+  "ground_truth": "145^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given a diagram of a hexagon inscribed in a circle, with some angles labeled. We need to find the measure of angle $\\alpha$.\n\nStep 1: The sum of the interior angles of a hexagon is (n-2)*180 = (6-2)*180 = 720 degrees.\n\nStep 2: We are given the measures of two angles: 105 degrees and 110 degrees. We can add these angles together to find the sum of the remaining four angles: 105 + 110 = 215 degrees.\n\nStep 3: Since the sum of the interior angles of the hexagon is 720 degrees, we can set up an equation to find the sum of the remaining four angles: 215 + 4x = 720.\n\nStep 4: Subtract 215 from both sides: 4x = 720 - 215 = 505.\n\nStep 5: Divide both sides by 4: x = 505/4 = 126.25 degrees.\n\nStep 6: Since the sum of the interior angles of the hexagon is 720 degrees, and the sum of the two given angles is 215 degrees, we can set up an equation to find the measure of angle $\\alpha$: 110 + 105 + 2x + $\\alpha$ = 720.\n\nStep 7: Subtract 215 from both sides: 2x + $\\alpha$ = 505.\n\nStep 8: Subtract 2x from both sides: $\\alpha$ = 505 - 2x.\n\nStep 9: Substitute x = 126.25 into the equation: $\\alpha$ = 505 - 2(126.25).\n\nStep 10: Calculate the value of $\\alpha$: $\\alpha$ = 505 - 252.5 = 252.5.\n\nThe answer is \\boxed{126}.\nWait, let me double check this.---Question: A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?\n\nSolution: The sum of the interior angles of a hexagon is (n-2)*180 = (6-2)*180 = 720 degrees.\n\nStep 1: We are given the measures of two angles: 105 degrees and 110 degrees. We can add these angles together to find the sum of the remaining four angles: 105 + 110 = 215 degrees.\n\nStep 2: Since the sum of the interior angles of the hexagon is 720 degrees, we can set up an equation to find the sum of the remaining four angles: 215 + 4x = 720.\n\nStep 3: Subtract 215 from both sides: 4x = 720 - 215 = 505.\n\nStep 4: Divide both sides by 4: x = 505/4 = 126.25 degrees.\n\nStep 5: Since the sum of the interior angles of the hexagon is 720 degrees, and the sum of the two given angles is 215 degrees, we can set up an equation to find the measure of angle $\\alpha$: 110 + 105 + 2x + $\\alpha$ = 720.\n\nStep 6: Subtract 215 from both sides: 2x + $\\alpha$ = 505.\n\nStep 7: Since we know the measure of angle $\\alpha$ is 2x, we can substitute 2x into the equation 215 + 2x + $\\alpha$ = 720.\n\nStep 8: 215 + 2x + 2x = 720\n\nStep ",
+  "boxed_answers": [
+    "126",
+    "450",
+    "245",
+    "145",
+    "---"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 52.87913107872009,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "126",
+    "predicted_normalized": "126",
+    "gt_normalized": "145"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 264,
+  "dataset": "math500",
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "ground_truth": "1\\frac{4}{5}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the length of $BH$.\n\nStep 1: Identify the given information.\nWe know that $CD = 3$ and $BE = 5$. Since $CDEG$ is a square, $CE = DE = 3$. Since $BEFH$ is a rectangle, $BF = HF$.\n\nStep 2: Use the Pythagorean theorem to find $BF$ and $HF$.\nIn right triangle $BEF$, we have:\n$BE^2 = BF^2 + EF^2$\n$5^2 = BF^2 + 3^2$\n$25 = BF^2 + 9$\n$BF^2 = 16$\n$BF = HF = 4$ (since $BF = HF$)\n\nStep 3: Find the length of $BH$.\n$BH$ is the hypotenuse of right triangle $BHC$. We can use the Pythagorean theorem again:\n$BH^2 = BC^2 + CH^2$\n$BH^2 = (BE + EC)^2 + CE^2$\n$BH^2 = (5 + 3)^2 + 3^2$\n$BH^2 = 8^2 + 3^2$\n$BH^2 = 64 + 9$\n$BH^2 = 73$\n\nStep 4: Find the square root of $BH^2$ to get $BH$.\n$BH = \\sqrt{73}$\n\nStep 5: Express the answer as a mixed number.\nSince $\\sqrt{73}$ is an irrational number, we can't express it as a mixed number. However, we can approximate it:\n$BH \\approx 8.54$\n\nThe answer is approximately \\boxed{8.54}. Note that this is an approximation, and the exact value is $\\sqrt{73}$.\n\nNote: The original question asked for the answer as a mixed number, but since $\\sqrt{73}$ is an irrational number, it cannot be expressed as a mixed number. The approximation is used here for practical purposes.\n\n",
+  "boxed_answers": [
+    "8.54"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.421969175338745,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8.54",
+    "predicted_normalized": "8.54",
+    "gt_normalized": "1\\frac{4}{5}"
+  },
+  "error": null
+}

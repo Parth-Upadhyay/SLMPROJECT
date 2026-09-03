@@ -1,0 +1,24 @@
+{
+  "sample_id": 257,
+  "dataset": "gsm8k",
+  "question": "Each solid 10-foot section of a redwood tree weighs 400 pounds. Termites ate 30% of this redwood's wood. If the redwood is 200 feet tall, how much does it weigh?",
+  "ground_truth": "5600",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the total number of 10-foot sections in the redwood tree.\n2. Calculate the total weight of the redwood tree before termites ate any wood.\n3. Calculate the weight of the wood eaten by termites.\n4. Subtract the weight of the wood eaten by termites from the total weight to find the remaining weight.\n\nLet's go through these steps one by one.\n\n**Step 1: Determine the total number of 10-foot sections in the redwood tree.**\n\nThe redwood tree is 200 feet tall. Each section is 10 feet long.\n\\[\n\\text{Number of sections} = \\frac{200 \\text{ feet}}{10 \\text{ feet/section}} = 20 \\text{ sections}\n\\]\n\n**Step 2: Calculate the total weight of the redwood tree before termites ate any wood.**\n\nEach 10-foot section weighs 400 pounds.\n\\[\n\\text{Total weight} = 20 \\text{ sections} \\times 400 \\text{ pounds/section} = 8000 \\text{ pounds}\n\\]\n\n**Step 3: Calculate the weight of the wood eaten by termites.**\n\nTermites ate 30% of the wood.\n\\[\n\\text{Weight eaten by termites} = 0.30 \\times 8000 \\text{ pounds} = 2400 \\text{ pounds}\n\\]\n\n**Step 4: Subtract the weight of the wood eaten by termites from the total weight to find the remaining weight.**\n\n\\[\n\\text{Remaining weight} = 8000 \\text{ pounds} - 2400 \\text{ pounds} = 5600 \\text{ pounds}\n\\]\n\nThe final answer is \\boxed{5600 \\text{ pounds}}.",
+  "boxed_answers": [
+    "5600 \\text{ pounds}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.00897216796875,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5600",
+    "ground_truth_clean": "5600"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 251,
+  "dataset": "math500",
+  "question": "Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nNote that if the first car turns left and the second goes straight, this is considered different from the first car going straight and the second car turning left. In other words, the cars are distinguishable, but pull up to the intersection in a fixed order.",
+  "ground_truth": "540",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nSolution: This is a problem of permutations and combinations. We have 6 cars and 3 lanes, so we need to find the number of ways to arrange 6 objects into 3 groups.\n\nStep 1: First, we can choose the car that will turn left in 6 ways (since any of the 6 cars can turn left).\nStep 2: Next, we can choose the car that will go straight in 5 ways (since one car has already turned left, we have 5 remaining cars).\nStep 3: Finally, we can choose the car that will turn right in 4 ways (since two cars have already turned left or gone straight, we have 4 remaining cars).\n\nStep 4: However, since the order of the cars in each lane matters, we need to multiply the number of ways to choose each car by the number of ways to arrange the cars in each lane.\n\nThere are 3! ways to arrange the 3 cars in the left-turn lane, 2! ways to arrange the 2 cars in the straight-going lane, and 1! ways to arrange the 1 car in the right-turn lane.\n\nStep 5: Multiply the number of ways to choose each car by the number of ways to arrange the cars in each lane: 6 * 5 * 4 * 3! * 2! * 1!\n\n= 6 * 5 * 4 * 6 * 2 * 1\n\n= 720\n\nThe answer is \\boxed{720}\nWait, let me double check this.Question: Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nSolution: This is a problem of permutations and combinations. We have 6 cars and 3 lanes, so we need to find the number of ways to arrange 6 objects into 3 groups.\n\nStep 1: First, we can choose the car that will turn left in 6 ways (since any of the 6 cars can turn left).\nStep 2: Next, we can choose the car that will go straight in 5 ways (since one car has already turned left, we have 5 remaining cars).\nStep 3: Finally, we can choose the car that will turn right in 4 ways (since two cars have already turned left or gone straight, we have 4 remaining cars).\n\nStep 4: However, since the order of the cars in each lane matters, we need to multiply the number of ways to choose each car by the number of ways to arrange the cars in each lane.\n\nThere are 3! ways to arrange the 3 cars in the left-turn lane, 2! ways to arrange the 2 cars in the straight-going lane, and 1! ways to arrange the 1 car in the right-turn lane.\n\nStep 5: Multiply the number of ways to choose each car by the number of ways to arrange the cars in each lane: 6 * 5 * 4 * 3! * 2! * 1!\n\n= 6 * 5 * 4 * (6 * 5 * 4) / (3 * 2 * 1) * 2 * 1\n\n= 6 * 5 * 4 * 120 / 6\n\n= 6 * 5 * 20\n\n= 600\n\nThe answer is \\boxed{600}.",
+  "boxed_answers": [
+    "720",
+    "216",
+    "729"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 46.224881410598755,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "600",
+    "predicted_normalized": "600",
+    "gt_normalized": "540"
+  },
+  "error": null
+}

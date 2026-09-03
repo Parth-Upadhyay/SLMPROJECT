@@ -1,0 +1,25 @@
+{
+  "sample_id": 477,
+  "dataset": "math500",
+  "question": "The two-digit number $``B6,''$ where $B$ is the tens digit, is the square of a positive integer. How many distinct possible values are there for $B$?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to find the squares of positive integers that result in a two-digit number with a tens digit of B and a units digit of 6.\n\nStep 1: List the squares of positive integers:\n1^2 = 1\n2^2 = 4\n3^2 = 9\n4^2 = 16\n5^2 = 25\n6^2 = 36\n7^2 = 49\n8^2 = 64\n9^2 = 81\n\nStep 2: Identify the squares that end with 6:\n36, 64, 81\n\nStep 3: Determine the tens digit for each of these squares:\nFor 36, the tens digit is 3.\nFor 64, the tens digit is 6.\nFor 81, the tens digit is 8.\n\nThe distinct possible values for B are 3, 6, and 8.\n\nThe answer is \\boxed{3, 6, 8}\n\nNote: The answer is given as a comma-separated list of distinct values. If you need a single numerical answer, you can count the number of distinct values, which is 3.\n\nThe answer is \\boxed{3}\n\n\n",
+  "boxed_answers": [
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.31172823905945,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

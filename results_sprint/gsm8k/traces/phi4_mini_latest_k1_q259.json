@@ -1,0 +1,24 @@
+{
+  "sample_id": 259,
+  "dataset": "gsm8k",
+  "question": "Andrea has 8 more apples than Jamal and half as many bananas as Jamal. Jamal has 4 more bananas than apples. How many fruits are there if Andrea has 52 apples?",
+  "ground_truth": "168",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of apples Jamal has as \\( A \\) and the number of bananas Jamal has as \\( B \\).\n\nFrom the problem, we know:\n1. Andrea has 8 more apples than Jamal.\n2. Andrea has half as many bananas as Jamal.\n3. Jamal has 4 more bananas than apples.\n4. Andrea has 52 apples.\n\nFirst, let's find the number of apples Jamal has:\nSince Andrea has 52 apples and she has 8 more apples than Jamal:\n\\[ A + 8 = 52 \\]\n\\[ A = 52 - 8 \\]\n\\[ A = 44 \\]\n\nSo, Jamal has 44 apples.\n\nNext, let's find the number of bananas Jamal has:\nSince Jamal has 4 more bananas than apples:\n\\[ B = A + 4 \\]\n\\[ B = 44 + 4 \\]\n\\[ B = 48 \\]\n\nNow, let's find the number of bananas Andrea has:\nSince Andrea has half as many bananas as Jamal:\n\\[ \\text{Bananas Andrea has} = \\frac{B}{2} \\]\n\\[ \\text{Bananas Andrea has} = \\frac{48}{2} \\]\n\\[ \\text{Bananas Andrea has} = 24 \\]\n\nFinally, let's calculate the total number of fruits Andrea and Jamal have:\n- Andrea has 52 apples and 24 bananas.\n- Jamal has 44 apples and 48 bananas.\n\nTotal fruits Andrea has:\n\\[ 52 + 24 = 76 \\]\n\nTotal fruits Jamal has:\n\\[ 44 + 48 = 92 \\]\n\nTotal fruits together:\n\\[ 76 + 92 = 168 \\]\n\nThe total number of fruits is \\(\\boxed{168}\\).",
+  "boxed_answers": [
+    "168"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.27367115020752,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "168",
+    "ground_truth_clean": "168"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 36,
+  "dataset": "math500",
+  "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+  "ground_truth": "3, 5, 7",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given the equation $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$\n\nTo solve for the roots, we can start by expanding both sides of the equation using the binomial theorem.\n\n$(x - 3)^3 + (x -7)^3 = x^3 - 9x^2 + 27x - 27 + x^3 - 21x^2 + 147x - 343$\n\n$= 2x^3 - 30x^2 + 174x - 370$\n\n$(2x - 10)^3 = 8x^3 - 120x^2 + 600x - 1000$\n\nNow, we can equate the two expressions:\n\n$2x^3 - 30x^2 + 174x - 370 = 8x^3 - 120x^2 + 600x - 1000$\n\nStep 1: Move all terms to one side: $6x^3 - 90x^2 + 426x - 630 = 0$\n\nStep 2: Divide the entire equation by 6: $x^3 - 15x^2 + 71x - 105 = 0$\n\nStep 3: Factor the equation: $(x - 5)(x^2 - 10x + 21) = 0$\n\nStep 4: Solve for x:\nWe can set each factor equal to 0 and solve for x:\n\n$x - 5 = 0 \\rightarrow x = 5$\n\n$x^2 - 10x + 21 = 0 \\rightarrow (x - 3)(x - 7) = 0$\n\nTherefore, the roots are $x = 5, x = 3, x = 7$\n\nThe answer is \\boxed{5, 3, 7}\nWait, let me double check this.Question: Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$\n\nSolution: We are given the equation $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$\n\nTo solve for the roots, we can start by expanding both sides of the equation using the binomial theorem.\n\n$(x - 3)^3 + (x -7)^3 = x^3 - 9x^2 + 27x - 27 + x^3 - 21x^2 + 147x - 343$\n\n$= 2x^3 - 30x^2 + 174x - 370$\n\n$(2x - 10)^3 = 8x^3 - 120x^2 + 600x - 1000$\n\nNow, we can equate the two expressions:\n\n$2x^3 - 30x^2 + 174x - 370 = 8x^3 - 120x^2 + 600x - 1000$\n\nStep 1: Move all terms to one side: $6x^3 - 90x^2 + 426x - 630 = 0$\n\nStep 2: Divide the entire equation by 6: $x^3 - 15x^2 + 71x - 105 = 0$\n\nStep 3: Factor the equation: $(x - 5)(x^2 - 10x + 21) = 0$\n\nStep 4: Solve for x:\nWe can set each factor equal to 0 and solve for x:\n\n$x - 5 = 0 \\rightarrow x = 5$\n\n$x^2 - 10x + 21 = 0 \\rightarrow (x - 3)(x - 7) = 0$\n\nTherefore, the roots are $x = 5, x = 3, x = 7$\n\nThe answer is \\boxed{5, 3, 7}",
+  "boxed_answers": [
+    "no solution",
+    "5, 3, 7",
+    "\\frac{313}{30}, \\frac{61}{30}",
+    "The roots are x = 3, -5, and 7.",
+    "5"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 101.45346808433533,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5, 3, 7",
+    "predicted_normalized": "5, 3, 7",
+    "gt_normalized": "3, 5, 7"
+  },
+  "error": null
+}

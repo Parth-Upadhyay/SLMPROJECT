@@ -1,0 +1,24 @@
+{
+  "sample_id": 422,
+  "dataset": "gsm8k",
+  "question": "Bill is signing up for a new streaming service. He got a special introductory deal where the first 6 months were $8 a month, then it went up to the normal price of $12 a month. After 8 months of the normal rate, the service increased its price to $14 a month. How much do 2 years of the service cost him?",
+  "ground_truth": "284",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the total cost for Bill over 2 years (24 months) with the given pricing structure, we need to break down the costs into different periods and then sum them up.\n\n1. **First 6 months at $8 per month:**\n   \\[\n   6 \\text{ months} \\times \\$8/\\text{month} = \\$48\n   \\]\n\n2. **Next 2 months at $12 per month:**\n   \\[\n   2 \\text{ months} \\times \\$12/\\text{month} = \\$24\n   \\]\n\n3. **Next 8 months at $12 per month:**\n   \\[\n   8 \\text{ months} \\times \\$12/\\text{month} = \\$96\n   \\]\n\n4. **Remaining 10 months (24 - 6 - 2 - 8 = 10) at $14 per month:**\n   \\[\n   10 \\text{ months} \\times \\$14/\\text{month} = \\$140\n   \\]\n\nNow, we sum up all these costs to get the total cost for 2 years:\n\\[\n\\$48 + \\$24 + \\$96 + \\$140 = \\$308\n\\]\n\nThe total cost for 2 years of the service is \\boxed{\\$308}.",
+  "boxed_answers": [
+    "\\$308"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.524425506591797,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "308",
+    "ground_truth_clean": "284"
+  },
+  "error": null
+}

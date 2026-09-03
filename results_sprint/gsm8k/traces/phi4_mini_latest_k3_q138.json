@@ -1,0 +1,25 @@
+{
+  "sample_id": 138,
+  "dataset": "gsm8k",
+  "question": "Mark took a test yesterday that consisted of 75 questions. He completed the test at a rate of 5 questions per hour. Today, he took another test of 100 questions at the same rate. If Mark had 8 hours to complete the first test and 6 hours to complete the second one, how many questions did he leave incomplete?",
+  "ground_truth": "105",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step and find how many questions Mark left incomplete for both tests.\n\n**First Test:**\n\n1. Total questions: 75\n2. Rate of answering: 5 questions per hour\n3. Total time available: 8 hours\n\nFirst, calculate the total number of questions Mark can complete in 8 hours:\n\\[ \\text{Number of questions completed} = \\text{Rate} \\times \\text{Time} = 5 \\times 8 = 40 \\]\n\nNext, find out how many questions he left incomplete:\n\\[ \\text{Questions left incomplete} = \\text{Total questions} - \\text{Number of questions completed} = 75 - 40 = 35 \\]\n\n**Second Test:**\n\n1. Total questions: 100\n2. Rate of answering: 5 questions per hour\n3. Total time available: 6 hours\n\nFirst, calculate the total number of questions Mark can complete in 6 hours:\n\\[ \\text{Number of questions completed} = \\text{Rate} \\times \\text{Time} = 5 \\times 6 = 30 \\]\n\nNext, find out how many questions he left incomplete:\n\\[ \\text{Questions left incomplete} = \\text{Total questions} - \\text{Number of questions completed} = 100 - 30 = 70 \\]\n\n**Total questions left incomplete for both tests:**\n\\[ \\text{Total questions left incomplete} = 35 + 70 = 105 \\]\n\nThe final answer is \\boxed{105}.",
+  "boxed_answers": [
+    "105",
+    "105"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.91702175140381,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "105",
+    "ground_truth_clean": "105"
+  },
+  "error": null
+}

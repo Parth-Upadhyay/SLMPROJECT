@@ -1,0 +1,24 @@
+{
+  "sample_id": 184,
+  "dataset": "gsm8k",
+  "question": "Jerry is rolling a six-sided die. How much more likely is it (expressed as a percentage) that he rolls a number greater than 3 than that he rolls two even numbers in a row?",
+  "ground_truth": "25",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the probabilities of the two events and then find the difference between them.\n\n**Event 1: Rolling a number greater than 3**\n\nA six-sided die has numbers 1 through 6. The numbers greater than 3 are 4, 5, and 6. There are 3 favorable outcomes out of 6 possible outcomes.\n\nProbability of rolling a number greater than 3:\n\\[ P(\\text{greater than 3}) = \\frac{3}{6} = \\frac{1}{2} = 0.5 \\]\n\n**Event 2: Rolling two even numbers in a row**\n\nThe even numbers on a six-sided die are 2, 4, and 6. There are 3 even numbers out of 6 possible outcomes.\n\nProbability of rolling an even number on one roll:\n\\[ P(\\text{even number}) = \\frac{3}{6} = \\frac{1}{2} = 0.5 \\]\n\nSince the rolls are independent, the probability of rolling two even numbers in a row is:\n\\[ P(\\text{two even numbers in a row}) = P(\\text{even number}) \\times P(\\text{even number}) = 0.5 \\times 0.5 = 0.25 \\]\n\n**Difference in probabilities:**\n\nNow we find the difference between the probabilities of the two events:\n\\[ P(\\text{greater than 3}) - P(\\text{two even numbers in a row}) = 0.5 - 0.25 = 0.25 \\]\n\nTo express this difference as a percentage:\n\\[ 0.25 \\times 100\\% = 25\\% \\]\n\nTherefore, it is 25% more likely that Jerry rolls a number greater than 3 than that he rolls two even numbers in a row.\n\nThe final answer is \\boxed{25\\%}.",
+  "boxed_answers": [
+    "25\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.75654363632202,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "25",
+    "ground_truth_clean": "25"
+  },
+  "error": null
+}

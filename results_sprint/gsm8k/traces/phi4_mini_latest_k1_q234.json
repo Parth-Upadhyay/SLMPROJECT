@@ -1,0 +1,24 @@
+{
+  "sample_id": 234,
+  "dataset": "gsm8k",
+  "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes.  He eats twice as much as his girlfriend.  He eats 6 per day.  If a vine can produce 3 tomatoes per week how many vines does he need?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Steve eats 6 cherry tomatoes per day.\n2. He eats twice as much as his girlfriend, so his girlfriend eats 6 / 2 = 3 cherry tomatoes per day.\n3. Steve eats 6 cherry tomatoes per day, which means he eats 6 * 7 = 42 cherry tomatoes per week (since there are 7 days in a week).\n4. Each vine produces 3 cherry tomatoes per week.\n5. To find out how many vines Steve needs, we divide the total number of cherry tomatoes he eats per week by the number of tomatoes produced by one vine per week: 42 / 3 = 14.\n\nTherefore, Steve needs \\boxed{14} vines.",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.462836027145386,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

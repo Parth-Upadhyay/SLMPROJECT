@@ -1,0 +1,25 @@
+{
+  "sample_id": 438,
+  "dataset": "gsm8k",
+  "question": "Antoine's french onion soup recipe calls for 2 pounds of onions. He likes to double that amount. His soup serves 6 people. The onions are currently on sale for $2.00 a pound. He also needs 2 boxes of beef stock, that are also on sale for $2.00 a box.  What is the cost per serving? (Round to the nearest integer.)",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the cost per serving, we will follow these steps:\n\n1. Calculate the total amount of onions needed.\n2. Determine the total cost of the onions.\n3. Calculate the cost of the beef stock.\n4. Sum the costs of onions and beef stock to get the total cost.\n5. Divide the total cost by the number of servings to get the cost per serving.\n\nStep 1: Calculate the total amount of onions needed.\n- Original recipe calls for 2 pounds of onions.\n- Antoine doubles this amount: 2 pounds * 2 = 4 pounds.\n\nStep 2: Determine the total cost of the onions.\n- Onions are $2.00 per pound.\n- Total cost of onions = 4 pounds * $2.00/pound = $8.00.\n\nStep 3: Calculate the cost of the beef stock.\n- Antoine needs 2 boxes of beef stock, each costing $2.00.\n- Total cost of beef stock = 2 boxes * $2.00/box = $4.00.\n\nStep 4: Sum the costs of onions and beef stock to get the total cost.\n- Total cost = $8.00 (onions) + $4.00 (beef stock) = $12.00.\n\nStep 5: Divide the total cost by the number of servings to get the cost per serving.\n- Number of servings = 6.\n- Cost per serving = $12.00 / 6 servings = $2.00 per serving.\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.385243892669678,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

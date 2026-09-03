@@ -1,0 +1,26 @@
+{
+  "sample_id": 54,
+  "dataset": "gsm8k",
+  "question": "The Doubtfire sisters are driving home with 7 kittens adopted from the local animal shelter when their mother calls to inform them that their two house cats have just had kittens. She says that Patchy, the first cat, has had thrice the number of adopted kittens, while Trixie, the other cat, has had 12. How many kittens does the Doubtfire family now have?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. The Doubtfire sisters already have 7 kittens adopted from the shelter.\n2. Patchy, the first house cat, has had thrice the number of adopted kittens. \n   - Number of adopted kittens = 7\n   - Number of kittens from Patchy = 3 * 7 = 21\n3. Trixie, the other house cat, has had 12 kittens.\n\nNext, we need to add up all the kittens:\n\n- Kittens adopted from the shelter = 7\n- Kittens from Patchy = 21\n- Kittens from Trixie = 12\n\nTotal number of kittens = 7 + 21 + 12 = 40\n\nThe Doubtfire family now has \\boxed{40} kittens.",
+  "boxed_answers": [
+    "40",
+    "42",
+    "40"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 39.50946354866028,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

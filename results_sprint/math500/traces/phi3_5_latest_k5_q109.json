@@ -1,0 +1,23 @@
+{
+  "sample_id": 109,
+  "question": "Find the degree measure of the least positive angle $\\theta$ for which\n\\[\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}.\\]",
+  "predicted_answer": "Solution: \nWe need to simplify the given expression and find the least positive angle.\n\nWe can start by using the trigonometric identity:\n\\[\\cos A \\cos B - \\sin A \\sin B = \\cos(A + B).\\]\n\nUsing this identity, we can simplify the numerator as follows:\n\\[\\cos(5^\\circ + 20^\\circ) + \\cos(35^\\circ + 50^\\circ).\\]\n\nSimplifying further, we get:\n\\[\\cos 25^\\circ + \\cos 85^\\circ.\\]\n\nNow, let's simplify the denominator using the same identity:\n\\[\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ = \\sin(25^\\circ - 20^\\circ) - \\sin(85^\\circ - 50^\\circ).\\]\n\nSimplifying further, we get:\n\\[\\sin 5^\\circ - \\sin 35^\\circ.\\]\n\nNow, our expression becomes:\n\\[\\frac{\\cos 25^\\circ + \\cos 85^\\circ}{\\sin 5^\\circ - \\sin 35^\\circ}.\\]\n\nWe can now use the sum-to-product trigonometric identity:\n\\[\\frac{\\cos A + \\cos B}{\\sin A - \\sin B} = \\cot \\left(\\frac{A - B}{2}\\right).\\]\n\nApplying this identity, we get:\n\\[\\cot \\left(\\frac{25^\\circ - 85^\\circ}{2}\\right) = \\cot (-30^\\circ).\\]\n\nSince cotangent has a periodicity of 180 degrees, we can find a positive equivalent angle by adding 180 degrees:\n\\[\\cot (-30^\\circ + 180^\\circ) = \\cot 150^\\circ.\\]\n\nFinally, we can find the degree measure of the least positive angle $\\theta$ by finding the principal angle for $\\cot 150^\\circ$:\n\\[180^\\circ - 150^\\circ = 30^\\circ.\\]\n\nSo, the least positive angle $\\theta$ is 30 degrees.\n\nThe answer is \\boxed{30}.\n\nThe answer is: 30.\nWait, let me double check this.\nUpon re-evaluating the solution, it appears there was a mistake in the final step of the process. The cotangent function does indeed have a period of 180 degrees, but the way we applied it here was incorrect. Let's correct this.\n\nWe have:\n\\[\\frac{\\cos 25^\\circ + \\cos 85^\\circ}{\\sin 5^\\circ - \\sin 35^\\circ}.\\]\n\nWe can apply the sum-to-product identities correctly as follows:\n\nFor the numerator:\n\\[\\cos A + \\cos B = 2 \\cos \\left(\\frac{A + B}{2}\\right) \\cos \\left(\\frac{A - B}{2}\\right).\\]\n\nLet A = 25^\\circ and B = 85^\\circ, then:\n\\[\\cos 25^\\circ + \\cos 85^\\circ = 2 \\cos \\left(\\frac{25^\\circ + 85^\\circ}{2}\\right) \\cos \\left(\\frac{25^\\circ - 85^\\circ}{2}\\right) = 2 \\cos 55^\\circ \\cos (-30^\\circ).\\]\n\nFor the denominator:\n\\[\\sin A - \\sin B = -2 \\cos \\left(\\frac{A + B}{2}\\right) \\sin \\left(\\frac{A - B}{2}\\right).\\]\n\nLet A = 5^\\circ and B = 35^\\circ, then:\n\\[\\sin 5^\\circ - \\sin 35^\\circ = -2 \\cos \\left(\\frac{5^\\circ + 35^\\circ}{2}\\right) \\sin \\left(\\frac{5^\\circ - dict(35^\\circ)}{2}\\right) = -2 \\cos 20^\\circ \\sin (-15^\\circ).\\]\n\nWe know that \\(\\sin (-15^\\circ) = -\\sin 15^\\circ\\), so the denominator becomes:\n\\[-2 \\cos 20^\\circ (-\\sin 15^\\circ) = 2 \\cos 20^\\circ \\sin 15^\\circ.\\]\n\nNow, using the sine double angle formula, where \\(\\sin 2\\alpha = 2 \\sin",
+  "ground_truth": "120^\\circ",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "30",
+    "150^\\circ",
+    "10^\\circ",
+    "160",
+    "50"
+  ],
+  "latency_seconds": 281.18025946617126
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 498,
+  "dataset": "gsm8k",
+  "question": "Brianne and Ashley make greek orange pie. Ashley brought five boxes with ten oranges in each box, while Brianne brought 20 more oranges than Ashley. If one greek orange pie needs three oranges, how many greek orange pies can they make?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution: Let's first determine the total number of oranges Ashley brought. She brought five boxes with ten oranges in each box.\n\\[ \\text{Total oranges Ashley brought} = 5 \\times 10 = 50 \\]\n\nBrianne brought 20 more oranges than Ashley.\n\\[ \\text{Total oranges Brianne brought} = 50 + 20 = 70 \\]\n\nNow, we add the oranges brought by both to get the total number of oranges.\n\\[ \\text{Total oranges} = 50 + 70 = 120 \\]\n\nSince one Greek orange pie needs three oranges, we need to find out how many pies can be made with 120 oranges.\n\\[ \\text{Number of pies} = \\frac{120}{3} = 40 \\]\n\nThe answer is \\boxed{40}.",
+  "boxed_answers": [
+    "40",
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.099377632141113,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

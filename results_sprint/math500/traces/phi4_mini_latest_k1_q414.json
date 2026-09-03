@@ -1,0 +1,25 @@
+{
+  "sample_id": 414,
+  "dataset": "math500",
+  "question": "What is the sum of the values of $a$ that satisfy the equation $$(3)5^2-4(5-a)^2 \\div 3=63?$$",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve the given equation step by step:\n\nGiven equation: $$(3)5^2-4(5-a)^2 \\div 3=63$$\n\nFirst, let's simplify the equation by performing the operations inside the parentheses and the division:\n\n$$(3)5^2 = 3 \\times 25 = 75$$\n\nNow, let's expand the squared term and divide by 3:\n\n$$-4(5-a)^2 \\div 3 = -\\frac{4}{3}(5-a)^2$$\n\nNow, let's substitute these values back into the original equation:\n\n$$75 - \\frac{4}{3}(5-a)^2 = 63$$\n\nNext, let's isolate the squared term:\n\n$$-\\frac{4}{3}(5-a)^2 = 63 - 75$$\n$$-\\frac{4}{3}(5-a)^2 = -12$$\n\nNow, let's multiply both sides by $-\\frac{3}{4}$ to get rid of the fraction and to isolate the squared term:\n\n$$(5-a)^2 = -12 \\times -\\frac{3}{4}$$\n$$(5-a)^2 = 9$$\n\nNow, let's take the square root of both sides to solve for $5-a$:\n\n$$5-a = \\pm\\sqrt{9}$$\n$$5-a = \\pm3$$\n\nNow, we have two possible equations to solve for $a$:\n\n1) $5-a = 3$\n2) $5-a = -3$\n\nSolving the first equation for $a$:\n\n$$5-a = 3$$\n$$-a = 3 - 5$$\n$$-a = -2$$\n$$a = 2$$\n\nSolving the second equation for $a$:\n\n$$5-a = -3$$\n$$-a = -3 - 5$$\n$$-a = -8$$\n$$a = 8$$\n\nSo, the values of $a$ that satisfy the equation are $a = 2$ and $a = 8$. The sum of these values is:\n\n$$2 + 8 = 10$$\n\nThe final answer is $\\boxed{10}$.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 25.54125738143921,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

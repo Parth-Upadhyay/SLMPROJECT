@@ -1,0 +1,25 @@
+{
+  "sample_id": 17,
+  "dataset": "gsm8k",
+  "question": "Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach, what's her annual salary?",
+  "ground_truth": "57500",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to calculate Jill's annual salary from both teaching and cheerleading coaching separately and then add them together.\n\n1. **Teaching salary calculation:**\n   - Jill gets paid $20 per hour.\n   - She works 35 hours a week as a teacher.\n   - She works 50 weeks a year.\n\n   First, calculate her weekly salary as a teacher:\n   \\[\n   \\text{Weekly teacher salary} = 20 \\text{ dollars/hour} \\times 35 \\text{ hours/week} = 700 \\text{ dollars/week}\n   \\]\n\n   Next, calculate her annual salary as a teacher:\n   \\[\n   \\text{Annual teacher salary} = 700 \\text{ dollars/week} \\times 50 \\text{ weeks/year} = 35000 \\text{ dollars/year}\n   \\]\n\n2. **Cheerleading coach salary calculation:**\n   - Jill gets paid $30 to be a coach.\n   - She works 15 hours a week as a coach.\n   - She works 50 weeks a year.\n\n   First, calculate her weekly salary as a coach:\n   \\[\n   \\text{Weekly coach salary} = 30 \\text{ dollars/hour} \\times 15 \\text{ hours/week} = 450 \\text{ dollars/week}\n   \\]\n\n   Next, calculate her annual salary as a coach:\n   \\[\n   \\text{Annual coach salary} = 450 \\text{ dollars/week} \\times 50 \\text{ weeks/year} = 22500 \\text{ dollars/year}\n   \\]\n\n3. **Total annual salary calculation:**\n   \\[\n   \\text{Total annual salary} = \\text{Annual teacher salary} + \\text{Annual coach salary}\n   \\]\n   \\[\n   \\text{Total annual salary} = 35000 \\text{ dollars/year} + 22500 \\text{ dollars/year} = 57500 \\text{ dollars/year}\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{57500}\n\\]",
+  "boxed_answers": [
+    "57500",
+    "57,500"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.92163324356079,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "57500",
+    "ground_truth_clean": "57500"
+  },
+  "error": null
+}

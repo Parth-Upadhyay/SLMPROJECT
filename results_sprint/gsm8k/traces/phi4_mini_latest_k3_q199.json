@@ -1,0 +1,25 @@
+{
+  "sample_id": 199,
+  "dataset": "gsm8k",
+  "question": "Mark is a copy-editor. He edits an equal number of sentences each week for two different publishers, who each pay him a different rate per sentence. Publisher B pays Mark twice what Publisher A pays. Mark edits a total number of 1000 sentences each week, and Publisher A pays him 5 cents per sentence. How much does Mark make in a week, in cents?",
+  "ground_truth": "7500",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of sentences Mark edits for Publisher A as \\( x \\), and for Publisher B as \\( y \\). According to the problem, \\( x + y = 1000 \\) because Mark edits 1000 sentences each week.\n\nPublisher A pays Mark 5 cents per sentence. So, the payment from Publisher A for editing \\( x \\) sentences is \\( 0.05x \\) dollars.\n\nPublisher B pays Mark twice what Publisher A pays, which means Publisher B pays Mark 10 cents per sentence. So, the payment from Publisher B for editing \\( y \\) sentences is \\( 0.10y \\) dollars.\n\nThe total amount Mark makes in a week in dollars is the sum of the payments from both publishers. However, we are asked to find out how much Mark makes in cents. To convert dollars to cents, we multiply by 100.\n\nThe total earnings in cents are:\n\\( (0.05x + 0.10y) \\times 100 \\)\n\nSince \\( x + y = 1000 \\), we can express \\( y \\) in terms of \\( x \\): \\( y = 1000 - x \\).\n\nSubstituting \\( y \\) in the total earnings equation:\n\\( (0.05x + 0.10(1000 - x)) \\times 100 \\)\n\nNow, let's solve for the total earnings in cents:\n\\( = (0.05x + 100 - 0.10x) \\times 100 \\)\n\\( = (100 - 0.05x) \\times 100 \\)\n\\( = 10000 - 5x \\)\n\nSince we are asked for the total amount Mark makes in a week in cents, and we know he edits an equal number of sentences for both publishers (because he edits an equal number of sentences each week for two different publishers), we can say \\( x = y = \\frac{1000}{2} = 500 \\).\n\nNow we can calculate the total earnings in cents:\n\\( Total Earnings = 10000 - 5 \\times 500 \\)\n\\( Total Earnings = 10000 - 2500 \\)\n\\( Total Earnings = 7500 \\) cents\n\nThe answer is \\boxed{7500} cents.",
+  "boxed_answers": [
+    "7500",
+    "7500"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.73247790336609,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "7500",
+    "ground_truth_clean": "7500"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 179,
+  "dataset": "math500",
+  "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+  "ground_truth": "5x - 7y + 11z + 4 = 0",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the equation of the plane containing the three given points, we can first find the normal vector to the plane by taking the cross product of two vectors lying in the plane.\n\nLet's call the three points A(0,-1,-1), B(-4,4,4), and C(4,5,1). We can form two vectors in the plane by subtracting the coordinates of point A from points B and C, respectively:\n\nVector AB = (-4 - 0, 4 - (-1), 4 - (-1)) = (-4, 5, 5)\n\nVector AC = (4 - 0, 5 - (-1), 1 - (-1)) = (4, 6, 2)\n\nNow, we can find the normal vector to the plane by taking the cross product of these two vectors:\n\nNormal vector = Vector AB x Vector AC =\n\\begin{vmatrix}\n\\hat{i} & \\hat{j} & \\hat{k} \\\\\n-4 & 5 & 5 \\\\\n4 & 6 & 2 \\\\\n\\end{vmatrix}\n\n= (5*2 - 5*6)hat{i} - (-4*2 - 5*4)hat{j} + (-4*6 - 5*4)hat{k}\n\n= (-20)hat{i} - (-28)hat{j} + (-64)hat{k}\n\n= (-20, 28, -64)\n\nNow that we have the normal vector, we can find the equation of the plane using one of the given points. Let's use point A(0,-1,-1):\n\nThe equation of the plane is:\n\n-20(x - 0) + 28(y - (-1)) - 64(z - (-1)) = 0\n\nSimplifying the equation, we get:\n\n-20x + 28y - 64z + 28 + 20 = 0\n\nCombine like terms:\n\n-20x + 28y - 64z + 48 = 0\n\nDivide the equation by 4 to simplify:\n\n-5x + 7y - 16z + 12 = 0\n\nSince the greatest common divisor of the coefficients is 1, the equation is already in the simplest form.\n\nThe answer is \\boxed{-5x + 7y - 16z + 12 = 0}",
+  "boxed_answers": [
+    "-5x + 7y - 16z + 12 = 0",
+    "5x + 3y + 13z + 16 = 0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.98913383483887,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-5x + 7y - 16z + 12 = 0",
+    "predicted_normalized": "-5x + 7y - 16z + 12 = 0",
+    "gt_normalized": "5x - 7y + 11z + 4 = 0"
+  },
+  "error": null
+}

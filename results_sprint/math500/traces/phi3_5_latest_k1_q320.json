@@ -1,0 +1,25 @@
+{
+  "sample_id": 320,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "ground_truth": "-\\frac{24}{25}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the relationship between sine and cosine in a right triangle. In a right triangle, the sine of an angle is the ratio of the length of the opposite side to the length of the hypotenuse, while the cosine of an angle is the ratio of the length of the adjacent side to the length of the hypotenuse.\n\nGiven that $\\sin \\angle RPQ = \\frac{7}{25}$, we can infer that the opposite side of angle RPQ is 7 units long and the hypotenuse is 25 units long.\n\nNow, we need to find $\\cos \\angle RPS$. Since RPQ and RPS are complementary angles in a right triangle (they add up to 90 degrees), we can use the Pythagorean identity, which states that $\\sin^2 \\theta + \\cos^2 \\theta = 1$.\n\nStep 1: Calculate $\\cos^2 \\angle RPS$.\n$\\cos^2 \\angle RPS = 1 - \\sin^2 \\angle RPQ = 1 - (\\frac{7}{25})^2 = 1 - \\frac{49}{625} = \\frac{576}{625}$\n\nStep 2: Calculate $\\cos \\angle RPS$.\n$\\cos \\angle RPS = \\sqrt{\\frac{576}{625}} = \\frac{24}{25}$\n\nThe answer is \\boxed{\\frac{24}{25}}.\n\nNote: The cosine of an angle in a right triangle is always positive, so we take the positive square root.",
+  "boxed_answers": [
+    "\\frac{24}{25}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.687690258026123,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{24}{25}",
+    "predicted_normalized": "\\frac{24}{25}",
+    "gt_normalized": "-\\frac{24}{25}"
+  },
+  "error": null
+}

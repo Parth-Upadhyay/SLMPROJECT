@@ -1,0 +1,25 @@
+{
+  "sample_id": 112,
+  "dataset": "gsm8k",
+  "question": "A classroom has a whiteboard which is shared between the 4 teachers who take turns using the classroom. Each teacher has 2 lessons per day and uses the whiteboard in each lesson. If the whiteboard is cleaned 3 times per lesson, how many times is the whiteboard cleaned in a day?",
+  "ground_truth": "24",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\n1. **Determine the total number of lessons per day:**\n   - Each teacher has 2 lessons per day.\n   - There are 4 teachers.\n   - Total lessons per day = 2 lessons/teacher * 4 teachers = 8 lessons per day.\n\n2. **Determine how many times the whiteboard is cleaned per lesson:**\n   - The whiteboard is cleaned 3 times per lesson.\n\n3. **Calculate the total number of times the whiteboard is cleaned per day:**\n   - Total times cleaned per day = Total lessons per day * Cleanings per lesson\n   - Total times cleaned per day = 8 lessons * 3 cleanings/lesson = 24 cleanings per day.\n\nThe answer is \\boxed{24}.",
+  "boxed_answers": [
+    "24",
+    "24"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.89950919151306,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "24",
+    "ground_truth_clean": "24"
+  },
+  "error": null
+}

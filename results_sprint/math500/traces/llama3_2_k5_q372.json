@@ -1,0 +1,29 @@
+{
+  "sample_id": 372,
+  "dataset": "math500",
+  "question": "In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\n[asy]\ndraw((0,0)--(10,0)--(8.2635,9.8481)--cycle,black+linewidth(1));\ndraw((10,0)--(20,0)--(8.2635,9.8481),black+linewidth(1));\ndraw((5,-0.5)--(5,0.5),black+linewidth(1));\ndraw((15,-0.5)--(15,0.5),black+linewidth(1));\ndraw((8.6318,4.8359)--(9.6317,5.0122),black+linewidth(1));\nlabel(\"$A$\",(8.2635,9.8481),N);\nlabel(\"$B$\",(0,0),SW);\nlabel(\"$C$\",(20,0),SE);\nlabel(\"$D$\",(10,0),S);\n[/asy]",
+  "ground_truth": "90^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: In the diagram, $AD=BD=CD$ and $\\angle BCA = 40^\\circ.$ What is the measure of $\\angle BAC?$\n\nSolution: \nStep 1: Since $AD = BD = CD$, we can conclude that $\\triangle ABD$, $\\triangle BCD$, and $\\triangle ACD$ are isosceles triangles.\nStep 2: In an isosceles triangle, the base angles are congruent. Therefore, $\\angle BAD = \\angle ABD$ and $\\angle BCD = \\angle BDC$.\nStep 3:  We also know that $\\angle BCA = 40^\\circ$. Since $\\angle BCA$ is the vertex angle of $\\triangle BCD$, we can use the fact that the sum of the interior angles of a triangle is $180^\\circ$ to find the measure of $\\angle CBD$.\nStep 4: Therefore, $\\angle BCD + \\angle BCD + \\angle BCA = 180^\\circ$, and since $\\angle BCD = \\angle BDC$, we have $2\\angle BCD + 40^\\circ = 180^\\circ$.\nStep 5: Solving for $\\angle BCD$, we get $\\angle BCD = (180^\\circ - 40^\\circ) / 2 = 70^\\circ$. \nStep 6: Since $\\angle CBD = \\angle BDC$, we have $\\angle CBD = 70^\\circ$ as well.\nStep 7: Finally, since the sum of the interior angles of a triangle is $180^\\circ$, we have $\\angle ABD + \\angle CBD + \\angle BAC = 180^\\circ$. Since $\\angle ABD = \\angle BAD$, we have $2\\angle BAD + 70^\\circ + \\angle BAC = 180^\\circ$.\nStep 8: We also know that $\\angle BAD + \\angle BCA = \\angle BAC$. Therefore, we have $2\\angle BAD + 110^\\circ + \\angle BAD = 180^\\circ$.\nStep 9: Solving for $\\angle BAC$, we have $3\\angle BAD = 70^\\circ$, and therefore $\\angle BAD = 70^\\circ / 3 = 23.33^\\circ$. \nStep 10: Finally, we have $\\angle BAC = 2\\angle BAD = 2 * 23.33^\\circ = \\boxed{46.67^\\circ}.$\nWait, let me double check this.Step 1: Since $AD = BD = CD$, we can conclude that $\\triangle ABD$, $\\triangle BCD$, and $\\triangle ACD$ are isosceles triangles.\n\nStep 2: In an isosceles triangle, the base angles are congruent. Therefore, $\\angle BAD = \\angle ABD$ and $\\angle BCD = \\angle BDC$.\n\nStep 3:  We also know that $\\angle BCA = 40^\\circ$. Since $\\angle BCA$ is the vertex angle of $\\triangle BCD$, we can use the fact that the sum of the interior angles of a triangle is $180^\\circ$ to find the measure of $\\angle CBD$.\n\nStep 4: Therefore, $\\angle BCD + \\angle BCD + \\angle BCA = 180^\\circ$, and since $\\angle BCD = \\angle BDC$, we have $2\\angle BCD + 40^\\circ = 180^\\circ$.\n\nStep 5: Solving for $\\angle BCD$, we get $\\angle BCD = (180^\\circ - 40^\\circ) / 2 = 70^\\circ$.\n\nStep 6: Since $\\angle CBD = \\angle BDC$, we have $\\angle CBD = 70^\\circ$ as well.\n\nStep 7: Finally, since the sum of the interior angles of a triangle is $180^\\circ$, we have $\\angle ABD + \\angle CBD + \\angle BAC = 180^\\circ$. Since $\\angle ABD = \\angle BAD$, we have $2\\angle BAD + 70^\\circ + \\angle BAC = 180^\\circ$.\n\nStep 8: We also know that $\\angle BAD + \\angle BCA = \\angle BAC$. Therefore, we have $2\\angle BAD + 110^\\circ + \\angle BAD = 180^\\circ$.\n\nStep 9: Solving for $\\angle BAC$, we have $3\\angle BAD = 70^\\circ$, and therefore $\\angle BAD = 70^\\circ / 3$.\n\nStep 10: Finally, we have $\\angle BAC = 2\\angle BAD = 2 * (70^\\circ / 3) = (140^\\circ / 3) = \\boxed{46.67^\\circ}$.\n\n\nThe final answer is: $\\boxed{46.67}$",
+  "boxed_answers": [
+    "46.67^\\circ",
+    "70",
+    "140",
+    "Step 20: We can now solve for $\\angle BAD$ using the fact that $\\angle BAC",
+    "Step 12: We already know that $\\angle BCA = 40^\\circ.$"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 191.5753993988037,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "46.67",
+    "predicted_normalized": "46.67",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

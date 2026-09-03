@@ -1,0 +1,24 @@
+{
+  "sample_id": 200,
+  "dataset": "gsm8k",
+  "question": "Baldur gets water from a well. He gets 5 pails of water every morning and 6 pails of water every afternoon. If each pail contains 5 liters of water, how many liters of water does he get every day?",
+  "ground_truth": "55",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how many liters of water Baldur gets every day, we need to calculate the total number of pails he gets in a day and then multiply by the amount of water each pail contains.\n\nStep 1: Calculate the total number of pails per day.\n- Morning: 5 pails\n- Afternoon: 6 pails\n- Total pails per day = 5 + 6 = 11 pails\n\nStep 2: Calculate the total amount of water in liters.\n- Each pail contains 5 liters of water.\n- Total liters per day = Total pails per day * Liters per pail\n- Total liters per day = 11 pails * 5 liters/pail = 55 liters\n\nThe answer is \\boxed{55} liters.",
+  "boxed_answers": [
+    "55"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.006960391998291,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "55",
+    "ground_truth_clean": "55"
+  },
+  "error": null
+}

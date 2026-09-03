@@ -1,0 +1,25 @@
+{
+  "sample_id": 27,
+  "dataset": "gsm8k",
+  "question": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice cream with 15 servings of ice cream per carton at a cost of $4.00 per carton.  After 60 days, how much will she spend on ice cream?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, we need to determine how many servings Cynthia will need for 60 days. She eats 1 serving per night.\n\nNumber of servings needed = 1 serving/day * 60 days = 60 servings.\n\nNext, we need to determine how many cartons she needs. Each carton contains 15 servings of ice cream.\n\nNumber of cartons needed = 60 servings / 15 servings/carton = 4 cartons.\n\nNow we need to calculate the total cost. Each carton costs $4.00.\n\nTotal cost = 4 cartons * $4.00/carton = $16.00.\n\nThe final answer is \\boxed{16.00}.",
+  "boxed_answers": [
+    "16.00",
+    "16.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.291043758392334,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16.00",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

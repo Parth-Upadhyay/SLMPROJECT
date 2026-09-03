@@ -1,0 +1,21 @@
+{
+  "sample_id": 62,
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "predicted_answer": "To solve this problem, we need to find the smallest positive real number \\( C \\) such that:\n\n\\[\n\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\| \\quad \\text{for all vectors} \\quad \\bold{v}.\n\\]\n\nWe can start by using the fact that the inequality above describes an inequality involving the norm and the matrix. \n\nLet's denote the matrix as \\( A = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\).\n\nThe inequality we want to satisfy is:\n\n\\[\n\\| A \\bold{v} \\| \\le C \\| \\bold{v} \\| \\quad \\forall \\bold{v} \\in \\mathbb{R}^2.\n\\]\n\nThis can be interpreted as \\( A \\) being a contraction matrix, with \\( C \\) being the contraction constant. \n\nThe contraction constant \\( C \\) of a matrix is the maximum singular value of the matrix. We need to find the singular values of \\( A \\).\n\nFirst, we compute the characteristic polynomial of \\( A \\):\n\n\\[\n\\det(A - \\lambda I) = \\det \\begin{pmatrix} 2-\\lambda & 3 \\\\ 0 & -2-\\lambda \\end{pmatrix} = (2-\\lambda)(-2-\\lambda).\n\\]\n\nSolving for the roots (eigenvalues):\n\n\\[\n(2-\\lambda)(-2-\\lambda) = 0 \\implies \\lambda = 2 \\quad \\text{or} \\quad \\lambda = -2.\n\\]\n\nThe singular values of \\( A \\) are the absolute values of the eigenvalues \\( \\lambda \\):\n\n\\[\n\\sigma_1 = |2| = 2 \\quad \\text{and} \\quad \\sigma_2 = |-2| = 2.\n\\]\n\nThe maximum singular value is:\n\n\\[\n\\sigma_{\\max} = 2.\n\\]\n\nHence, the smallest positive real number \\( C \\) for which the inequality holds for all vectors \\( \\bold{v} \\) is:\n\n\\[\nC = 2.\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{2}\n\\]\nWait, let me double check this.To confirm the solution, let's follow through the steps more methodically.\n\nGiven the matrix:\n\\[\nA = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix}\n\\]\n\nWe need to find the smallest positive real number \\( C \\) such that:\n\\[\n\\left\\| A \\bold{v} \\right\\| \\le C \\|\\bold{v}\\| \\quad \\forall \\bold{v} \\in \\mathbb{R}^2.\n\\]\n\n### Step 1: Eigenvalues of \\( A \\)\n\nThe eigenvalues \\( \\lambda \\) are found by solving the characteristic equation:\n\\[\n\\det(A - \\lambda I) = 0.\n\\]\n\n\\[\nA - \\lambda I = \\begin{pmatrix} 2-\\lambda & 3 \\\\ 0 & -2-\\lambda \\end{pmatrix}\n\\]\n\nThe determinant is:\n\\[\n(2-\\lambda)(-2-\\lambda) = 0\n\\]\n\nSolving for \\( \\lambda \\):\n\\[\n\\lambda^2 - 4 = 0 \\implies \\lambda = 2 \\quad \\text{or} \\quad \\lambda = -2.\n\\]\n\n### Step 2: Singular Values of \\( A \\)\n\nThe singular values are the absolute values of the eigenvalues:\n\\[\n\\sigma_1 = |2| = 2 \\quad \\text{and} \\quad \\sigma_2 = |-2| = 2.\n\\]\n\n### Step 3: Maximum Singular Value\n\nThe maximum singular value \\( \\sigma_{\\max} \\) is:\n\\[\n\\sigma_{\\max} = 2.\n\\]\n\n### Step 4: Conclusion\n\nThe smallest positive real number \\( C \\) such that:\n\\[\n\\left\\| A \\bold{v} \\right\\| \\le C \\|\\bold{v}\\| \\quad \\forall \\bold{v} \\in \\mathbb{R}^2,\n\\]\nis the maximum singular value of \\( A \\), which is 2.\n\nThus, the final answer is:\n\\[\n\\boxed{2}\n\\]",
+  "ground_truth": "4",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "\\sqrt{13}",
+    "4"
+  ],
+  "latency_seconds": 134.1243531703949
+}

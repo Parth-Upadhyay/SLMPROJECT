@@ -1,0 +1,21 @@
+{
+  "sample_id": 140,
+  "question": "Let $n$ be a positive integer.  What is the greatest possible value of $\\gcd(n + 7, 2n + 1)$?",
+  "predicted_answer": "\nTo find the greatest possible value of $\\gcd(n + 7, 2n + 1)$, we can use the Euclidean algorithm, which is based on the fact that the greatest common divisor (gcd) of two numbers also divides their difference.\n\nStep 1: Calculate the difference between the two expressions: $(2n + 1) - (n + 7) = n - 6$.\n\nNow, we need to find the gcd of $(n + 7)$ and $(n - 6)$.\n\nStep 2: We know that $\\gcd(a, b) = \\gcd(a - b, b)$ for any two numbers $a$ and $b$. In our case, $\\gcd(n + 7, n - 6)$.\n\nStep 3: The expression $n + 7 - (n - 6) = 13$ is a constant, and since 13 is a prime number, it cannot be factored further.\n\nThus, the greatest common divisor of any two integers $n + 7$ and $n - 6$ will always be a divisor of 13. The divisors of 13 are 1 and 13.\n\nStep 4: Since $n$ can be any positive integer, the greatest possible value of $\\gcd(n + 7, 2n + 1)$ is 13.\n\nThe answer is \\boxed{13}.\n\nThe answer is: 13",
+  "ground_truth": "13",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "1",
+    "13"
+  ],
+  "latency_seconds": 63.62203311920166
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 314,
+  "dataset": "gsm8k",
+  "question": "A football team has 105 members.  There are twice as many players on the offense as there is on the defense. There is half the number of players on the special teams as there is on the defense.  How many players are on the defense?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of players on the defense as \\( D \\).\n\nAccording to the problem:\n- The number of players on the offense is twice the number of players on the defense, so it is \\( 2D \\).\n- The number of players on the special teams is half the number of players on the defense, so it is \\( \\frac{D}{2} \\).\n\nThe total number of players on the team is the sum of the players on the offense, defense, and special teams:\n\\[ 2D + D + \\frac{D}{2} = 105 \\]\n\nTo solve for \\( D \\), we first combine the terms on the left-hand side. To do this, we need a common denominator for the fractions. The common denominator for 2 and 1 is 2:\n\\[ 2D + D + \\frac{D}{2} = 105 \\]\n\\[ 2D + D + \\frac{D}{2} = 105 \\]\n\\[ \\frac{4D}{2} + \\frac{2D}{2} + \\frac{D}{2} = 105 \\]\n\\[ \\frac{4D + 2D + D}{2} = 105 \\]\n\\[ \\frac{7D}{2} = 105 \\]\n\nNext, we solve for \\( D \\) by multiplying both sides of the equation by 2 to eliminate the fraction:\n\\[ 7D = 210 \\]\n\nThen, divide both sides by 7:\n\\[ D = \\frac{210}{7} \\]\n\\[ D = 30 \\]\n\nSo, the number of players on the defense is \\( \\boxed{30} \\).",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.703287839889526,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

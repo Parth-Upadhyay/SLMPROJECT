@@ -1,0 +1,25 @@
+{
+  "sample_id": 378,
+  "dataset": "gsm8k",
+  "question": "Lindsay is doing the laundry, and thinks she has missed some socks. There are 50 socks that need washing. If she washes 10 pairs of socks and 15 loose socks, how many socks has Lindsay missed?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, let's clarify how many socks are washed when Lindsay washes 10 pairs of socks and 15 loose socks:\n- Each pair of socks has 2 socks. So, 10 pairs of socks will have 10 * 2 = 20 socks.\n- Adding the 15 loose socks: 20 + 15 = 35 socks washed.\n\nLindsay started with 50 socks that need washing. She washed 35 socks out of the 50.\n\nTo find out how many socks Lindsay has missed, we subtract the number of socks washed from the total number of socks:\n50 (total socks) - 35 (socks washed) = 15 socks missed.\n\nThe answer is \\boxed{15}. Lindsay has missed 15 socks.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.775594234466553,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

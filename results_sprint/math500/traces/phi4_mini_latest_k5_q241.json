@@ -1,0 +1,23 @@
+{
+  "sample_id": 241,
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$, we need to minimize the distance function $d(x)$, which is the distance from the origin to any point $(x, y)$ on the graph. This distance function is given by $d(x) = \\sqrt{x^2 + y^2}$.\n\nSubstituting $y=\\frac{1}{2}x^2-9$ into the distance function, we get:\n\n\\[ d(x) = \\sqrt{x^2 + \\left(\\frac{1}{2}x^2-9\\right)^2} \\]\n\nTo minimize $d(x)$, we can minimize $d(x)^2$ since the square root function is strictly increasing, and minimizing the square of the distance will also minimize the distance itself.\n\nSo we have:\n\n\\[ d(x)^2 = x^2 + \\left(\\frac{1}{2}x^2-9\\right)^2 \\]\n\n\\[ d(x)^2 = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81 \\]\n\n\\[ d(x)^2 = \\frac{1}{4}x^4 - 8x^2 + 81 \\]\n\nTo find the minimum value of $d(x)^2$, we take the derivative with respect to $x$ and set it to zero:\n\n\\[ \\frac{d}{dx}\\left(\\frac{1}{4}x^4 - 8x^2 + 81\\right) = x^3 - 16x = 0 \\]\n\nSolving for $x$, we get:\n\n\\[ x(x^2 - 16) = 0 \\]\n\nSo, $x = 0$ or $x = \\pm4$.\n\nWe need to check which of these values gives us the smallest $d(x)^2$. Plugging $x = 0$ into $d(x)^2$, we get:\n\n\\[ d(0)^2 = \\frac{1}{4}(0)^4 - 8(0)^2 + 81 = 81 \\]\n\nPlugging $x = \\pm4$ into $d(x)^2$, we get:\n\n\\[ d(\\pm4)^2 = \\frac{1}{4}(4)^4 - 8(4)^2 + 81 = 64 - 128 + 81 = 17 \\]\n\nSince $17 < 81$, the minimum value of $d(x)^2$ occurs at $x = \\pm4$.\n\nTherefore, $a^2 = d(\\pm4)^2 = 17$.\n\nThe answer is \\boxed{17}.",
+  "ground_truth": "17",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "18",
+    "17",
+    "17",
+    "17",
+    "17"
+  ],
+  "latency_seconds": 168.86578631401062
+}

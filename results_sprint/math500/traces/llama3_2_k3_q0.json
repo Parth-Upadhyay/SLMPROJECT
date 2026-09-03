@@ -1,0 +1,27 @@
+{
+  "sample_id": 0,
+  "dataset": "math500",
+  "question": "Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\\theta),$ where $r > 0$ and $0 \\le \\theta < 2 \\pi.$",
+  "ground_truth": "\\left( 3, \\frac{\\pi}{2} \\right)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To convert the point $(0,3)$ from rectangular coordinates to polar coordinates, we need to find the radius $r$ and the angle $\\theta$.\n\nStep 1: The radius is given by $r = \\sqrt{x^2 + y^2}$, where $(x, y)$ are the rectangular coordinates of the point.\n\n$r = \\sqrt{0^2 + 3^2} = \\sqrt{9} = 3$\n\nStep 2: The angle $\\theta$ can be found using the inverse tangent function: $\\theta = \\tan^{-1} \\left(\\frac{y}{x}\\right)$.\n\nSince $x = 0$, we have $\\theta = \\tan^{-1} \\left(\\frac{3}{0}\\right) = \\frac{\\pi}{2}$.\n\nTherefore, the polar coordinates of the point $(0,3)$ are $\\left(3,\\frac{\\pi}{2}\\right)$.\n\nThe answer is \\boxed{$\\left(3,\\frac{\\pi}{2}\\right)$}.",
+  "boxed_answers": [
+    "$\\left(3,\\frac{\\pi}{2}\\right)$",
+    "(3, 1.24905)",
+    "\\left(3, \\frac{\\pi}{2}\\right)"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 28.97396969795227,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "$\\left(3,\\frac{\\pi}{2}\\right)$",
+    "predicted_normalized": "$\\left(3,\\frac{\\pi}{2}\\right)$",
+    "gt_normalized": "\\left( 3, \\frac{\\pi}{2} \\right)"
+  },
+  "error": null
+}

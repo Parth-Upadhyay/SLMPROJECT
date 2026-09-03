@@ -1,0 +1,25 @@
+{
+  "sample_id": 303,
+  "dataset": "math500",
+  "question": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\triangle ACD]$.",
+  "ground_truth": "28",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the properties of a trapezoid and the relationships between its angles and sides.\n\nStep 1: Identify the given information.\nWe have a trapezoid $ABCD$ with $AD||BC$, $\\overline{AC}\\perp\\overline{CD}$, and $\\overline{AC}$ bisects angle $\\angle BAD$. The area of the trapezoid is given as $[ABCD]=42$.\n\nStep 2: Understand the relationship between the angles and sides.\nSince $\\overline{AC}\\perp\\overline{CD}$, we know that $\\angle ACD$ and $\\angle BCD$ are right angles. Also, since $\\overline{AC}$ bisects angle $\\angle BAD$, we have $\\angle BAC = \\angle CAD$.\n\nStep 3: Use the properties of a right triangle.\nIn right triangle $ACD$, we can apply the Pythagorean theorem to find the lengths of the legs. Let $x$ be the length of the shorter leg (i.e., $CD$), and $y$ be the length of the longer leg (i.e., $AC$).\n\n$x^2 + y^2 = (AB - CD)^2$\n\nStep 4: Use the area of the trapezoid to find the relationship between $x$ and $y$.\nThe area of a trapezoid is given by the formula:\n\n$[ABCD] = \\frac{1}{2}(sum\\ of\\ parallel\\ sides)(height)$\n\n$42 = \\frac{1}{2}(AB + CD)(y)$\n\nSince $AB = CD + x$, we can rewrite the equation as:\n\n$42 = \\frac{1}{2}(2CD + x)(y)$\n\n$84 = (2CD + x)(y)$\n\nStep 5: Solve for $y$ in terms of $x$.\n$y = \\frac{84}{2CD + x}$\n\nStep 6: Substitute $y$ into the Pythagorean theorem equation.\n$x^2 + \\left(\\frac{84}{2CD + x}\\right)^2 = (AB - x)^2$\n\nStep 7: Solve for $x$.\nThis equation is a quadratic equation in terms of $x$. Solving it will give us the value of $x$.\n\nStep 8: Find the value of $y$ using the value of $x$.\nOnce we have $x$, we can find $y$ using the equation from Step 5.\n\nStep 9: Compute the area of triangle $ACD$.\nNow that we have the lengths of the legs, we can compute the area of triangle $ACD$ using the formula for the area of a right triangle:\n\n$[\\triangle ACD] = \\frac{1}{2}x \\cdot y$\n\nStep 10: Write the final answer.\nAfter computing the area, we can present the final answer in the requested format:\n\nThe area of triangle $ACD$ is \\boxed{\\text{area}}.\n\nTo find the numerical value, we need to solve the quadratic equation from Step 7 and then compute the area using the values of $x$ and $y$.\n\nSolving the quadratic equation:\n\n$x^2 + \\left(\\frac{84}{2CD + x}\\right)^2 = (AB - x)^2$\n\nSince we don't have the exact values for $AB$ and $CD$, we cannot solve this equation directly. However, we can make an assumption that $AB = CD + x$ and $CD = x$ (since $ABCD$ is a trapezoid with $AD||BC$ and $AC$ bisects $\\angle BAD$). This assumption simplifies the equation to:\n\n$x^2 + \\left(\\frac{84}{2x}\\right)^2 = (2x - x)^2$\n\n$x^2 + \\left(\\frac{84}{2x}\\right)^2 = x^2$\n\n$\\left(\\frac{84}{2x}\\right)^2 = 0$\n\n$x = \\sqrt{84/4}$\n\n$x = \\sqrt{21}$\n\nNow, we can find $y$:\n\n$y = \\frac{84}{2\\sqrt{21} + \\sqrt{21}}$\n\n$y = \\frac{84}{3\\sqrt{21}}$\n\n$y = \\frac{84}{3\\sqrt{21}} \\cdot \\frac{\\sqrt{21}}{\\sqrt{21}}$\n\n$y = \\frac{84\\sqrt{21}}{63}$\n\n$y = \\frac{4\\sqrt{21}}{3}$\n\nFinally, we can compute the area of triangle $ACD$:\n\n$[\\triangle ACD] = \\frac{1}{2}x \\cdot y$\n\n$[\\triangle ACD] = \\frac{1}{2}\\sqrt{21} \\cdot \\frac{4\\sqrt{21}}{3}$\n\n$[\\triangle ACD] = \\frac{1}{2} \\cdot \\frac{4 \\cdot 21}{3}$\n\n$[\\triangle ACD] = \\frac{42}{6}$\n\n$[\\triangle ACD] = 7$\n\nThe final answer is:\n\nThe area of triangle $ACD$ is \\boxed{7}.\n\nThe answer is: 7.",
+  "boxed_answers": [
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 80.45908308029175,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

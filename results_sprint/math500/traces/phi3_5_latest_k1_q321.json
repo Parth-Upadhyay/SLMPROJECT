@@ -1,0 +1,25 @@
+{
+  "sample_id": 321,
+  "dataset": "math500",
+  "question": "A robot moving forward at a constant speed takes 2.5 hours to travel 1 kilometer. Moving forward at this same constant speed, it takes the robot 90 seconds to travel the length of a particular hallway. How many meters long is the hallway?",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: First, we need to determine the robot's speed in meters per second.\n\nStep 1: Convert the robot's speed from kilometers per hour to meters per second.\nWe know that 1 kilometer = 1000 meters and 1 hour = 3600 seconds.\nSo, the robot's speed is (1000 meters / 3600 seconds) = 0.27778 meters/second.\n\nStep 2: Calculate the length of the hallway using the robot's speed and the time it takes to travel the hallway.\nThe robot takes 90 seconds to travel the hallway, so the length of the hallway is (0.27778 meters/second * 90 seconds) = 25 meters.\n\nThe answer is \\boxed{25}.\n\n\n",
+  "boxed_answers": [
+    "25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.296168327331543,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "25",
+    "predicted_normalized": "25",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

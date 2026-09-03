@@ -1,0 +1,29 @@
+{
+  "sample_id": 213,
+  "dataset": "math500",
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we first need to understand the Fibonacci sequence. The Fibonacci sequence starts with $F_0 = 0$, $F_1 = 1$ and each subsequent term is the sum of the previous two. So, we have:\n\n$F_2 = F_1 + F_0 = 1 + 0 = 1$\n$F_3 = F_2 + F_1 = 1 + 1 = 2$\n$F_4 = F_3 + F_2 = 2 + 1 = 3$\n$F_5 = F_4 + F_3 = 3 + 2 = 5$\nand so on.\n\nNow, let's write the series given:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}\\]\n\nSubstituting the Fibonacci sequence values into the series, we get:\n\n\\[= \\frac{F_2}{F_1 F_3} + \\frac{F_3}{F_2 F_4} + \\frac{F_4}{F_3 F_5} + \\ldots\\]\n\\[= \\frac{1}{1 \\cdot 2} + \\frac{2}{1 \\cdot 3} + \\frac{3}{2 \\cdot 5} + \\ldots\\]\n\nIf we look closely, we can simplify each term:\n\n\\[= \\frac{1}{2} + \\frac{2}{3} + \\frac{3}{10} + \\ldots\\]\n\nThis series is a type of telescoping series, where terms cancel out when we add them up. To illustrate, we'll write out the first few terms:\n\n\\[= \\left(\\frac{1}{2} - \\frac{1}{3}\\right) + \\left(\\frac{2}{3} - \\frac{2}{5}\\right) + \\left(\\frac{3}{10} - \\frac{3}{8}\\right) + \\ldots\\]\n\nWe see that the negative part of each term is the positive part of the next term, except for the first term. Therefore, all terms cancel out except the first one, leaving us with:\n\n\\[\\boxed{\\frac{1}{2}}\\]\n\nSo, the sum of the series is \\boxed{\\frac{1}{2}}.\n\nThe answer is: \\frac{1}{2}\nWait, let me double check this.\nUpon revisiting the problem, I realize that my initial analysis of the telescoping series was incorrect. The Fibonacci sequence provided does not form a telescoping series in the way I initially described. Let's approach this problem correctly.\n\nWe have the series:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}}\\]\n\nLet's express the terms of the series using the properties of Fibonacci numbers:\n\n\\[F_{n + 1} = F_n + F_{n - 1}\\]\n\\[F_{n + 2} = F_{n + 1} + F_n = (F_n + F_{n - 1}) + F_n = 2F_n + F_{n - 1}\\]\n\nNow, substitute these into the series:\n\n\\[\\sum_{n = 1}^\\infty \\frac{F_n + F_{n - 1}}{F_n (2F_n + F_{n - 1})}\\]\n\nSimplify the terms:\n\n\\[\\sum_{n = 1}^\\infty \\frac{1}{F_n} + \\frac{1}{F_{n - 1}F_n}\\]\n\nNotice that each term in the series is a partial fraction of the form:\n\n\\[\\frac{1}{F_n(F_{n-1}+F_n)}\\]\n\nThis does not immediately suggest a telescoping pattern as I initially thought. Let's try to find a different approach.\n\nWe can rewrite the series by partial fraction decomposition:\n\n\\[\\sum_{n = 1}^\\infty \\left(\\frac{1}{F_n(F_{n-1}+F_n)} - \\frac{1}{F_{n-1}(F_n+F_{n-1})}\\right)\\]\n\nNow, let's simplify the individual terms:\n\n\\[\\frac{1}{F_n(F_{n-1}+F_n)} = \\frac{1}{F_n(1+\\frac{F_{n-1}}{F_n})} = \\frac{1}{1+\\frac{F_{n-1}}{F_n}}\\]",
+  "boxed_answers": [
+    "\\frac{1}{2}",
+    "\\text{undefined}",
+    "1",
+    "\\frac{1}{3}",
+    "None"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 256.19886445999146,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{2}",
+    "predicted_normalized": "\\frac{1}{2}",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

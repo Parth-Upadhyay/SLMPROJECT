@@ -1,0 +1,25 @@
+{
+  "sample_id": 231,
+  "dataset": "math500",
+  "question": "The average of Amy's, Ben's, and Chris's ages is 6. Four years ago,  Chris was the same age as Amy is now. In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. How many years old is Chris now?",
+  "ground_truth": "10",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Let's denote Amy's age as A, Ben's age as B, and Chris's age as C.\n\nWe know that the average of their ages is 6, so:\n\n(A + B + C) / 3 = 6\n\nThis simplifies to:\n\nA + B + C = 18 ---- (Equation 1)\n\nStep 2: Four years ago, Chris was the same age as Amy is now. This means:\n\nC - 4 = A\n\nThis simplifies to:\n\nC = A + 4 ---- (Equation 2)\n\nStep 3: In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. This means:\n\nB + 4 = $\\frac{3}{5}$ * (A + 4)\n\nThis simplifies to:\n\n5B + 20 = 3A + 12\n\nOr:\n\n5B - 3A = -8 ---- (Equation 3)\n\nStep 4: Now we have three equations (Equation 1, Equation 2, and Equation 3) with three variables (A, B, and C). We can solve this system of equations to find the values of A, B, and C.\n\nSubstitute Equation 2 into Equation 1:\n\nA + B + (A + 4) = 18\n\nThis simplifies to:\n\n2A + B = 14\n\nOr:\n\nB = 14 - 2A ---- (Equation 4)\n\nSubstitute Equation 4 into Equation 3:\n\n5(14 - 2A) - 3A = -8\n\nThis simplifies to:\n\n70 - 10A - 3A = -8\n\nOr:\n\n13A = 78\n\nSo:\n\nA = 6\n\nStep 5: Substitute A = 6 into Equation 2 to find C:\n\nC = 6 + 4\n\nSo:\n\nC = 10\n\nThe answer is \\boxed{10}.\n\nChris is currently 10 years old.\n\n\n",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 31.79115867614746,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "10",
+    "predicted_normalized": "10",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

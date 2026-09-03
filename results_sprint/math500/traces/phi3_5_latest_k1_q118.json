@@ -1,0 +1,25 @@
+{
+  "sample_id": 118,
+  "dataset": "math500",
+  "question": "Find the number of ordered pairs $(a,b)$ of integers such that $|a + bi| \\le 5.$",
+  "ground_truth": "81",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the number of ordered pairs $(a,b)$ of integers such that the absolute value of the complex number $a + bi$ is less than or equal to 5.\n\nThe absolute value of a complex number $a + bi$ is given by $\\sqrt{a^2 + b^2}$. So, we need to find the integer solutions to the inequality:\n\n$\\sqrt{a^2 + b^2} \\le 5$\n\nSquaring both sides, we get:\n\n$a^2 + b^2 \\le 25$\n\nThis inequality represents a circle centered at the origin with radius 5 in the complex plane. We need to find the integer solutions within or on the boundary of this circle.\n\nWe can start by finding the integer points on the circle:\n\n1. $(5,0)$\n2. $(0,5)$\n3. $(-5,0)$\n4. $(0,-5)$\n\nNow, we need to find the integer points inside the circle. We can do this by checking the points in the four quadrants:\n\nQuadrant I (positive $a$ and $b$):\n\n1. $(4,3)$\n2. $(3,4)$\n3. $(0,0)$\n\nQuadrant II (negative $a$ and positive $b$):\n\n1. $(-4,3)$\n2. $(-3,4)$\n3. $(0,0)$\n\nQuadrant III (negative $a$ and $b$):\n\n1. $(-4,-3)$\n2. $(-3,-4)$\n3. $(0,0)$\n\nQuadrant IV (positive $a$ and negative $b$):\n\n1. $(4,-3)$\n2. $(3,-4)$\n3. $(0,0)$\n\nNow, we count the total number of integer points:\n\n1. On the circle: 5 points\n2. Inside the circle: 8 points\n\nAdding these together, we get a total of $5 + 8 = 13$ ordered pairs $(a,b)$.\n\nThe answer is \\boxed{13}.\n\nThe answer is: 13",
+  "boxed_answers": [
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 35.19278049468994,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "13",
+    "predicted_normalized": "13",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

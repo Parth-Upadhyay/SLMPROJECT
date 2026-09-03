@@ -1,0 +1,25 @@
+{
+  "sample_id": 279,
+  "dataset": "gsm8k",
+  "question": "Ruby is 6 times older than Sam. In 9 years, Ruby will be 3 times as old as Sam. How old is Sam now?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote Sam's current age by \\( x \\). According to the problem:\n\n1. Ruby is 6 times older than Sam.\n   Therefore, Ruby's current age = \\( 6x \\).\n\n2. In 9 years, Ruby will be 3 times as old as Sam.\n   Therefore, Ruby's age in 9 years = \\( 6x + 9 \\).\n   Sam's age in 9 years = \\( x + 9 \\).\n\nAccording to the problem, in 9 years, Ruby's age will be 3 times Sam's age:\n\\[ 6x + 9 = 3(x + 9) \\]\n\nLet's solve this equation step by step:\n\nStep 1: Distribute the 3 on the right-hand side:\n\\[ 6x + 9 = 3x + 27 \\]\n\nStep 2: Subtract \\( 3x \\) from both sides to isolate the terms involving \\( x \\):\n\\[ 6x - 3x + 9 = 27 \\]\n\\[ 3x + 9 = 27 \\]\n\nStep 3: Subtract 9 from both sides to further isolate the term involving \\( x \\):\n\\[ 3x = 27 - 9 \\]\n\\[ 3x = 18 \\]\n\nStep 4: Divide both sides by 3 to solve for \\( x \\):\n\\[ x = \\frac{18}{3} \\]\n\\[ x = 6 \\]\n\nSo, Sam is currently \\( \\boxed{6} \\) years old.",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.528557300567627,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

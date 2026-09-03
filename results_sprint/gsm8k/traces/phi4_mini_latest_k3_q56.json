@@ -1,0 +1,25 @@
+{
+  "sample_id": 56,
+  "dataset": "gsm8k",
+  "question": "Peter plans to go to the movies this week. He always gets a ticket for $7 and popcorn for $7. If he has 42 dollars for the week, how many times can he go to the movies?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost per movie outing for Peter and then determine how many times he can go to the movies with his budget.\n\nFirst, let's calculate the total cost for one movie outing:\n- Cost of one ticket: $7\n- Cost of one popcorn: $7\n- Total cost per outing: $7 (ticket) + $7 (popcorn) = $14\n\nNow we need to determine how many times Peter can go to the movies with his $42 budget:\n- Budget: $42\n- Cost per outing: $14\n\nWe divide Peter's budget by the cost per outing to find the number of times he can go to the movies:\n- Number of outings: 42 / 14 = 3\n\nThe answer is \\boxed{3}. Peter can go to the movies 3 times this week.",
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.037363290786743,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 147,
+  "dataset": "gsm8k",
+  "question": "Debra is monitoring a beehive to see how many bees come and go in a day. She sees 30 bees leave the hive in the first 6 hours, and then she sees 1/2 that many bees return in the next 6 hours. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours. Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours. How many bees did Debra see return to the hive in the last 6 hours of the day?",
+  "ground_truth": "75",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step.\n\n1. Number of bees that left in the first 6 hours:\n   \\[ 30 \\text{ bees} \\]\n\n2. Number of bees that returned in the next 6 hours:\n   \\[ \\frac{1}{2} \\times 30 = 15 \\text{ bees} \\]\n\n3. Number of bees that left in the final 6 hours:\n   \\[ 2 \\times 30 = 60 \\text{ bees} \\]\n\n4. Total number of bees that left before the final 6 hours:\n   \\[ 30 + 60 = 90 \\text{ bees} \\]\n\n5. Total number of bees that returned before the final 6 hours:\n   \\[ 15 \\text{ bees} \\]\n\n6. Number of bees that left in the final 6 hours but hadn't returned before:\n   \\[ 60 - 15 = 45 \\text{ bees} \\]\n\n7. Every bee that left but didn't return before now returns in the final 6 hours:\n   \\[ 45 \\text{ bees} \\]\n\nThus, the total number of bees that returned to the hive in the last 6 hours is:\n\\[ \\boxed{45} \\]\nWait, let me double check this.Let's carefully go through the steps once more to ensure accuracy.\n\n1. Number of bees that left in the first 6 hours:\n   \\[ 30 \\text{ bees} \\]\n\n2. Number of bees that returned in the next 6 hours:\n   \\[ \\frac{1}{2} \\times 30 = 15 \\text{ bees} \\]\n\n3. Number of bees that left in the final 6 hours:\n   \\[ 2 \\times 30 = 60 \\text{ bees} \\]\n\n4. Total number of bees that left before the final 6 hours:\n   \\[ 30 + 60 = 90 \\text{ bees} \\]\n\n5. Total number of bees that returned before the final 6 hours:\n   \\[ 15 \\text{ bees} \\]\n\n6. Number of bees that left in the final 6 hours but hadn't returned before:\n   \\[ 60 - 15 = 45 \\text{ bees} \\]\n\n7. Every bee that left but didn't return before now returns in the final 6 hours:\n   \\[ 45 \\text{ bees} \\]\n\nThus, the total number of bees that returned to the hive in the last 6 hours is:\n\\[ \\boxed{45} \\]\n\nUpon double-checking the solution, it seems to be correct. The total number of bees Debra saw return to the hive in the last 6 hours is indeed \\(\\boxed{45}\\).",
+  "boxed_answers": [
+    "45",
+    "30",
+    "15"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 65.0010871887207,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "75"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 134,
+  "dataset": "math500",
+  "question": "Let $F_1 = (10,2)$ and $F_ 2= (-16,2).$  Then the set of points $P$ such that\n\\[|PF_1 - PF_2| = 24\\]form a hyperbola.  The equation of this hyperbola can be written as\n\\[\\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1.\\]Find $h + k + a + b.$",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\n\nWait, let me double check this.To solve this problem, we need to find the equation of the hyperbola and then calculate the sum of its parameters.\n\nThe given condition is $|PF_1 - PF_2| = 24$, which represents a hyperbola with foci at $F_1 = (10,2)$ and $F_2 = (-16,2)$. The center of the hyperbola is the midpoint of the line segment joining the two foci.\n\nStep 1: Calculate the midpoint of the line segment joining $F_1$ and $F_2$:\n$$(10 + (-16))/2 = -3, (2 + 2)/2 = 2$$\n\nThe center of the hyperbola is $(-3,2)$.\n\nStep 2: Calculate the distance between the two foci:\n$$\nd = \\sqrt{(10+16)^2+(2-2)^2}\n= \\sqrt{(26)^2}\n= 26\n$$\nThe value of $2a$ is equal to the given difference $|PF_1 - PF_2| = 24$. So, $2a = 24$ and $a = 12$.\n\nStep 3: Calculate the value of $c$:\n$$\nc = \\frac{d}{2} = \\frac{26}{2} = 13\n$$\nStep 4: Calculate the value of $b$:\n$$\nb^2 = c^2 - a^2 = 13^2 - 12^2 = 169 - 144 = 25\n$$\n$$\nb = \\sqrt{25} = 5\n$$\n\nWe now have the values for $h$, $k$, $a$, and $b$:\n$h = -3$\n$k = 2$\n$a = 12$\n$b = 5$\n\nThe final answer is: $\\boxed{-3+2+12+5 = 16}$",
+  "boxed_answers": [
+    "---",
+    "16",
+    "240.33"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 106.56188344955444,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-3+2+12+5 = 16",
+    "predicted_normalized": "-3+2+12+5 = 16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

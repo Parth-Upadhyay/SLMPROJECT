@@ -1,0 +1,21 @@
+{
+  "sample_id": 267,
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to find the sum of the measures of angles \\( \\angle J \\) and \\( \\angle H \\) in the given circle \\( J \\) with tangents \\( HO \\) and \\( HN \\).\n\n1. We know that \\( HO \\) and \\( HN \\) are tangents to the circle at points \\( O \\) and \\( N \\) respectively.\n2. Tangents to a circle are perpendicular to the radius at the point of tangency. Therefore, \\( JO \\) and \\( HN \\) are perpendicular to \\( HO \\) and \\( HN \\) respectively.\n\nLet's denote the measure of the arc \\( ON \\) by \\( m(\\overset{\\frown}{ON}) \\). Since \\( JO \\) and \\( HN \\) are radii of the circle and meet \\( HO \\) and \\( HN \\) perpendicularly, we know the following:\n- \\( \\angle JON = 90^\\circ \\) (as \\( JO \\) is perpendicular to the tangent at \\( O \\)).\n- \\( \\angle HNO = 90^\\circ \\) (as \\( HN \\) is perpendicular to the tangent at \\( N \\)).\n\n3. The circle \\( J \\) has a total angle around its center which sums up to \\( 360^\\circ \\). If we consider the arc \\( \\overset{\\frown}{JON} \\), this arc can be split into two parts: \\( \\overset{\\frown}{JO} \\) and \\( \\overset{\\frown}{ON} \\).\n\n4. Since \\( \\angle JON = 90^\\circ \\), the remaining arc \\( \\overset{\\frown}{ON} \\) spans the circle's circumference minus \\( 90^\\circ \\).\n\n5. In a circle, the measure of an arc and its corresponding central angle are related. For arc \\( \\overset{\\frown}{ON} \\), its central angle \\( m(\\overset{\\frown}{ON}) \\) is also \\( 90^\\circ \\) (as it complements \\( 90^\\circ \\) from the center \\( J \\)).\n\n6. Now, let's find the measures of angles \\( \\angle J \\) and \\( \\angle H \\):\n- \\( \\angle J \\) is the angle formed at the center \\( J \\) between radii \\( JO \\) and \\( HN \\). This angle measures \\( 90^\\circ \\) (as the two radii are perpendicular to the tangents).\n- \\( \\angle H \\) is the angle formed at the center \\( J \\) between radii \\( HO \\) and \\( HN \\). This angle also measures \\( 90^\\circ \\) (as the two radii are perpendicular to the tangents).\n\n7. Therefore, the sum of \\( m(\\angle J) \\) and \\( m(\\angle H) \\) is:\n\\[ m(\\angle J) + m(\\angle H) = 90^\\circ + 90^\\circ = 180^\\circ \\]\n\nThe final answer is:\n\\[\n\\boxed{180^\\circ}\n\\]",
+  "ground_truth": "180^\\circ",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "180^\\circ",
+    "360",
+    "180^\\circ"
+  ],
+  "latency_seconds": 89.52674269676208
+}

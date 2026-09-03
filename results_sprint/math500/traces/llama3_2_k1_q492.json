@@ -1,0 +1,25 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the equation of the line that contains the set of vectors $\\mathbf{v}$ such that $\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$.\n\nThe projection of a vector $\\mathbf{v}$ onto a vector $\\mathbf{u}$ is given by:\n\n$$\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\|\\mathbf{u}\\|^2} \\mathbf{u}$$\n\nIn this case, we have:\n\n$$\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}{\\left\\|\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\right\\|^2} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$$\n\nSince $\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$, we have:\n\n$$\\frac{\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}{\\left\\|\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\right\\|^2} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$$\n\nThis implies that:\n\n$$\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0$$\n\nLet $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$. Then we have:\n\n$$\\begin{pmatrix} x \\\\ y \\end{pmatrix} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0$$\n\nThis gives us the equation:\n\n$$2x + y = 0$$\n\nTherefore, the equation of the line that contains the set of vectors $\\mathbf{v}$ is:\n\n$$y = -2x$$\n\nThe answer is \\boxed{y = -2x}",
+  "boxed_answers": [
+    "y = -2x"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.27410364151001,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

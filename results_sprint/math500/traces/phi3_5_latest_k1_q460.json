@@ -1,0 +1,25 @@
+{
+  "sample_id": 460,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. Find the measure of $\\angle STR$ in degrees.\n\n[asy]\npair P,Q,R,SS,T;\nQ = (0,0);\nR = (1,0);\nP = (1.1,0.5);\nSS = 0.6*P;\nT = R + 0.6*(P-R);\ndraw(T--SS--P--R--Q--SS);\nlabel(\"$P$\",P,N);\nlabel(\"$S$\",SS,NW);\nlabel(\"$Q$\",Q,S);\nlabel(\"$R$\",R,S);\nlabel(\"$T$\",T,ENE);\n[/asy]",
+  "ground_truth": "75^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the given information.\nWe have a pair of parallel lines, $\\overline{ST}\\parallel\\overline{QR}$, and two angles, $\\angle P= 40^\\circ$ and $\\angle Q =35^\\circ$.\n\nStep 2: Use the properties of parallel lines and transversal lines.\nSince $\\overline{ST}\\parallel\\overline{QR}$ and $\\overline{PT}$ is a transversal, $\\angle P$ and $\\angle STR$ are corresponding angles.\n\nStep 3: Set up the equation.\nSince corresponding angles are equal, we have $\\angle P = \\angle STR$.\n\nStep 4: Substitute the given value of $\\angle P$.\n$\\angle STR = 40^\\circ$\n\nThe answer is \\boxed{40}\n\nThe answer is: 40",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.289268255233765,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "40",
+    "predicted_normalized": "40",
+    "gt_normalized": "75"
+  },
+  "error": null
+}

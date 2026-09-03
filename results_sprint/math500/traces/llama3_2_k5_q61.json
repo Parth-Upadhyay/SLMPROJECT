@@ -1,0 +1,29 @@
+{
+  "sample_id": 61,
+  "dataset": "math500",
+  "question": "For some real numbers $a$ and $b$, the equation \\[\n8x^3 + 4ax^2 + 2bx + a = 0\n\\]has three distinct positive roots. If the sum of the base-2 logarithms of the roots is 5, what is the value of $a$?",
+  "ground_truth": "-256",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given that the equation \\[\n8x^3 + 4ax^2 + 2bx + a = 0\n\\]has three distinct positive roots and that the sum of the base-2 logarithms of the roots is 5.\n\nStep 1: The sum of the base-2 logarithms of the roots is 5. This means that \\log_2(x_1) + \\log_2(x_2) + \\log_2(x_3) = 5, where $x_1$, $x_2$, and $x_3$ are the roots of the equation.\n\nStep 2: Using the logarithm property \\log_b(m) + \\log_b(n) = \\log_b(mn), we can rewrite the equation as \\log_2(x_1 \\cdot x_2 \\cdot x_3) = 5.\n\nStep 3: Now, we can solve for $x_1 \\cdot x_2 \\cdot x_3$ by rewriting the equation in exponential form: $x_1 \\cdot x_2 \\cdot x_3 = 2^5 = 32$.\n\nStep 4: We also know that the product of the roots is equal to \\frac{-a}{8} by Vieta's formulas. Therefore, we can set up the equation $x_1 \\cdot x_2 \\cdot x_3 = \\frac{-a}{8}$.\n\nStep 5: Equating the two expressions for the product of the roots, we get $\\frac{-a}{8} = 32$. We can now solve for $a$: $-a = 8 \\cdot 32 = 256$, so $a = -256$.\n\nThe answer is \\boxed{-256}.",
+  "boxed_answers": [
+    "256",
+    "-256",
+    "-256",
+    "-256",
+    "-256"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 54.900688886642456,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-256",
+    "predicted_normalized": "-256",
+    "gt_normalized": "-256"
+  },
+  "error": null
+}

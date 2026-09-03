@@ -1,0 +1,25 @@
+{
+  "sample_id": 58,
+  "dataset": "gsm8k",
+  "question": "Stephen placed an online order for groceries.  His final bill came to $40.00.  Because this was through a delivery vendor, they tacked on a 25% fee to his final total and charged him $3.00 in delivery fees.  Stephen also added a $4.00 tip.  After the extra fees, what was the final price of Stephen's groceries?",
+  "ground_truth": "57",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the final price of Stephen's groceries, we need to consider the original bill, the delivery fee, the tip, and the percentage fee added by the delivery vendor.\n\nLet's break it down step by step:\n\n1. Stephen's original bill for groceries: $40.00\n2. Delivery fee: $3.00\n3. Tip: $4.00\n4. Percentage fee (25% of the original bill): 25% of $40.00 = 0.25 * $40.00 = $10.00\n\nNow, let's add all these costs together to find the final price:\n\nFinal price = Original bill + Delivery fee + Tip + Percentage fee\nFinal price = $40.00 + $3.00 + $4.00 + $10.00\nFinal price = $57.00\n\nThe final price of Stephen's groceries, after including the delivery fee, tip, and percentage fee, is \\boxed{57.00}.",
+  "boxed_answers": [
+    "57.00",
+    "57.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.7887282371521,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "57.00",
+    "ground_truth_clean": "57"
+  },
+  "error": null
+}

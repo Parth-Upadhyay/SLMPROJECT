@@ -1,0 +1,25 @@
+{
+  "sample_id": 271,
+  "dataset": "math500",
+  "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+  "ground_truth": "333",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the modular multiplicative inverse of $997$ modulo $1000$, we need to find a number $x$ such that:\n\n$997 \\cdot x \\equiv 1 \\pmod{1000}$\n\nThis is a problem of finding a number $x$ that when multiplied by $997$ gives a result that is $1$ more than a multiple of $1000$.\n\nWe can solve this problem using the Extended Euclidean Algorithm, which finds the greatest common divisor (GCD) of two numbers and also finds the coefficients (including the modular multiplicative inverse) that satisfy B\u00e9zout's identity:\n\n$ax + by = \\gcd(a, b)$\n\nHere, $a = 997$ and $b = 1000$.\n\nThe Extended Euclidean Algorithm will give us the coefficients $x$ and $y$ such that:\n\n$997x + 1000y = \\gcd(997, 1000)$\n\nSince $997$ and $1000$ are coprime (their GCD is $1$), we can find $x$ and $y$ such that:\n\n$997x + 1000y = 1$\n\nThe value of $x$ (or $-x$ if $x$ is negative) will be the modular multiplicative inverse of $997$ modulo $1000$.\n\nLet's calculate:\n\n1. $1000 = 0*997 + 1000*0$\n2. $997 = 0*1000 + 997*1$\n3. $1000 = 1*997 + 1$\n4. $997 = 997*1 + 0*1$\n\nNow, we can start the Extended Euclidean Algorithm:\n\n1. $1 = 1000 - 997$\n2. $1 = 1000(1) - 997(1)$\n\nSo, $x = -1$. However, we want a positive number between $0$ and $999$. We can add $1000$ to $-1$ to get a positive number in the desired range:\n\n$x = -1 + 1000 = 999$\n\nSo, the modular multiplicative inverse of $997$ modulo $1000$ is $999$.\n\nThe answer is \\boxed{999}.\n\nNote: The algorithm could be more complex and involve several steps, but the basic idea is to find a number that when multiplied by $997$ gives a result that is $1$ more than a multiple of $1000$. The Extended Euclidean Algorithm is a systematic way to find such a number.\n\n",
+  "boxed_answers": [
+    "999"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 39.41555619239807,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "999",
+    "predicted_normalized": "999",
+    "gt_normalized": "333"
+  },
+  "error": null
+}

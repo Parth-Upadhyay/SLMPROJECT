@@ -1,0 +1,24 @@
+{
+  "sample_id": 428,
+  "dataset": "gsm8k",
+  "question": "A food caterer was told to prepare gourmet hot dogs for 36 guests. While most people would only eat one hotdog, he prepared enough for half of the guests to be able to have two hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. How many guests did not get a second hotdog?",
+  "ground_truth": "26",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. The caterer prepared enough gourmet hot dogs for 36 guests, with half of them getting two hotdogs each. This means:\n   - Half of 36 guests = 36 / 2 = 18 guests\n   - These 18 guests would each get 2 hotdogs, so they would consume 18 * 2 = 36 hotdogs.\n   - The remaining 18 guests would each get 1 hotdog, consuming 18 * 1 = 18 hotdogs.\n   - Total hotdogs prepared = 36 (for 18 guests) + 18 (for 18 guests) = 54 hotdogs.\n\n2. However, 40 guests showed up, and everyone wanted a second hotdog. This means:\n   - Each of the 40 guests wants 2 hotdogs.\n   - Total hotdogs needed = 40 * 2 = 80 hotdogs.\n\n3. The caterer only prepared 54 hotdogs, but 80 hotdogs are needed. Therefore, the number of guests who did not get a second hotdog can be calculated as follows:\n   - Total guests who wanted a second hotdog = 40\n   - Total hotdogs prepared = 54\n   - Hotdogs needed = 80\n   - Shortfall = 80 - 54 = 26 hotdogs needed but not available.\n\n4. Since each guest who wanted a second hotdog would need 2 hotdogs, the number of guests who did not get a second hotdog is:\n   - Number of guests who did not get a second hotdog = Shortfall / 2 = 26 / 2 = 13 guests.\n\nTherefore, the number of guests who did not get a second hotdog is \\boxed{13}.",
+  "boxed_answers": [
+    "13"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.989115476608276,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "13",
+    "ground_truth_clean": "26"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 120,
+  "dataset": "gsm8k",
+  "question": "Miguel uses 2 pads of paper a week for his drawing. If there are 30 sheets of paper on a pad of paper, how many sheets of paper does he use every month?",
+  "ground_truth": "240",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine the number of pads of paper Miguel uses per week.\n2. Calculate the total number of sheets of paper used per week.\n3. Convert the weekly usage to monthly usage (assuming 4 weeks in a month).\n\nStep 1: Miguel uses 2 pads of paper per week.\n\nStep 2: Each pad contains 30 sheets of paper. Therefore, the total number of sheets used per week is:\n\\[ 2 \\text{ pads/week} \\times 30 \\text{ sheets/pad} = 60 \\text{ sheets/week} \\]\n\nStep 3: Assuming there are 4 weeks in a month, the total number of sheets used per month is:\n\\[ 60 \\text{ sheets/week} \\times 4 \\text{ weeks/month} = 240 \\text{ sheets/month} \\]\n\nThe answer is \\boxed{240}.",
+  "boxed_answers": [
+    "240"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.801991701126099,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "240",
+    "ground_truth_clean": "240"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 243,
+  "dataset": "gsm8k",
+  "question": "Jason has a phone plan of 1000 minutes per month. Every day he has a 15-minute call with his boss, and he's had 300 extra minutes of call this month to other people. How many minutes does Jason have left if this month has 30 days?",
+  "ground_truth": "250",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Calculate the total minutes Jason spends calling his boss each month.\n   - Jason calls his boss for 15 minutes every day.\n   - There are 30 days in the month.\n   - Total minutes spent calling his boss = 15 minutes/day * 30 days = 450 minutes.\n\n2. Add the extra minutes Jason has used for calls to other people.\n   - Extra minutes used = 300 minutes.\n\n3. Calculate the total minutes Jason has used this month.\n   - Total minutes used = Minutes spent calling boss + Extra minutes used\n   - Total minutes used = 450 minutes + 300 minutes = 750 minutes.\n\n4. Subtract the total minutes used from Jason's monthly phone plan limit to find out how many minutes he has left.\n   - Monthly phone plan limit = 1000 minutes.\n   - Minutes left = Monthly phone plan limit - Total minutes used\n   - Minutes left = 1000 minutes - 750 minutes = 250 minutes.\n\nThe answer is \\boxed{250}.",
+  "boxed_answers": [
+    "250"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.430565118789673,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "250",
+    "ground_truth_clean": "250"
+  },
+  "error": null
+}

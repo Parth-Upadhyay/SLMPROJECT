@@ -1,0 +1,20 @@
+{
+  "sample_id": 323,
+  "question": "Four points, $A$, $B$, $C$, and $D$, are chosen randomly and independently on the circumference of a circle. What is the probability that segments $AB$ and $CD$ intersect?",
+  "predicted_answer": "To determine the probability that segments \\(AB\\) and \\(CD\\) intersect when points \\(A\\), \\(B\\), \\(C\\), and \\(D\\) are randomly chosen on the circumference of a circle, we'll follow these steps:\n\n1. **Understand the problem geometrically**: For two chords to intersect inside the circle, the endpoints of each chord must alternate. That is, if the points are arranged in the order \\(A\\), \\(B\\), \\(C\\), and \\(D\\) in either a clockwise or counterclockwise direction around the circle, then for \\(AB\\) and \\(CD\\) to intersect, the points must follow the sequence \\(A-C-B-D\\) or \\(A-D-C-B\\).\n\n2. **Count the total number of ways to order the points**: There are \\(4!\\) (4 factorial) ways to arrange four points around a circle. However, since the circle can be rotated in 4 different ways and it looks the same, we divide by 4 to account for these rotations, giving us \\(\\frac{4!}{4} = 6\\).\n\n3. **Count the favorable arrangements**: As noted above, the favorable arrangements are those where the points follow the sequence \\(A-C-B-D\\) or \\(A-D-C-B\\). These are 2 out of the 6 unique sequences.\n\n4. **Calculate the probability**: The probability \\(P\\) that segments \\(AB\\) and \\(CD\\) intersect is the number of favorable sequences divided by the total number of unique sequences.\n\n\\[\nP = \\frac{\\text{Number of favorable sequences}}{\\text{Total number of unique sequences}} = \\frac{2}{6} = \\frac{1}{3}\n\\]\n\nTherefore, the probability that segments \\(AB\\) and \\(CD\\) intersect when four points are chosen randomly on the circumference of a circle is:\n\n\\[\n\\boxed{\\frac{1}{3}}\n\\]",
+  "ground_truth": "\\frac{1}{3}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{1}{3}",
+    "\\frac{1}{3}"
+  ],
+  "latency_seconds": 49.352598428726196
+}

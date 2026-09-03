@@ -1,0 +1,25 @@
+{
+  "sample_id": 118,
+  "dataset": "gsm8k",
+  "question": "A customs officer at the main port of SeaSide clearances counted 2 containers of imported vehicles, each having 5 vehicles inside. The next day, more containers were brought in, and the total number of vehicles at the port became 30. Calculate the number of containers that were imported on the second day, assuming all the containers contain 5 vehicles.",
+  "ground_truth": "4",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step:\n\n1. Calculate the total number of vehicles in the 2 containers counted on the first day.\n2. Determine the total number of vehicles brought into the port on the second day.\n3. Calculate the number of additional vehicles brought on the second day.\n4. Determine how many containers these additional vehicles correspond to.\n\nStep 1: Number of vehicles in the first day containers.\nEach container has 5 vehicles, and there are 2 containers.\nSo, total vehicles on the first day = 2 containers * 5 vehicles/container = 10 vehicles.\n\nStep 2: Total number of vehicles brought into the port on the second day.\nThe total number of vehicles at the port became 30 on the second day.\nSince there were already 10 vehicles from the first day, the number of vehicles added on the second day is 30 - 10 = 20 vehicles.\n\nStep 3: Determine the number of containers needed for the additional vehicles on the second day.\nEach container contains 5 vehicles.\nSo, the number of containers needed for 20 additional vehicles = 20 vehicles / 5 vehicles/container = 4 containers.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.368295669555664,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "4",
+    "ground_truth_clean": "4"
+  },
+  "error": null
+}

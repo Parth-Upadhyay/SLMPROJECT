@@ -1,0 +1,25 @@
+{
+  "sample_id": 58,
+  "dataset": "math500",
+  "question": "Compute $99^2+99+1$ in your head.",
+  "ground_truth": "9901",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We can use the algebraic identity (a+b)^2 = a^2 + 2ab + b^2, where a=99 and b=1.\n\nStep 1: Square 99: 99^2 = 9801\nStep 2: Multiply 99 by 2: 2*99 = 198\nStep 3: Square 1: 1^2 = 1\nStep 4: Add the results: 9801 + 198 + 1 = 9999\n\nThe answer is \\boxed{9999}",
+  "boxed_answers": [
+    "9999"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.75065279006958,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9999",
+    "predicted_normalized": "9999",
+    "gt_normalized": "9901"
+  },
+  "error": null
+}

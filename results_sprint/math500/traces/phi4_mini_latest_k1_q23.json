@@ -1,0 +1,25 @@
+{
+  "sample_id": 23,
+  "dataset": "math500",
+  "question": "Find all values of $x$ that satisfy the equation $x = \\!\\sqrt{11-2x} + 4$.",
+  "ground_truth": "x=5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve the equation $x = \\!\\sqrt{11-2x} + 4$, we will follow these steps:\n\nStep 1: Isolate the square root term.\n$x - 4 = \\!\\sqrt{11-2x}$\n\nStep 2: Square both sides to eliminate the square root.\n$(x - 4)^2 = (11 - 2x)$\n\nStep 3: Expand the left side and simplify the equation.\n$x^2 - 8x + 16 = 11 - 2x$\n\nStep 4: Move all terms to one side to set the equation to zero.\n$x^2 - 6x + 5 = 0$\n\nStep 5: Factor the quadratic equation.\n$(x - 5)(x - 1) = 0$\n\nStep 6: Solve for $x$ by setting each factor equal to zero.\n$x - 5 = 0$ or $x - 1 = 0$\n\nStep 7: Find the values of $x$.\n$x = 5$ or $x = 1$\n\nStep 8: Check the solutions in the original equation to ensure they do not produce extraneous solutions.\n\nFor $x = 5$:\n$5 = \\!\\sqrt{11-2(5)} + 4$\n$5 = \\!\\sqrt{11-10} + 4$\n$5 = \\!\\sqrt{1} + 4$\n$5 = 1 + 4$\n$5 = 5$ (True)\n\nFor $x = 1$:\n$1 = \\!\\sqrt{11-2(1)} + 4$\n$1 = \\!\\sqrt{11-2} + 4$\n$1 = \\!\\sqrt{9} + 4$\n$1 = 3 + 4$\n$1 = 7$ (False)\n\nThe solution $x = 1$ does not satisfy the original equation, so it is an extraneous solution.\n\nThe final answer is $\\boxed{x = 5}$.\n\nNote: It is important to check for extraneous solutions when squaring both sides of an equation because this operation can introduce solutions that do not satisfy the original equation.",
+  "boxed_answers": [
+    "x = 5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.22342562675476,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "x = 5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

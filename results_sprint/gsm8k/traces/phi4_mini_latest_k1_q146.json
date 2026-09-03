@@ -1,0 +1,24 @@
+{
+  "sample_id": 146,
+  "dataset": "gsm8k",
+  "question": "Johnny is picking up the toys on the floor of his room.  He'd dumped a lego boxed set with 500 pieces on the floor, and another one that had 3 times more pieces than the 500 piece one, and another one that had 1/4 the number of pieces.  How many blocks does Johnny pick up if he picks up all the legos?",
+  "ground_truth": "2,125",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Johnny has a 500-piece Lego set.\n2. He has another Lego set that has 3 times more pieces than the 500-piece set.\n   - Number of pieces in this set = 3 * 500 = 1500 pieces.\n3. He also has another Lego set that has 1/4 the number of pieces as the 500-piece set.\n   - Number of pieces in this set = (1/4) * 500 = 125 pieces.\n\nNow, we need to find the total number of Lego pieces Johnny picks up by summing up the pieces from all three sets.\n\nTotal number of pieces = 500 (first set) + 1500 (second set) + 125 (third set)\n\nLet's calculate this step by step:\n\n500 + 1500 = 2000\n2000 + 125 = 2125\n\nSo, Johnny picks up a total of 2125 Lego pieces.\n\nThe final answer is \\boxed{2125}.",
+  "boxed_answers": [
+    "2125"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.1375150680542,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2125",
+    "ground_truth_clean": "2125"
+  },
+  "error": null
+}

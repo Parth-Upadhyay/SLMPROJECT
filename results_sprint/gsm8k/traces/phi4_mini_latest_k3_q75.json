@@ -1,0 +1,25 @@
+{
+  "sample_id": 75,
+  "dataset": "gsm8k",
+  "question": "Luke is spending time at the beach building sandcastles. He eventually notices that each level of a sandcastle will have half the square footage as the level below it. If he makes a 4 leveled sandcastle where the top level has a square footage of 16, what is the average square footage of a level?",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to find the square footage for each level of the sandcastle and then compute the average square footage of the levels.\n\nGiven:\n- The top level (level 1) has a square footage of 16.\n- Each level below has half the square footage of the level above it.\n\nFirst, let's determine the square footage for each level:\n\nLevel 1 (top level): 16 square feet\nLevel 2: \\( \\frac{16}{2} = 8 \\) square feet\nLevel 3: \\( \\frac{8}{2} = 4 \\) square feet\nLevel 4: \\( \\frac{4}{2} = 2 \\) square feet\n\nNow we have the square footage for each level:\n- Level 1: 16 square feet\n- Level 2: 8 square feet\n- Level 3: 4 square feet\n- Level 4: 2 square feet\n\nNext, we'll find the total square footage of all the levels combined:\n\\[ 16 + 8 + 4 + 2 = 30 \\text{ square feet} \\]\n\nTo find the average square footage of a level, we divide the total square footage by the number of levels:\n\\[ \\text{Average square footage} = \\frac{30}{4} = 7.5 \\text{ square feet} \\]\n\nThe answer is \\(\\boxed{7.5}\\) square feet.",
+  "boxed_answers": [
+    "7.5",
+    "7.5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.45271611213684,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7.5",
+    "ground_truth_clean": "60"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 228,
+  "dataset": "gsm8k",
+  "question": "Kalinda is working on a 360 piece puzzle with her mom. Kalinda can normally add 4 pieces per minute. Her mom can typically place half as many pieces per minute as Kalinda.  How many hours will it take them to complete this puzzle?",
+  "ground_truth": "1",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many hours it will take for Kalinda and her mom to complete the 360-piece puzzle together, we need to first determine how many pieces they can place per minute when working together.\n\nKalinda can place 4 pieces per minute.\nHer mom can place half as many pieces per minute as Kalinda, so her mom can place \\( \\frac{4}{2} = 2 \\) pieces per minute.\n\nTogether, Kalinda and her mom can place:\n\\[ 4 \\, \\text{pieces/min} + 2 \\, \\text{pieces/min} = 6 \\, \\text{pieces/min} \\]\n\nNext, we need to find out how many minutes it will take them to place all 360 pieces.\n\nTime in minutes required:\n\\[ \\frac{360 \\, \\text{pieces}}{6 \\, \\text{pieces/min}} = 60 \\, \\text{minutes} \\]\n\nFinally, convert the time from minutes to hours:\n\\[ \\frac{60 \\, \\text{minutes}}{60 \\, \\text{minutes/hour}} = 1 \\, \\text{hour} \\]\n\nThe answer is \\boxed{1} hour.",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.897475481033325,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1",
+    "ground_truth_clean": "1"
+  },
+  "error": null
+}

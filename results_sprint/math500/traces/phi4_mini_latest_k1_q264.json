@@ -1,0 +1,15 @@
+{
+  "sample_id": 264,
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "predicted_answer": "To solve this problem, we need to determine the length of \\(BH\\) in the given figure. Let's break down the problem step by step.\n\n1. **Identify Given Dimensions and Relationships:**\n   - Quadrilateral \\(CDEG\\) is a square with \\(CD = 3\\). Therefore, all sides of the square are \\(3\\) units.\n   - Quadrilateral \\(BEFH\\) is a rectangle with \\(BE = 5\\).\n\n2. **Locate Points and Understand Relationships:**\n   - Point \\(E\\) is directly above point \\(C\\) and directly below point \\(G\\), making \\(DE = EG = 3\\).\n   - Given that \\(CD = 3\\), \\(DE = 3\\), thus \\(CE = CD + DE = 3 + 3 = 6\\).\n   - Since \\(BE = 5\\) and \\(E\\) is directly above \\(C\\), point \\(B\\) must be horizontally aligned with \\(E\\).\n\n3. **Determine Coordinates for Reference:**\n   - Let \\(C = (0, 0)\\), then \\(D = (3, 0)\\), \\(E = (3, 3)\\), and \\(G = (6, 3)\\).\n   - Point \\(B\\) is horizontally to the left of \\(E\\) by 5 units, so \\(B = (-2, 3)\\) since \\(BE = 5\\) and it is aligned horizontally with \\(E\\).\n\n4. **Find Length of \\(BH\\):**\n   - Point \\(H\\) needs to be determined. Since \\(BEFH\\) is a rectangle and \\(H\\) lies directly below \\(E\\) (forming a perpendicular with \\(BE\\)), \\(H = (-2, 0)\\) (which is directly below \\(B\\) at 5 units).\n   - Now, we find the distance between points \\(B = (-2, 3)\\) and \\(H = (-2, 0)\\).\n\n5. **Calculate \\(BH\\) Using Distance Formula:**\n   \\[\n   BH = \\sqrt{(x_H - x_B)^2 + (y_H - y_B)^2}\n   \\]\n   Plugging in the coordinates:\n   \\[\n   BH = \\sqrt{((-2) - (-2))^2 + (0 - 3)^2}\n   \\]\n   Simplifying:\n   \\[\n   BH = \\sqrt{0^2 + (-3)^2}\n   \\]\n   \\[\n   BH = \\sqrt{9}\n   \\]\n   \\[\n   BH = 3\n   \\]\n\nTherefore, the length of \\(BH\\) is \\(\\boxed{3}\\) units.",
+  "boxed_answer": "3",
+  "ground_truth": "1\\frac{4}{5}",
+  "correct": false,
+  "latency_seconds": 29.55475354194641,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

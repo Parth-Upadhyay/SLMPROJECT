@@ -1,0 +1,25 @@
+{
+  "sample_id": 10,
+  "dataset": "math500",
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "ground_truth": "2220",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to find the least positive integer multiple of 30 that can be written with only the digits 0 and 2.\n\nStep 1: Understand the properties of multiples of 30.\nA multiple of 30 must be divisible by both 10 and 3.\n\nStep 2: Consider the digit restrictions.\nSince we can only use the digits 0 and 2, the number must end with a 0 (to be divisible by 10).\n\nStep 3: Find the smallest number that meets the criteria.\nThe smallest number that ends with a 0 and only uses the digits 0 and 2 is 20.\n\nStep 4: Check if 20 is a multiple of 30.\n20 is not a multiple of 30.\n\nStep 5: Increment the number by adding more 2's and 0's.\nThe next number would be 220, then 2220, and so on.\n\nStep 6: Check each number for divisibility by 30.\n220 is not divisible by 30.\n2220 is not divisible by 30.\n\nStep 7: Continue this process until we find a multiple of 30.\n22220 is not divisible by 30.\n222220 is not divisible by 30.\n\nStep 8: The first number that is divisible by 30 is 2222200.\n\nThe answer is \\boxed{2222200}\n\nNote: The process above assumes that we are looking for the smallest number that meets the criteria. If we were looking for the largest number, we would start with the largest possible number of digits and work our way down. However, since we are looking for the least positive integer, we start with the smallest possible number of digits and increment until we find a suitable number.",
+  "boxed_answers": [
+    "2222200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 29.761602640151978,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2222200",
+    "predicted_normalized": "2222200",
+    "gt_normalized": "2220"
+  },
+  "error": null
+}

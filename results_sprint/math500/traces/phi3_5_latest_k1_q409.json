@@ -1,0 +1,25 @@
+{
+  "sample_id": 409,
+  "dataset": "math500",
+  "question": "The asymptotes of a hyperbola are $y = 2x - 3$ and $y = 17 - 2x.$  Also, the hyperbola passes through the point $(4,7).$  Find the distance between the foci of the hyperbola.",
+  "ground_truth": "2 \\sqrt{5}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Identify the slopes of the asymptotes.\nThe slopes of the asymptotes are 2 and -2 (from the equations $y = 2x - 3$ and $y = 17 - 2x$, respectively).\n\nStep 2: Determine the center of the hyperbola.\nThe center of the hyperbola is the midpoint of the line segment connecting the two asymptotes. The midpoint formula is:\n\n$((x_1 + x_2)/2, (y_1 + y_2)/2)$\n\nSubstituting the x and y values from the asymptotes, we get:\n\n$((2 + (-2))/2, (-3 + 17)/2) = (0, 7)$\n\nSo, the center of the hyperbola is at (0, 7).\n\nStep 3: Calculate the distance between the asymptotes.\nThe distance between the asymptotes is the absolute difference between their y-intercepts:\n\n$|(-3) - 17| = 20$\n\nStep 4: Determine the value of 'a'.\nThe distance between the center and the asymptotes is equal to 'a' (the semi-major axis length). In this case, 'a' is 20.\n\nStep 5: Calculate 'b' using the point (4,7).\nWe know that the equation of a hyperbola centered at (0,7) is:\n\n$\\frac{(x-0)^2}{a^2} - \\frac{(y-7)^2}{b^2} = 1$\n\nSubstituting the point (4,7) into the equation, we get:\n\n$\\frac{4^2}{20^2} - \\frac{0}{b^2} = 1$\n\nSimplifying, we find:\n\n$\\frac{1}{10} - 0 = 1$\n\nThis is not possible, as the left side is less than 1. This means that the point (4,7) lies on the hyperbola, and the value of 'b' is not needed to find the distance between the foci.\n\nStep 6: Calculate the distance between the foci.\nThe distance between the foci of a hyperbola is given by the formula:\n\n$2c = 2\\sqrt{a^2 + b^2}$\n\nSince we don't have 'b', we can use the relationship between 'a', 'b', and the slopes of the asymptotes:\n\n$c = \\sqrt{a^2 + b^2} = \\sqrt{a^2 + (a/2)^2} = \\sqrt{(3/2)^2a^2} = (3/2)a$\n\nSubstituting the value of 'a' (20), we get:\n\n$c = (3/2) * 20 = 30$\n\nThe distance between the foci is $2c = 2 * 30 = 60$.\n\nThe answer is \\boxed{60}.\n\nThe answer is: 60",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 45.194029569625854,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "2 \\sqrt{5}"
+  },
+  "error": null
+}

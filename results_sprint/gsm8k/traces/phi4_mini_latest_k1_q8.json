@@ -1,0 +1,24 @@
+{
+  "sample_id": 8,
+  "dataset": "gsm8k",
+  "question": "John drives for 3 hours at a speed of 60 mph and then turns around because he realizes he forgot something very important at home.  He tries to get home in 4 hours but spends the first 2 hours in standstill traffic.  He spends the next half-hour driving at a speed of 30mph, before being able to drive the remaining time of the 4 hours going at 80 mph.  How far is he from home at the end of those 4 hours?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down John's journey step by step and calculate the distance he traveled in each segment.\n\n1. John drives for 3 hours at a speed of 60 mph.\n   Distance = Speed \u00d7 Time\n   Distance = 60 mph \u00d7 3 hours = 180 miles\n\n2. John spends the first 2 hours in standstill traffic, so he doesn't travel any distance during this time.\n\n3. John drives for half an hour at a speed of 30 mph.\n   Distance = Speed \u00d7 Time\n   Distance = 30 mph \u00d7 0.5 hours = 15 miles\n\n4. John drives for the remaining time of the 4 hours at a speed of 80 mph.\n   Time = 4 hours - 2 hours (standstill) - 0.5 hours (30 mph) = 1.5 hours\n   Distance = Speed \u00d7 Time\n   Distance = 80 mph \u00d7 1.5 hours = 120 miles\n\nNow, let's sum up the distances traveled in each segment to find out how far John is from home at the end of those 4 hours.\n\nTotal distance traveled = 180 miles (first segment) + 0 miles (standstill) + 15 miles (second segment) + 120 miles (third segment)\nTotal distance traveled = 180 + 0 + 15 + 120 = 315 miles\n\nJohn initially drove 180 miles away from home. After completing his journey, he is 315 miles away from home.\n\nThe answer is \\boxed{315} miles.",
+  "boxed_answers": [
+    "315"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.102493047714233,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "315",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

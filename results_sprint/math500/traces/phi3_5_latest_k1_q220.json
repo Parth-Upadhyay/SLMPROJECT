@@ -1,0 +1,25 @@
+{
+  "sample_id": 220,
+  "dataset": "math500",
+  "question": "Sam is carrying a 2 gallon bucket of milk to his house from the barn, which is 3 miles away from his house. However, the bucket has a leak in it. For each mile he walks, there is $\\frac{2}{3}$ as much milk in the bucket as at the beginning of the mile. How many gallons of milk will be in the bucket when Sam gets home?",
+  "ground_truth": "\\frac{16}{27}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: This is a decreasing quantity problem, where the amount of milk decreases by $\\frac{2}{3}$ for each mile.\n\nStep 1: Calculate the remaining milk after each mile.\n\nAfter 1 mile: 2 gallons * $\\frac{1}{3}$ = $\\frac{2}{3}$ gallons\nAfter 2 miles: $\\frac{2}{3}$ gallons * $\\frac{1}{3}$ = $\\frac{2}{9}$ gallons\nAfter 3 miles: $\\frac{2}{9}$ gallons * $\\frac{1}{3}$ = $\\frac{2}{27}$ gallons\n\nThe answer is \\boxed{\\frac{2}{27}} gallons of milk will be in the bucket when Sam gets home.",
+  "boxed_answers": [
+    "\\frac{2}{27}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.47261357307434,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{2}{27}",
+    "predicted_normalized": "\\frac{2}{27}",
+    "gt_normalized": "\\frac{16}{27}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 88,
+  "dataset": "math500",
+  "question": "Consider the function \\[ f(x) =\n\\begin{cases}\nax^2 & \\text{if } x \\geq a,\\\\\nax +2a& \\text{if } x <a,\n\\end{cases}\n\\]where $a$ is some number.\n\nWhat is the largest value of $a$ such that the graph of $y=f(x)$ intersects every horizontal line at least once?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the largest value of $a$ such that the graph of $y=f(x)$ intersects every horizontal line at least once. This means that the function must be continuous and differentiable at $x=a$.\n\nFor $x \\geq a$, the function is given by $f(x) = ax^2$. The derivative of this function with respect to $x$ is $f'(x) = 2ax$.\n\nFor $x < a$, the function is given by $f(x) = ax + 2a$. The derivative of this function with respect to $x$ is $f'(x) = a$.\n\nFor the function to be continuous at $x=a$, the two pieces must have the same value at $x=a$. This gives us the equation:\n\n\\[a(a) = a^2\\]\n\nFor the function to be differentiable at $x=a$, the two pieces must have the same derivative at $x=a$. This gives us the equation:\n\n\\[2a(a) = a\\]\n\nSimplifying the second equation, we get:\n\n\\[2a^2 = a\\]\n\nDividing both sides by $a$ (assuming $a \\neq 0$), we get:\n\n\\[2a = 1\\]\n\nSo, $a = \\frac{1}{2}$.\n\nThe largest value of $a$ that satisfies both conditions is $a = \\frac{1}{2}$.\n\nThe answer is \\boxed{\\frac{1}{2}}\n\nThe answer is: \\frac{1}{2}",
+  "boxed_answers": [
+    "\\frac{1}{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.34589457511902,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{2}",
+    "predicted_normalized": "\\frac{1}{2}",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

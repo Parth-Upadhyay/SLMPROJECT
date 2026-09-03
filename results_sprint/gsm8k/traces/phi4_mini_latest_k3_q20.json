@@ -1,0 +1,25 @@
+{
+  "sample_id": 20,
+  "dataset": "gsm8k",
+  "question": "I have 10 liters of orange drink that are two-thirds water and I wish to add it to 15 liters of pineapple drink that is three-fifths water. But as I pour it, I spill one liter of the orange drink. How much water is in the remaining 24 liters?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\n1. Determine the amount of water in the orange drink:\n   - The orange drink is 10 liters, and two-thirds of it is water.\n   - Amount of water in the orange drink = \\(\\frac{2}{3} \\times 10\\) liters = \\(\\frac{20}{3}\\) liters = 6.67 liters (approximately).\n\n2. Determine the amount of water in the pineapple drink:\n   - The pineapple drink is 15 liters, and three-fifths of it is water.\n   - Amount of water in the pineapple drink = \\(\\frac{3}{5} \\times 15\\) liters = 9 liters.\n\n3. Calculate the total water after combining the drinks:\n   - Total amount of water = water in orange drink + water in pineapple drink = 6.67 liters + 9 liters = 15.67 liters (approximately).\n\n4. Consider the spilled orange drink:\n   - One liter of the orange drink is spilled. The orange drink initially had 10 liters of water out of 10 liters total.\n   - Spilled orange drink: 1 liter.\n   - Since it is two-thirds water, the amount of water spilled = \\(\\frac{2}{3} \\times 1\\) liter = \\(\\frac{2}{3}\\) liter = 0.67 liters (approximately).\n\n5. Calculate the remaining water after spilling:\n   - Total water after spilling = total water - spilled water = 15.67 liters - 0.67 liters = 15 liters.\n\nTherefore, after combining the orange and pineapple drinks and considering the spill, the total amount of water in the remaining 24 liters of drink is approximately 15 liters.\n\nThe final answer is \\(\\boxed{15}\\) liters.",
+  "boxed_answers": [
+    "15",
+    "15 liters"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 40.818899631500244,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

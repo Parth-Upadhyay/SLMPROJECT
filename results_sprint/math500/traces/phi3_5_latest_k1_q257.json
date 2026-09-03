@@ -1,0 +1,25 @@
+{
+  "sample_id": 257,
+  "dataset": "math500",
+  "question": "What is the total surface area, in square inches, of a cube with a volume of $1$ cubic foot?",
+  "ground_truth": "864 \\mbox{ inches}^2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\nStep 1: Find the side length of the cube. Since the volume of a cube is given by the formula V = s^3, where s is the side length, we can find s by taking the cube root of the volume.\n\ns = cube root of 1 cubic foot = 1 foot\n\nStep 2: Convert the side length from feet to inches. There are 12 inches in a foot, so:\n\ns = 1 foot * 12 inches/foot = 12 inches\n\nStep 3: Calculate the surface area of the cube. The surface area (SA) of a cube is given by the formula SA = 6s^2, where s is the side length.\n\nSA = 6 * (12 inches)^2 = 6 * 144 square inches = 864 square inches\n\nThe answer is \\boxed{864}\n\n\n",
+  "boxed_answers": [
+    "864"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.834574460983276,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "864",
+    "predicted_normalized": "864",
+    "gt_normalized": "864 \\mbox{ inches}^2"
+  },
+  "error": null
+}

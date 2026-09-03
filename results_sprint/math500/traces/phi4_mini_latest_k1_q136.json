@@ -1,0 +1,15 @@
+{
+  "sample_id": 136,
+  "question": "Let $(a_1, a_2, \\dots, a_n)$ be a sequence of positive real numbers, such that\n\\[\\sum_{i = 1}^n a_i = 96, \\quad \\sum_{i = 1}^n a_i^2 = 144, \\quad \\sum_{i = 1}^n a_i^3 = 216.\\]Find the sum of all possible values of $n.$",
+  "predicted_answer": "To find the sum of all possible values of \\( n \\) given the sequence of positive real numbers \\((a_1, a_2, \\dots, a_n)\\) and the constraints:\n\n\\[\n\\sum_{i=1}^n a_i = 96,\n\\]\n\\[\n\\sum_{i=1}^n a_i^2 = 144,\n\\]\n\\[\n\\sum_{i=1}^n a_i^3 = 216,\n\\]\n\nwe start by assuming the sequence \\((a_1, a_2, \\dots, a_n)\\) is such that all elements are equal, i.e., \\( a_i = a \\) for all \\( i \\). Therefore,\n\n\\[\nna = 96,\n\\]\n\n\\[\nna^2 = 144,\n\\]\n\n\\[\nna^3 = 216.\n\\]\n\nFrom \\( na = 96 \\), we solve for \\( a \\):\n\n\\[\na = \\frac{96}{n}.\n\\]\n\nSubstitute \\( a = \\frac{96}{n} \\) into \\( na^2 = 144 \\):\n\n\\[\nn \\left( \\frac{96}{n} \\right)^2 = 144,\n\\]\n\n\\[\nn \\cdot \\frac{96^2}{n^2} = 144,\n\\]\n\n\\[\n\\frac{96^2}{n} = 144,\n\\]\n\n\\[\n\\frac{9216}{n} = 144,\n\\]\n\n\\[\nn = \\frac{9216}{144} = 64.\n\\]\n\nNext, substitute \\( n = 64 \\) into \\( na^3 = 216 \\):\n\n\\[\n64 \\left( \\frac{96}{64} \\right)^3 = 216,\n\\]\n\n\\[\n64 \\cdot \\left( \\frac{3}{2} \\right)^3 = 216,\n\\]\n\n\\[\n64 \\cdot \\frac{27}{8} = 216,\n\\]\n\n\\[\n64 \\cdot 3.375 = 216,\n\\]\n\n\\[\n216 = 216.\n\\]\n\nThis confirms our calculations. Thus, \\( n = 64 \\) is a valid solution.\n\nTherefore, the sum of all possible values of \\( n \\) is:\n\n\\[\n\\boxed{64}.\n\\]",
+  "boxed_answer": "64",
+  "ground_truth": "64",
+  "correct": true,
+  "latency_seconds": 24.337689876556396,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

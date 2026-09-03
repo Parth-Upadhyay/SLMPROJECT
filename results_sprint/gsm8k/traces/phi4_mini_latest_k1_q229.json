@@ -1,0 +1,24 @@
+{
+  "sample_id": 229,
+  "dataset": "gsm8k",
+  "question": "A watermelon farm produced 120 baby watermelons. Ashlyn went to the farm after two months and found out that 30% of the watermelons were ready for harvest, so she took them home. When she came back two weeks later, 3/4 of the remaining melons were ready, so she harvested them. How many melons were not ready to be harvested after the two weeks?",
+  "ground_truth": "21",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\nInitial number of baby watermelons = 120\n\nFirst harvest (30% ready for harvest):\nNumber of watermelons ready for harvest = 30% of 120 = 0.30 * 120 = 36\n\nNumber of watermelons remaining after first harvest = 120 - 36 = 84\n\nSecond harvest (3/4 of the remaining melons ready for harvest):\nNumber of watermelons ready for harvest = 3/4 of 84 = (3/4) * 84 = 63\n\nNumber of watermelons remaining after second harvest = 84 - 63 = 21\n\nSo, after the two weeks, there are 21 melons not ready to be harvested.\n\nThe answer is \\boxed{21}.",
+  "boxed_answers": [
+    "21"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.305944204330444,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "21",
+    "ground_truth_clean": "21"
+  },
+  "error": null
+}

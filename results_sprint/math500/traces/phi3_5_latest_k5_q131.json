@@ -1,0 +1,29 @@
+{
+  "sample_id": 131,
+  "dataset": "math500",
+  "question": "If $f(x)=ax^4-bx^2+x+5$ and $f(-3)=2,$ then what is the value of $f(3)$?",
+  "ground_truth": "8",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution: We know that $f(-3)=2$. We can substitute -3 into the function to get an equation:\n\n$2 = a(-3)^4 - b(-3)^2 + (-3) + 5$\n\nStep 1: Simplify the equation:\n\n$2 = 81a - 9b -3 + 5$\n\nStep 2: Combine like terms:\n\n$2 = 81a - 9b + 2$\n\nStep 3: Since the equation is true for all values of a and b, we can assume that $-9b = -81a + 2 - 2$\n\nSo, $-9b = -81a$\n\nDivide both sides by -9:\n\n$b = 9a$\n\nNow we need to find the value of $f(3)$:\n\n$f(3) = a(3)^4 - b(3)^2 + 3 + 5$\n\nSubstitute the value of b from above:\n\n$f(3) = a(81) - 9a(9) + 3 + 5$\n\nSimplify:\n\n$f(3) = 81a - 81a + 8$\n\nThe a and -81a cancel each other out, leaving:\n\n$f(3) = 8$\n\nThe answer is \\boxed{8}\n\n\n",
+  "boxed_answers": [
+    "\\text{Indeterminate}",
+    "2",
+    "8",
+    "The answer is: 8.",
+    "8"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 96.68915033340454,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "8"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 468,
+  "dataset": "gsm8k",
+  "question": "Fireman Frank has 200 shoes. If he gets 5 pairs of shoes on Monday and gains 15 new pairs on Wednesday and 30 pairs on Friday, how many shoes will he have on Sunday if he gets rid of 180 shoes on Saturday?",
+  "ground_truth": "120",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step:\n\n1. Fireman Frank starts with 200 shoes.\n2. On Monday, he gets 5 pairs of shoes. Since each pair consists of 2 shoes, he gains \\(5 \\times 2 = 10\\) shoes.\n3. On Wednesday, he gains 15 pairs of shoes. So, he gains \\(15 \\times 2 = 30\\) shoes.\n4. On Friday, he gains 30 pairs of shoes. So, he gains \\(30 \\times 2 = 60\\) shoes.\n5. On Saturday, he gets rid of 180 shoes.\n\nNow, let's calculate the total number of shoes he has after each day:\n\n- Initial number of shoes: 200\n- After Monday: \\(200 + 10 = 210\\)\n- After Wednesday: \\(210 + 30 = 240\\)\n- After Friday: \\(240 + 60 = 300\\)\n- After Saturday: \\(300 - 180 = 120\\)\n\nTherefore, Fireman Frank will have \\(\\boxed{120}\\) shoes on Sunday.",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.2736656665802,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "120",
+    "ground_truth_clean": "120"
+  },
+  "error": null
+}

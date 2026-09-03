@@ -1,0 +1,20 @@
+{
+  "sample_id": 401,
+  "question": "Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]",
+  "predicted_answer": "Solution: \nLet's denote \\( z = e^{i\\theta} \\) where \\( \\theta \\in [0, 2\\pi) \\). \n\nGiven \\( |z| = 1 \\), we know that \\( z \\) lies on the unit circle in the complex plane. Thus, \\( z^2 = e^{i2\\theta} \\) and \\( |z^2| = 1 \\).\n\nNow we consider the expression \\( |1 + z| + |1 - z + z^2| \\).\n\n1. **Evaluate \\( |1 + z| \\):**\n\n   Since \\( z \\) lies on the unit circle, \\( z = e^{i\\theta} \\), we have:\n   \\[\n   1 + z = 1 + e^{i\\theta}\n   \\]\n   The magnitude \\( |1 + e^{i\\theta}| \\) can be calculated using the geometric interpretation:\n   \\[\n   |1 + e^{i\\theta}| = \\sqrt{(1 + \\cos\\theta)^2 + (\\sin\\theta)^2}\n   \\]\n   Simplifying inside the square root:\n   \\[\n   |1 + e^{i\\theta}| = \\sqrt{1 + 2\\cos\\theta + \\cos^2\\theta + \\sin^2\\theta}\n   \\]\n   Using the Pythagorean identity \\( \\cos^2\\theta + \\sin^2\\theta = 1 \\):\n   \\[\n   |1 + e^{i\\theta}| = \\sqrt{2 + 2\\cos\\theta} = \\sqrt{2(1 + \\cos\\theta)}\n   \\]\n   Using the double-angle identity \\( 1 + \\cos\\theta = 2\\cos^2(\\theta/2) \\):\n   \\[\n   |1 + e^{i\\theta}| = \\sqrt{4\\cos^2(\\theta/2)} = 2|\\cos(\\theta/2)|\n   \\]\n\n2. **Evaluate \\( |1 - z + z^2| \\):**\n\n   Similarly:\n   \\[\n   1 - z + z^2 = 1 - e^{i\\theta} + e^{i2\\theta}\n   \\]\n   We seek the magnitude:\n   \\[\n   |1 - e^{i\\theta} + e^{i2\\theta}|\n   \\]\n   Using similar methods:\n   \\[\n   |1 - e^{i\\theta} + e^{i2\\theta}| = \\sqrt{(1 - \\cos\\theta + \\cos 2\\theta)^2 + (-\\sin\\theta + \\sin 2\\theta)^2}\n   \\]\n   Using angle identities:\n   \\[\n   1 - \\cos\\theta + \\cos 2\\theta = 1 - \\cos\\theta + 2\\cos^2\\theta - 1 = \\cos\\theta + 2\\cos^2\\theta - 1\n   \\]\n   And:\n   \\[\n   -\\sin\\theta + \\sin 2\\theta = -\\sin\\theta + 2\\sin\\theta\\cos\\theta = \\sin\\theta(2\\cos\\theta - 1)\n   \\]\n   Simplifying:\n   \\[\n   |1 - e^{i\\theta} + e^{i2\\theta}| = \\sqrt{(1 - \\cos\\theta + \\cos 2\\theta)^2 + (-\\sin\\theta + \\sin 2\\theta)^2}\n   \\]\n   Further simplification leads to a complex expression, but we can consider specific cases to maximize this expression.\n\nCombining both results:\n\\[\n|1 + z| + |1 - z + z^2|\n\\]\nFor maximum values, observe at \\( \\theta = 0 \\) and \\( \\theta = \\pi \\):\n\n1. **At \\( \\theta = 0 \\):**\n   \\[\n   z = 1, z^2 = 1 \\quad \\Rightarrow \\quad |1 + 1| + |1 - 1 + 1| = |2| + |1| = 2 + 1 = 3\n   \\]\n\n2. **At \\( \\theta = \\pi \\):**\n   \\[\n   z = -1, z^2 = 1 \\quad \\Rightarrow \\quad |1 - 1| + |1 + 1 + 1| = |0| + |3| = 0 + 3 = 3\n   \\]\n\nThus, the maximum value is found in both cases:\n\\[\n\\boxed{3}\n\\]",
+  "ground_truth": "\\frac{13}{4}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "3",
+    "3"
+  ],
+  "latency_seconds": 99.8884208202362
+}

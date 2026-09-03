@@ -1,0 +1,24 @@
+{
+  "sample_id": 57,
+  "dataset": "gsm8k",
+  "question": "A wooden bridge can carry no more than 5000 pounds. A delivery truck filled with identical boxes, each weighing 15 pounds, will pass over the bridge. The combined weight of the driver and the empty truck is 3755 pounds. What is the maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit?",
+  "ground_truth": "83",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We need to find the maximum number of boxes that can be loaded onto the truck without exceeding the bridge's weight limit.\n\nStep 1: Calculate the maximum weight the truck can carry without exceeding the bridge's limit. The bridge's limit is 5000 pounds, and the weight of the driver and the empty truck is 3755 pounds. So, the maximum weight the truck can carry is 5000 - 3755 = 1245 pounds.\n\nStep 2: Calculate the weight of one box. Each box weighs 15 pounds.\n\nStep 3: Divide the maximum weight the truck can carry by the weight of one box to find the maximum number of boxes. 1245 pounds / 15 pounds per box = 83 boxes.\n\nThe answer is \\boxed{83}.",
+  "boxed_answers": [
+    "83"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.140812635421753,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "83",
+    "ground_truth_clean": "83"
+  },
+  "error": null
+}

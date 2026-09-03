@@ -1,0 +1,26 @@
+{
+  "sample_id": 28,
+  "dataset": "math500",
+  "question": "A $90^\\circ$ rotation around the origin in the counter-clockwise direction is applied to $7 + 2i.$  What is the resulting complex number?",
+  "ground_truth": "-2 + 7i",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.To apply a 90\u00b0 rotation around the origin in the counter-clockwise direction to a complex number, we can multiply the complex number by the rotation factor, which is the complex number e^(i\u03c0/2).\n\nThe original complex number is 7 + 2i. The rotation factor is e^(i\u03c0/2) = cos(\u03c0/2) + i sin(\u03c0/2) = i.\n\nStep 1: Multiply the original complex number by the rotation factor: (7 + 2i) * i\n\nStep 2: Use the distributive property to expand the product: 7i + 2i^2\n\nStep 3: Simplify the expression by using the fact that i^2 = -1: 7i + 2(-1) = 7i - 2\n\nThe resulting complex number is -2 + 7i.\n\n\\boxed{-2 + 7i}",
+  "boxed_answers": [
+    "---",
+    "---"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 12.25071096420288,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-2 + 7i",
+    "predicted_normalized": "-2 + 7i",
+    "gt_normalized": "-2 + 7i"
+  },
+  "error": null
+}

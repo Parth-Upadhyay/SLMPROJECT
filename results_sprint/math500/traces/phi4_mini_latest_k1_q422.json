@@ -1,0 +1,25 @@
+{
+  "sample_id": 422,
+  "dataset": "math500",
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we start by noting that the roots \\(\\alpha_1, \\alpha_2, \\alpha_3,\\) and \\(\\alpha_4\\) are the roots of the polynomial equation \\(x^4 + 2x^3 + 2 = 0\\). We can use Vieta's formulas to relate the coefficients of the polynomial to sums and products of its roots.\n\nGiven the polynomial \\(x^4 + 2x^3 + 0x^2 + 0x + 2 = 0\\), Vieta's formulas tell us:\n- \\(\\alpha_1 + \\alpha_2 + \\alpha_3 + \\alpha_4 = -2\\)\n- \\(\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\\)\n- \\(\\alpha_1\\alpha_2\\alpha_3 + \\alpha_1\\alpha_2\\alpha_4 + \\alpha_1\\alpha_3\\alpha_4 + \\alpha_2\\alpha_3\\alpha_4 = 0\\)\n- \\(\\alpha_1\\alpha_2\\alpha_3\\alpha_4 = -2\\)\n\nWe are asked to find the unordered set \\(\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}\\).\n\nFirst, let's denote:\n- \\(A = \\alpha_1\\alpha_2 + \\alpha_3\\alpha_4\\)\n- \\(B = \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4\\)\n- \\(C = \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\)\n\nWe know from Vieta's formulas that:\n\\[\n\\alpha_1\\alpha_2 + \\alpha_1\\alpha_3 + \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 + \\alpha_2\\alpha_4 + \\alpha_3\\alpha_4 = 0\n\\]\n\nWe can rewrite this as:\n\\[\n(\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4) + (\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4) + (\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3) = 0\n\\]\n\nThus:\n\\[\nA + B + C = 0\n\\]\n\nTherefore, the unordered set \\(\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}\\) is \\(\\{A, B, C\\}\\) which sums to zero. Hence, the unordered set is:\n\n\\[\n\\boxed{\\{A, B, C\\}}\n\\]",
+  "boxed_answers": [
+    "\\{A, B, C\\}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 37.8430380821228,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\{A, B, C\\}",
+    "predicted_normalized": "\\{A, B, C\\}",
+    "gt_normalized": "\\{1\\pm\\sqrt{5},-2\\}"
+  },
+  "error": null
+}

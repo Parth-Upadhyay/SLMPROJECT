@@ -1,0 +1,29 @@
+{
+  "sample_id": 63,
+  "dataset": "math500",
+  "question": "Let\n\\[x^8 + 3x^4 - 4 = p_1(x) p_2(x) \\dotsm p_k(x),\\]where each non-constant polynomial $p_i(x)$ is monic with integer coefficients, and cannot be factored further over the integers.  Compute $p_1(1) + p_2(1) + \\dots + p_k(1).$",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The given equation can be factored as follows:\n\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^4 - 1).\\]\n\nWe can factor the expression $(x^4 - 1)$ as:\n\n\\[x^4 - 1 = (x^2 + 1)(x^2 - 1) = (x^2 + 1)(x+1)(x-1).\\]\n\nTherefore, the factorization of the original equation can be written as:\n\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x+1)(x-1).\\]\n\nSince the given polynomials have integer coefficients, the factorization $(x^4 + 4)(x^2 + 1)(x+1)(x-1)$ is the complete factorization into irreducible polynomials.\n\nNow, we can evaluate the sum of the polynomials at $x = 1$:\n\n\\begin{align*}\np_1(1) + p_2(1) + \\dots + p_k(1) &= (1+4)(1+1)(1+1)(1-1)\\\\\n&= 5 \\cdot 2 \\cdot 2 \\cdot 0\\\\\n&= \\boxed{0}.\n\\end{align*}\n\nNote: Since $p_4(x) = (x-1)$ is not monic, the correct factorization is $(x^4 + 4)(x^2 + 1)(x^2 - x - 1)$. The correct evaluation is:\n\n\\begin{align*}\np_1(1) + p_2(1) + \\dots + p_k(1) &= (1+4)(1+1)(1^2 - 1 - 1)\\\\\n&= 5 \\cdot 2 \\cdot -1\\\\\n&= \\boxed{-10}.\n\\end{align*}\n\nThe final answer is: $\\boxed{0}$",
+  "boxed_answers": [
+    "45 - 26\\sqrt{2}",
+    "0",
+    "10",
+    "0",
+    "0"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 70.44534516334534,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

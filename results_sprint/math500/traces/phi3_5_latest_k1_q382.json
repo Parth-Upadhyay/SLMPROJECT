@@ -1,0 +1,25 @@
+{
+  "sample_id": 382,
+  "dataset": "math500",
+  "question": "A rectangular field is enclosed in an athletic track, as shown below.  The track consists of two edges of the field, and two semicircles.  The length of the track is 400 meters.  What is the largest possible area of the field, in square meters?\n\n[asy]\nunitsize(1 cm);\n\nfilldraw((0,0)--(3,0)--(3,2)--(0,2)--cycle,lightgreen);\ndraw((0,0)--(3,0),linewidth(2*bp));\ndraw((0,2)--(3,2),linewidth(2*bp));\ndraw(arc((3,1),1,-90,90),linewidth(2*bp));\ndraw(arc((0,1),1,90,270),linewidth(2*bp));\n[/asy]",
+  "ground_truth": "\\frac{20000}{\\pi}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the dimensions of the rectangular field that maximize its area, given the total length of the athletic track.\n\nStep 1: Understand the problem\nThe track consists of two straight edges of the field and two semicircles. The total length of the track is 400 meters.\n\nStep 2: Define the variables\nLet the length of the rectangular field be 'L' and the width be 'W'. The two semicircles together form a full circle with radius 'W/2'.\n\nStep 3: Express the total length of the track in terms of L and W\nThe total length of the track is the sum of the lengths of the two straight edges and the circumference of the circle formed by the semicircles:\n\n400 = 2L + 2\u03c0(W/2)\n\nStep 4: Simplify the equation\n400 = 2L + \u03c0W\n\nStep 5: Express the area of the rectangular field in terms of L and W\nArea = L * W\n\nStep 6: Express W in terms of L using the equation from Step 4\nW = (400 - 2L) / \u03c0\n\nStep 7: Substitute W in the area equation\nArea = L * (400 - 2L) / \u03c0\n\nStep 8: Differentiate the area equation with respect to L\nd(Area)/dL = (400 - 4L) / \u03c0\n\nStep 9: Set the derivative equal to zero and solve for L\n0 = (400 - 4L) / \u03c0\n4L = 400\nL = 100\n\nStep 10: Find the corresponding W using the equation from Step 5\nW = (400 - 2(100)) / \u03c0\nW = 200 / \u03c0\n\nStep 11: Calculate the area using the obtained L and W\nArea = 100 * (200 / \u03c0)\nArea = 20000 / \u03c0\n\nThe largest possible area of the field is \\boxed{\\frac{20000}{\u03c0}} square meters.",
+  "boxed_answers": [
+    "\\frac{20000}{\u03c0}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 38.68189883232117,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_normalized",
+    "predicted_extracted": "\\frac{20000}{\u03c0}",
+    "predicted_normalized": "\\frac{20000}{\\pi}",
+    "gt_normalized": "\\frac{20000}{\\pi}"
+  },
+  "error": null
+}

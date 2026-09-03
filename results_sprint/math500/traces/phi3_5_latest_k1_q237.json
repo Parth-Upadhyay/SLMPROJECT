@@ -1,0 +1,25 @@
+{
+  "sample_id": 237,
+  "dataset": "math500",
+  "question": "If $x$, $y$, and $z$ are positive with $xy = 24$, $xz = 48$, and $yz = 72$, then find $x + y + z.$",
+  "ground_truth": "22",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the value of $x + y + z$, we can use the given equations and manipulate them to find the individual values of $x$, $y$, and $z$.\n\nStep 1: Divide the equation $xz = 48$ by $xy = 24$ to find the ratio of $z$ to $y$.\n\n$\\frac{xz}{xy} = \\frac{48}{24}$\n\n$\\frac{z}{y} = 2$\n\nSo, $z = 2y$.\n\nStep 2: Substitute $z = 2y$ into the equation $yz = 72$.\n\n$y(2y) = 72$\n\n$2y^2 = 72$\n\n$y^2 = 36$\n\n$y = 6$ (since $y$ is positive)\n\nStep 3: Substitute $y = 6$ into the equation $z = 2y$.\n\n$z = 2(6)$\n\n$z = 12$\n\nStep 4: Substitute $y = 6$ into the equation $xy = 24$.\n\n$x(6) = 24$\n\n$x = 4$\n\nNow that we have the values of $x$, $y$, and $z$, we can find $x + y + z$.\n\n$x + y + z = 4 + 6 + 12 = 22$\n\nThe answer is \\boxed{22}.\n\n",
+  "boxed_answers": [
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.0518901348114,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 420,
+  "dataset": "math500",
+  "question": "Find the projection of $\\mathbf{a}$ onto $\\mathbf{b} = \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$ if $\\mathbf{a} \\cdot \\mathbf{b} = 8.$",
+  "ground_truth": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the projection of vector \\(\\mathbf{a}\\) onto vector \\(\\mathbf{b}\\), we use the formula for the projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\):\n\n\\[\n\\text{proj}_{\\mathbf{b}} \\mathbf{a} = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\mathbf{b} \\cdot \\mathbf{b}} \\mathbf{b}\n\\]\n\nGiven:\n\\[\n\\mathbf{b} = \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}\n\\]\n\\[\n\\mathbf{a} \\cdot \\mathbf{b} = 8\n\\]\n\nFirst, we need to calculate \\(\\mathbf{b} \\cdot \\mathbf{b}\\):\n\n\\[\n\\mathbf{b} \\cdot \\mathbf{b} = 2^2 + 6^2 + 3^2 = 4 + 36 + 9 = 49\n\\]\n\nNow we can find the projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\):\n\n\\[\n\\text{proj}_{\\mathbf{b}} \\mathbf{a} = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\mathbf{b} \\cdot \\mathbf{b}} \\mathbf{b} = \\frac{8}{49} \\mathbf{b}\n\\]\n\nSubstitute \\(\\mathbf{b}\\):\n\n\\[\n\\text{proj}_{\\mathbf{b}} \\mathbf{a} = \\frac{8}{49} \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} \\frac{8 \\cdot 2}{49} \\\\ \\frac{8 \\cdot 6}{49} \\\\ \\frac{8 \\cdot 3}{49} \\end{pmatrix} = \\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}\n\\]\n\nThe projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\) is:\n\n\\[\n\\boxed{\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}}\n\\]",
+  "boxed_answers": [
+    "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 28.055641412734985,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 440,
+  "dataset": "math500",
+  "question": "Simplify $(u+4)(u-1) - (u-3)(u+6)$.",
+  "ground_truth": "14",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we will follow the order of operations and simplify the given expression.\n\nStep 1: Multiply the expressions:\n$(u+4)(u-1) = u^2 - u + 4u - 4 = u^2 + 3u - 4$\n\n$(u-3)(u+6) = u^2 + 6u - 3u - 18 = u^2 + 3u - 18$\n\nStep 2: Subtract the two expressions:\n$u^2 + 3u - 4 - (u^2 + 3u - 18) = u^2 + 3u - 4 - u^2 - 3u + 18$\n\nStep 3: Combine like terms:\n$= 14$\n\nThe answer is \\boxed{14}",
+  "boxed_answers": [
+    "14",
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.161665678024292,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

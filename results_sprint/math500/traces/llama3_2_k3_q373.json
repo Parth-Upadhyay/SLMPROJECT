@@ -1,0 +1,26 @@
+{
+  "sample_id": 373,
+  "dataset": "math500",
+  "question": "William Sydney Porter tried to perform the calculation $\\frac{-3+4i}{1+2i}$. However, he accidentally missed the minus sign, finding $\\frac{3+4i}{1+2i}=\\frac{11}{5}-\\frac{2}{5}i$. What answer should he have obtained?",
+  "ground_truth": "1+2i",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To evaluate the original expression $\\frac{-3+4i}{1+2i}$, we will multiply the numerator and denominator by the conjugate of the denominator.\n\nStep 1: The conjugate of $1+2i$ is $1-2i$.\n\nStep 2: Multiply the numerator and denominator by $1-2i$.\n\n$$\\frac{-3+4i}{1+2i} \\cdot \\frac{1-2i}{1-2i}$$\n\nStep 3: Perform the multiplication in the numerator and denominator.\n\n$$(\\frac{-3}{1} + \\frac{-3 \\cdot -2i}{1} + \\frac{4i}{1} + \\frac{4i \\cdot -2i}{1}) \\div (\\frac{1}{1} + \\frac{2i}{1} - \\frac{2i}{1} - \\frac{2i \\cdot -2i}{1})$$\n\nStep 4: Simplify the numerator and denominator.\n\n$$\\frac{-3 + 6i + 4i - 8i^2}{1+4}$$\n\nStep 5: Since $i^2=-1$, replace $i^2$ with $-1$ and simplify.\n\n$$\\frac{-3 + 10i + 8}{5}$$\n\n$$\\frac{5 + 10i}{5}$$\n\nStep 6: Simplify the fraction.\n\n$$1+2i$$\n\nThe answer is \\boxed{1+2i}.",
+  "boxed_answers": [
+    "1+2i",
+    "1 + 2i"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.755476236343384,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1+2i",
+    "predicted_normalized": "1+2i",
+    "gt_normalized": "1+2i"
+  },
+  "error": null
+}

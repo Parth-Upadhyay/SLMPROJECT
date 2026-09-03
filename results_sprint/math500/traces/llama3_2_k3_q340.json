@@ -1,0 +1,27 @@
+{
+  "sample_id": 340,
+  "dataset": "math500",
+  "question": "Let $\\mathbf{a}$ and $\\mathbf{b}$ be vectors such that the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ,$ and the angle between $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$ is $84^\\circ.$  Find the angle between $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}.$",
+  "ground_truth": "55^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We will use the fact that the cosine of the angle between two vectors is the dot product of the vectors divided by the product of their magnitudes.\n\nLet $\\mathbf{a}$ and $\\mathbf{b}$ be vectors such that the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ,$ and the angle between $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$ is $84^\\circ.$\n\nWe want to find the angle between $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}.$\n\nStep 1: Recall that the dot product of two vectors $\\mathbf{a}$ and $\\mathbf{b}$ is defined as $\\mathbf{a}\\cdot \\mathbf{b} = |\\mathbf{a}||\\mathbf{b}|\\cos{\\theta},$ where $\\theta$ is the angle between the vectors.\n\nStep 2: Write down the equation for the dot product of $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}:$\n\\begin{align*}\n\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) &= \\mathbf{b}\\cdot \\mathbf{a} - \\mathbf{b}\\cdot\\mathbf{b}\\\\\n&= |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{b}|^2\\\\\n&= |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{b}|^2\n\\end{align*}\n\nStep 3: Write down the equation for the dot product of $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}:$\n\\begin{align*}\n\\mathbf{a}\\cdot (\\mathbf{a} - \\mathbf{b}) &= \\mathbf{a}\\cdot \\mathbf{a} - \\mathbf{a}\\cdot \\mathbf{b}\\\\\n&= |\\mathbf{a}|^2 - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}\\\\\n&= |\\mathbf{a}|^2 - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}\n\\end{align*}\n\nStep 4: Set the expressions from Steps 2 and 3 equal to each other:\n\\begin{align*}\n|\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{b}|^2 &= |\\mathbf{a}|^2 - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}\\\\\n\\Rightarrow\\qquad |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{a}|^2 + |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ} &= |\\mathbf{b}|^2\\\\\n\\Rightarrow\\qquad |\\mathbf{a}|^2 (1 - \\cos{29^\\circ}) &= |\\mathbf{b}|^2(1 - \\cos{29^\\circ})\\\\\n\\Rightarrow\\qquad \\frac{|\\mathbf{a}|^2}{|\\mathbf{b}|^2} &= \\frac{1}{1-\\cos{29^\\circ}}\\\\\n\\Rightarrow\\qquad \\cos{\\theta} &= \\frac{1 - \\cos{29^\\circ}}{1 + \\cos{29^\\circ}}\\\\\n\\Rightarrow\\qquad \\cos{\\theta} &= \\frac{2\\sin^2\\left(\\frac{29^\\circ}{2}\\right)}{2\\sin^2\\left(\\frac{29^\\circ}{2}\\right)}\\\\\n\\Rightarrow\\qquad \\cos{\\theta} &= \\sin^2\\left(\\frac{29^\\circ}{2}\\right)\\\\\n\\Rightarrow\\qquad \\theta &= \\arcsin\\left(\\sin\\left(\\frac{29^\\circ}{2}\\right)\\right)\\\\\n\\Rightarrow\\qquad \\theta &= \\frac{29^\\circ}{2}\\\\\n\\end{align*}\n\n\\boxed{14.5}\nWait, let me double check this.To double check this, let's go back to the equation for the dot product of $\\mathbf{b}$ and $\\mathbf{a} - \\mathbf{b}$:\n\n$$\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) = |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{b}|^2$$\n\nWe can also write this as:\n\n$$\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) = |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}$$\n\nSince the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ$, we can substitute this value into the equation:\n\n$$\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) = |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}$$\n$$\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) = |\\mathbf{b}||\\mathbf{a}|\\cos{29^\\circ} - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}$$\n$$\\mathbf{b}\\cdot(\\mathbf{a} - \\mathbf{b}) = |\\mathbf{a}||\\mathbf{b}||\\cos{29^\\circ}(1-\\frac{1}{|\\mathbf{a}|})$$\n\nNext, we can also write the equation for the dot product of $\\mathbf{a}$ and $\\mathbf{a} - \\mathbf{b}$ as:\n\n$$\\mathbf{a}\\cdot (\\mathbf{a} - \\mathbf{b}) = |\\mathbf{a}|^2 - |\\mathbf{a}||\\mathbf{b}|\\cos{29^\\circ}$$\n\nSince the angle between $\\mathbf{a}$ and $\\mathbf{b}$ is $29^\\circ$, we can substitute this value into the equation:\n\n$$\\mathbf{a}\\cdot (\\",
+  "boxed_answers": [
+    "14.5",
+    "$\\theta = \\arccos \\left( \\frac{||\\mathbf{a}||^4 - 2 ||\\mathbf{a}||^3 ||\\mathbf{b}|| \\cos (29^\\circ) + ||\\math",
+    "104.5"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 147.09865403175354,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14.5",
+    "predicted_normalized": "14.5",
+    "gt_normalized": "55"
+  },
+  "error": null
+}

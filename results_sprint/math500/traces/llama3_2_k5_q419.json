@@ -1,0 +1,29 @@
+{
+  "sample_id": 419,
+  "dataset": "math500",
+  "question": "There are an infinite number of vectors $\\mathbf{v}$ such that\n\\[\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]Find the vector $\\mathbf{v}$ that has the smallest magnitude.",
+  "ground_truth": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The cross product is distributive over addition, so we have\n\\[\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\begin{pmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{pmatrix} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]\nThis means\n\\[\\begin{pmatrix} 2x_3 + 5x_2 \\\\ -x_3 + 5x_1 \\\\ x_2 - 2x_1 \\end{pmatrix} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]\nTherefore, we have the system of equations\n\\[2x_3 + 5x_2 = 90,\\]\n\\[-x_3 + 5x_1 = 30,\\]\n\\[x_2 - 2x_1 = 30.\\]\nThe first equation implies that $x_2 = \\frac{1}{5}(90-2x_3) = 18 - \\frac{2}{5}x_3.$  The second equation implies that $x_3 = 5x_1 - 30$, so $x_2 = 18 - 2x_1.$  This means that $\\frac{2}{5}x_3 = 2x_1,$ or equivalently, $x_3 = 10x_1.$\nSubstituting this into the second equation gives us\n\\[10x_1 - 30 = 30 \\implies \\boxed{x_1 = 6}, \\]so $x_3 = 60$ and $x_2 = 6.$\n\nThe answer is \\boxed{\\begin{pmatrix} 6 \\\\ 6 \\\\ 60 \\end{pmatrix}}.\nWait, let me double check this.We have the system of equations\n\\[2x_3 + 5x_2 = 90,\\]\n\\[-x_3 + 5x_1 = 30,\\]\n\\[x_2 - 2x_1 = 30.\\]\nWe are given that $x_3 = 10x_1$. Substituting this into the second equation gives us\n\\[-10x_1 + 5x_1 = 30 \\implies -5x_1 = 30 \\implies \\boxed{x_1 = -6}.\\]\nSubstituting this into the third equation gives us\n\\[x_2 - 2(-6) = 30 \\implies x_2 = 30 - 12 = 18.\\]\nSubstituting $x_1 = -6$ and $x_2 = 18$ into the first equation gives us\n\\[2x_3 + 5(18) = 90 \\implies 2x_3 = 90 - 90 = 0 \\implies x_3 = 0.\\]\nTherefore, the vector $\\mathbf{v}$ that has the smallest magnitude is $\\boxed{\\begin{pmatrix} -6 \\\\ 18 \\\\ 0 \\end{pmatrix}}.$",
+  "boxed_answers": [
+    "\\begin{pmatrix} 6 \\\\ 6 \\\\ 60 \\end{pmatrix}",
+    "\\begin{pmatrix} -6 \\\\ 12 \\\\ -10 \\end{pmatrix}",
+    "(0, -15, 82.5)",
+    "\\begin{pmatrix} 45 \\\\ 120 \\\\ 195 \\end{pmatrix}",
+    "\\begin{pmatrix}0 \\\\ 30 \\\\ -30\\end{pmatrix}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 89.38000106811523,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} -6 \\\\ 18 \\\\ 0 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} -6 \\\\ 18 \\\\ 0 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}"
+  },
+  "error": null
+}

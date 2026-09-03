@@ -1,0 +1,26 @@
+{
+  "sample_id": 0,
+  "dataset": "math500",
+  "question": "Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\\theta),$ where $r > 0$ and $0 \\le \\theta < 2 \\pi.$",
+  "ground_truth": "\\left( 3, \\frac{\\pi}{2} \\right)",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To convert the point $(0,3)$ from rectangular coordinates to polar coordinates, we can use the following formulas:\n\n$r = \\sqrt{x^2 + y^2}$\n$\\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right)$\n\nSince $x = 0$, we have:\n\n$r = \\sqrt{0^2 + 3^2} = \\sqrt{9} = 3$\n\nFor $\\theta$, we get:\n\n$\\theta = \\tan^{-1}\\left(\\frac{3}{0}\\right) = \\frac{\\pi}{2}$\n\nTherefore, the polar coordinates are:\n\n$(r,\\theta) = \\left(3,\\frac{\\pi}{2}\\right)$\n\nThe answer is \\boxed{\\left(3,\\frac{\\pi}{2}\\right)}.",
+  "boxed_answers": [
+    "\\left(3,\\frac{\\pi}{2}\\right)",
+    "$\\left( 3, \\frac{\\pi}{2} \\right)$"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.037872552871704,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\left(3,\\frac{\\pi}{2}\\right)",
+    "predicted_normalized": "\\left(3,\\frac{\\pi}{2}\\right)",
+    "gt_normalized": "\\left( 3, \\frac{\\pi}{2} \\right)"
+  },
+  "error": null
+}

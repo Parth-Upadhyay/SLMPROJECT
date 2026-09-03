@@ -1,0 +1,29 @@
+{
+  "sample_id": 208,
+  "dataset": "math500",
+  "question": "How many of the first one hundred positive integers are divisible by $3, 4,$ and $5?$",
+  "ground_truth": "1",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: How many of the first one hundred positive integers are divisible by $3, 4,$ and $5?$\n\nSolution: To solve this problem, we need to find the least common multiple (LCM) of 3, 4, and 5.\nStep 1: The LCM of 3, 4, and 5 is 60\nStep 2: Now, we need to find how many multiples of 60 are in the first 100 positive integers.\nStep 3: Divide 100 by 60: 100/60 = 1.67 (round down to 1, as we can't have a fraction of an integer)\nStep 4: However, this is the number of times 60 goes into 100, not the number of integers that are exactly divisible by 60.\nStep 5: The correct count is 1, as only 60 is a multiple of 3, 4, and 5 within the first 100 positive integers.\n\nThe answer is \\boxed{1}",
+  "boxed_answers": [
+    "---",
+    "2",
+    "1",
+    "1",
+    "1"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 46.38590216636658,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

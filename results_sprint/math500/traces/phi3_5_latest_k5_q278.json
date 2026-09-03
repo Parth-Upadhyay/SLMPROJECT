@@ -1,0 +1,26 @@
+{
+  "sample_id": 278,
+  "dataset": "math500",
+  "question": "What's the largest eight-digit base 2 integer?  Express your answer in base 10.",
+  "ground_truth": "255",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution: An eight-digit base 2 integer is represented as a binary number with 8 digits (bits). The largest such number would have all bits set to 1.\n\nStep 1: Write the largest eight-digit base 2 integer.\nBinary number = 11111111\n\nStep 2: Convert this binary number to base 10.\nIn base 10, each bit represents a power of 2, starting from 0 on the right. So,\n\n= (1 * 2^7) + (1 * 2^6) + (1 * 2^5) + (1 * 2^4) + (1 * 2^3) + (1 * 2^2) + (1 * 2^1) + (1 * 2^0)\n\nStep 3: Calculate the sum.\n= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1\n\nThe answer is \\boxed{255} (in base 10)\n\nNote: The answer could also be written in base 2 as the binary number itself, 11111111. So, the largest eight-digit base 2 integer is 11111111, which equals 255 in base 10.",
+  "boxed_answers": [
+    "255",
+    "255"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 38.245749950408936,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "255",
+    "predicted_normalized": "255",
+    "gt_normalized": "255"
+  },
+  "error": null
+}

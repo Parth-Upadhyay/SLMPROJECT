@@ -1,0 +1,29 @@
+{
+  "sample_id": 7,
+  "dataset": "math500",
+  "question": "The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.",
+  "ground_truth": "90^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the angle between these lines, we need to determine the direction vectors of each line and then calculate the angle between them.\n\nThe direction vector of the first line can be obtained from the equations 2x = 3y = -z. We can choose x = 3, y = 2, and z = -6 to obtain the direction vector (3, 2, -6).\n\nThe direction vector of the second line can be obtained from the equations 6x = -y = -4z. We can choose x = 1, y = -6, and z = 3/2 to obtain the direction vector (1, -6, 3/2).\n\nTo calculate the angle between these lines, we can use the dot product formula:\n\ncos(\u03b8) = (a \u00b7 b) / (|a| |b|)\n\nwhere \u03b8 is the angle between the lines, a is the direction vector of the first line, and b is the direction vector of the second line.\n\nFirst, we need to calculate the dot product (a \u00b7 b):\n\n(3, 2, -6) \u00b7 (1, -6, 3/2) = 3(1) + 2(-6) - 6(3/2) = 3 - 12 - 9 = -18\n\nNext, we need to calculate the magnitudes of the direction vectors:\n\n|a| = sqrt(3^2 + 2^2 + (-6)^2) = sqrt(9 + 4 + 36) = sqrt(49) = 7\n\n|b| = sqrt(1^2 + (-6)^2 + (3/2)^2) = sqrt(1 + 36 + 9/4) = sqrt(144/4 + 9/4) = sqrt(153/4) = sqrt(153)/2\n\nNow, we can plug these values into the dot product formula:\n\ncos(\u03b8) = (-18) / (7 * sqrt(153)/2)\n\ncos(\u03b8) = -36 / sqrt(153)\n\ncos(\u03b8) = -36 / 12.37\n\ncos(\u03b8) = -2.91\n\nSince the cosine value is negative, the angle \u03b8 is greater than 90 degrees. We can use the inverse cosine function to find the angle:\n\n\u03b8 = arccos(-2.91)\n\n\u03b8 \u2248 108.07 degrees\n\nThe angle between the two lines is approximately 108.07 degrees.\n\nThe answer is \\boxed{108.07}.\nWait, let me double check this.Question: The set of points $(x,y,z)$ that satisfy\n\\[2x = 3y = -z\\]is a line.\n\nThe set of points $(x,y,z)$ that satisfy\n\\[6x = -y = -4z\\]is another line.\n\nFind the angle between these lines, in degrees.\n\nThe direction vector of the first line can be obtained from the equations 2x = 3y = -z. We can choose x = 3, y = 2, and z = -6 to obtain the direction vector (3, 2, -6).\n\nThe direction vector of the second line can be obtained from the equations 6x = -y = -4z. We can choose x = 1, y = -6, and z = 3/2 to obtain the direction vector (1, -6, 3/2).\n\nTo calculate the angle between these lines, we can use the dot product formula:\n\ncos(\u03b8) = (a \u00b7 b) / (|a| |b|)\n\nwhere \u03b8 is the angle between the lines, a is the direction vector of the first line, and b is the direction vector of the second line.\n\nFirst, we need to calculate the dot product (a \u00b7 b):\n\n(3, 2, -6) \u00b7 (1, -6, 3/2) = 3(1) + 2(-6) - 6(3/2) = 3 - 12 - 9 = -18\n\nNext, we need to calculate the magnitudes of the direction vectors:\n\n|a| = sqrt(3^2 + 2^2 + (-6)^2) = sqrt(9 + 4 + 36) = sqrt(49) = 7\n\n|b| = sqrt(1^2 + (-6)^2 + (3/2)^2) = sqrt(1 + 36 + 9/4) = sqrt(153/4)\n\n|b| = sqrt(153)/2\n\n|b| = 12.37\n\nNow, we can plug these values into the dot product formula:\n\ncos(\u03b8) = (-18) / (7 * 12.37)\n\ncos(\u03b8) = -18 / 86.69\n\ncos(\u03b8) = -0.207\n\nSince the cosine value is negative, the angle \u03b8 is greater than 90 degrees. We can use the inverse cosine function to find the",
+  "boxed_answers": [
+    "108.07",
+    "99.96^\\circ",
+    "74",
+    "37.92",
+    "154.8"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 150.65981936454773,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "108.07",
+    "predicted_normalized": "108.07",
+    "gt_normalized": "90"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 384,
+  "dataset": "math500",
+  "question": "Simplify the following expression in $x$: $$19x + 1 - 4x - 81.$$",
+  "ground_truth": "15x - 80",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To simplify the given expression, we need to combine like terms. The expression is:\n\n$$19x + 1 - 4x - 81$$\n\nStep 1: Combine the terms with $x$:\n$$19x - 4x = 15x$$\n\nStep 2: Combine the constant terms:\n$$1 - 81 = -80$$\n\nPutting it all together, we get:\n$$15x - 80$$\n\nThe simplified expression is $\\boxed{15x - 80}$.",
+  "boxed_answers": [
+    "15x - 80"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.10125207901001,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "15x - 80",
+    "predicted_normalized": "15x - 80",
+    "gt_normalized": "15x - 80"
+  },
+  "error": null
+}

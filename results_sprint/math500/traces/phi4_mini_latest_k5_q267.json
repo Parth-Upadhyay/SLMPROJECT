@@ -1,0 +1,23 @@
+{
+  "sample_id": 267,
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "predicted_answer": "To find the sum of the measures of \\(\\angle J\\) and \\(\\angle H\\) in circle \\(J\\) with tangent segments \\(HO\\) and \\(HN\\), we can use the properties of tangents and circles.\n\n1. Since \\(HO\\) and \\(HN\\) are tangents to the circle at points \\(O\\) and \\(N\\), we know that the tangents from a point outside a circle to the circle are equal in length. Thus, \\(HO = HN\\).\n\n2. Tangent segments from a point outside a circle create equal angles with the radius at the point of tangency. Therefore, \\(\\angle HOJ = \\angle HNJ = 90^\\circ\\).\n\n3. In the quadrilateral \\(HOJN\\), we have the following angles:\n    - \\(\\angle HOJ = 90^\\circ\\)\n    - \\(\\angle HNJ = 90^\\circ\\)\n    - \\(\\angle JHN\\) forms an angle between two tangents, which is supplementary to the angle formed by the radii at the points of tangency. Therefore, \\(\\angle JHN = 180^\\circ - \\angle JON = 180^\\circ - 90^\\circ = 90^\\circ\\).\n\n4. The sum of the interior angles of quadrilateral \\(HOJN\\) is given by:\n   \\[\n   \\angle HOJ + \\angle HNJ + \\angle JHN + \\angle JON = 360^\\circ\n   \\]\n   Substituting the known angles:\n   \\[\n   90^\\circ + 90^\\circ + \\angle JHN + 90^\\circ = 360^\\circ\n   \\]\n   Simplifying, we have:\n   \\[\n   270^\\circ + \\angle JHN = 360^\\circ\n   \\]\n   Thus,\n   \\[\n   \\angle JHN = 360^\\circ - 270^\\circ = 90^\\circ\n   \\]\n\n5. Finally, in quadrilateral \\(HOJN\\), the angle at vertex \\(J\\) (\\(\\angle J\\)) and the angle at vertex \\(H\\) (\\(\\angle H\\)) are supplementary to the angles at \\(O\\) and \\(N\\), respectively. Each of these angles at points \\(O\\) and \\(N\\) is a right angle:\n   \\[\n   m\\angle J + m\\angle H = 180^\\circ\n   \\]\n\nThus, the sum of the measures of \\(\\angle J\\) and \\(\\angle H\\) is \\(\\boxed{180^\\circ}\\).",
+  "ground_truth": "180^\\circ",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "180^\\circ",
+    "360^\\circ",
+    "180^\\circ",
+    "180^\\circ",
+    "315"
+  ],
+  "latency_seconds": 137.1460726261139
+}

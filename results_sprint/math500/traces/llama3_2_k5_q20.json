@@ -1,0 +1,29 @@
+{
+  "sample_id": 20,
+  "dataset": "math500",
+  "question": "Evaluate $(1+2i)6-3i$.",
+  "ground_truth": "6+9i",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Multiply (1+2i) by 6\n= (1+2i) * 6\n= 6 + 12i\n\nStep 2: Multiply -3i by 6\n= -3i * 6\n= -18i\n\nStep 3: Subtract -18i from 6 + 12i\n= 6 + 12i + 18i\n= 6 + 30i\n\nThe answer is \\boxed{6+30i}\nWait, let me double check this.Question: Evaluate $(1+2i)6-3i$\n\nSolution: Step 1: Multiply (1+2i) by 6\n= (1+2i) * 6\n= 6 + 12i\n\nStep 2: Multiply -3i by 6\n= -3i * 6\n= -18i\n\nStep 3: Subtract -18i from 6 + 12i\n= 6 + 12i - 18i\n= 6 - 6i\n\nThe answer is \\boxed{6-6i}",
+  "boxed_answers": [
+    "36-18i",
+    "6+30i",
+    "6+9i",
+    "6 + 15i",
+    "6 + 9i"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 32.13260269165039,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6-6i",
+    "predicted_normalized": "6-6i",
+    "gt_normalized": "6+9i"
+  },
+  "error": null
+}

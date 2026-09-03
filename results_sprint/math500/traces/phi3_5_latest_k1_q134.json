@@ -1,0 +1,25 @@
+{
+  "sample_id": 134,
+  "dataset": "math500",
+  "question": "Let $F_1 = (10,2)$ and $F_ 2= (-16,2).$  Then the set of points $P$ such that\n\\[|PF_1 - PF_2| = 24\\]form a hyperbola.  The equation of this hyperbola can be written as\n\\[\\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1.\\]Find $h + k + a + b.$",
+  "ground_truth": "16",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to understand the geometric interpretation of the given condition $|PF_1 - PF_2| = 24$. Here, $P$ is a point on the hyperbola, and $F_1$ and $F_2$ are the foci of the hyperbola. The distance between the foci is $|PF_1 - PF_2| = 2c$, where $c$ is the distance from the center of the hyperbola to each focus.\n\nStep 1: Find the distance between the foci $F_1$ and $F_2$.\n$|PF_1 - PF_2| = |(10 - (-16))| = 26$\n\nStep 2: Find $c$.\n$c = \\frac{26}{2} = 13$\n\nStep 3: Find the center of the hyperbola.\nThe center of the hyperbola is the midpoint of the line segment joining the foci.\n$h = \\frac{10 + (-16)}{2} = -3$\n$k = \\frac{2 + 2}{2} = 2$\n\nStep 4: Find $a$.\nWe know that $c^2 = a^2 + b^2$. We can rearrange this to find $a^2$:\n$a^2 = c^2 - b^2$\n\nWe also know that the distance between the foci is $2c = 26$, so $c = 13$.\n\nThe distance between the vertices of the hyperbola (which lie on the transverse axis) is $2a$. Since the foci are on the y-axis, the vertices are also on the y-axis, and their y-coordinates are the same as the y-coordinate of the center. Thus, $2a = 26$, so $a = 13$.\n\nStep 5: Find $b$.\nNow we can find $b^2$:\n$b^2 = c^2 - a^2 = 13^2 - 13^2 = 0$\n\nStep 6: Write the equation of the hyperbola.\nThe equation of the hyperbola is:\n$\\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1$\n\nSubstituting the values we found:\n$\\frac{(x + 3)^2}{13^2} - \\frac{(y - 2)^2}{0} = 1$\n\nStep 7: Find $h + k + a + b$.\n$h + k + a + b = -3 + 2 + 13 + 0 = 12$\n\nThe answer is \\boxed{12}.\n\nThe answer is: 12",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 34.53829050064087,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

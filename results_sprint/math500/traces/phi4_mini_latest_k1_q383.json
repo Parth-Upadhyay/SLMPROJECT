@@ -1,0 +1,25 @@
+{
+  "sample_id": 383,
+  "dataset": "math500",
+  "question": "For what values of $x$ is it true that $x^2 - 5x - 4 \\le 10$? Express your answer in interval notation.",
+  "ground_truth": "x \\in [-2,7]",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve the inequality $x^2 - 5x - 4 \\le 10$, we first move all terms to one side to get a quadratic inequality in standard form:\n\n$x^2 - 5x - 4 - 10 \\le 0$\n\n$x^2 - 5x - 14 \\le 0$\n\nNow we need to factor the quadratic expression, if possible. We look for two numbers that multiply to $-14$ and add up to $-5$. These numbers are $-7$ and $2$. So we can factor the quadratic as:\n\n$(x - 7)(x + 2) \\le 0$\n\nNow we have a product of two factors that is less than or equal to zero. This means that either both factors are negative or one factor is positive and the other is negative. We can find the critical points by setting each factor equal to zero:\n\n$x - 7 = 0$ gives us $x = 7$\n\n$x + 2 = 0$ gives us $x = -2$\n\nThese critical points divide the number line into three intervals: $(-\\infty, -2)$, $(-2, 7)$, and $(7, \\infty)$. We need to test each interval to see where the inequality holds true.\n\n1. For $x$ in $(-\\infty, -2)$, let's test $x = -3$:\n$(-3 - 7)(-3 + 2) = (-10)(-1) = 10 > 0$, which does not satisfy the inequality.\n\n2. For $x$ in $(-2, 7)$, let's test $x = 0$:\n$(0 - 7)(0 + 2) = (-7)(2) = -14 \\le 0$, which satisfies the inequality.\n\n3. For $x$ in $(7, \\infty)$, let's test $x = 8$:\n$(8 - 7)(8 + 2) = (1)(10) = 10 > 0$, which does not satisfy the inequality.\n\nTherefore, the inequality holds true for $x$ in the interval $(-2, 7)$. However, since the inequality is non-strict (i.e., it includes equality), we must also include the endpoints $-2$ and $7$ in our solution set.\n\nThe final answer in interval notation is:\n\n\\boxed{[-2, 7]}",
+  "boxed_answers": [
+    "[-2, 7]"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.26491379737854,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "[-2, 7]",
+    "predicted_normalized": "[-2, 7]",
+    "gt_normalized": "x \\in [-2,7]"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 303,
+  "dataset": "math500",
+  "question": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\triangle ACD]$.",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the properties of trapezoids and triangles.\n\nStep 1: Since $\\overline{AC}$ bisects angle $\\angle BAD$, we know that $\\triangle ACD$ is an isosceles triangle.\n\nStep 2: Since $\\overline{AC} \\perp \\overline{CD}$, we know that $\\triangle ACD$ is a right triangle.\n\nStep 3: Since $\\overline{AD}|| \\overline{BC}$, we know that $\\triangle ABD$ and $\\triangle BCD$ are similar triangles.\n\nStep 4: Since $\\triangle ACD$ is an isosceles right triangle, we know that $AC = CD$.\n\nStep 5: Let's call the length of $AC$ and $CD$ as $x$. Then, the area of $\\triangle ACD$ is $[\\triangle ACD] = \\frac{1}{2}x^2$.\n\nStep 6: Since $[ABCD] = 42$, we can write the area of $\\triangle ABD$ as $[\\triangle ABD] = \\frac{1}{2}(AD+BC)h$, where $h$ is the height of the trapezoid.\n\nStep 7: Since $\\triangle ABD$ and $\\triangle BCD$ are similar, we know that $\\frac{AD}{BC} = \\frac{h}{x}$. Rearranging this equation, we get $h = \\frac{x}{BC} \\cdot AD$.\n\nStep 8: Substituting the expression for $h$ into the equation for $[\\triangle ABD]$, we get $[\\triangle ABD] = \\frac{1}{2}(AD+BC) \\cdot \\frac{x}{BC} \\cdot AD$.\n\nStep 9: Since $[ABCD] = [\\triangle ABD] + [\\triangle BCD]$, we can write $42 = [\\triangle ABD] + [\\triangle BCD]$.\n\nStep 10: Substituting the expressions for $[\\triangle ABD]$ and $[\\triangle BCD]$, we get $42 = \\frac{1}{2}(AD+BC) \\cdot \\frac{x}{BC} \\cdot AD + \\frac{1}{2}x^2$.\n\nStep 11: Simplifying the equation, we get $42 = \\frac{x}{2} \\cdot (AD+BC) \\cdot AD + \\frac{x^2}{2}$.\n\nStep 12: Since $AC = CD = x$, we know that $AD = x \\cdot \\sqrt{2}$ and $BC = x \\cdot \\sqrt{2}$.\n\nStep 13: Substituting these values into the equation, we get $42 = \\frac{x}{2} \\cdot (x \\cdot \\sqrt{2} + x \\cdot \\sqrt{2}) \\cdot x \\cdot \\sqrt{2} + \\frac{x^2}{2}$.\n\nStep 14: Simplifying the equation, we get $42 = \\frac{x}{2} \\cdot 2x \\cdot \\sqrt{2} \\cdot \\sqrt{2} + \\frac{x^2}{2}$.\n\nStep 15: Simplifying further, we get $42 = x^2 + \\frac{x^2}{2}$.\n\nStep 16: Combining like terms, we get $42 = \\frac{3x^2}{2}$.\n\nStep 17: Multiplying both sides by $\\frac{2}{3}$, we get $28 = x^2$.\n\nStep 18: Taking the square root of both sides, we get $x = \\sqrt{28} = \\sqrt{4 \\cdot 7} = 2\\sqrt{7}$.\n\nStep 19: Since $[\\triangle ACD] = \\frac{1}{2}x^2$, we can substitute the value of $x$ to get $[\\triangle ACD] = \\frac{1}{2}(2\\sqrt{7})^2 = \\frac{1}{2} \\cdot 4 \\cdot 7 = 14$.\n\nThe answer is \\boxed{14}.",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 27.38300371170044,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

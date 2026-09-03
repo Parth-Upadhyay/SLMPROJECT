@@ -1,0 +1,26 @@
+{
+  "sample_id": 231,
+  "dataset": "math500",
+  "question": "The average of Amy's, Ben's, and Chris's ages is 6. Four years ago,  Chris was the same age as Amy is now. In four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. How many years old is Chris now?",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.The problem states that four years ago, Chris was the same age as Amy is now. Let's denote Amy's current age as A, Ben's current age as B, and Chris's current age as C.\n\nWe are given that the average of their ages is 6, so:\n\n(A + B + C) / 3 = 6\nStep 1: Multiply both sides by 3: A + B + C = 18\n\nWe are also given that four years ago, Chris was the same age as Amy is now. This means that:\n\nC - 4 = A\nStep 2: Rearrange the equation to get: C = A + 4\n\nNow, we are given that in four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time. This means that:\n\nB + 4 = (3/5)(A + 4)\nStep 3: Multiply both sides by 5 to eliminate the fraction: 5B + 20 = 3A + 12\n\nSubstituting C = A + 4 into the equation A + B + C = 18, we get:\n\nA + B + A + 4 = 18\nStep 4: Combine like terms: 2A + B = 14\n\nNow we have two equations and two variables. We can solve for A and B by substituting 2A + B = 14 into the equation 5B + 20 = 3A + 12. \n\n5B + 20 = 3A + 12\nStep 5: Subtract 20 from both sides: 5B = 3A - 8\n\nSubstituting 2A + B = 14 into 5B = 3A - 8, we get:\n\nStep 6: 5(2A - B) = 3A - 8\nStep 7: 10A - 5B = 3A - 8\nStep 8: 7A - 5B = -8\n\nNow we have two equations with two variables:\n2A + B = 14\n7A - 5B = -8\n\nStep 9: Multiply both sides of the first equation by 5: 10A + 5B = 70\nStep 10: Add both sides of the second equation to the first equation: (10A + 5B) + (7A -",
+  "boxed_answers": [
+    "---",
+    "---"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.82409954071045,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "Step 10: Add both sides of the second equation to the first equation: (10A + 5B) + (7A -",
+    "predicted_normalized": "Step 10: Add both sides of the second equation to the first equation: (10A + 5B) + (7A -",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

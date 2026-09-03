@@ -1,0 +1,27 @@
+{
+  "sample_id": 202,
+  "dataset": "math500",
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "ground_truth": "\\frac{2}{3}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?\n\nSolution: Let's analyze the possible scenarios where Alice wins:\n\n- Alice flips heads on her first turn, and then Bob always flips tails. In this case, Alice wins.\n- Alice flips tails on her first turn, and then Bob flips heads. In this case, Alice wins.\n- Alice flips tails on her first turn, and then Bob also flips tails. In this case, Bob wins, not Alice.\n\nStep 1: Calculate the probability of Alice winning on the first turn: \nWe need to calculate the probability of the first two events: Alice gets heads on her first turn and then Bob gets tails on his turn.\n- Step 1.1: Probability of Alice getting heads on her first turn = 1/2\n- Step 1.2: Probability of Bob getting tails on his turn = 1/2\n- Step 1: P(Alice wins on the first turn) = P(Alice gets heads on her first turn) * P(Bob gets tails on his turn) = (1/2) * (1/2) = 1/4\n\nStep 2: Calculate the probability of Alice winning on the second turn:\nWe need to calculate the probability of the first event: Alice gets heads on her first turn, and then she flips heads on her second turn.\n- Step 1.1: Probability of Alice getting heads on her first turn = 1/2\n- Step 1.2: Probability of Alice getting heads on her second turn (given that the first turn was heads) = 1/2\n- Step 2: P(Alice wins on the second turn) = P(Alice gets heads on her first turn) * P(Alice gets heads on her second turn) = (1/2) * (1/2) = 1/4\n\nStep 3: Calculate the probability of Alice winning on the third turn:\nWe need to calculate the probability of the first event: Alice gets heads on her first turn, then she flips tails on her second turn, and then she flips heads on her third turn.\n- Step 1.1: Probability of Alice getting heads on her first turn = 1/2\n- Step 1.2: Probability of Alice getting tails on her second turn (given that the first turn was heads) = 1/2\n- Step 1.3: Probability of Alice getting heads on her third turn (given that the second turn was tails) = 1/2\n- Step 3: P(Alice wins on the third turn) = P(Alice gets heads on her first turn) * P(Alice gets tails on her second turn) * P(Alice gets heads on her third turn) = (1/2) * (1/2) * (1/2) = 1/8\n\nStep 4: The total probability of Alice winning the game is the sum of the probabilities of each scenario:\nP(Alice wins) = P(Alice wins on the first turn) + P(Alice wins on the second turn) + P(Alice wins on the third turn) = 1/4 + 1/4 + 1/8 = 7/8 = 0.875\n\nThe answer is \\boxed{7/8}.\nWait, let me double check this.Let's re-analyze the problem:",
+  "boxed_answers": [
+    "7/8",
+    "\\frac{1}{3}",
+    "\\frac{1}{4}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 64.15555214881897,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7/8",
+    "predicted_normalized": "7/8",
+    "gt_normalized": "\\frac{2}{3}"
+  },
+  "error": null
+}

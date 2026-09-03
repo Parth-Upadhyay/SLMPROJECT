@@ -1,0 +1,24 @@
+{
+  "sample_id": 15,
+  "dataset": "gsm8k",
+  "question": "A merchant wants to make a choice of purchase between 2 purchase plans: jewelry worth $5,000 or electronic gadgets worth $8,000. His financial advisor speculates that the jewelry market will go up 2.5% while the electronic gadgets market will rise 1.2% within the same month. If the merchant is looking to maximize profit at the end of this month by making a choice, how much profit would this be?",
+  "ground_truth": "125",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the expected profit for each purchase plan after accounting for the predicted market increase.\n\nLet's start with the jewelry plan:\n\n1. Initial cost of jewelry: $5,000\n2. Predicted increase in value: 2.5%\n3. Expected increase in value: $5,000 * 2.5% = $5,000 * 0.025 = $125\n4. Expected value of jewelry after increase: $5,000 + $125 = $5,125\n5. Profit from jewelry: $5,125 - $5,000 = $125\n\nNow let's calculate the expected profit for the electronic gadgets plan:\n\n1. Initial cost of electronic gadgets: $8,000\n2. Predicted increase in value: 1.2%\n3. Expected increase in value: $8,000 * 1.2% = $8,000 * 0.012 = $96\n4. Expected value of electronic gadgets after increase: $8,000 + $96 = $8,096\n5. Profit from electronic gadgets: $8,096 - $8,000 = $96\n\nComparing the profits from both plans:\n\n- Jewelry profit: $125\n- Electronic gadgets profit: $96\n\nThe merchant would make a higher profit by choosing the jewelry plan.\n\nThe answer is \\boxed{125}.",
+  "boxed_answers": [
+    "125"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.244649171829224,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "125",
+    "ground_truth_clean": "125"
+  },
+  "error": null
+}

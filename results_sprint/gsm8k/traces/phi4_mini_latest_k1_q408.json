@@ -1,0 +1,24 @@
+{
+  "sample_id": 408,
+  "dataset": "gsm8k",
+  "question": "Toby is reading a book that is 45 pages long. It averages 200 words a page. Toby can read at a rate of 300 words per minute. He has to be at the airport in 60 minutes and plans to leave as soon as he finishes the book. It takes 10 minutes to get to the airport. How many minutes early will Toby be?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how many minutes early Toby will be, we need to calculate the total time he will spend reading the book and then subtract this from the total time he has before he needs to leave for the airport.\n\nFirst, let's calculate the total number of words in the book:\n- The book is 45 pages long.\n- Each page has an average of 200 words.\n\nTotal words in the book = 45 pages * 200 words/page = 9000 words\n\nNext, let's calculate how long it will take Toby to read the entire book:\n- Toby reads at a rate of 300 words per minute.\n\nTime to read the book = Total words / Words per minute = 9000 words / 300 words/minute = 30 minutes\n\nNow, let's calculate the total time Toby has before he needs to leave for the airport:\n- Toby needs to be at the airport in 60 minutes.\n- It takes him 10 minutes to get to the airport.\n\nTotal time available = 60 minutes - 10 minutes = 50 minutes\n\nFinally, let's determine how many minutes early Toby will be:\n- Time to read the book = 30 minutes\n- Total time available = 50 minutes\n\nMinutes early = Total time available - Time to read the book = 50 minutes - 30 minutes = 20 minutes\n\nThe answer is \\boxed{20} minutes early.",
+  "boxed_answers": [
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.922480583190918,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 466,
+  "dataset": "gsm8k",
+  "question": "Becky bought 20 apples for 45 cents each and received a $1 discount. Kelly bought 20 apples for 50 cents each and received a 10 percent discount. How much more did Kelly pay than Becky?",
+  "ground_truth": "1",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step to find out how much more Kelly paid than Becky.\n\n**Becky's Total Cost:**\n1. First, calculate the cost of 20 apples at 45 cents each:\n   \\[\n   20 \\times 0.45 = 9.00 \\text{ dollars}\n   \\]\n\n2. Becky received a $1 discount:\n   \\[\n   9.00 - 1.00 = 8.00 \\text{ dollars}\n   \\]\n\n**Kelly's Total Cost:**\n1. First, calculate the cost of 20 apples at 50 cents each:\n   \\[\n   20 \\times 0.50 = 10.00 \\text{ dollars}\n   \\]\n\n2. Kelly received a 10 percent discount. A 10 percent discount on $10.00 is:\n   \\[\n   0.10 \\times 10.00 = 1.00 \\text{ dollars}\n   \\]\n\n3. Subtract the discount from the original cost:\n   \\[\n   10.00 - 1.00 = 9.00 \\text{ dollars}\n   \\]\n\n**Difference in Costs:**\n1. Subtract Becky's total cost from Kelly's total cost:\n   \\[\n   9.00 - 8.00 = 1.00 \\text{ dollars}\n   \\]\n\nSo, Kelly paid $1.00 more than Becky.\n\nThe final answer is \\(\\boxed{1.00}\\) dollars.",
+  "boxed_answers": [
+    "1.00",
+    "1.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.818439245224,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1.00",
+    "ground_truth_clean": "1"
+  },
+  "error": null
+}

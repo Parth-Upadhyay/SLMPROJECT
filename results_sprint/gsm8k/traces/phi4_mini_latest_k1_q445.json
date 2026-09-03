@@ -1,0 +1,24 @@
+{
+  "sample_id": 445,
+  "dataset": "gsm8k",
+  "question": "Michael is racing his horse and notices that for every mile the horse runs, he eats 1/2 a bail of hay. A bail of hay costs $3. If his horse runs for 30 minutes at 32MPH, and Michael has six 5 dollar bills, how much change does he have after he buys the hay?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Determine how many miles the horse runs in 30 minutes at 32 miles per hour (MPH).\n2. Calculate how many bails of hay the horse eats for that distance.\n3. Determine the total cost of the hay.\n4. Calculate how much change Michael will have after buying the hay.\n\nLet's go through each step:\n\n**Step 1: Determine the distance run in 30 minutes at 32 MPH.**\n\nFirst, convert 30 minutes to hours:\n\\[ 30 \\text{ minutes} = \\frac{30}{60} \\text{ hours} = 0.5 \\text{ hours} \\]\n\nNext, calculate the distance:\n\\[ \\text{Distance} = \\text{Speed} \\times \\text{Time} = 32 \\text{ MPH} \\times 0.5 \\text{ hours} = 16 \\text{ miles} \\]\n\n**Step 2: Calculate how many bails of hay the horse eats for 16 miles.**\n\nThe horse eats 1/2 a bail of hay for every mile:\n\\[ \\text{Bails of hay} = 16 \\text{ miles} \\times \\frac{1}{2} \\text{ bail/mile} = 8 \\text{ bails} \\]\n\n**Step 3: Determine the total cost of the hay.**\n\nEach bail costs $3:\n\\[ \\text{Total cost} = 8 \\text{ bails} \\times 3 \\text{ dollars/bail} = 24 \\text{ dollars} \\]\n\n**Step 4: Calculate how much change Michael will have after buying the hay.**\n\nMichael has six 5 dollar bills:\n\\[ \\text{Total money Michael has} = 6 \\times 5 = 30 \\text{ dollars} \\]\n\nSubtract the cost of the hay from the total money Michael has:\n\\[ \\text{Change} = 30 \\text{ dollars} - 24 \\text{ dollars} = 6 \\text{ dollars} \\]\n\nThe final answer is:\n\\[ \\boxed{6} \\]",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.553826332092285,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

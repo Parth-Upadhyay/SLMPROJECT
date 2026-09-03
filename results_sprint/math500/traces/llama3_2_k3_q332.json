@@ -1,0 +1,27 @@
+{
+  "sample_id": 332,
+  "dataset": "math500",
+  "question": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz(x + y + z) = 1.$  Find the minimum value of\n\\[(x + y)(y + z).\\]",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Solution: We need to find the minimum value of the expression (x + y)(y + z) given the constraint xyz(x + y + z) = 1.\n\nStep 1: Use the AM-GM inequality to find the minimum value of (x + y)(y + z).\nThe AM-GM inequality states that for any non-negative real numbers a and b, (a + b)/2 >= sqrt(ab).\n\nStep 2: Rewrite (x + y)(y + z) as (x + y)(y + z) = xy + y^2 + yz + xz.\n\nStep 3: Apply the AM-GM inequality to each term in the expression (x + y)(y + z).\nWe have:\n\nxy <= (x + y)/2)^2\ny^2 <= (y + z)/2)^2\nyz <= (y + z)/2)^2\n\nStep 4: Rewrite the constraint xyz(x + y + z) = 1.\n\nStep 5: Use the AM-GM inequality to find a lower bound for the expression (x + y)(y + z).\nWe have:\n(x + y)(y + z) = xy + y^2 + yz + xz >= ((x + y) + (y + z))/2)^2 = ((x + y + z)/2)^2\n\nStep 6: Substitute the constraint xyz(x + y + z) = 1 into the expression ((x + y + z)/2)^2.\nWe have:\n((x + y + z)/2)^2 = (1/2)^2 = 1/4\n\nStep 7: The minimum value of (x + y)(y + z) is 1/4.\n\nThe answer is \\boxed{\\frac{1}{4}}\nWait, let me double check this.The problem asks to find the minimum value of (x + y)(y + z) given the constraint xyz(x + y + z) = 1.\n\nStep 1: We are given the constraint xyz(x + y + z) = 1, and we need to find a way to relate this to the expression (x + y)(y + z).\n\nStep 2: We can rewrite the constraint as xyz = 1/(x + y + z).\n\nStep 3: Now, we can rewrite (x + y)(y + z) as (x + y)(y + z) = xy + y^2 + yz + xz.\n\nStep 4: We can rearrange the terms to get (x + y)(y + z) = xy + y^2 + yz + xz = y(x + y) + z(y + x).\n\nStep 5: We can now substitute xyz = 1/(x + y + z) into the expression.\n\nStep 6: We have y(x + y) = y(x + y)(x + y + z) = xyz + y^2(x + y + z).\n\nStep 7: Substituting the constraint xyz = 1/(x + y + z), we get y(x + y) = 1/(x + y + z) + y^2(x + y + z).\n\nStep 8: Similarly, we have z(y + x) = 1/(x + y + z) + z^2(x + y + z).\n\nStep 9: Adding the two expressions, we get (x + y)(y + z) = 2/(x + y + z) + y^2(x + y + z) + z^2(x + y + z).\n\nStep 10: Using the AM-GM inequality, we can now find the minimum value of (x + y)(y + z).\n\nStep 11: By the AM-GM inequality, we have y^2(x + y + z) + z^2(x + y + z) >= (y + z)^2((x + y + z)/2)^2.\n\nStep 12: Substituting the constraint xyz = 1/(x + y + z), we can simplify the inequality.\n\nStep 13: After simplification, we get (x + y)(y + z) >= 2/(x + y + z) + (y + z)^2((x +",
+  "boxed_answers": [
+    "\\frac{1}{4}",
+    "4",
+    "1"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 61.926491260528564,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{4}",
+    "predicted_normalized": "\\frac{1}{4}",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 316,
+  "dataset": "math500",
+  "question": "The expression $10x^2-x-24$ can be written as $(Ax-8)(Bx+3),$ where $A$ and $B$ are integers. What is $AB + B$?",
+  "ground_truth": "12",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the problem, we can start by expanding the product $(Ax-8)(Bx+3)$.\n\n$(Ax-8)(Bx+3) = A(Bx^2 + 3x) - 8(Bx + 3)$\n\n$= ABx^2 + 3Ax - 8Bx - 24$\n\nNow we can compare this with the original quadratic expression $10x^2-x-24$.\n\n$ABx^2 + 3Ax - 8Bx - 24 = 10x^2 - x - 24$\n\nComparing coefficients of $x^2$, we get $AB = 10$. Comparing constant terms, we get $-24 = -24$, which is true.\n\nTo find $A$ and $B$, we can try to factor $10$ into two integers. We get $A = 2$ and $B = 5$.\n\nSo, the expression $(Ax-8)(Bx+3)$ is equal to $(2x-8)(5x+3)$.\n\nFinally, we can calculate $AB + B$.\n\n$AB + B = (2)(5) + 5 = 10 + 5 = 15$\n\nThe answer is \\boxed{15}.",
+  "boxed_answers": [
+    "15",
+    "11",
+    "$4B(16B - 15) +"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 84.41892790794373,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "15",
+    "predicted_normalized": "15",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

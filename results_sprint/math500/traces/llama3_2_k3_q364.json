@@ -1,0 +1,27 @@
+{
+  "sample_id": 364,
+  "dataset": "math500",
+  "question": "If each point of the circle $x^2 + y^2 = 25$ is reflected in the point $(4,1),$ the set of image points satisfies the equation\n\\[x^2 + ay^2 + bx + cy + d = 0.\\]Compute the ordered quadruple $(a,b,c,d)$ of real numbers.",
+  "ground_truth": "(1,-16,-4,43)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "--- \nWait, let me double check this.Question: If each point of the circle $x^2 + y^2 = 25$ is reflected in the point $(4,1),$ the set of image points satisfies the equation\n\\[x^2 + ay^2 + bx + cy + d = 0.\\]\n\nSolution: We know that the equation of the given circle is $x^2 + y^2 = 25$. To find the equation of the reflected circle, we need to find the equation of the line passing through the center of the circle and the point $(4,1)$.\n\nThe center of the circle is at $(0,0)$, and the point $(4,1)$ lies on the line passing through the center and the point $(4,1)$. The slope of this line is $\\frac{1-0}{4-0} = \\frac{1}{4}$.\n\nThe equation of the line passing through the center and $(4,1)$ is $y - 0 = \\frac{1}{4}(x - 0)$, which simplifies to $y = \\frac{x}{4}$.\n\nNow, let's consider a point $(x,y)$ on the circle. The reflected point $(x',y')$ is the same distance from $(4,1)$ as $(x,y)$. The distance between two points $(x_1,y_1)$ and $(x_2,y_2)$ is given by $\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$.\n\nThe distance between $(x,y)$ and $(x',y')$ is the same as the distance between $(x,y)$ and $(4,1)$.\n\n\\begin{align*}\n(x'-x)^2 + (y'-y)^2 &= \\left(\\sqrt{(x-4)^2 + (y-1)^2}\\right)^2 \\\\\nx'^2 + y'^2 &= (x-4)^2 + (y-1)^2 \\\\\n\\end{align*}\n\nSubstituting $y = \\frac{x}{4}$ into the equation, we have:\n \n\\begin{align*}\nx'^2 + y'^2 &= (x-4)^2 + \\left(\\frac{x}{4}-1\\right)^2 \\\\\nx'^2 + y'^2 &= (x-4)^2 + \\frac{x^2}{16} - \\frac{x}{2} + 1 \\\\\nx'^2 + y",
+  "boxed_answers": [
+    "---",
+    "(1, -8, -1, -8)",
+    "---"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 30.058462619781494,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "x'^2 + y",
+    "predicted_normalized": "x'^2 + y",
+    "gt_normalized": "(1,-16,-4,43)"
+  },
+  "error": null
+}

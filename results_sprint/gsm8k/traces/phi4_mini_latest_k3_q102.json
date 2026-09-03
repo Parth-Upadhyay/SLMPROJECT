@@ -1,0 +1,25 @@
+{
+  "sample_id": 102,
+  "dataset": "gsm8k",
+  "question": "John likes to have a glass of water with breakfast, lunch and dinner.  Finally, he has one before he goes to bed as well.  John does this every weekday, but on the weekends he likes to relax and have a soda with dinner instead.  How many glasses of water does John drink in a week?",
+  "ground_truth": "26",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many glasses of water John drinks in a week, let's break down his drinking habits day by day and then sum them up for the entire week.\n\nJohn drinks water during the following times:\n1. Breakfast\n2. Lunch\n3. Dinner\n4. Before bed\n\nSo, he drinks water 4 times a day during weekdays (Monday through Friday).\n\nNumber of weekdays in a week: 5\nNumber of glasses of water John drinks per weekday: 4\n\nTotal glasses of water John drinks in weekdays = 4 glasses/day * 5 days = 20 glasses\n\nOn weekends (Saturday and Sunday), John drinks soda instead of water at dinner:\n1. Breakfast\n2. Lunch\n3. Soda with dinner (no water)\n\nNumber of days in weekends: 2\nNumber of glasses of water John drinks per weekend day: 3\n\nTotal glasses of water John drinks on weekends = 3 glasses/day * 2 days = 6 glasses\n\nTherefore, the total number of glasses of water John drinks in a week is:\nTotal glasses in weekdays + Total glasses on weekends = 20 + 6 = 26\n\nThe answer is \\boxed{26}.",
+  "boxed_answers": [
+    "26",
+    "26"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.472318172454834,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "26",
+    "ground_truth_clean": "26"
+  },
+  "error": null
+}

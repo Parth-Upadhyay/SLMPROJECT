@@ -1,0 +1,25 @@
+{
+  "sample_id": 298,
+  "dataset": "math500",
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we will use the properties of the cross product. Recall that the cross product is distributive over addition, but not over subtraction. However, we can use the fact that $-\\mathbf{a}$ is the negative of $\\mathbf{a}$ and apply the distributive property:\n\n$(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 \\mathbf{b} \\times (3 \\mathbf{c} + \\mathbf{a}) - \\mathbf{a} \\times (3 \\mathbf{c} + \\mathbf{a})$\n\nNow, we can distribute the cross product over the addition inside the parentheses:\n\n$= 2(\\mathbf{b} \\times 3 \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - \\mathbf{a} \\times (3 \\mathbf{c} + \\mathbf{a})$\n\n$= 6(\\mathbf{b} \\times \\mathbf{c}) + 2(\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}) - \\mathbf{a} \\times \\mathbf{a}$\n\nSince the cross product of a vector with itself is always the zero vector, we have:\n\n$\\mathbf{a} \\times \\mathbf{a} = \\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end000\n\nNow, we can substitute the given cross products:\n\n$= 6(\\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}) + 2(\\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}) - 3(\\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix})$\n\nNow, we will compute the cross products:\n\n$= \\begin{pmatrix} 6(18) - 2(-7) \\\\ -3(18) - 6(4) \\\\ 6(-7) - 2(-7) \\end{pmatrix} - \\begin{pmatrix} 3(18) - 2(4) \\\\ -3(4) - 6(4) \\\\ 3(4) - 2(4) \\end{pmatrix}$\n\n$= \\begin{pmatrix} 108 + 14 \\\\ -54 - 24 \\\\ -42 + 14 \\end{pmatrix} - \\begin{pmatrix} 54 - 8 \\\\ -12 - 24 \\\\ 12 - 8 \\end{pmatrix}$\n\n$= \\begin{pmatrix} 122 \\\\ -78 \\\\ -28 \\end{pmatrix} - \\begin{pmatrix} 46 \\\\ -36 \\\\ 4 \\end{pmatrix}$\n\n$= \\begin{pmatrix} 122 - 46 \\\\ -78 + 36 \\\\ -28 - 4 \\end{pmatrix}$\n\n$= \\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}$\n\nThe final answer is:\n\n\\boxed{\\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}}\n\nThe answer is: \\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}",
+  "boxed_answers": [
+    "\\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 41.47813034057617,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} 76 \\\\ -42 \\\\ -32 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 124,
+  "dataset": "gsm8k",
+  "question": "Jennie is helping at her mom's office. She has a pile of 60 letters needing stamps, and a pile of letters already stamped. She puts stamps on one-third of the letters needing stamps. If there are now 30 letters in the pile of already-stamped letters, how many were in that pile when Jennie began?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Jennie has a total of 60 letters needing stamps.\n2. She puts stamps on one-third of these letters.\n3. We need to determine how many letters were already stamped initially.\n\nFirst, calculate how many letters Jennie put stamps on:\n\\[ \\text{Number of letters put stamps on} = \\frac{60}{3} = 20 \\]\n\nSo, Jennie put stamps on 20 letters.\n\nNext, we know there are now 30 letters in the pile of already-stamped letters. This total includes both the letters that were already stamped initially and the 20 letters Jennie recently stamped.\n\nLet's denote the initial number of already-stamped letters as \\( x \\).\n\nAccording to the information given:\n\\[ x + 20 = 30 \\]\n\nSolve for \\( x \\):\n\\[ x = 30 - 20 \\]\n\\[ x = 10 \\]\n\nSo, there were initially \\( 10 \\) letters already stamped.\n\nThe final answer is:\n\\[ \\boxed{10} \\]",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.007410287857056,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 341,
+  "dataset": "math500",
+  "question": "What is the smallest number which is one less than twice its reciprocal?",
+  "ground_truth": "-2",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, let's denote the number as 'x'. According to the problem, the number is one less than twice its reciprocal. This can be written as:\n\nx = 2 * (1/x) - 1\n\nNow, we can solve this equation step-by-step:\n\nStep 1: Multiply both sides by x to get rid of the fraction:\n\nx^2 = 2 - x\n\nStep 2: Rearrange the equation to standard quadratic form:\n\nx^2 + x - 2 = 0\n\nStep 3: Factor the quadratic equation:\n\n(x + 2)(x - 1) = 0\n\nStep 4: Solve for x:\n\nx = -2 or x = 1\n\nSince we are looking for the smallest number, the answer is x = -2.\n\nThe answer is \\boxed{-2}.",
+  "boxed_answers": [
+    "0",
+    "1",
+    "-2",
+    "-2",
+    "-2"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 186.94645142555237,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-2",
+    "predicted_normalized": "-2",
+    "gt_normalized": "-2"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 258,
+  "dataset": "math500",
+  "question": "I have a bag with yellow and blue marbles in it. At the moment, the ratio of blue marbles to yellow marbles is 4:3. If I add 5 blue marbles and remove 3 yellow marbles, the ratio will be 7:3. How many blue marbles were in the bag before I added more?",
+  "ground_truth": "16",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nLet's denote the initial number of blue marbles as B and the initial number of yellow marbles as Y.\n\nStep 1: According to the problem, the initial ratio of blue marbles to yellow marbles is 4:3. Therefore, we can write this relationship as:\n\n4/3 = B/Y  (Equation 1)\n\nStep 2: The problem also states that after adding 5 blue marbles and removing 3 yellow marbles, the ratio becomes 7:3. This gives us the following relationship:\n\n7/3 = (B + 5) / (Y - 3)  (Equation 2)\n\nNow we have a system of two equations, and we can solve for B and Y.\n\nFrom Equation 1, we can express B in terms of Y:\n\nB = (4/3) * Y\n\nSubstitute this expression into Equation 2:\n\n7/3 = ((4/3) * Y + 5) / (Y - 3)\n\nSimplify and solve for Y:\n\n7 * (Y - 3) = 3 * ((4/3) * Y + 5)\n\n7Y - 21 = 4Y + 15\n\n3Y = 36\n\nY = 12\n\nNow that we have the value of Y, we can find the initial number of blue marbles (B):\n\nB = (4/3) * Y = (4/3) * 12 = 16\n\nThe answer is \\boxed{16} blue marbles were in the bag before adding more.",
+  "boxed_answers": [
+    "16",
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 56.76643896102905,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

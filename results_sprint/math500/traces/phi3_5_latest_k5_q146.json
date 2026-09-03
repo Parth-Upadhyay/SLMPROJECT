@@ -1,0 +1,26 @@
+{
+  "sample_id": 146,
+  "dataset": "math500",
+  "question": "Simplify the following:$$\\frac{3}{\\sqrt{27}}$$",
+  "ground_truth": "\\frac{\\sqrt{3}}{3}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We can simplify this expression by rationalizing the denominator.\n\nStep 1: Recognize that the square root of 27 can be simplified.\n       sqrt(27) = sqrt(9*3) = 3*sqrt(3)\n\nStep 2: Rewrite the original expression with the simplified square root.\n       (3)/(3*sqrt(3))\n\nStep 3: Cancel out the common factor, which is 3, from the numerator and denominator.\n       (1)/sqrt(3)\n\nStep 4: Rationalize the denominator by multiplying the numerator and denominator by sqrt(3).\n       (sqrt(3))/(sqrt(3)*sqrt(3)) = sqrt(3)/3\n\nThe answer is \\boxed{\\frac{\\sqrt{3}}{3}}\n\n\n",
+  "boxed_answers": [
+    "\\frac{\\sqrt{3}}{3}",
+    "\\frac{\\sqrt{3}}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.345328330993652,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{3}}{3}",
+    "predicted_normalized": "\\frac{\\sqrt{3}}{3}",
+    "gt_normalized": "\\frac{\\sqrt{3}}{3}"
+  },
+  "error": null
+}

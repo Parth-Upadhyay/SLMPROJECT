@@ -1,0 +1,25 @@
+{
+  "sample_id": 490,
+  "dataset": "math500",
+  "question": "Suppose the polynomial\n$$f(x) = a_nx^n + a_{n-1}x^{n-1} + \\cdots + a_2x^2 + a_1x + a_0$$has integer coefficients, and its roots are distinct integers.\n\nGiven that $a_n=2$ and $a_0=66$, what is the least possible value of $|a_{n-1}|$?",
+  "ground_truth": "14",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to consider the properties of polynomials with integer coefficients and roots. Since the roots are distinct integers, we can denote them as $r_1, r_2, \\ldots, r_n$. The polynomial can then be factored as:\n\n$$f(x) = 2(x - r_1)(x - r_2) \\cdots (x - r_n)$$\n\nGiven that $a_0 = 66$, we know that the product of the roots $r_1r_2 \\cdots r_n = \\frac{a_0}{a_n} = \\frac{66}{2} = 33$. Since 33 is not a perfect square, we know that not all roots can be the same. We also know that 33 can be factored into primes as $3 \\times 11$.\n\nNow, we need to find the least possible value of $|a_{n-1}|$. The coefficient $a_{n-1}$ is the sum of the products of the roots taken $n-1$ at a time, multiplied by 2 (since $a_n = 2$). To minimize $|a_{n-1}|$, we want to minimize the absolute value of the sum of the products of the roots taken $n-1$ at a time.\n\nSince 33 has only two distinct prime factors, the roots must be chosen such that their product is 33. The possible sets of roots are $(1, 33)$ and $(-1, -33)$. We can ignore the set $(-1, -33)$ because it would not yield integer coefficients for the polynomial.\n\nFor the set $(1, 33)$, the sum of the roots taken one at a time is $1 + 33 = 34$, and the product of the roots taken two at a time is $1 \\times 33 = 33$. Since we are looking for the least possible value of $|a_{n-1}|$, we can ignore the product of the roots taken two at a time because it does not affect the sum of the roots taken $n-1$ at a time.\n\nTherefore, the least possible value of $|a_{n-1}|$ is the absolute value of the sum of the roots taken one at a time, which is $|34| = 34$.\n\nThe answer is $\\boxed{34}$.",
+  "boxed_answers": [
+    "34"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 27.14411997795105,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "34",
+    "predicted_normalized": "34",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

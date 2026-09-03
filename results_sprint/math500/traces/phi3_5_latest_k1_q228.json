@@ -1,0 +1,25 @@
+{
+  "sample_id": 228,
+  "dataset": "math500",
+  "question": "For a point $P,$ let $d_1,$ $d_2$ and $d_3$ represents the distances from $P$ to the planes $x - z = 0,$ $x - 2y + z = 0,$ and $x + y + z = 0.$  Let $S$ be the set of points $P$ such that\n\\[d_1^2 + d_2^2 + d_3^2 = 36.\\]Find the region of the volume enclosed by $S.$",
+  "ground_truth": "288 \\pi",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to find the distances from a general point $P(x, y, z)$ to the given planes.\n\n1. Distance from $P$ to the plane $x - z = 0$:\n\nThe distance from a point $(x, y, z)$ to the plane $ax + by + cz = d$ is given by the formula:\n\n\\[d = \\frac{|ax + by + cz - d|}{\\sqrt{a^2 + b^2 + c^2}}\\]\n\nFor the plane $x - z = 0$, we have $a = 1$, $b = 0$, $c = -1$, and $d = 0$. Plugging these values into the formula, we get:\n\n\\[d_1 = \\frac{|x - z - 0|}{\\sqrt{1^2 + 0^2 + (-1)^2}} = \\frac{|x - z|}{1\\sqrt{2}}\\]\n\n2. Distance from $P$ to the plane $x - 2y + z = 0$:\n\nFor this plane, we have $a = 1$, $b = -2$, $c = 1$, and $d = 0$. Plugging these values into the formula, we get:\n\n\\[d_2 = \\frac{|x - 2y + z - 0|}{\\sqrt{1^2 + (-2)^2 + 1^2}} = \\frac{|x - 2y + z|}{\\sqrt{6}}\\]\n\n3. Distance from $P$ to the plane $x + y + z = 0$:\n\nFor this plane, we have $a = 1$, $b = 1$, $c = 1$, and $d = 0$. Plugging these values into the formula, we get:\n\n\\[d_3 = \\frac{|x + y + z - 0|}{\\sqrt{1^2 + 1^2 + 1^2}} = \\frac{|x + y + z|}{\\sqrt{3}}\\]\n\nNow, we need to find the region $S$ where $d_1^2 + d_2^2 + d_3^2 = 36$. Substituting the expressions for $d_1$, $d_2$, and $d_3$, we get:\n\n\\[\\left(\\frac{|x - z|}{\\sqrt{2}}\\right)^2 + \\left(\\frac{|x - 2y + z|}{\\sqrt{6}}\\right)^2 + \\left(\\frac{|x + y + z|}{\\sqrt{3}}\\right)^2 = 36\\]\n\nSimplifying the equation, we get:\n\n\\[\\frac{(x - z)^2}{2} + \\frac{(x - 2y + z)^2}{6} + \\frac{(x + y + z)^2}{3} = 36\\]\n\nMultiplying through by 6 to eliminate the denominators, we get:\n\n\\[3(x - z)^2 + (x - 2y + z)^2 + 2(x + y + z)^2 = 216\\]\n\nExpanding and simplifying the equation, we get:\n\n\\[3x^2 - 6xz + 3z^2 + x^2 - 4xy + 4xz + x^2 - 4xy + 4xz + y^2 - 4yz + 2z^2 + 2x^2 + 4xy + 2y^2 + 2xz + 2yz + z^2 = 216\\]\n\nCombining like terms, we get:\n\n\\[7x^2 - 2xz + 7z^2 + 2y^2 - 2yz = 216\\]\n\nNow, we need to find the region of the volume enclosed by $S$. To do this, we can rewrite the equation in the standard form of an ellipsoid:\n\n\\[\\frac{x^2}{216/7} + \\frac{y^2}{216/7} + \\frac{z^2}{216/7} = 1\\]\n\nThis is an ellipsoid centered at the origin with semi-axes lengths of $\\sqrt{216/7}$ along each axis. The volume of an ellipsoid is given by the formula:\n\n\\[V = \\frac{4}{3}\\pi abc\\]\n\nwhere $a$, $b$, and $c$ are the semi-axes lengths. In this case, $a = b = \\sqrt{216/7}$ and $c = \\sqrt{216/7}$. Plugging these values into the formula, we get:\n\n\\[V = \\frac{4}{3}\\pi (\\sqrt{216/7})^3\\]\n\nSimplifying the expression, we get:\ns\n\\[V = \\frac{4}{3}\\pi \\left(\\frac{216}{7\\sqrt{7}}\\right)\\]\n\n\\[V = \\frac{288}{21}\\pi\\]\n\nThe region of the volume enclosed by $S$ is a sphere with volume $\\boxed{\\frac{288}{21}\\pi}$.\n\nNote: The final answer is a sphere, not a region, as the shape is symmetric and has a single volume. The volume of the sphere is given by the expression above.\n\n\\boxed{\\frac{288}{21}\\pi}\nThe answer is: \\frac{288}{21}\\pi.",
+  "boxed_answers": [
+    "\\frac{288}{21}\\pi"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 82.30256533622742,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{288}{21}\\pi",
+    "predicted_normalized": "\\frac{288}{21}\\pi",
+    "gt_normalized": "288 \\pi"
+  },
+  "error": null
+}

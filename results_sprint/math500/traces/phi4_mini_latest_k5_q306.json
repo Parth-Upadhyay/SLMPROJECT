@@ -1,0 +1,23 @@
+{
+  "sample_id": 306,
+  "question": "Find the number of quadratic equations of the form $x^2 + ax + b = 0,$ such that whenever $c$ is a root of the equation, $c^2 - 2$ is also a root of the equation.",
+  "predicted_answer": "Given the quadratic equation \\( x^2 + ax + b = 0 \\), we know that the roots of this equation are \\( c \\) and \\( d \\), satisfying the relationships:\n\\[ c + d = -a \\]\n\\[ cd = b \\]\n\nWe are given that whenever \\( c \\) is a root of the equation, \\( c^2 - 2 \\) is also a root. Thus, we must have:\n1. \\( c + (c^2 - 2) = -a \\)\n2. \\( c(c^2 - 2) = b \\)\n\nFrom the first condition, we can write:\n\\[ c + c^2 - 2 = -a \\]\n\\[ c^2 + c - 2 = -a \\]\nThus, we get:\n\\[ a = -(c^2 + c - 2) \\]\n\nFrom the second condition, we have:\n\\[ c(c^2 - 2) = b \\]\n\\[ c^3 - 2c = b \\]\n\nNow, substituting these into the quadratic equation \\( x^2 + ax + b = 0 \\):\n1. \\( a = -(c^2 + c - 2) \\)\n2. \\( b = c^3 - 2c \\)\n\nWe check whether both expressions satisfy the quadratic equation:\n\\[ x^2 + (-(c^2 + c - 2))x + (c^3 - 2c) = 0 \\]\n\nTo find the specific quadratic equations, let's examine if there exist values for \\( c \\) such that both conditions hold true simultaneously.\n\nConsidering the roots, suppose \\( c = r \\) is a root, then:\n- \\( c = r \\)\n- \\( c^2 - 2 = r^2 - 2 \\) must also be a root.\n\nIf \\( r \\) is a root, it must satisfy the quadratic equation:\n\\[ r^2 + ar + b = 0 \\]\nwhere:\n\\[ a = -(r^2 + r - 2) \\]\n\\[ b = r^3 - 2r \\]\n\nThis implies substituting back into the quadratic equation:\n\\[ r^2 + (-(r^2 + r - 2))r + (r^3 - 2r) = 0 \\]\n\\[ r^2 - r^3 - r^2 + 2r + r^3 - 2r = 0 \\]\n\\[ 0 = 0 \\]\n\nThis holds true for any \\( r \\). Therefore, all quadratic equations with roots satisfying \\( c \\) and \\( c^2 - 2 \\) are valid.\n\nSince there is no restriction on the roots other than satisfying the given conditions, there are infinitely many quadratic equations of the given form that satisfy the conditions.\n\nTherefore, the number of such quadratic equations is infinite, represented as:\n\\[\n\\boxed{\\infty}\n\\]\nWait, let me double check this.Let's re-examine the conditions carefully to ensure we haven't missed any restrictions.\n\nGiven the quadratic equation \\( x^2 + ax + b = 0 \\), with roots \\( c \\) and \\( c^2 - 2 \\), we need to find the number of such quadratic equations.\n\n1. The sum of the roots is \\( c + (c^2 - 2) = -a \\):\n\\[ c + c^2 - 2 = -a \\]\nThus,\n\\[ a = -(c + c^2 - 2) = -c^2 - c + 2 \\]\n\n2. The product of the roots is \\( c \\cdot (c^2 - 2) = b \\):\n\\[ c(c^2 - 2) = b \\]\n\\[ c^3 - 2c = b \\]\n\nThese give us:\n\\[ a = -c^2 - c + 2 \\]\n\\[ b = c^3 - 2c \\]\n\nLet's check if these conditions hold for any \\( c \\).\n\nSubstitute \\( a \\) and \\( b \\) back into the quadratic equation:\n\\[ x^2 + (-c^2 - c + 2)x + (c^3 - 2c) = 0 \\]\n\nLet's expand and simplify:\n\\[ x^2 + (-c^2 - c + 2)x + (c^3 - 2c) = 0 \\]\n\\[ x^2 - (c^2 + c - 2)x + (c^3 - 2c) = 0 \\]\n\nNow, we need to verify if this equation holds for any \\( c \\).\n\nGiven that the conditions are derived directly from the constraints provided in the problem statement, we conclude that for any real number \\( c \\), the equations formed will always satisfy the given conditions.\n\nTherefore, there are indeed infinitely many quadratic equations satisfying the conditions provided.\n\nThus, the final answer is:\n\\[\n\\boxed{\\infty}\n\\]",
+  "ground_truth": "6",
+  "correct": false,
+  "agreement_rate": 0.4,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": false,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "\\infty",
+    "4",
+    "\\infty",
+    "1"
+  ],
+  "latency_seconds": 244.3423593044281
+}

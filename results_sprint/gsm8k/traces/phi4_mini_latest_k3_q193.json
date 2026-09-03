@@ -1,0 +1,26 @@
+{
+  "sample_id": 193,
+  "dataset": "gsm8k",
+  "question": "Sue lives in a fun neighborhood.  One weekend, the neighbors decided to play a prank on Sue.  On Friday morning, the neighbors placed 18 pink plastic flamingos out on Sue's front yard.  On Saturday morning, the neighbors took back one third of the flamingos, painted them white, and put these newly painted white flamingos back out on Sue's front yard.  Then, on Sunday morning, they added another 18 pink plastic flamingos to the collection. At noon on Sunday, how many more pink plastic flamingos were out than white plastic flamingos?",
+  "ground_truth": "24",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\nOn Friday morning, there were 18 pink plastic flamingos out.\n\nOn Saturday morning, one third of these flamingos were taken back, painted white, and returned. One third of 18 is 18/3 = 6. So, 6 pink flamingos were painted white.\n\nAfter painting 6 flamingos white and putting them back, the number of pink flamingos left in the yard is:\n18 (original pink flamingos) - 6 (painted white) = 12 pink flamingos.\n\nOn Sunday morning, 18 more pink flamingos were added to the collection:\n12 (remaining pink flamingos) + 18 (added pink flamingos) = 30 pink flamingos.\n\nSince no more flamingos were painted white on Sunday morning, the total number of white flamingos remains 6.\n\nAt noon on Sunday, the difference between the number of pink and white flamingos is:\n30 (pink flamingos) - 6 (white flamingos) = 24.\n\nThe answer is \\boxed{24}. There are 24 more pink plastic flamingos than white plastic flamingos out at noon on Sunday.",
+  "boxed_answers": [
+    "30",
+    "24",
+    "24"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 44.67384910583496,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "24",
+    "ground_truth_clean": "24"
+  },
+  "error": null
+}

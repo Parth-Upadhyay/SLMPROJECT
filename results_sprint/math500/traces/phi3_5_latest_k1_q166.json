@@ -1,0 +1,25 @@
+{
+  "sample_id": 166,
+  "dataset": "math500",
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the angles in the heptagon and the square.\n\nA heptagon has interior angles of (7-2) * 180/7 = 900/7 degrees each.\n\nStep 2: Calculate the angle at vertex A of the heptagon.\n\nAngle A = (900/7) - 90 = 900/7 - 630/7 = 270/7 degrees.\n\nStep 3: Calculate the angle at vertex C of the square.\n\nAngle C = 90 degrees (since all angles in a square are 90 degrees).\n\nStep 4: Calculate the angle BAC.\n\nAngle BAC = Angle C - Angle A = 90 - 270/7 = 630/7 - 270/7 = 360/7 degrees.\n\nThe answer is \\boxed{\\frac{360}{7}} degrees.\n\nNote: The angles in a square are always 90 degrees, and the sum of interior angles in a heptagon is (7-2) * 180 = 900 degrees. The angle at each vertex of the heptagon is 900/7 degrees. The angle BAC is the difference between the angle at vertex C of the square and the angle at vertex A of the heptagon.\n\n",
+  "boxed_answers": [
+    "\\frac{360}{7}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.723581552505493,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{360}{7}",
+    "predicted_normalized": "\\frac{360}{7}",
+    "gt_normalized": "\\frac{270}{7}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 180,
+  "dataset": "gsm8k",
+  "question": "Two candidates are running for class representative at Sarai's school. If the winner got 3/4 of the votes and the total number of students who voted in the class was 80, calculate the number of votes the loser got.",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine the number of votes the loser got. Let's break it down step-by-step:\n\n1. Calculate the number of votes the winner received:\n   The winner got 3/4 of the total votes.\n\n   \\[\n   \\text{Votes for winner} = \\frac{3}{4} \\times 80 = 60\n   \\]\n\n2. Calculate the number of votes the loser received:\n   The total number of votes is 80, and the winner got 60 votes. Therefore, the loser got the remaining votes.\n\n   \\[\n   \\text{Votes for loser} = 80 - 60 = 20\n   \\]\n\nThe answer is \\boxed{20}.",
+  "boxed_answers": [
+    "20",
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.584977865219116,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

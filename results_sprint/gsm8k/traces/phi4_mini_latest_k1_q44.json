@@ -1,0 +1,24 @@
+{
+  "sample_id": 44,
+  "dataset": "gsm8k",
+  "question": "Charlie wants to sell beeswax candles.  For every pound of beeswax, he can make 10 tapered candles.  One pound of beeswax and the wicks cost $10.00 in supplies.   If he sells each candle for $2.00 each, what is his net profit if he makes and sells 20 candles?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate Charlie's total revenue from selling the candles and then subtract his total costs to find his net profit.\n\nFirst, let's find out how many pounds of beeswax Charlie needs to make 20 candles. Since he can make 10 candles per pound of beeswax, we divide the number of candles by the number of candles per pound:\n\nNumber of pounds of beeswax needed = Number of candles / Candles per pound\nNumber of pounds of beeswax needed = 20 candles / 10 candles per pound\nNumber of pounds of beeswax needed = 2 pounds\n\nNext, we calculate the total cost of the beeswax and supplies. Since one pound of beeswax costs $10.00 and Charlie needs 2 pounds, the total cost for beeswax is:\n\nTotal cost for beeswax = Cost per pound * Number of pounds\nTotal cost for beeswax = $10.00 * 2 pounds\nTotal cost for beeswax = $20.00\n\nSince the cost of the wicks is included in the $10.00 per pound, we don't need to add anything extra for the wicks.\n\nNow, let's calculate Charlie's total revenue from selling 20 candles at $2.00 each:\n\nTotal revenue = Price per candle * Number of candles sold\nTotal revenue = $2.00 * 20 candles\nTotal revenue = $40.00\n\nFinally, we find Charlie's net profit by subtracting the total cost from the total revenue:\n\nNet profit = Total revenue - Total cost for beeswax\nNet profit = $40.00 - $20.00\nNet profit = $20.00\n\nCharlie's net profit from making and selling 20 candles is \\boxed{$20.00}.",
+  "boxed_answers": [
+    "$20.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.872990131378174,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20.00",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

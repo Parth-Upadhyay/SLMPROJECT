@@ -1,0 +1,15 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "To find the constant term in the expansion of the binomial expansion of $\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$, we look for the term in the expansion that does not contain $x$.\n\nThe general term in the binomial expansion of $\\left(a+b\\right)^n$ is given by:\n$$T_{k+1} = \\binom{n}{k} a^{n-k} b^k$$\n\nwhere $k$ ranges from $0$ to $n$.\n\nIn our case, $a = 10x^3$, $b = -\\frac{1}{2x^2}$, and $n = 5$.\n\nThe constant term occurs when the powers of $x$ cancel out, which means we need to find the values of $k$ such that the exponent of $x$ in $a^{n-k}$ and $b^k$ sum to zero.\n\nLet's find the powers of $x$ in $a^{n-k}$ and $b^k$:\n- In $a^{n-k}$, the power of $x$ is $3(n-k)$.\n- In $b^k$, the power of $x$ is $-2k$.\n\nSetting the sum of these powers to zero gives us the equation for the constant term:\n$$3(n-k) - 2k = 0$$\n\nSubstitute $n = 5$:\n$$3(5-k) - 2k = 0$$\n$$15 - 3k - 2k = 0$$\n$$15 - 5k = 0$$\n$$5k = 15$$\n$$k = 3$$\n\nSo the constant term occurs when $k = 3$.\n\nNow we find the binomial coefficient $\\binom{5}{3}$ and the corresponding terms:\n$$\\binom{5}{3} = \\frac{5!}{3!(5-3)!} = \\frac{5 \\cdot 4}{2 \\cdot 1} = 10$$\n\nThe term for $k = 3$ is:\n$$T_{3+1} = \\binom{5}{3} (10x^3)^{5-3} \\left(-\\frac{1}{2x^2}\\right)^3$$\n\nSimplifying this term gives us:\n$$T_4 = 10 \\cdot 10^2 \\cdot (10x^3)^2 \\left(-\\frac{1}{2x^2}\\right)^3$$\n$$T_4 = 10 \\cdot 100 \\cdot 100x^6 \\cdot \\left(-\\frac{1}{8x^6}\\right)$$\n$$T_4 = 10 \\cdot 100 \\cdot 100 \\cdot (-\\frac{1}{8})$$\n\nThe $x$ terms cancel out, leaving us with the constant term:\n$$T_4 = 10 \\cdot 100 \\cdot 100 \\cdot (-\\frac{1}{8})$$\n$$T_4 = 10000 \\cdot (-\\frac{1}{8})$$\n$$T_4 = -1250$$\n\nTherefore, the constant term in the expansion is $\\boxed{-1250}$.",
+  "boxed_answer": "-1250",
+  "ground_truth": "-125",
+  "correct": false,
+  "latency_seconds": 34.65684533119202,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

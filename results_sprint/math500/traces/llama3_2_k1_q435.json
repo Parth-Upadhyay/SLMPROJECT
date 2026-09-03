@@ -1,0 +1,25 @@
+{
+  "sample_id": 435,
+  "dataset": "math500",
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$, we need to consider the restrictions on the square root and the denominator.\n\nStep 1: The expression inside the square root must be non-negative, so we need to solve the inequality $x^2-5x+6 \\geq 0$.\n\nStep 2: Factor the quadratic expression: $(x-2)(x-3) \\geq 0$.\n\nStep 3: Solve the inequality by finding the intervals where the expression is non-negative. This occurs when either both factors are positive or both factors are negative.\n\nStep 4: The expression is non-negative when $x \\leq 2$ or $x \\geq 3$.\n\nStep 5: Now, we need to consider the denominator. The denominator cannot be equal to zero, so we need to solve the equation $\\sqrt{x^2-5x+6} = 0$.\n\nStep 6: Since the square root is zero, the expression inside it must also be zero. So, we solve the equation $x^2-5x+6 = 0$.\n\nStep 7: Factor the quadratic expression: $(x-2)(x-3) = 0$.\n\nStep 8: Solve for x: $x = 2$ or $x = 3$.\n\nStep 9: Since the denominator cannot be zero, we must exclude $x = 2$ and $x = 3$ from the domain.\n\nStep 10: The domain of the function is the set of all real numbers x such that $x \\leq 2$ or $x \\geq 3$, excluding $x = 2$ and $x = 3$.\n\nThe domain of the function is $(-\\infty, 2) \\cup (3, \\infty)$.\n\nThe answer is \\boxed{(-\\infty, 2) \\cup (3, \\infty)}.",
+  "boxed_answers": [
+    "(-\\infty, 2) \\cup (3, \\infty)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.343527793884277,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "(-\\infty, 2) \\cup (3, \\infty)",
+    "predicted_normalized": "(-\\infty, 2) \\cup (3, \\infty)",
+    "gt_normalized": "(-\\infty, 2) \\cup (3, \\infty)"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 15,
+  "dataset": "math500",
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "ground_truth": "6 - 5i",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To find the complex number $w$, we first need to find the magnitude and angle of the vector from $c$ to $z$, and then rotate $z$ counter-clockwise by $\\frac{\\pi}{4}$ radians around $c$.\n\nStep 1: Calculate the magnitude and angle of the vector from $c$ to $z$.\n\nThe distance between $c$ and $z$ is given by the Euclidean distance formula:\n\nd = sqrt((x2 - x1)\u00b2 + (y2 - y1)\u00b2)\n\nwhere (x1, y1) and (x2, y2) are the coordinates of $c$ and $z$ respectively.\n\nd = sqrt((2 - 2)\u00b2 + (-3 - (-3 - 3*sqrt(2)))\u00b2)\nd = sqrt(0 + (3 + 3*sqrt(2))\u00b2)\nd = sqrt(9 + 18*sqrt(2))\n\nThe angle between $c$ and $z$ is given by the arctangent of the y-coordinate over the x-coordinate:\n\n\u03b8 = arctan((y2 - y1) / (x2 - x1))\n\n\u03b8 = arctan((-3 - 3*sqrt(2)) / (2 - 2))\n\u03b8 = arctan(-3 - 3*sqrt(2))\n\nStep 2: Rotate $z$ counter-clockwise by $\\frac{\\pi}{4}$ radians around $c$.\n\nLet $r$ be the magnitude of the vector from $c$ to $z$, and $\\theta$ be the angle between $c$ and $z$. We can write $z$ as:\n\nz = r * (cos(\u03b8) + i * sin(\u03b8))\n\nNow, let $w$ be the result of rotating $z$ counter-clockwise by $\\frac{\\pi}{4}$ radians around $c$. The new angle of $w$ is $\\theta - \\frac{\\pi}{4}$, and the new magnitude is still $r$. We can write $w$ as:\n\nw = r * (cos(\u03b8 - \u03c0/4) + i * sin(\u03b8 - \u03c0/4))\n\nStep 3: Calculate the values of $r$, $cos(\u03b8 - \\frac{\\pi}{4})$, and $sin(\u03b8 - \\frac{\\pi}{4})$.\n\nr = sqrt(9 + 18*sqrt(2))\ncos(\u03b8 - \u03c0/4) = cos(arctan(-3 - 3*sqrt(2))) * cos(\u03c0/4) - sin(arctan(-3 - 3*sqrt(2))) * sin(\u03c0/4)\nsin(\u03b8 - \u03c0/4) = cos(arctan(-3 - 3*sqrt(2))) * sin(\u03c0/4) + sin(arctan(-3 - 3*sqrt(2))) * cos(\u03c0/4)\n\nStep 4: Write $w$ in the form $a + bi$.\n\nw = r * (cos(\u03b8 - \u03c0/4) + i * sin(\u03b8 - \u03c0/4))\nw = (sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) - sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) * i) + (sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) + sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) * i)\n\nThe final answer is $w$ in the form $a + bi$:\n\n\\boxed{w = (sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) + sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) , sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) - sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) )}",
+  "boxed_answers": [
+    "w = (sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) + sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) , sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) - sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) )"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 130.061781167984,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "w = (sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) + sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) , sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) - sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) )",
+    "predicted_normalized": "(sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) + sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) , sqrt(9 + 18*sqrt(2)) * sin(arctan(-3 - 3*sqrt(2))) - sqrt(9 + 18*sqrt(2)) * cos(arctan(-3 - 3*sqrt(2))) )",
+    "gt_normalized": "6 - 5i"
+  },
+  "error": null
+}

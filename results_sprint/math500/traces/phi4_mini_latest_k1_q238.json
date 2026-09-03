@@ -1,0 +1,15 @@
+{
+  "sample_id": 238,
+  "question": "What real values of $x$ are not in the domain of\n\n$f(x)=\\frac{1}{|x^2+3x-4|+|x^2+9x+20|}$?",
+  "predicted_answer": "To determine the values of \\( x \\) that are not in the domain of the function \\( f(x) = \\frac{1}{|x^2 + 3x - 4| + |x^2 + 9x + 20|} \\), we need to find the values of \\( x \\) for which the denominator equals zero, as division by zero is undefined.\n\nThe denominator of \\( f(x) \\) is given by:\n\n\\[\n|x^2 + 3x - 4| + |x^2 + 9x + 20|\n\\]\n\nWe need to find the values of \\( x \\) such that:\n\n\\[\n|x^2 + 3x - 4| + |x^2 + 9x + 20| = 0\n\\]\n\nSince the absolute value of any real number is always non-negative, the sum of two absolute values can only be zero if both absolute values are individually zero. Therefore, we need to solve the following system of equations:\n\n\\[\n|x^2 + 3x - 4| = 0\n\\]\n\\[\n|x^2 + 9x + 20| = 0\n\\]\n\n### Step 1: Solve \\( |x^2 + 3x - 4| = 0 \\)\n\nThis implies:\n\n\\[\nx^2 + 3x - 4 = 0\n\\]\n\nFactoring the quadratic equation, we get:\n\n\\[\n(x + 4)(x - 1) = 0\n\\]\n\nSo,\n\n\\[\nx = -4 \\quad \\text{or} \\quad x = 1\n\\]\n\n### Step 2: Solve \\( |x^2 + 9x + 20| = 0 \\)\n\nThis implies:\n\n\\[\nx^2 + 9x + 20 = 0\n\\]\n\nFactoring the quadratic equation, we get:\n\n\\[\n(x + 4)(x + 5) = 0\n\\]\n\nSo,\n\n\\[\nx = -4 \\quad \\text{or} \\quad x = -5\n\\]\n\n### Step 3: Combine the solutions\n\nThe values of \\( x \\) that make the denominator zero are the common solutions found in both equations:\n\n- From \\( x^2 + 3x - 4 = 0 \\), we have \\( x = -4 \\) and \\( x = 1 \\)\n- From \\( x^2 + 9x + 20 = 0 \\), we have \\( x = -4 \\) and \\( x = -5 \\)\n\nThe common values are:\n\n\\[\nx = -4\n\\]\n\nThus, the real value of \\( x \\) that is not in the domain of \\( f(x) \\) is:\n\n\\[\n\\boxed{-4}\n\\]",
+  "boxed_answer": "-4",
+  "ground_truth": "-4",
+  "correct": true,
+  "latency_seconds": 28.961870193481445,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

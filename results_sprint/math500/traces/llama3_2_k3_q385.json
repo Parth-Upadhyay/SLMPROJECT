@@ -1,0 +1,27 @@
+{
+  "sample_id": 385,
+  "dataset": "math500",
+  "question": "Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.",
+  "ground_truth": "22",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.\n\nSolution: \nStep 1: First, we need to find out how much she withdraws in USD. This is half of $300, which is $300 / 2 = $150.\n\nStep 2: Then, we need to convert this amount into pounds. Using the given rate, 1 USD = 1.64 GBP, we can calculate how much she gets in pounds:\n$150 * 1.64 = $ 244.00\n\nStep 3: Now, we need to convert the amount she withdraws in USD into euros. Using the given rate, 1 USD = 1.32 EUR, we can calculate how much she gets in euros:\n$150 * 1.32 = $ 198.00\n\nStep 4: Kathy wants to know how many more euros than pounds she will have. So, we subtract the amount she received in pounds from the amount she received in euros:\n$ 198.00 - $ 244.00 = -$ 46.00\nSince she withdrew $244 in GBP and received $198 in EUR, we can say she loses 46 in GBP compared to what she would have had if she withdrew $150. But we want to find out how many MORE euros she has than pounds. To do that, we simply find the difference in the opposite direction - $46.00 more in pounds than in euros.\n\nThe answer is \\boxed{46}\nWait, let me double check this.Question: Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.\n\nSolution: \nStep 1: First, we need to find out how much she withdraws in USD. This is half of $300, which is $300 / 2 = $150.\n\nStep 2: Then, we need to convert this amount into pounds. Using the given rate, 1 USD = 1.64 GBP, we can calculate how much she gets in pounds:\n$150 * 1.64 = $ 244.00\n\nStep 3: Now, we need to convert the amount she withdraws in USD into euros. Using the given rate, 1 USD = 1.32 EUR, we can calculate how much she gets in euros:\n$150 * 1.32 = $ 198.00\n\nStep 4: Kathy wants to know how many more euros than pounds she will have. So, we subtract the amount she received in pounds from the amount she received in euros:\n$ 198.00 - $ 244.00 = -$ 46.00\nSince she withdrew $244 in GBP and received $198 in EUR, we can say she loses 46 in GBP compared to what she would have had if she withdrew $150. But we want to find out how many MORE euros she has than pounds. To do that, we simply find the difference in the opposite direction - $46.00 more in pounds than in euros.\n\nActually, the calculation should be reversed. We want to know how many MORE euros than pounds she has. To do that, we simply find the difference in the opposite direction - $46.00 less in pounds than in euros.\n\nSo, we need to subtract the 46 loss in GBP from the amount she received in euros:\n$198.00 - $46.00 = $152.00\n\nThe answer is \\boxed{152}",
+  "boxed_answers": [
+    "46",
+    "Rounded to the nearest whole number, the difference is $boxed{22}$",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 39.52845549583435,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "152",
+    "predicted_normalized": "152",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

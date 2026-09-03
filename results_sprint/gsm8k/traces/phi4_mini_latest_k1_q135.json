@@ -1,0 +1,24 @@
+{
+  "sample_id": 135,
+  "dataset": "gsm8k",
+  "question": "Brian's friend Bobby has 5 fewer than 3 times as many video games as Brian does.  If Brian has 20 video games but lost 5 right before the comparison was made, how many does Bobby have?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\nFirst, we need to determine how many video games Brian has after losing 5. Brian originally had 20 video games, but he lost 5, so:\n\nBrian's video games after losing 5 = 20 - 5 = 15\n\nNow, we need to calculate how many video games Bobby has. Bobby has 5 fewer than 3 times as many video games as Brian does. So first, we calculate 3 times the number of video games Brian has after losing 5:\n\n3 times Brian's video games = 3 * 15 = 45\n\nThen we subtract 5 to find out how many video games Bobby has:\n\nBobby's video games = 45 - 5 = 40\n\nThe answer is \\boxed{40}. Bobby has 40 video games.",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.930625915527344,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

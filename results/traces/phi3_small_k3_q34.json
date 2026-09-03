@@ -1,0 +1,21 @@
+{
+  "sample_id": 34,
+  "question": "Find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$",
+  "predicted_answer": "\nTo find the constant term in the expansion of $$\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$$, we will use the Binomial Theorem, which states that:\n\n$$(a - b)^n = \\sum_{k=0}^{n} {n \\choose k} a^{n-k} (-b)^k$$\n\nHere, a = 10x^3, b = $\\frac{1}{2x^2}$, and n = 5.\n\nThe constant term occurs when the power of x equals zero. So, we need to find the term in the expansion where the powers of x cancel out.\n\nLet's find this term using the formula:\n\n$${n \\choose k} a^{n-k} (-b)^k = {5 \\choose k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k$$\n\nSetting the power of x to zero:\n\n$$3(5-k) - 2k = 0$$\n\nSolving for k, we get:\n\n$$15 - 3k - 2k = 0$$\n\n$$15 - 5k = 0$$\n\n$$5k = 15$$\n\n$$k = 3$$\n\nSo, the constant term occurs when k = 3.\n\nNow, let's find the value of that term:\n\n$${5 \\choose 3} (10x^3)^{5-3} \\left(-\\frac{1}{2x^2}\\right)^3$$\n\n$${5 \\choose 3} (10^2 x^6) \\left(-\\frac{1}{8x^6}\\right)$$\n\n$$10 \\choose 3$$ is the number of ways to choose 3 items from 5, which is $\\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$.\n\nSo, the constant term is:\n\n$$10 \\times 100 \\times \\frac{-1}{8} = -125$$\n\nThe answer is \\boxed{-125}.",
+  "ground_truth": "-125",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-125",
+    "The answer is: 0.",
+    "-125"
+  ],
+  "latency_seconds": 92.8204116821289
+}

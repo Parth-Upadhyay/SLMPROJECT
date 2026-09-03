@@ -1,0 +1,29 @@
+{
+  "sample_id": 68,
+  "dataset": "math500",
+  "question": "For some value of $x,$ $0 < x < 180,$\n\\[\\tan 53^\\circ \\tan 81^\\circ \\tan x^\\circ = \\tan 53^\\circ + \\tan 81^\\circ + \\tan x^\\circ.\\]Find $x.$",
+  "ground_truth": "46",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Use the tangent addition formula: tan(a+b) = (tan(a)+tan(b))/(1-tan(a)*tan(b))\nStep 2: Let's rewrite the given equation as: tan(53\u00b0)tan(81\u00b0)tan(x\u00b0) - tan(53\u00b0) - tan(81\u00b0) - tan(x\u00b0) = 0\nStep 3: Apply the tangent addition formula to the left side of the equation: \ntan((53\u00b0 + 81\u00b0) + x\u00b0) - tan(53\u00b0 + 81\u00b0) = 0\nStep 4: Since tan(53\u00b0 + 81\u00b0) cannot be 0, we can safely divide both sides of the equation by tan(53\u00b0 + 81\u00b0) to get:\ntan((53\u00b0 + 81\u00b0) + x\u00b0) - 1 = 0\nStep 5: Now, isolate tan((53\u00b0 + 81\u00b0) + x\u00b0) = 1\nStep 6: Now, apply the tangent addition formula to tan((53\u00b0 + 81\u00b0) + x\u00b0):\ntan(53\u00b0 + 81\u00b0) + tan(x\u00b0) = 1\nStep 7: Since tan(53\u00b0 + 81\u00b0) is equal to tan(134\u00b0) = tan((90\u00b0 - 56\u00b0)), we can rewrite the equation as:\ntan(90\u00b0 - 56\u00b0) + tan(x\u00b0) = 1\nStep 8: Using the identity tan(90\u00b0 - a) = 1/tan(a), we can simplify the equation:\n1/tan(56\u00b0) + tan(x\u00b0) = 1\nStep 9: Subtract 1/tan(56\u00b0) from both sides to isolate tan(x\u00b0):\ntan(x\u00b0) = 1 - 1/tan(56\u00b0)\nStep 10: Simplify the expression to find tan(x\u00b0) = (tan(56\u00b0) - 1)/tan(56\u00b0)\nStep 11: Now we have the equation tan(x\u00b0) = (tan(56\u00b0) - 1)/tan(56\u00b0) which means tan(x\u00b0) = tan(56\u00b0 - 45\u00b0)\nStep 12: Use the tangent subtraction formula to solve for x: tan(56\u00b0 - 45\u00b0) = (tan(56\u00b0) - tan(45\u00b0))/(1 + tan(56\u00b0)*tan(45\u00b0))\nStep 13: Since tan(45\u00b0) = 1, we can simplify the equation to:\ntan(56\u00b0 - 45\u00b0) = (tan(56\u00b0) - 1)/(1 + tan(56\u00b0))\nStep 14: Now, set tan(x\u00b0) = tan(56\u00b0 - 45\u00b0) = tan(11\u00b0)\nStep 15: Therefore, x = 11\u00b0\n\nThe answer is \\boxed{11}\nWait, let me double check this.Question: For some value of $x,$ $0 < x < 180,$\n\\[\\tan 53^\\circ \\tan 81^\\circ \\tan x^\\circ = \\tan 53^\\circ + \\tan 81^\\circ + \\tan x^\\circ.\\]Find $x.$\n\nSolution: We need to isolate x.\nStep 1: Use the tangent addition formula: tan(a+b) = (tan(a)+tan(b))/(1-tan(a)*tan(b))\nStep 2: Let's rewrite the given equation as: tan(53\u00b0)tan(81\u00b0)tan(x\u00b0) - tan(53\u00b0) - tan(81\u00b0) - tan(x\u00b0) = 0\nStep 3: Apply the tangent addition formula to the left side of the equation: \ntan((53\u00b0 + 81\u00b0) + x\u00b0) - tan(53\u00b0 + 81\u00b0) = 0\nStep 4: Since tan(53\u00b0 + 81\u00b0) cannot be 0, we can safely divide both sides of the equation by tan(53\u00b0 + 81\u00b0) to get:\ntan((53\u00b0 + 81\u00b0) + x\u00b0) - 1 = 0\nStep 5: Now, isolate tan((53\u00b0 + 81\u00b0) + x\u00b0) = 1\nStep 6: Now, apply the tangent addition formula to tan((53\u00b0 + 81\u00b0) + x\u00b0):\ntan(53\u00b0 + 81\u00b0) + tan(x\u00b0) = 1\nStep 7: Since tan(53\u00b0 + 81\u00b0) is equal to tan(134\u00b0) = tan((90\u00b0 - 56\u00b0)), we can rewrite the equation as:\ntan(90\u00b0 - 56\u00b0) + tan(x\u00b0) = 1\nStep 8: Using the identity tan(90\u00b0 - a) = 1/tan(a), we can simplify the equation:\n1/tan(56\u00b0) + tan(x\u00b0) = 1\nStep 9: Subtract 1/tan(56\u00b0) from both sides to isolate tan(x\u00b0):\ntan(x\u00b0) = 1 - 1/tan(56\u00b0)\nStep 10: Simplify the expression to find tan(x\u00b0) = (tan(56\u00b0) - 1)/tan(56\u00b0)\nStep 11: Now we have the equation tan(x\u00b0) = (tan(56\u00b0) - 1",
+  "boxed_answers": [
+    "11",
+    "90",
+    "&= \\frac{(\\tan 53^\\circ + \\tan 81^\\circ)(\\sin 37^\\circ + \\cos 37^\\circ)}{\\cos 37^\\circ - \\frac{\\sin 37^\\circ \\sin 81^\\circ",
+    "180 - 18.435 = 161.565^\\circ",
+    "131"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 220.13873028755188,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "11",
+    "predicted_normalized": "11",
+    "gt_normalized": "46"
+  },
+  "error": null
+}

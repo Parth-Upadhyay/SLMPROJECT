@@ -1,0 +1,21 @@
+{
+  "sample_id": 330,
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "predicted_answer": "To solve the problem, we'll break it down into manageable steps and use combinations.\n\nFirst, let's calculate the total number of ways to select 5 members from the 14 members (8 Republicans + 6 Democrats) without any restrictions:\n\n\\[\n\\binom{14}{5} = \\frac{14!}{5!(14-5)!} = \\frac{14!}{5! \\cdot 9!}\n\\]\n\nCalculating the factorials:\n\n\\[\n14! = 14 \\times 13 \\times 12 \\times 11 \\times 10 \\times 9!\n\\]\n\nNotice \\( 9! \\) cancels out:\n\n\\[\n\\binom{14}{5} = \\frac{14 \\times 13 \\times 12 \\times 11 \\times 10}{5!} = \\frac{14 \\times 13 \\times 12 \\times 11 \\times 10}{120}\n\\]\n\nCalculate the numerator:\n\n\\[\n14 \\times 13 = 182\n\\]\n\\[\n182 \\times 12 = 2184\n\\]\n\\[\n2184 \\times 11 = 24024\n\\]\n\\[\n24024 \\times 10 = 240240\n\\]\n\nDivide by 120:\n\n\\[\n\\frac{240240}{120} = 2002\n\\]\n\nSo, the total number of ways to select 5 members from 14 without restrictions is 2002.\n\nNext, we need to subtract the cases where all members come from one party.\n\n1. All 5 members are Republicans:\n\\[\n\\binom{8}{5} = \\frac{8!}{5!(8-5)!} = \\frac{8!}{5! \\cdot 3!}\n\\]\nCalculating the factorials:\n\\[\n8! = 8 \\times 7 \\times 6 \\times 5!\n\\]\n\nNotice \\( 5! \\) cancels out:\n\n\\[\n\\binom{8}{5} = \\frac{8 \\times 7 \\times 6}{3!} = \\frac{8 \\times 7 \\times 6}{6} = 8 \\times 7 = 56\n\\]\n\n2. All 5 members are Democrats:\n\\[\n\\binom{6}{5} = \\frac{6!}{5!(6-5)!} = \\frac{6!}{5! \\cdot 1!} = \\frac{6 \\times 5!}{5!} = 6\n\\]\n\nSo, the number of ways to select 5 members from one party is:\n\\[\n56 + 6 = 62\n\\]\n\nFinally, subtract these cases from the total number of ways:\n\n\\[\n2002 - 62 = 1940\n\\]\n\nThe number of ways to form a subcommittee of 5 members that includes at least one member from each party is:\n\n\\boxed{1940}",
+  "ground_truth": "1940",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1940",
+    "1520",
+    "1940"
+  ],
+  "latency_seconds": 90.72752618789673
+}

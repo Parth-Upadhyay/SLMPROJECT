@@ -1,0 +1,27 @@
+{
+  "sample_id": 422,
+  "dataset": "math500",
+  "question": "The complex numbers $\\alpha_1, \\alpha_2, \\alpha_3$, and $\\alpha_4$ are the four distinct roots of the equation $x^4+2x^3+2=0$. Determine the unordered set \\[\n\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\}.\n\\]",
+  "ground_truth": "\\{1\\pm\\sqrt{5},-2\\}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we first need to find the roots of the equation $x^4+2x^3+2=0$. Since $\\alpha_1, \\alpha_2, \\alpha_3,$ and $\\alpha_4$ are the distinct roots, they must satisfy this equation.\n\nWe can start by factoring the equation:\n\n$$x^4+2x^3+2 = (x^2+1)(x^2+x+2) = 0$$\n\nThis tells us that either $x^2+1=0$ or $x^2+x+2=0$.\n\nFor $x^2+1=0$, we have:\n\n$$x^2+1=0 \\implies x^2=-1 \\implies x=\\pm i$$\n\nSo, two of the roots are $\\alpha_1=i$ and $\\alpha_2=-i$.\n\nNow, let's find the remaining two roots by solving $x^2+x+2=0$. Using the quadratic formula, we get:\n\n$$x = \\frac{-1 \\pm \\sqrt{1-8}}{2} = \\frac{-1 \\pm \\sqrt{-7}}{2}$$\n\nLet $\\alpha_3=\\frac{-1 + \\sqrt{-7}}{2}$ and $\\alpha_4=\\frac{-1 - \\sqrt{-7}}{2}$.\n\nNow, we can compute the desired expressions:\n\n$$\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4 = i(-i) + \\frac{-1 + \\sqrt{-7}}{2}\\frac{-1 - \\sqrt{-7}}{2} = 1 + \\frac{8}{4} = 3$$\n\n$$\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = i\\frac{-1 + \\sqrt{-7}}{2} - i\\frac{-1 - \\sqrt{-7}}{2} = 0$$\n\n$$\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = i\\frac{-1 + \\sqrt{-7}}{2} + i\\frac{-1 - \\sqrt{-7}}{2} = 0$$\n\nSo, the unordered set is:\n\n$$\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\} = \\{3, 0, 0\\}$$\n\nThe answer is \\boxed{\\{3, 0, 0\\}}\nWait, let me double check this.To recheck, let's recalculate $\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4$ and $\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3$.\n\n$$\\alpha_1\\alpha_3 + \\alpha_2\\alpha_4 = i\\frac{-1 + \\sqrt{-7}}{2} - i\\frac{-1 - \\sqrt{-7}}{2} = \\frac{i(-1 + \\sqrt{-7}) - i(-1 - \\sqrt{-7})}{2} = \\frac{-2i\\sqrt{-7}}{2} = -i\\sqrt{-7}$$\n\n$$\\alpha_1\\alpha_4 + \\alpha_2\\alpha_3 = i\\frac{-1 + \\sqrt{-7}}{2} + i\\frac{-1 - \\sqrt{-7}}{2} = \\frac{i(-1 + \\sqrt{-7}) + i(-1 - \\sqrt{-7})}{2} = \\frac{-2i}{2} = -i$$\n\nSo, the unordered set is:\n\n$$\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\} = \\{3, -i\\sqrt{-7}, -i\\}$$\n\nSince $\\sqrt{-7} = i\\sqrt{7}$, we have:\n\n$$\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\} = \\{3, -i^2\\sqrt{7}, -i\\}$$\n\nSince $i^2=-1$, we have:\n\n$$\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_2\\alpha_3\\} = \\{3, \\sqrt{7}, -i\\}$$\n\nThe answer is \\boxed{\\{3, \\sqrt{7}, -i\\}}",
+  "boxed_answers": [
+    "\\{3, 0, 0\\}",
+    "The unordered set $\\{\\alpha_1\\alpha_2 + \\alpha_3\\alpha_4, \\alpha_1\\alpha_3 + \\alpha_2\\alpha_4, \\alpha_1\\alpha_4 + \\alpha_",
+    " \\{ -3 + ( \\sqrt{3} - 2)i, - 1 - \\sqrt{3} + i(1 - \\sqrt{3})\\}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 127.6989312171936,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\{3, \\sqrt{7}, -i\\}",
+    "predicted_normalized": "\\{3, \\sqrt{7}, -i\\}",
+    "gt_normalized": "\\{1\\pm\\sqrt{5},-2\\}"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 147,
+  "dataset": "math500",
+  "question": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can use the AM-GM (Arithmetic Mean-Geometric Mean) inequality to solve this problem.\n\nBy AM-GM, we have:\n\n\\[x^4 + 4y^2 + 4z^4 \\ge 3 \\sqrt[3]{x^4 \\cdot 4y^2 \\cdot 4z^4} = 12 \\sqrt[3]{x^4 y^2 z^4}\\]\n\nNow, we know that $xyz = 2,$ so we can substitute this into the previous equation:\n\n\\[12 \\sqrt[3]{x^4 y^2 z^4} = 12 \\sqrt[3]{(xyz)^4} = 12 \\sqrt[3]{2^4} = 12 \\sqrt[3]{16} = 12 \\sqrt[3]{2^4} = 12 \\cdot 2 \\sqrt[3]{2} = 24 \\sqrt[3]{2}\\]\n\nTherefore, the minimum value of $x^4 + 4y^2 + 4z^4$ is $24 \\sqrt[3]{2}.$\n\nThe answer is \\boxed{24 \\sqrt[3]{2}}.\nWait, let me double check this.We want to find the minimum value of $x^4 + 4y^2 + 4z^4$. By AM-GM, we have:\n\n\\[x^4 + 4y^2 + 4z^4 \\ge 3 \\sqrt[3]{x^4 \\cdot 4y^2 \\cdot 4z^4} = 12 \\sqrt[3]{x^4 y^2 z^4}\\]\n\nNow, we know that $xyz = 2,$ so we can substitute this into the previous equation:\n\n\\[12 \\sqrt[3]{x^4 y^2 z^4} = 12 \\sqrt[3]{(xyz)^4} = 12 \\sqrt[3]{2^4} = 12 \\sqrt[3]{16} = 12 \\sqrt[3]{2^4} = 12 \\cdot 2 \\sqrt[3]{2} = 24 \\sqrt[3]{2}\\]\n\nThis is not correct. We can do better.\n\nBy AM-GM, we have:\n\n\\[x^4 + 4y^2 + 4z^4 \\ge 3 \\sqrt[3]{x^4 \\cdot 4y^2 \\cdot 4z^4}\\]\n\nNow, we know that $xyz = 2,$ so we can substitute this into the previous equation:\n\n\\[12 \\sqrt[3]{x^4 y^2 z^4} = 12 \\sqrt[3]{x^4 y^2 (xyz)^2} = 12 \\sqrt[3]{x^4 y^2 2^2} = 12 \\sqrt[3]{2^2 x^4 y^2} = 12 \\sqrt[3]{2^2} \\sqrt[3]{x^4 y^2} = 24 \\sqrt[3]{2} \\sqrt[3]{x^4 y^2}\\]\n\nWe still have to find a way to deal with $\\sqrt[3]{x^4 y^2}$. We can make use of the fact that $xyz = 2$ to find the minimum of $x^4 y^2$.\n\nBy AM-GM, we have:\n\n\\[x^4 y^2 \\ge \\frac{x^4 y^2 + y^4 + z^4}{3} \\ge \\frac{(x^2 y)^2 + y^4 + z",
+  "boxed_answers": [
+    "12",
+    "24 \\sqrt[3]{2}",
+    "24",
+    "---",
+    "96"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 87.92654824256897,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "24 \\sqrt[3]{2}",
+    "predicted_normalized": "24 \\sqrt{[}3]{2}",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

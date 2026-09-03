@@ -1,0 +1,25 @@
+{
+  "sample_id": 87,
+  "dataset": "math500",
+  "question": "Find the largest value of $x$ that satisfies the equation $|5x-1|=x+3$.",
+  "ground_truth": "1",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to solve the absolute value equation.\n\nStep 1: Split the equation into two cases:\nCase 1: 5x - 1 = x + 3\nStep 2: Simplify the equation: 4x = 4\nStep 3: Solve for x: x = 1\n\nCase 2: -(5x - 1) = x + 3\nStep 4: Simplify the equation: -5x + 1 = x + 3\nStep 5: Simplify further: -6x = 2\nStep 6: Solve for x: x = -2/6 = -1/3\n\nThe solutions are x = 1 and x = -1/3.\n\nThe largest value among these is 1.\n\nThe answer is \\boxed{1}\n\n\n",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.225481986999512,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

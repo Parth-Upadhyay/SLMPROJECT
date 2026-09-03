@@ -1,0 +1,25 @@
+{
+  "sample_id": 404,
+  "dataset": "gsm8k",
+  "question": "Jane counts two zebras with 17 stripes each, a zebra with 36 stripes, and another zebra with half that many stripes. How many stripes do the zebras have on average?",
+  "ground_truth": "22",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the total number of stripes on all the zebras as \\( T \\) and then calculate the average number of stripes per zebra.\n\nFirst, let's count the total number of stripes on each zebra:\n- The first zebra has 17 stripes.\n- The second zebra has 17 stripes.\n- The third zebra has 36 stripes.\n- The fourth zebra has half of 36 stripes, which is \\( \\frac{36}{2} = 18 \\) stripes.\n\nNow, let's sum up the total number of stripes:\n\\[\nT = 17 + 17 + 36 + 18\n\\]\n\\[\nT = 34 + 36 + 18\n\\]\n\\[\nT = 70 + 18\n\\]\n\\[\nT = 88\n\\]\n\nThere are 4 zebras in total. To find the average number of stripes per zebra, we divide the total number of stripes by the number of zebras:\n\\[\n\\text{Average} = \\frac{T}{4} = \\frac{88}{4} = 22\n\\]\n\nThe answer is \\(\\boxed{22}\\).",
+  "boxed_answers": [
+    "22",
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.01635456085205,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "22",
+    "ground_truth_clean": "22"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 294,
+  "dataset": "math500",
+  "question": "A palindrome is a number that reads the same forwards and backwards. The sum of a particular set of three consecutive positive integers is a three-digit palindrome. If the sum is less than 220, what is the greatest possible value for the largest of the three integers in the set?",
+  "ground_truth": "58",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find three consecutive positive integers whose sum is a three-digit palindrome and is less than 220.\n\nLet's call the three consecutive integers x, x+1, and x+2. The sum of these integers is:\n\nx + (x+1) + (x+2) = 3x + 3\n\nSince the sum is a three-digit palindrome, we can write it as 100a + 10b + c, where a, b, and c are digits. We know that the sum is less than 220, so a cannot be greater than 2.\n\nThe largest possible value for the largest of the three integers is when the sum is 199, which is a three-digit palindrome. Let's set up an equation:\n\n3x + 3 = 199\n\nStep 1: Subtract 3 from both sides: 3x = 196\nStep 2: Divide both sides by 3: x = 196/3 = 65.33\n\nSince x must be an integer, we can try the next lower value for the sum, which is 180.\n\n3x + 3 = 180\n\nStep 1: Subtract 3 from both sides: 3x = 177\nStep 2: Divide both sides by 3: x = 177/3 = 59\n\nNow we have two possible values for x: 65.33 and 59. Since x must be an integer, we can ignore the non-integer value.\n\nThe largest of the three integers is x+2, so the greatest possible value for the largest of the three integers is:\n\n59 + 2 = 61\n\nThe answer is \\boxed{61}.",
+  "boxed_answers": [
+    "61"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.230201959609985,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "61",
+    "predicted_normalized": "61",
+    "gt_normalized": "58"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 160,
+  "dataset": "math500",
+  "question": "The product of two consecutive positive even integers is 288. What is the greater of the two integers?",
+  "ground_truth": "18",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: The product of two consecutive positive even integers is 288. What is the greater of the two integers?\n\nSolution: Let's call the smaller integer x. Since the integers are consecutive even integers, the larger integer is x + 2.\nStep 1: The product of the two integers is 288, so we can write the equation: x(x + 2) = 288\nStep 2: Expand the equation: x^2 + 2x = 288\nStep 3: Rearrange the equation to form a quadratic equation: x^2 + 2x - 288 = 0\nStep 4: Factor the quadratic equation: (x + 18)(x - 16) = 0\nStep 5: Solve for x: x + 18 = 0 or x - 16 = 0\nStep 6: x = -18 or x = 16\nStep 7: Since the integers are positive, we discard x = -18 and take x = 16\nStep 8: The larger integer is x + 2 = 16 + 2 = 18\n\nThe answer is \\boxed{18}",
+  "boxed_answers": [
+    "18"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.921454429626465,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "18",
+    "predicted_normalized": "18",
+    "gt_normalized": "18"
+  },
+  "error": null
+}

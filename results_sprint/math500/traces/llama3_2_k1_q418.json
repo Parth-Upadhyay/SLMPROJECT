@@ -1,0 +1,25 @@
+{
+  "sample_id": 418,
+  "dataset": "math500",
+  "question": "What is the shortest distance from the point $(6, 0)$ to the line $y = 2x-2$? Express your answer in simplest radical form.",
+  "ground_truth": "2\\sqrt{5}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the shortest distance from the point (6, 0) to the line y = 2x - 2, we need to find the distance from the point to the line and then find the shortest distance.\n\nStep 1: Find the equation of the line in slope-intercept form (y = mx + b), where m is the slope and b is the y-intercept. The equation is already in this form: y = 2x - 2.\n\nStep 2: Find the slope of the line. The slope is 2.\n\nStep 3: Find the y-intercept of the line. The y-intercept is -2.\n\nStep 4: Find the equation of the line perpendicular to the given line. The slope of the perpendicular line is the negative reciprocal of the slope of the given line. The slope of the perpendicular line is -1/2.\n\nStep 5: Find the equation of the line perpendicular to the given line that passes through the point (6, 0). We can use the point-slope form of a line (y - y1 = m(x - x1)).\n\ny - 0 = -1/2(x - 6)\ny = -1/2x + 3\n\nStep 6: Find the intersection point of the two lines. We can set the two equations equal to each other and solve for x.\n\n2x - 2 = -1/2x + 3\n2x + 1/2x = 3 + 2\n4x + x = 10\n5x = 10\nx = 2\n\nStep 7: Find the y-coordinate of the intersection point. We can plug x = 2 into one of the original equations.\n\ny = 2(2) - 2\ny = 2\n\nStep 8: Find the distance from the point (6, 0) to the intersection point (2, 2). We can use the distance formula (d = sqrt((x2 - x1)^2 + (y2 - y1)^2)).\n\nd = sqrt((2 - 6)^2 + (2 - 0)^2)\nd = sqrt((-4)^2 + 2^2)\nd = sqrt(16 + 4)\nd = sqrt(20)\nd = sqrt(4 * 5)\nd = 2sqrt(5)\n\nThe answer is \\boxed{2sqrt(5)}.",
+  "boxed_answers": [
+    "2sqrt(5)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.50408148765564,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2sqrt(5)",
+    "predicted_normalized": "2sqrt(5)",
+    "gt_normalized": "2\\sqrt{5}"
+  },
+  "error": null
+}

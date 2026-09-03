@@ -1,0 +1,20 @@
+{
+  "sample_id": 78,
+  "question": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$",
+  "predicted_answer": "The given function is \\( f(x) = x^3 + 3x^2 + 1 \\).\n\nWe need to find real numbers \\( a \\neq 0 \\) and \\( b \\) such that:\n\\[ f(x) - f(a) = (x - a)^2 (x - b). \\]\n\nFirst, let's find \\( f(a) \\):\n\\[ f(a) = a^3 + 3a^2 + 1. \\]\n\nNow, consider the equation:\n\\[ f(x) - f(a) = (x - a)^2 (x - b). \\]\n\nExpanding the right-hand side, we have:\n\\[ (x - a)^2 (x - b) = (x^2 - 2ax + a^2)(x - b). \\]\n\nExpanding further, we get:\n\\[ (x^2 - 2ax + a^2)(x - b) = x^3 - bx^2 - 2ax^2 + 2abx + a^2x - a^2b. \\]\n\nCombining like terms:\n\\[ = x^3 - (b + 2a)x^2 + (2ab + a^2)x - a^2b. \\]\n\nEquating this with \\( f(x) - f(a) \\), we get:\n\\[ f(x) - f(a) = x^3 + 3x^2 + 1 - (a^3 + 3a^2 + 1). \\]\n\nSimplifying the left-hand side, we get:\n\\[ f(x) - f(a) = x^3 + 3x^2 + 1 - a^3 - 3a^2 - 1 = x^3 + 3x^2 - a^3 - 3a^2. \\]\n\nEquating the coefficients from both sides, we get:\n1. Coefficient of \\( x^3 \\): \\( 1 = 1 \\), which is always true.\n2. Coefficient of \\( x^2 \\): \\( 3 = -(b + 2a) \\).\n3. Coefficient of \\( x \\): \\( 0 = 2ab + a^2 \\).\n4. Constant term: \\( 0 = -a^2b \\).\n\nFrom the coefficient of \\( x^2 \\), we have:\n\\[ b + 2a = -3. \\]\n\nFrom the coefficient of \\( x \\), we have:\n\\[ 2ab + a^2 = 0 \\implies a(2b + a) = 0. \\]\n\nSince \\( a \\neq 0 \\), we get:\n\\[ 2b + a = 0 \\implies b = -\\frac{a}{2}. \\]\n\nSubstituting \\( b = -\\frac{a}{2} \\) into \\( b + 2a = -3 \\), we get:\n\\[ -\\frac{a}{2} + 2a = -3. \\]\n\nMultiplying by 2 to clear the fraction:\n\\[ -a + 4a = -6 \\implies 3a = -6 \\implies a = -2. \\]\n\nSubstituting \\( a = -2 \\) into \\( b = -\\frac{a}{2} \\), we get:\n\\[ b = -\\frac{-2}{2} = 1. \\]\n\nThus, the ordered pair \\((a, b)\\) is:\n\\[ \\boxed{(-2, 1)}. \\]",
+  "ground_truth": "(-2,1)",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-2, 1)",
+    "(-2, 1)"
+  ],
+  "latency_seconds": 80.09573316574097
+}

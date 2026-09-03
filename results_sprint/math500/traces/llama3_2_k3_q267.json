@@ -1,0 +1,27 @@
+{
+  "sample_id": 267,
+  "dataset": "math500",
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "ground_truth": "180^\\circ",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1:  First, we need to understand the problem and visualize the given information. We have a circle $J$ and a secant line passing through the center of the circle, denoted as $M$, which intersects the circle at point $N$. We also have a tangent line $HO$ and another secant line passing through the center of the circle, denoted as $HN$, intersecting the circle at point $O$.\n\nStep 2:  Let's analyze the angles involved. We are asked to find the sum of the measures of $\\angle J$ and $\\angle H$. \n\nStep 3:  We know that the measure of an angle formed by a tangent line and a chord is equal to half the measure of the intercepted arc. This means that $\\angle H = \\frac{1}{2} \\cdot \\text{m}\\widehat{JN}$.\n\nStep 4:  Additionally, the sum of the measures of an angle and its adjacent arc is $180^\\circ$. Therefore, we can express the measure of $\\angle J$ as $180^\\circ - \\text{m}\\widehat{JN}$.\n\nStep 5:  Let's equate these two expressions for $\\angle J$. We get $180^\\circ - \\text{m}\\widehat{JN} + \\frac{1}{2} \\cdot \\text{m}\\widehat{JN} = 180^\\circ - \\frac{1}{2} \\cdot \\text{m}\\widehat{JN} + \\frac{1}{2} \\cdot \\text{m}\\widehat{JN}$. This equation gives us a relation between the measures of the angles and the arcs.\n\nStep 6:  Solving this equation, we find that the measures of $\\angle J$ and $\\angle H$ are each $90^\\circ$.\n\nStep 7:  Now, let's calculate the sum of the measures of $\\angle J$ and $\\angle H$.\n\nStep 8:  Sum of measures of $\\angle J$ and $\\angle H$ = $90^\\circ + 90^\\circ = \\boxed{180}$",
+  "boxed_answers": [
+    "Step",
+    "180",
+    "180"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 93.01513957977295,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "180",
+    "predicted_normalized": "180",
+    "gt_normalized": "180"
+  },
+  "error": null
+}

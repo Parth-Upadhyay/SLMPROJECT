@@ -1,0 +1,25 @@
+{
+  "sample_id": 255,
+  "dataset": "gsm8k",
+  "question": "Ten stalls have 20 cows each. Mr. Sylas buys 40 cows and divides them equally, putting an equal number of the new cows into each of the twenty stalls. How many cows are in 8 of the stalls?",
+  "ground_truth": "192",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "First, we need to determine the initial number of cows in the ten stalls. We are told there are 20 cows in each stall:\n\nInitial number of cows = Number of stalls * Number of cows per stall\nInitial number of cows = 10 stalls * 20 cows/stall\nInitial number of cows = 200 cows\n\nNext, we know that Mr. Sylas buys 40 cows and divides them equally among the 20 stalls. We need to determine how many cows he puts into each stall:\n\nNumber of cows per stall after purchase = Total new cows / Number of stalls\nNumber of cows per stall after purchase = 40 cows / 20 stalls\nNumber of cows per stall after purchase = 2 cows/stall\n\nNow we need to find the total number of cows in 8 of the stalls after Mr. Sylas has distributed the new cows. First, we calculate how many cows there are initially in 8 of the stalls:\n\nInitial cows in 8 stalls = Number of stalls * Number of cows per stall\nInitial cows in 8 stalls = 8 stalls * 20 cows/stall\nInitial cows in 8 stalls = 160 cows\n\nThen, we calculate how many new cows are added to these 8 stalls:\n\nNew cows in 8 stalls = Number of new cows per stall * Number of stalls\nNew cows in 8 stalls = 2 cows/stall * 8 stalls\nNew cows in 8 stalls = 16 cows\n\nFinally, we add the initial cows to the new cows to find the total number of cows in 8 of the stalls:\n\nTotal cows in 8 stalls = Initial cows in 8 stalls + New cows in 8 stalls\nTotal cows in 8 stalls = 160 cows + 16 cows\nTotal cows in 8 stalls = 176 cows\n\nThe answer is \\boxed{176}",
+  "boxed_answers": [
+    "176",
+    "176"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.421354055404663,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "176",
+    "ground_truth_clean": "192"
+  },
+  "error": null
+}

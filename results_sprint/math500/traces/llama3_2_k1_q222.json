@@ -1,0 +1,25 @@
+{
+  "sample_id": 222,
+  "dataset": "math500",
+  "question": "The area of $\\triangle ABC$ is 6 square centimeters. $\\overline{AB}\\|\\overline{DE}$. $BD=4BC$. What is the number of square centimeters in the area of $\\triangle CDE$? [asy]\ndraw((-.3,-3)--(.1,1)--(-1,0)--(3,0)--cycle);\nlabel(\"$A$\",(.1,1),N);\nlabel(\"$B$\",(-1,0),W);\nlabel(\"$C$\",(0,0),NE);\nlabel(\"$D$\",(3,0),E);\nlabel(\"$E$\",(-.3,-3),S);\n[/asy]",
+  "ground_truth": "54",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the concept of similar triangles and the properties of the area of a triangle.\n\nStep 1: Since $\\overline{AB}\\|\\overline{DE}$, we know that $\\triangle ABC$ and $\\triangle CDE$ are similar triangles.\n\nStep 2: We are given that $BD=4BC$. This means that the ratio of the lengths of the corresponding sides of the two triangles is 4:1.\n\nStep 3: Since the triangles are similar, the ratio of their areas is equal to the square of the ratio of their corresponding sides. Therefore, the ratio of the area of $\\triangle CDE$ to the area of $\\triangle ABC$ is $(4/1)^2 = 16:1$.\n\nStep 4: We are given that the area of $\\triangle ABC$ is 6 square centimeters. Therefore, the area of $\\triangle CDE$ is $(1/16) \\times 6 = 3/8$ square centimeters.\n\nThe answer is \\boxed{\\frac{3}{8}}.",
+  "boxed_answers": [
+    "\\frac{3}{8}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.418821096420288,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{3}{8}",
+    "predicted_normalized": "\\frac{3}{8}",
+    "gt_normalized": "54"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 275,
+  "dataset": "math500",
+  "question": "Let $f(x) = 2x-3$ and $g(x) = x+1$. What is the value of $g(f(5)-1)$?",
+  "ground_truth": "7",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We first need to find the value of $f(5)$:\n\nStep 1: $f(5) = 2*5 - 3 = 10 - 3 = 7$\n\nNow we substitute $f(5)$ into $g(x)$:\n\nStep 2: $g(f(5)) = g(7) = 7 + 1 = 8$\n\nFinally, we subtract 1 from the result:\n\nStep 3: $g(f(5)-1) = 8 - 1 = 7$\n\nThe answer is \\boxed{7}.",
+  "boxed_answers": [
+    "7",
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.937931060791016,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

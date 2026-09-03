@@ -1,0 +1,26 @@
+{
+  "sample_id": 392,
+  "dataset": "math500",
+  "question": "The distances from a point $P$ to five of the vertices of a regular octahedron are 3, 7, 8, 9, and 11.  Find the distance from $P$ to the sixth vertex.\n\n[asy]\nimport three;\n\nsize(125);\ncurrentprojection = perspective(6,3,1);\n\ntriple A, B, C, D, E, F, P;\n\nA = (1,0,0);\nB = (-1,0,0);\nC = (0,1,0);\nD = (0,-1,0);\nE = (0,0,1);\nF = (0,0,-1);\nP = (1.2,1.5,1);\n\ndraw(A--P,red);\ndraw(B--P,red);\ndraw(C--P,red);\ndraw(D--P,red);\ndraw(E--P,red);\ndraw(F--P,red);\n\ndraw(A--C);\ndraw(A--D);\ndraw(A--E);\ndraw(A--F);\ndraw(C--E--D--F--cycle);\ndraw(D--B--C,dashed);\ndraw(B--C,dashed);\ndraw(B--D,dashed);\ndraw(B--E,dashed);\ndraw(B--F,dashed);\n\nlabel(\"$P$\", P, NE);\n[/asy]",
+  "ground_truth": "\\sqrt{66}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The problem involves finding the distance from point P to the sixth vertex of a regular octahedron, given the distances from P to five of the other vertices.\n\nStep 1:  We note that the given distances from point P to the vertices of the octahedron form a set of five sides of a regular octahedron.\nStep 2:  By considering the distances between vertices of an octahedron, we observe that the set of distances must be $\\{a, b, a\\sqrt{2}, b\\sqrt{2}, c\\}$ for some positive real numbers $a < b < c$.\nStep 3:  We are also given that the distances are 3, 7, 8, 9, and 11, which means that these values must be represented as $\\{a, b, a\\sqrt{2}, b\\sqrt{2}, c\\}$.\nStep 4:  The only possible assignment of the given values to the list $\\{a, b, a\\sqrt{2}, b\\sqrt{2}, c\\}$ is $a = 3, b = 7, c = 11$ and $a\\sqrt{2} = 8, b\\sqrt{2} = 9$.\nStep 5:  Now, we can use the distance formula for an octahedron, which states that the distance between two vertices $u$ and $v$ is given by $d(u,v) = \\sqrt{(x_v - x_u)^2 + (y_v - y_u)^2 + (z_v - z_u)^2}$.\nStep 6:  After solving for $d(P,E)$, we get $d(P,E) = \\sqrt{7^2 + 3^2} = \\boxed{\\sqrt{58}}$.\n\nThe final answer is: $\\boxed{\\sqrt{58}}$",
+  "boxed_answers": [
+    "\\sqrt{58}",
+    "\\sqrt{58}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 41.61039733886719,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{58}",
+    "predicted_normalized": "\\sqrt{58}",
+    "gt_normalized": "\\sqrt{66}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 76,
+  "dataset": "gsm8k",
+  "question": "Cecilia just bought a new puppy. According to her veterinarian, she has to feed the puppy 1 cup of dog food every day for the first 180 days. Then she has to feed the puppy 2 cups of dog food every day for the rest of its life. If one bag of dog food contains 110 cups, how many bags of dog food will Cecilia use in the first year?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break this problem down step by step.\n\nFirst, we'll calculate the amount of dog food Cecilia needs for the first 180 days:\n\n1. For the first 180 days, the puppy needs 1 cup of food per day.\n   - Total food needed for the first 180 days = 1 cup/day * 180 days = 180 cups.\n\nNext, we'll calculate the amount of dog food for the rest of the year:\n\n2. There are 365 days in a year. After the first 180 days, there are 365 - 180 = 185 days left in the year.\n   - For these 185 days, the puppy needs 2 cups of food per day.\n   - Total food needed for the remaining 185 days = 2 cups/day * 185 days = 370 cups.\n\nNow, we'll sum up the total amount of dog food needed for the entire year:\n\n3. Total food needed = 180 cups (first 180 days) + 370 cups (remaining 185 days) = 550 cups.\n\nFinally, we'll calculate how many bags of dog food Cecilia needs:\n\n4. One bag contains 110 cups of dog food.\n   - Number of bags needed = Total food needed / Cups per bag = 550 cups / 110 cups/bag = 5 bags.\n\nTherefore, Cecilia will use \\boxed{5} bags of dog food in the first year.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.57719445228577,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

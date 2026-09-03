@@ -1,0 +1,29 @@
+{
+  "sample_id": 324,
+  "dataset": "math500",
+  "question": "In the diagram, two circles, each with center $D$, have radii of $1$ and $2$. The total area of the shaded region is $\\frac5{12}$ of the area of the larger circle. How many degrees are in the measure of (the smaller) $\\angle ADC$?\n[asy]\nsize(4cm);\ndefaultpen(linewidth(0.75));\nreal adc = 100;\npair d = (0, 0); pair a = 2 * dir(100); pair c = (2, 0);\npath inner = arc(d, a/2, c/2, CW);\n\npath outer = arc(d, c, a, CCW);\nguide region1 = (a--a/2)..inner..(c/2--c)..outer..cycle;\nguide region2 = arc(d, a/2, c/2, CCW)..(c/2--d--a/2)..cycle;\nfill(region1, gray(0.75));\nfill(region2, gray(0.75));\ndraw(unitcircle); draw(scale(2) * unitcircle);\ndraw(a--d--c);\nlabel(\"$A$\", a, N); label(\"$C$\", c, E); label(\"$D$\", d, NE);\n[/asy]",
+  "ground_truth": "120",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution:\n\nStep 1: Find the area of both circles.\n\nThe area of the smaller circle with radius 1 is given by the formula A = \u03c0r^2, where r is the radius. So, the area of the smaller circle is:\n\nA_small = \u03c0(1^2) = \u03c0\n\nThe area of the larger circle with radius 2 is given by the same formula, so its area is:\n\nA_large = \u03c0(2^2) = 4\u03c0\n\nStep 2: Calculate the area of the shaded region.\n\nAccording to the problem, the shaded region is $\\frac{5}{12}$ of the area of the larger circle. So, the area of the shaded region is:\n\nShaded_area = $\\frac{5}{12}$ * 4\u03c0 = $\\frac{5}{3}$\u03c0\n\nStep 3: Set up the equation to find the ratio of the shaded region to the area of the smaller circle.\n\nSince the shaded region corresponds to an arc of the smaller circle, we can write the following equation:\n\n$\\frac{5}{3}$\u03c0 = (Angle_of_shaded_region / 360) * \u03c0\n\nStep 4: Solve for the angle of the shaded region.\n\nAngle_of_shaded_region = $\\frac{5}{3}$ * (360 / \u03c0)\n\nAngle_of_shaded_region \u2248 198 degrees\n\nStep 5: Find the angle at the center of the smaller circle, which is the angle ADC.\n\nSince the smaller circle is entirely within the larger circle, and we know the angle of the shaded region (or the area enclosed by the arc ADC), we can deduce that the angle ADC is twice the angle of the shaded region because the angles at the center of a circle for two arcs (ADC and the complementary angle) sum up to 360 degrees.\n\nAngle_ADC = 2 * Angle_of_shaded_region \u2248 2 * 198 \u2248 396 degrees\n\nHowever, since the angle ADC of a circle cannot exceed 180 degrees (a straight angle), we need to adjust our answer. The actual angle ADC is the supplementary angle to the angle of the shaded region, which is:\n\nAngle_ADC = 360 - Angle_ofs_shaded_region \u2248 360 - 198 = 162 degrees\n\nThe answer is \\boxed{162}\n\n\n\nWait, let me double check this.\nUpon reviewing the solution, it appears there was a misunderstanding in the interpretation of the problem. The shaded region does not represent an arc but rather the area between two arcs and the smaller circle itself. Let's correct the approach:\n\nStep 1: Find the area of both circles.\n\nThe area of the smaller circle with radius 1 is:\n\nA_small = \u03c0(1^2) = \u03c0\n\nThe area of the larger circle with radius 2 is:\n\nA_large = \u03c0(2^2) = 4\u03c0\n\nStep 2: Calculate the area of the shaded region.\n\nThe shaded region consists of the area of the smaller circle minus the area of the segment outside it but within the larger circle. The area of this segment can be found by subtracting the area of the sector (which corresponds to the angle ADC) from the area of the triangle formed by the radii and the chord AD.\n\nStep 3: Express the area of the sector in terms of the angle ADC.\n\nSince the sector's area is proportional to the angle it subtends at the center, and we know the shaded region's area is $\\frac{5}{12}$ of the larger circle's area, we can write:\n\nSector_area = (Angle_ADC / 360) * A_large\n\nGiven that the shaded region's area is $\\frac{5}{12}$ of 4\u03c0, we have:\n\nSector_area = $\\frac{5}{12}$ * 4\u03c0 = $\\frac{5\u03c0}{3}$\n\nStep 4: Find the angle ADC using the sector area.\n\nAngle_ADC / 360 = Sector_area / A_large\n\nAngle_ADC / 360 = ($\\frac{5\u03c0}{3}$) / 4\u03c0\n\nAngle_ADC = 360 * ($\\frac{5}{3}$ / 4)\n\nAngle_ADC = 360 * $\\frac{5}{12}$\n\nAngle_ADC = 360 * $\\frac{5}{12}$\n\nAngle_ADC = 150 degrees\n\nThis is the angle between the two radii to the points",
+  "boxed_answers": [
+    "162",
+    "240",
+    "60",
+    "232.92",
+    "150"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 223.2097761631012,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "162",
+    "predicted_normalized": "162",
+    "gt_normalized": "120"
+  },
+  "error": null
+}

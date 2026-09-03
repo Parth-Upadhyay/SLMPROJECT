@@ -1,0 +1,15 @@
+{
+  "sample_id": 149,
+  "question": "If Rosa's age is divided by 2, 3, 4, or 6, the remainder is 1. If her age is divided by 7, the remainder is 0. She is less than 75 years old. How many years old is Rosa?",
+  "predicted_answer": "Let's denote Rosa's age by \\( x \\). According to the problem, we have the following conditions:\n\n1. \\( x \\mod 2 = 1 \\)\n2. \\( x \\mod 3 = 1 \\)\n3. \\( x \\mod 4 = 1 \\)\n4. \\( x \\mod 6 = 1 \\)\n5. \\( x \\mod 7 = 0 \\)\n6. \\( x < 75 \\)\n\nFirst, let's simplify the conditions. Since the remainders are the same for all cases, we can say:\n\n\\( x = 2k + 1 \\) (1)\n\\( x = 3m + 1 \\) (2)\n\\( x = 4n + 1 \\) (3)\n\\( x = 6p + 1 \\) (4)\n\nwhere \\( k, m, n, \\) and \\( p \\) are integers. The greatest common divisor (GCD) of 2, 3, 4, and 6 is 2, so we can ignore the condition for 6 since it is already included in the conditions for 2 and 3. Therefore, we need to find a number that leaves a remainder of 1 when divided by 2, 3, and 4.\n\nThe least common multiple (LCM) of 2, 3, and 4 is 12. Therefore, \\( x \\) must be of the form \\( 12q + 1 \\), where \\( q \\) is an integer.\n\nNow, we also have the condition that \\( x \\mod 7 = 0 \\). This means that \\( x \\) is a multiple of 7. Combining this with the previous condition, we have:\n\n\\( x = 7r \\) (5)\n\nwhere \\( r \\) is an integer.\n\nSince \\( x \\) is less than 75, we can list the multiples of 7 less than 75:\n\n\\( 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77 \\)\n\nOut of these, the ones that leave a remainder of 1 when divided by 12 are 49 and 70. However, 49 does not satisfy the condition of being divisible by 7. So, we only consider 70.\n\nTherefore, Rosa's age is \\( \\boxed{70} \\) years old.",
+  "boxed_answer": "70",
+  "ground_truth": "49",
+  "correct": false,
+  "latency_seconds": 25.191237926483154,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

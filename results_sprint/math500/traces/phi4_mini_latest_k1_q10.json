@@ -1,0 +1,25 @@
+{
+  "sample_id": 10,
+  "dataset": "math500",
+  "question": "What is the least positive integer multiple of 30 that can be written with only the digits 0 and 2?",
+  "ground_truth": "2220",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the least positive integer multiple of 30 that can be written using only the digits 0 and 2, we need to consider the properties of multiples of 30. A number is a multiple of 30 if and only if it is a multiple of both 3 and 10.\n\n1. **Multiple of 10**: For a number to be a multiple of 10, it must end in 0. Therefore, the number must end in 0.\n\n2. **Multiple of 3**: For a number to be a multiple of 3, the sum of its digits must be a multiple of 3.\n\nSince the number must consist only of the digits 0 and 2, let's denote the number as \\( \\overline{a_1a_2 \\ldots a_n0} \\), where each \\( a_i \\) is either 0 or 2.\n\nWe need to find the smallest such number where the sum of the digits is a multiple of 3. Let's start with the smallest possible combinations of 0s and 2s:\n\n- 2 (sum = 2)\n- 20 (sum = 2)\n- 22 (sum = 4)\n- 200 (sum = 2)\n- 202 (sum = 4)\n- 220 (sum = 4)\n- 222 (sum = 6) - This is the first combination where the sum of the digits is a multiple of 3.\n\nThus, the smallest number that meets the criteria is 222.\n\nTherefore, the least positive integer multiple of 30 that can be written using only the digits 0 and 2 is \\(\\boxed{222}\\).",
+  "boxed_answers": [
+    "222"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.96714687347412,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "222",
+    "predicted_normalized": "222",
+    "gt_normalized": "2220"
+  },
+  "error": null
+}

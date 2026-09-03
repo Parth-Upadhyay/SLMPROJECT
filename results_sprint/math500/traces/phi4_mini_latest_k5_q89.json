@@ -1,0 +1,20 @@
+{
+  "sample_id": 89,
+  "question": "Find the greatest common divisor of $3339$, $2961$, and $1491$.",
+  "predicted_answer": "To find the greatest common divisor (GCD) of \\( 3339 \\), \\( 2961 \\), and \\( 1491 \\), we can use the Euclidean algorithm step by step.\n\nFirst, let's find the GCD of \\( 3339 \\) and \\( 2961 \\):\n\n**Step 1: Divide \\( 3339 \\) by \\( 2961 \\) and find the remainder.**\n\\[\n3339 \\div 2961 = 1 \\quad \\text{remainder} \\quad 373\n\\]\nSo, \\( 3339 = 2961 \\cdot 1 + 373 \\).\n\n**Step 2: Now, find the GCD of \\( 2961 \\) and the remainder \\( 373 \\).**\n\\[\n2961 \\div 373 = 7 \\quad \\text{remainder} \\quad 260\n\\]\nSo, \\( 2961 = 373 \\cdot 7 + 260 \\).\n\n**Step 3: Continue with \\( 373 \\) and \\( 260 \\).**\n\\[\n373 \\div 260 = 1 \\quad \\text{remainder} \\quad 113\n\\]\nSo, \\( 373 = 260 \\cdot 1 + 113 \\).\n\n**Step 4: Continue with \\( 260 \\) and \\( 113 \\).**\n\\[\n260 \\div 113 = 2 \\quad \\text{remainder} \\quad 34\n\\]\nSo, \\( 260 = 113 \\cdot 2 + 34 \\).\n\n**Step 5: Continue with \\( 113 \\) and \\( 34 \\).**\n\\[\n113 \\div 34 = 3 \\quad \\text{remainder} \\quad 11\n\\]\nSo, \\( 113 = 34 \\cdot 3 + 11 \\).\n\n**Step 6: Continue with \\( 34 \\) and \\( 11 \\).**\n\\[\n34 \\div 11 = 3 \\quad \\text{remainder} \\quad 1\n\\]\nSo, \\( 34 = 11 \\cdot 3 + 1 \\).\n\n**Step 7: Finally, since the remainder is now 1, the GCD of \\( 3339 \\) and \\( 2961 \\) is \\( 1 \\).**\n\nNext, we find the GCD of this result (which is 1) and the third number, \\( 1491 \\).\n\n**Step 8: Find the GCD of \\( 1 \\) and \\( 1491 \\).**\nSince the GCD of any number and 1 is always 1:\n\\[\n\\gcd(1, 1491) = 1\n\\]\n\nTherefore, the greatest common divisor of \\( 3339 \\), \\( 2961 \\), and \\( 1491 \\) is \\( \\boxed{1} \\).",
+  "ground_truth": "21",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "latency_seconds": 74.96240162849426
+}

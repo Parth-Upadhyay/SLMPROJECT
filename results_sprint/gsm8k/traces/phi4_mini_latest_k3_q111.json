@@ -1,0 +1,25 @@
+{
+  "sample_id": 111,
+  "dataset": "gsm8k",
+  "question": "Julia\u2019s boat sprang a leak while she was out on the lake. The boat was taking on two liters of water for every ten feet she rowed back towards shore. It took her sixteen seconds to row twenty feet. The shore was 64 seconds away. How much water had the boat taken on by the time Julia reached shore?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to determine how much water Julia's boat took on based on the distance she rowed and the rate at which water entered the boat.\n\nFirst, let's find out Julia's rowing speed in feet per second. We know that she rowed 20 feet in 16 seconds.\n\n\\[ \\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{20 \\text{ feet}}{16 \\text{ seconds}} = 1.25 \\text{ feet per second} \\]\n\nNext, we calculate the distance she would row to reach shore. The shore is 64 seconds away, and since she rows at 1.25 feet per second, we can find the distance by multiplying her speed by the time:\n\n\\[ \\text{Distance to shore} = \\text{Speed} \\times \\text{Time} = 1.25 \\text{ feet per second} \\times 64 \\text{ seconds} = 80 \\text{ feet} \\]\n\nNow, we need to determine how much water the boat took on over this distance. The boat takes in 2 liters of water for every 10 feet rowed.\n\nFirst, we find the total water taken in proportion to the distance rowed. We know that for every 10 feet, 2 liters are taken in:\n\n\\[ \\text{Water taken per foot} = \\frac{2 \\text{ liters}}{10 \\text{ feet}} = 0.2 \\text{ liters per foot} \\]\n\nThen, we multiply the water taken per foot by the total distance rowed:\n\n\\[ \\text{Total water taken} = 0.2 \\text{ liters per foot} \\times 80 \\text{ feet} = 16 \\text{ liters} \\]\n\nTherefore, the amount of water taken on by the boat by the time Julia reached shore is:\n\n\\[ \\boxed{16 \\text{ liters}} \\]",
+  "boxed_answers": [
+    "16 \\text{ liters}",
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.676265478134155,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 95,
+  "dataset": "gsm8k",
+  "question": "Out of the 200 Grade 5 students, 2/5 are boys and 2/3 of the girls are in the girl scout. How many girls are not in the girl scout?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Determine the number of boys and girls in Grade 5.\n   - Total students = 200\n   - Fraction of boys = 2/5\n   - Number of boys = (2/5) * 200 = 80 boys\n   - Number of girls = Total students - Number of boys = 200 - 80 = 120 girls\n\n2. Determine the number of girls who are in the girl scout.\n   - Fraction of girls in the girl scout = 2/3\n   - Number of girls in the girl scout = (2/3) * 120 = 80 girls\n\n3. Determine the number of girls who are not in the girl scout.\n   - Number of girls not in the girl scout = Total number of girls - Number of girls in the girl scout = 120 - 80 = 40 girls\n\nThe answer is \\boxed{40}.",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.248107194900513,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 383,
+  "dataset": "gsm8k",
+  "question": "Millie decides to open a lemonade stand. She spends $18 to buy enough supplies to make 3 pitchers of lemonade. Each pitcher holds 12 cups of lemonade. She sells each cup of lemonade for $1. She sells an average of 4 cups per hour that her lemonade stand is open. If Millie sells all of the lemonade, how much profit will she make per hour that she spends running the lemonade stand?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the profit Millie makes per hour from running her lemonade stand, we need to calculate her total revenue, total costs, and then determine her profit per hour.\n\n1. First, let's calculate the total amount of lemonade Millie makes. \n   - She makes 3 pitchers.\n   - Each pitcher holds 12 cups.\n   - Total cups of lemonade = 3 pitchers * 12 cups/pitcher = 36 cups.\n\n2. Next, we calculate how much revenue Millie earns by selling all the lemonade.\n   - She sells each cup for $1.\n   - Total revenue = 36 cups * $1/cup = $36.\n\n3. Now, let's find out her costs.\n   - She spent $18 for the supplies.\n\n4. Calculate her profit.\n   - Total profit = Total revenue - Total cost = $36 - $18 = $18.\n\n5. Finally, we calculate the profit per hour.\n   - She sells an average of 4 cups per hour.\n   - Total hours needed to sell all lemonade = Total cups / cups per hour = 36 cups / 4 cups/hour = 9 hours.\n   - Profit per hour = Total profit / Total hours = $18 / 9 hours = $2/hour.\n\nThe answer is \\boxed{2} per hour.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.915146589279175,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

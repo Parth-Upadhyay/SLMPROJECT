@@ -1,0 +1,25 @@
+{
+  "sample_id": 101,
+  "dataset": "gsm8k",
+  "question": "Solo has to read 4 pages from his Science textbook, 20 pages from his Social Studies textbook, 7 pages from his History textbook and 8 pages from his Geography textbook. Solo read 15 pages on Monday. If he has 4  more days to complete all his reading, how many pages does he need to read, on average, in one day?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's calculate the total number of pages Solo has to read first.\n\nScience: 4 pages\nSocial Studies: 20 pages\nHistory: 7 pages\nGeography: 8 pages\n\nTotal pages = 4 + 20 + 7 + 8\nTotal pages = 39 pages\n\nSolo has already read 15 pages on Monday.\n\nPages left to read = Total pages - Pages already read\nPages left to read = 39 - 15\nPages left to read = 24 pages\n\nSolo has 4 more days to complete his reading.\n\nPages to read per day = Pages left to read / Number of days left\nPages to read per day = 24 / 4\nPages to read per day = 6 pages per day\n\nOn average, Solo needs to read 6 pages per day to finish his reading in the remaining 4 days.\n\nThe answer is \\boxed{6}.",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.32787775993347,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 150,
+  "dataset": "math500",
+  "question": "For every positive integer $n$, let $\\text{mod}_5 (n)$ be the remainder obtained when $n$ is divided by 5. Define a function $f: \\{0,1,2,3,\\dots\\} \\times \\{0,1,2,3,4\\} \\to \\{0,1,2,3,4\\}$ recursively as follows:\n\n\\[f(i,j) = \\begin{cases}\\text{mod}_5 (j+1) & \\text{ if } i = 0 \\text{ and } 0 \\le j \\le 4 \\text{,}\\\\ f(i-1,1) & \\text{ if } i \\ge 1 \\text{ and } j = 0 \\text{, and} \\\\ f(i-1, f(i,j-1)) & \\text{ if } i \\ge 1 \\text{ and } 1 \\le j \\le 4. \\end{cases}\\]What is $f(2015,2)$?",
+  "ground_truth": "1",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this, we will use the recursive definition of the function $f(i,j)$.\n\nGiven $f(2015,2)$, we first observe that $i \\ge 1$ and $1 \\le j \\le 4$, so we can use the third case in the definition:\n\n$f(2015,2) = f(2014, f(2015,1))$\n\nNow we need to find $f(2015,1)$:\n\nSince $i \\ge 1$ and $j = 1$, we can use the second case:\n\n$f(2015,1) = f(2014,0)$\n\nNext, we find $f(2014,0)$:\n\nSince $i = 2014$ and $j = 0$, we can use the first case:\n\n$f(2014,0) = \\text{mod}_5 (0 + 1) = \\text{mod}_5 (1) = 1$\n\nNow we substitute this result back into our original problem:\n\n$f(2015,2) = f(2014, f(2015,1)) = f(2014, 1 = f(2014, 0)$\n\nAgain, we apply the first case for $f(2014,0)$:\n\n$f(2014,0) = \\text{mod}_5 (0 + 1) = \\text0_5 (1) = 1$\n\nFinally, we substitute this result back into our original problem:\n\n$f(2015,2) = f(2014, 1 = f(2014, 0) = f(2014, 0) = 1$\n\nThe answer is \\boxed{1}.\n\nThe answer is: 1.",
+  "boxed_answers": [
+    "1",
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 63.183854818344116,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "1"
+  },
+  "error": null
+}

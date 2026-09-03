@@ -1,0 +1,24 @@
+{
+  "sample_id": 2,
+  "dataset": "gsm8k",
+  "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+  "ground_truth": "70000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine Josh's profit, we need to follow these steps:\n\n1. Calculate the increased value of the house after repairs.\n2. Determine the total selling price of the house.\n3. Subtract the total cost (purchase price + repair costs) from the selling price to find the profit.\n\nLet's go through these steps one by one.\n\n**Step 1: Calculate the increased value of the house after repairs.**\n\nThe original value of the house is $80,000. Josh puts in $50,000 in repairs, increasing the value by 150%.\n\nFirst, calculate the increase in value:\n\\[ \\text{Increase in value} = 150\\% \\text{ of } \\$80,000 \\]\n\\[ = 1.5 \\times \\$80,000 \\]\n\\[ = \\$120,000 \\]\n\nNow, add this increase to the original value of the house:\n\\[ \\text{New value of the house} = \\$80,000 + \\$120,000 \\]\n\\[ = \\$200,000 \\]\n\n**Step 2: Determine the total selling price of the house.**\n\nThe total selling price of the house is the new value after repairs:\n\\[ \\text{Selling price} = \\$200,000 \\]\n\n**Step 3: Subtract the total cost from the selling price to find the profit.**\n\nTotal cost includes the purchase price and the repair costs:\n\\[ \\text{Total cost} = \\$80,000 + \\$50,000 \\]\n\\[ = \\$130,000 \\]\n\nNow, calculate the profit:\n\\[ \\text{Profit} = \\text{Selling price} - \\text{Total cost} \\]\n\\[ = \\$200,000 - \\$130,000 \\]\n\\[ = \\$70,000 \\]\n\nThe profit Josh made is \\boxed{\\$70,000}.",
+  "boxed_answers": [
+    "\\$70,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.25203800201416,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "70000",
+    "ground_truth_clean": "70000"
+  },
+  "error": null
+}

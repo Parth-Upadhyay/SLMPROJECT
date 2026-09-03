@@ -1,0 +1,29 @@
+{
+  "sample_id": 493,
+  "dataset": "math500",
+  "question": "The number $(\\sqrt{2}+\\sqrt{3})^3$ can be written in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$, where $a$, $b$, and $c$ are integers.  What is $a+b+c$?",
+  "ground_truth": "20",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we will expand $(\\sqrt{2}+\\sqrt{3})^3$ and then collect like terms.\n\nStep 1: Expand $(\\sqrt{2}+\\sqrt{3})^3$ using the binomial theorem or by multiplying it out manually:\n$(\\sqrt{2}+\\sqrt{3})^3 = (\\sqrt{2})^3 + 3(\\sqrt{2})^2(\\sqrt{3}) + 3(\\sqrt{2})(\\sqrt{3})^2 + (\\sqrt{3})^3$\n\nStep 2: Simplify the expression:\n$2\\sqrt{2} + 3(2)(\\sqrt{3}) + 3(\\sqrt{2})(\\sqrt{3}) + 3\\sqrt{3}$\n\nStep 3: Combine like terms:\n$2\\sqrt{2} + (3\\sqrt{3} + 3\\sqrt{3}) + 6\\sqrt{3}$\n\nStep 4: Rewrite the expression in the form $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$:\n$2\\sqrt{2} + 6\\sqrt{3} + 6\\sqrt{6}$\n\nNow we can see that $a=2$, $b=6$, and $c=6$.\n\nFinally, calculate $a+b+c$:\n$2 + 6 + 6 = 14$\n\nThe answer is \\boxed{14}\n\nThe answer is: 14",
+  "boxed_answers": [
+    "9",
+    "14",
+    "14",
+    "11",
+    "5+3+6=14"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 90.22896933555603,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "20"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 410,
+  "dataset": "gsm8k",
+  "question": "Sally went to the seashore for vacation.  Her parents gave her $10 to buy whatever she wanted.  At the trinket shop, taffy was on sale for \"Buy 1 pound at $3, get 1 pound 1/2 off.\"  She scooped up 2 pounds.  She also bought a mixed bag of seashells for $1.50 and 4 magnets that were $0.25 each.  How much money does Sally have left?",
+  "ground_truth": "3",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step:\n\n1. Sally bought 2 pounds of taffy. The deal is \"Buy 1 pound at $3, get 1 pound 1/2 off.\"\n   - Cost of the first pound: $3\n   - Cost of the second pound with 1/2 off: $3 * 1/2 = $1.50\n   - Total cost for taffy: $3 + $1.50 = $4.50\n\n2. Sally bought a mixed bag of seashells for $1.50.\n\n3. Sally bought 4 magnets at $0.25 each.\n   - Total cost for magnets: 4 * $0.25 = $1.00\n\n4. Total cost for all items: $4.50 (taffy) + $1.50 (seashells) + $1.00 (magnets) = $7.00\n\n5. Sally had $10 initially.\n6. Subtract the total cost of items from the initial amount:\n   - $10 - $7.00 = $3.00\n\nTherefore, Sally has $\\boxed{3}$ left.",
+  "boxed_answers": [
+    "3",
+    "$3.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.432137489318848,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3",
+    "ground_truth_clean": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 299,
+  "dataset": "math500",
+  "question": "Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?",
+  "ground_truth": "63",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We need to find the integer coordinates strictly inside the rectangle.\n\nStep 1: Identify the range of x and y coordinates.\nThe x-coordinates range from -5 to 5 (excluding the edges), and the y-coordinates range from -4 to 4 (excluding the edges).\n\nStep 2: Count the integer coordinates for each axis.\nFor x-coordinates, there are 11 integers from -5 to 5 (excluding the edges): -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5.\nFor y-coordinates, there are 9 integers from -4 to 4 (excluding the edges): -3, -2, -1, 0, 1, 2, 3.\n\nStep 3: Multiply the number of integer coordinates for each axis.\nThe total number of integer coordinates strictly inside the rectangle is 11 (x-coordinates) * 9 (y-coordinates) = 99.\n\nThe answer is \\boxed{99}.\n\n\n",
+  "boxed_answers": [
+    "99"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.476442575454712,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "99",
+    "predicted_normalized": "99",
+    "gt_normalized": "63"
+  },
+  "error": null
+}

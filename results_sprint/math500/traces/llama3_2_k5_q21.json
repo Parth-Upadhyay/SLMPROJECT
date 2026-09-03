@@ -1,0 +1,29 @@
+{
+  "sample_id": 21,
+  "dataset": "math500",
+  "question": "Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)",
+  "ground_truth": "13535",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to calculate $(\\sqrt{7} + \\sqrt{5})^6$ and then find the greatest integer less than that result.\n\nUsing the binomial theorem, we expand $(\\sqrt{7} + \\sqrt{5})^6$.\n\n$(a+b)^n = \\sum_{k=0}^n {n\\choose k}a^{n-k}b^k$\n\nApplying the formula to $(\\sqrt{7} + \\sqrt{5})^6$, we get:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = {6\\choose 0}(\\sqrt{7})^6 + {6\\choose 1}(\\sqrt{7})^5(\\sqrt{5}) + {6\\choose 2}(\\sqrt{7})^4(\\sqrt{5})^2 + {6\\choose 3}(\\sqrt{7})^3(\\sqrt{5})^3 + {6\\choose 4}(\\sqrt{7})^2(\\sqrt{5})^4 + {6\\choose 5}(\\sqrt{7})(\\sqrt{5})^5 + {6\\choose 6}(\\sqrt{5})^6$\n\nExpanding the terms:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7})^6 + 6(\\sqrt{7})^5(\\sqrt{5}) + 15(\\sqrt{7})^4(5) + 20(\\sqrt{7})^3(5\\sqrt{5}) + 15(\\sqrt{7})^2(5^2) + 6(\\sqrt{7})(5^3) + 5^6$\n\nSimplifying the terms:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = 7^3 + 6(7^2\\sqrt{5})(\\sqrt{5}) + 15(7)(5^2) + 20(7\\sqrt{5})(5\\sqrt{5}) + 15(7)(5^2) + 6(7)(5^3) + 5^6$\n\nSimplifying further:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = 343 + 210\\sqrt{5} + 1225 + 700\\sqrt{5} + 1225 + 1050\\sqrt{5} + 15625$\n\nCombining like terms:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = 21883 + 3250\\sqrt{5}$\n\nNow, we need to find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$.\n\nTo do this, we can approximate $\\sqrt{5}$ as 2.236. Then:\n\n$3250\\sqrt{5} \\approx 3250 \\times 2.236 = 7232.9$\n\nSo, $(\\sqrt{7} + \\sqrt{5})^6 \\approx 21883 + 7232.9 = 29015.9$\n\nThe greatest integer less than 29015.9 is 29015.\n\nThe answer is \\boxed{29015}.\nWait, let me double check this.Question: Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)We need to calculate $(\\sqrt{7} + \\sqrt{5})^6$ and then find the greatest integer less than that result.\n\nUsing the binomial theorem, we expand $(\\sqrt{7} + \\sqrt{5})^6$.\n\n$(a+b)^n = \\sum_{k=0}^n {n\\choose k}a^{n-k}b^k$\n\nApplying the formula to $(\\sqrt{7} + \\sqrt{5})^6$, we get:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = {6\\choose 0}(\\sqrt{7})^6 + {6\\choose 1}(\\sqrt{7})^5(\\sqrt{5}) + {6\\choose 2}(\\sqrt{7})^4(\\sqrt{5})^2 + {6\\choose 3}(\\sqrt{7})^3(\\sqrt{5})^3 + {6\\choose 4}(\\sqrt{7})^2(\\sqrt{5})^4 + {6\\choose 5}(\\sqrt{7})(\\sqrt{5})^5 + {6\\choose 6}(\\sqrt{5})^6$\n\nExpanding the terms:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7})^6 + 6(\\sqrt{7})^5(\\sqrt{5}) + 15(\\sqrt{7})^4(5) + 20(\\sqrt{7})^3(5\\sqrt{5}) + 15(\\sqrt{7})^2(5^2) + 6(\\sqrt{7})(5^3) + 5^6$\n\nSimplifying the terms:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = 7^3 + 6(7^2\\sqrt{5})(\\sqrt{5}) + 15(7)(5^2) + 20(7\\sqrt{5})(5\\sqrt{5}) + 15(7)(5^2) + 6(7)(5^3) + 5^6$\n\nSimplifying further:\n\n$(\\sqrt{7} + \\sqrt{5})^6 = 343 + ",
+  "boxed_answers": [
+    "29015",
+    "176400",
+    "46318",
+    "249700",
+    "467"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 169.4319360256195,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "29015",
+    "predicted_normalized": "29015",
+    "gt_normalized": "13535"
+  },
+  "error": null
+}

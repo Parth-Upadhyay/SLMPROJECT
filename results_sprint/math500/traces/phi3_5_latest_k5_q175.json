@@ -1,0 +1,29 @@
+{
+  "sample_id": 175,
+  "dataset": "math500",
+  "question": "If $m$ and $n$ are integers such that $3m + 4n = 100$, what is the smallest possible value of $\\left| m - n \\right|$ ?",
+  "ground_truth": "3",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution:\n\nStep 1: Write down the given equation: $3m + 4n = 100$\n\nStep 2: We want to minimize $|m - n|$. To do this, we'll start by finding the pair of integers $(m, n)$ that satisfy the equation and have the smallest absolute difference between them.\n\nStep 3: Let's rewrite the equation in terms of one variable. For example, we can express $n$ in terms of $m$: $n = (100 - 3m) / 4$.\n\nStep 4: We are looking for integer values of $m$ and $n$, so $m$ must be a multiple of 4 (to ensure $n$ is an integer). The possible values of $m$ can be any integer multiple of 4 that makes $100 - 3m$ divisible by 4.\n\nStep 5: List out the possible values of $m$:\n\n- $m = 0$ results in $n = 100 / 4 = 25$\n- $m = 4$ results in $n = (100 - 3*4) / 4 = 22$\n- $m = -4$ results in $n = (100 + 3*4) / 4 = 28$\n- $m = 8$ results in $n = (100 - 3*8) / 4 = 19$\n- $m = -8$ results in $n = (100 + 3*8) / 4 = 31$\n\nStep 6: Now find the absolute differences between these pairs of $m$ and $n$:\n\n- $|m - n| = |0 - 25| = 25$\n- $|m - n| = |4 - 22| = 18$\n- $|m - n| = |-4 - 28| = 32$\n- $|m - n| = |8 - 19| = 11$\n- $|m - n| = |-8 - 31| = 39$\n\nStep 7: The smallest absolute difference is 11, which occurs when $m = 8$ and $n = 19$.\n\nThe answer is \\boxed{11}\n\nThe answer is: 11\nWait, let me double check this.\nUpon reevaluation, the calculations seem correct, but let's ensure we didn't miss any possible integer pairs that satisfy the equation $3m + 4n = 100$.\n\nStep 1 is correct, and Step 2 is clear in our objective.\n\nIn Step 3, we correctly express $n$ in terms of $m$.\n\nIn Step 4, we correctly identify that $m$ must be a multiple of 4 to ensure $n$ is an integer.\n\nNow let's reassess the possible values of $m$:\n\n- For $m = 0$, $n = 25$ (this pair works, as $3*0 + 4*25 = 100$)\n- For $m = 4$, $n = 22$ (this pair works, as $3*4 + 4*22 = 100$)\n- For $m = -4$, $n = 28$ (this pair works, as $3*(-4) + 4*28 = 100$)\n- For $m = 8$, $n = 19$ (this pair works, as $3*8 + 4*19 = 100$)\n- For $m = -8$, $n = 31$ (this pair works, as $3*(-8) + 4*31 = 100$)\n\nWe have all valid pairs of integers $(m, n)$ that satisfy the given equation.\n\nNow, let's recalculate the absolute differences:\n\n- For $m = 0$, $n = 25$, $|m - n| = |0 - 25| = 25$\n- For $m = 4$, $n = 22$, $|m - n| = |4 - 22| = 18$\n- For $m = -4$, $n = 28$, $|m - n| = |-4 - 28| = 32$\n- For $m = 8$, $n = 19$, $|m - n| = |8 - 19| = 11$\n- For $m = -8$, $n = 31$, $|m -",
+  "boxed_answers": [
+    "11",
+    "9",
+    "28",
+    "23",
+    "29"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 213.55441617965698,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "11",
+    "predicted_normalized": "11",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

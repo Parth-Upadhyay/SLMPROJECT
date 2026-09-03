@@ -1,0 +1,25 @@
+{
+  "sample_id": 497,
+  "dataset": "math500",
+  "question": "An equiangular octagon has four sides of length $1$ and four sides of length $\\frac{\\sqrt{2}}{2}$, arranged so that no two consecutive sides have the same length. What is the area of the octagon?",
+  "ground_truth": "\\frac{7}{2}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can divide the octagon into smaller shapes to calculate its total area.\n\nStep 1: Divide the octagon into 8 isosceles right triangles, with the sides of length 1 and sqrt(2)/2 forming the legs of the triangles.\n\nStep 2: Calculate the area of one isosceles right triangle. Since the legs of the triangle are 1 and sqrt(2)/2, the area of one triangle is (1/2) * (1) * (sqrt(2)/2) = sqrt(2)/4.\n\nStep 3: Since there are 8 such triangles, the total area of the octagon is 8 * (sqrt(2)/4) = 2 * sqrt(2).\n\nThe answer is \\boxed{2 \\sqrt{2}}.",
+  "boxed_answers": [
+    "2 \\sqrt{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 6.993799448013306,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2 \\sqrt{2}",
+    "predicted_normalized": "2 \\sqrt{2}",
+    "gt_normalized": "\\frac{7}{2}"
+  },
+  "error": null
+}

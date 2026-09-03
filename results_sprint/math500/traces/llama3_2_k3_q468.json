@@ -1,0 +1,26 @@
+{
+  "sample_id": 468,
+  "dataset": "math500",
+  "question": "The square root of $t$ is greater than $2$ and less than $3.5$. How many integer values of $t$ satisfy this condition?",
+  "ground_truth": "8",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nQuestion: The square root of $t$ is greater than $2$ and less than $3.5$. How many integer values of $t$ satisfy this condition?\n\nSolution: To find the range of possible values of $t$, we can square the given inequalities.\nStep 1: $\\sqrt{t} > 2 \\implies t > 4$\nStep 2: $\\sqrt{t} < 3.5 \\implies t < 12.25$\n\nWe need to find the integer values of $t$ that satisfy $4 < t < 12.25$.\nStep 3: $4 < t < 12.25$ implies $5 \\leq t \\leq 12$\n\nStep 4: We can count the number of integer values of $t$ that satisfy the inequality $5 \\leq t \\leq 12$. These are $5, 6, 7, 8, 9, 10, 11, 12$. \n\nThere are 8 integer values of t.\n\nThe answer is \\boxed{8}",
+  "boxed_answers": [
+    "8",
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.297256708145142,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "8"
+  },
+  "error": null
+}

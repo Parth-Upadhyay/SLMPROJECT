@@ -1,0 +1,25 @@
+{
+  "sample_id": 314,
+  "dataset": "math500",
+  "question": "The point $(0,0)$ is reflected over the vertical line $x=1$.  When its image is then reflected over the line $y=2$, what is the resulting point?\n\nWrite your answer in the form $(x, y)$ where $x$ and $y$ are real numbers.",
+  "ground_truth": "(2,4)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to reflect the point $(0,0)$ over the vertical line $x=1$ and then reflect the resulting point over the line $y=2$.\n\nStep 1: Reflecting $(0,0)$ over the vertical line $x=1$:\nThe reflection of a point $(x,y)$ over the line $x=a$ is given by $(2a-x,y)$. In this case, $a=1$, so the reflection of $(0,0)$ is $(2(1)-0,0)=(2,0)$.\n\nStep 2: Reflecting $(2,0)$ over the line $y=2$:\nThe reflection of a point $(x,y)$ over the line $y=b$ is given by $(x,2b-y)$. In this case, $b=2$, so the reflection of $(2,0)$ is $(2,2(2)-0)=(2,4)$.\n\nThe answer is $\\boxed{(2,4)}$.",
+  "boxed_answers": [
+    "(2,4)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.12951111793518,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(2,4)",
+    "predicted_normalized": "(2,4)",
+    "gt_normalized": "(2,4)"
+  },
+  "error": null
+}

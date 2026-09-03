@@ -1,0 +1,25 @@
+{
+  "sample_id": 379,
+  "dataset": "math500",
+  "question": "The data in the table below shows the percent of bus riders in a survey of Central H.S. students; 300 males and 300 females in each grade were surveyed. For which grade is the number of its male bus riders closest to $135\\%$ of the number of its female bus riders? \\begin{tabular}{|l|c|c|}\\hline\nGrade & Males & Females \\\\ \\hline\n$9^{\\mathrm{th}}$ grade & $41.1\\%$ & $39.4\\%$ \\\\ \\hline\n$10^{\\mathrm{th}}$ grade & $34.4\\%$ & $33.1\\%$ \\\\ \\hline\n$11^{\\mathrm{th}}$ grade & $20.6\\%$ & $13.8\\%$ \\\\ \\hline\n$12^{\\mathrm{th}}$ grade & $11.6\\%$ & $8.6\\%$ \\\\ \\hline\n\\end{tabular}",
+  "ground_truth": "12",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the grade where the number of male bus riders is closest to 135% of the number of female bus riders. We can calculate this by multiplying the percentage of female bus riders by 1.35 (which represents 135%) for each grade, and then compare the result with the actual number of male bus riders.\n\nStep 1: Calculate 135% of the number of female bus riders for each grade.\n\nFor $9^{\\mathrm{th}}$ grade:\n1.35 * 300 = 405\n\nFor $10^{\\mathrm{th}}$ grade:\n1.35 * 300 = 405\n\nFor $11^{\\mathrm{th}}$ grade:\n1.35 * 300 = 405\n\nFor $12^{\\mathrm{th}}$ grade:\n1.35 * 300 = 405\n\nStep 2: Compare the calculated number with the actual number of male bus riders for each grade.\n\nFor $9^{\\mathrm{th}}$ grade:\n405 (calculated) - 41.1% of 300 (actual) = 405 - 123.3 = 281.7\n\nFor $10^{\\mathrm{th}}$ grade:\n405 (calculated) - 34.4% of 300 (actual) = 405 - 103.2 = 301.8\n\nFor $11^{\\mathrm{th}}$ grade:\n405 (calculated) - 20.6% of 300 (actual) = 405 - 61.8 = 343.2\n\nFor $12^{\\mathrm{th}}$ grade:\n405 (calculated) - 11.6% of 300 (actual) = 405 - 34.8 = 370.2\n\nStep 3: Determine which grade has the smallest difference between the calculated number and the actual number of male bus riders.\n\nThe smallest difference is for the $9^{\\mathrm{th}}$ grade, with a difference of 281.7.\n\nThe answer is \\boxed{9^{\\mathrm{th}} grade}\n\nNote: The question asks for the grade where the number of male bus riders is closest to 135% of the number of female bus riders, not the exact match. The calculated numbers are not the actual number of male bus riders, but rather the expected number if they were exactly 135% of the female riders. The grade with the smallest difference between the calculated number and the actual number of male bus riders is the closest match. In this case, the $9^{\\mathrm{th}}$ grade has the smallest difference, so it is the closest match.\n",
+  "boxed_answers": [
+    "9^{\\mathrm{th}} grade"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 46.037689447402954,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9^{\\mathrm{th}} grade",
+    "predicted_normalized": "9^{\\mathrm{th}} grade",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

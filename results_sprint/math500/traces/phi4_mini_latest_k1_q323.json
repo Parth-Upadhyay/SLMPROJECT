@@ -1,0 +1,15 @@
+{
+  "sample_id": 323,
+  "question": "Four points, $A$, $B$, $C$, and $D$, are chosen randomly and independently on the circumference of a circle. What is the probability that segments $AB$ and $CD$ intersect?",
+  "predicted_answer": "To solve this problem, we need to find the probability that two randomly chosen chords (segments \\(AB\\) and \\(CD\\)) intersect inside the circle. \n\nFirst, let's consider the general conditions for two chords \\(AB\\) and \\(CD\\) to intersect inside the circle. For \\(AB\\) and \\(CD\\) to intersect, the endpoints \\(A, B, C, D\\) must be arranged such that when moving in a circular fashion from \\(A\\) to \\(B\\), you must cross over from \\(C\\) to \\(D\\) when moving around the circle.\n\nWe can formalize this by using combinatorial arguments:\n\n1. Consider arranging points \\(A, B, C,\\) and \\(D\\) in sequence around the circle in any arbitrary order.\n2. There are \\(4!\\) (24) possible ways to arrange these four points.\n3. For the chords \\(AB\\) and \\(CD\\) to intersect, either \\(AC\\) and \\(BD\\) must intersect, or \\(AD\\) and \\(BC\\) must intersect.\n\nTo determine the number of favorable outcomes (intersecting configurations), we can count the arrangements where the chords intersect. Consider one arrangement (say the circle order is \\(A, B, C, D\\)) and check if they intersect:\n- If \\(A\\) is connected to \\(B\\) and \\(C\\) is connected to \\(D\\), then these segments intersect.\n- For any arrangement of the points, if you pick any 2 pairs of connected points (chords), their intersection is guaranteed if the selected pairs' endpoints are cyclically ordered such that the first segment starts before the second segment\u2019s endpoint is reached.\n\nGiven there are \\(4!\\) total arrangements and that each specific order guarantees intersection, we conclude that all orders satisfy the intersection condition.\n\nThus, the probability that the randomly chosen segments \\(AB\\) and \\(CD\\) intersect is:\n\n\\[\n\\boxed{1}\n\\]",
+  "boxed_answer": "1",
+  "ground_truth": "\\frac{1}{3}",
+  "correct": false,
+  "latency_seconds": 20.32768940925598,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

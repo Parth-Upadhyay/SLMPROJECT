@@ -1,0 +1,26 @@
+{
+  "sample_id": 303,
+  "dataset": "gsm8k",
+  "question": "Elise has been selling her Dad's collection of 250 books for three years. Each book sells at 20$, and she sold twice as many books in the first year as she has sold in the current year. There are currently 50 unsold books, and her sales number this year is 45. What's the total amount of money she earned in the second year?",
+  "ground_truth": "1300",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the total amount of money Elise earned in the second year, let's follow these steps:\n\n1. First, determine the number of books sold in the first year.\n2. Next, determine the number of books sold in the first year compared to the total number of books sold over the three years.\n3. Calculate the number of books sold in the second year.\n4. Finally, compute the total earnings in the second year.\n\n1. **Determine the total number of books sold over the three years:**\n\nTotal books = 250\nCurrent year sales = 45\nUnsold books = 50\nBooks sold in the first year = 2 * Current year sales\n\nBooks sold in the first year = 2 * 45 = 90\nBooks sold over the first two years = 90 (first year) + 45 (current year) = 135\n\n2. **Calculate the number of books sold in the second year:**\n\nTotal books sold over the three years = 250\nBooks sold in the first year = 90\nBooks sold in the current year = 45\n\nBooks sold in the second year = Total books - (Books sold in the first year + Books sold in the current year + Unsold books)\nBooks sold in the second year = 250 - (90 + 45 + 50) = 250 - 185 = 65\n\n3. **Compute the total earnings in the second year:**\n\nEach book sells for $20.\n\nTotal earnings in the second year = Books sold in the second year * Price per book\nTotal earnings in the second year = 65 * 20 = $1300\n\nTherefore, the total amount of money Elise earned in the second year is \\boxed{1300} dollars.",
+  "boxed_answers": [
+    "1300",
+    "0",
+    "1300"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 59.49083590507507,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1300",
+    "ground_truth_clean": "1300"
+  },
+  "error": null
+}

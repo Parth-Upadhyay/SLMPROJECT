@@ -1,0 +1,25 @@
+{
+  "sample_id": 392,
+  "dataset": "gsm8k",
+  "question": "Tim decides to cancel his cable subscription and get streaming services.  He gets Netflix for $10 a month.  Hulu and Disney Plus normally cost $10 a month each but he saves 20% for bundling.  How much money does he save by cancelling his $60 cable package?",
+  "ground_truth": "34",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break this problem down step by step and find out how much money Tim saves.\n\nFirst, let's calculate the cost of each streaming service individually after the discount for bundling:\n\n1. Netflix costs $10 per month.\n2. Hulu normally costs $10 per month, but with a 20% discount:\n   \\[\n   \\text{Discounted Hulu cost} = 10 \\times (1 - 0.20) = 10 \\times 0.80 = 8 \\text{ dollars per month}\n   \\]\n3. Disney Plus normally costs $10 per month, but with a 20% discount:\n   \\[\n   \\text{Discounted Disney Plus cost} = 10 \\times (1 - 0.20) = 10 \\times 0.80 = 8 \\text{ dollars per month}\n   \\]\n\nNext, we find the total cost of the streaming services after applying the discount:\n\\[\n\\text{Total cost of streaming services} = \\text{Netflix cost} + \\text{Discounted Hulu cost} + \\text{Discounted Disney Plus cost} = 10 + 8 + 8 = 26 \\text{ dollars per month}\n\\]\n\nNow, let's determine how much Tim saves by cancelling his $60 cable package. The savings are calculated as the difference between the original cable cost and the cost of the new streaming services:\n\\[\n\\text{Savings} = \\text{Original cable cost} - \\text{Total cost of streaming services} = 60 - 26 = 34 \\text{ dollars per month}\n\\]\n\nTherefore, Tim saves \\(\\boxed{34}\\) dollars per month by cancelling his $60 cable package and switching to the streaming services.",
+  "boxed_answers": [
+    "34",
+    "Tim saves $34 per month by cancelling his cable package and switching to streaming services."
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.35306715965271,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "34",
+    "ground_truth_clean": "34"
+  },
+  "error": null
+}

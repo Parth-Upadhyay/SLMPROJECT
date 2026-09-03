@@ -1,0 +1,29 @@
+{
+  "sample_id": 310,
+  "dataset": "math500",
+  "question": "The operation @ is defined as $\\frac{m}{n}@\\frac{p}{q} = (m)(p)\\left(\\frac{q}{n}\\right)$ for simplified fractions $\\frac{p}{q}$.  What is the simplified value of $\\frac{7}{30}@\\frac{10}{21}$?",
+  "ground_truth": "49",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We are given the operation @, and we need to find the simplified value of $\\frac{7}{30}@\\frac{10}{21}$.\n\nAccording to the given operation definition:\n$\\frac{7}{30}@\\frac{10}{21} = (7)(10)\\left(\\frac{21}{30}\\right)$\n\nStep 1: Perform multiplication of the numerators:\n$70\\left(\\frac{21}{30}\\right)$\n\nStep 2: Perform multiplication of the fractions:\n$70 \\times \\frac{21}{30} = \\frac{1470}{30}$\n\nStep 3: Simplify the resulting fraction:\n$\\frac{1470}{30} = \\frac{49}{1}$ (Divide both numerator and denominator by 30)\n\nThe answer is \\boxed{\\frac{49}{1}} or simply, 49.",
+  "boxed_answers": [
+    "\\frac{49}{1}",
+    "\\frac{7}{3}",
+    "49",
+    "49",
+    "100"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 63.19357752799988,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{49}{1}",
+    "predicted_normalized": "\\frac{49}{1}",
+    "gt_normalized": "49"
+  },
+  "error": null
+}

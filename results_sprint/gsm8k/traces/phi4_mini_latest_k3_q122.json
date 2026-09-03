@@ -1,0 +1,25 @@
+{
+  "sample_id": 122,
+  "dataset": "gsm8k",
+  "question": "Sadie slept 8 hours on Monday. For the next two days, she slept 2 hours less, each, because she had to complete some assignments. If the rest of the week she slept 1 hour more than those two days, how many hours did she sleep in total throughout the week?",
+  "ground_truth": "48",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down Sadie's sleeping hours step by step:\n\n**Monday:**\nSadie slept 8 hours.\n\n**Tuesday:**\nSadie slept 2 hours less than Monday.\nSleep on Tuesday = 8 hours - 2 hours = 6 hours.\n\n**Wednesday:**\nSadie slept 2 hours less than Tuesday.\nSleep on Wednesday = 6 hours - 2 hours = 4 hours.\n\n**Thursday to Sunday:**\nSadie slept 1 hour more than what she slept on Wednesday for the remaining days of the week.\nSleep on Thursday = 4 hours + 1 hour = 5 hours.\nSleep on Friday = 5 hours.\nSleep on Saturday = 5 hours.\nSleep on Sunday = 5 hours.\n\nNow, let's add up all the sleeping hours for the entire week:\nTotal sleeping hours = Sleep on Monday + Sleep on Tuesday + Sleep on Wednesday + Sleep on Thursday + Sleep on Friday + Sleep on Saturday + Sleep on Sunday\nTotal sleeping hours = 8 hours + 6 hours + 4 hours + 5 hours + 5 hours + 5 hours + 5 hours\nTotal sleeping hours = 8 + 6 + 4 + 5 + 5 + 5 + 5\nTotal sleeping hours = 38 hours\n\nThe answer is \\boxed{38}.",
+  "boxed_answers": [
+    "38",
+    "38"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.86590552330017,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "38",
+    "ground_truth_clean": "48"
+  },
+  "error": null
+}

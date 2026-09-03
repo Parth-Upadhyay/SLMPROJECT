@@ -1,0 +1,25 @@
+{
+  "sample_id": 454,
+  "dataset": "math500",
+  "question": "A matrix $\\mathbf{M}$ takes $\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}$ to $\\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix},$ and $\\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix}$ to $\\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}.$  Find the image of the line $y = 2x + 1$ under $\\mathbf{M}.$  Express your answer in the form \"$y = mx + b$\".",
+  "ground_truth": "y = 2x + 3",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the image of the line $y = 2x + 1$ under the matrix $\\mathbf{M}$, we need to find the image of two points on the line and then find the line passing through these two points.\n\nStep 1: Find two points on the line $y = 2x + 1$.\nLet's choose $x = 0$ and $x = 1$.\n\nFor $x = 0$, we have $y = 2(0) + 1 = 1$. So, one point is $(0, 1)$.\n\nFor $x = 1$, we have $y = 2(1) + 1 = 3$. So, another point is $(1, 3)$.\n\nStep 2: Find the images of these two points under the matrix $\\mathbf{M}$.\n\nLet $\\mathbf{v}_1 = \\begin{pmatrix} 0 \\\\ 1 \\end{pmatrix}$ and $\\mathbf{v}_2 = \\begin{pmatrix} 1 \\\\ 3 \\end{pmatrix}$.\n\nWe are given that $\\mathbf{M}\\mathbf{v}_1 = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}$ and $\\mathbf{M}\\mathbf{v}_2 = \\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}$.\n\nStep 3: Find the line passing through the images of these two points.\n\nWe have two points $(9, 3)$ and $(7, -1)$. The slope of the line passing through these two points is:\n\n$m = \\frac{3 - (-1)}{9 - 7} = \\frac{4}{2} = 2$\n\nNow, we can use the point-slope form of a line to find the equation of the line passing through these two points:\n\n$y - 3 = 2(x - 9)$\n\nStep 4: Simplify the equation.\n\n$y - 3 = 2x - 18$\n\n$y = 2x - 15$\n\nThe image of the line $y = 2x + 1$ under the matrix $\\mathbf{M}$ is $y = 2x - 15$.\n\nThe answer is \\boxed{y = 2x - 15}.\n\n",
+  "boxed_answers": [
+    "y = 2x - 15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.56950926780701,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "y = 2x - 15",
+    "predicted_normalized": "2x - 15",
+    "gt_normalized": "2x + 3"
+  },
+  "error": null
+}

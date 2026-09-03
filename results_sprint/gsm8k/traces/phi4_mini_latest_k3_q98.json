@@ -1,0 +1,25 @@
+{
+  "sample_id": 98,
+  "dataset": "gsm8k",
+  "question": "Cars have lined up on the motorway. Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. 5 cars from the line take an exit so they don't have to drive through the traffic jam. If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step-by-step and use simple arithmetic.\n\n1. We start with the original number of cars on the motorway:\n   \\[\n   \\text{Original number of cars} = 30\n   \\]\n\n2. Out of these cars, 5 cars take an exit and don't have to drive through the traffic jam:\n   \\[\n   \\text{Cars that didn't drive through} = 5\n   \\]\n\n3. The remaining cars that have to drive through can be calculated by subtracting the cars that didn't drive through from the original number of cars:\n   \\[\n   \\text{Cars that drove through initially} = 30 - 5 = 25\n   \\]\n\n4. We know that 20 more cars drive through in the remaining 15 minutes. Let's denote the number of cars that drove through in the first 15 minutes as \\( x \\).\n\n5. The total number of cars that drove through the traffic jam in the first 15 minutes plus the 20 cars who drove through in the remaining 15 minutes should equal the number of cars that drove through initially:\n   \\[\n   x + 20 = 25\n   \\]\n\n6. Solving for \\( x \\):\n   \\[\n   x = 25 - 20 = 5\n   \\]\n\nTherefore, the number of cars that drove through the traffic jam in the first 15 minutes is \\boxed{5}.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.50480031967163,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

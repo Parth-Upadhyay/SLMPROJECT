@@ -1,0 +1,20 @@
+{
+  "sample_id": 260,
+  "question": "Let $A = (1,-11,2),$ $B = (3,-4,1),$ and $C = (-2,1,-1).$  Compute $\\angle ABC,$ in degrees.",
+  "predicted_answer": "\nTo find the angle $\\angle ABC,$ we first need to compute the vectors $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$:\n\n$\\overrightarrow{AB} = B - A = (3 - 1, -4 - (-11), 1 - 2) = (2, 7, -1)$\n$\\overrightarrow{BC} = C - B = (-2 - 3, 1 - (-4), -1 - 1) = (-5, 5, -2)$\n\nNow, we can find the angle between these two vectors using the dot product formula and the cosine of the angle:\n\n$\\cos{\\theta} = \\frac{\\overrightarrow{AB} \\cdot \\overrightarrow{BC}}{|\\overrightarrow{AB}| |\\overrightarrow{BC}|}$\n\nStep 1: Compute the dot product $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = (2)(-5) + (7)(5) + (-1)(-2) = -10 + 35 + 2 = 27$\n\nStep 2: Find the magnitudes $|\\overrightarrow{AB}| = \\sqrt{2^2 + 7^2 + (-1)^2} = \\sqrt{54}$ and $|\\overrightarrow{BC}| = \\sqrt{(-5)^2 + 5^2 + (-2)^2} = \\sqrt{54}$\n\nStep 3: Calculate the cosine of the angle:\n\n$\\cos{\\theta} = \\frac{27}{\\sqrt{54}\\sqrt{54}} = \\frac{27}{54} = 0.5$\n\nStep 4: Find the angle by taking the inverse cosine:\n\n$\\theta = \\cos^{-1}(0.5) = \\frac{\\pi}{3}$ radians\n\nStep 5: Convert the angle to degrees:\n\n$\\theta_{\\text{degrees}} = \\frac{\\pi}{3} \\times \\frac{180}{\\pi} = 60$ degrees\n\nThe answer is \\boxed{60}\n\nThe answer is: 60",
+  "ground_truth": "120^\\circ",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "60",
+    "60"
+  ],
+  "latency_seconds": 65.31323170661926
+}

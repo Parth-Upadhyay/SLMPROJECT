@@ -1,0 +1,24 @@
+{
+  "sample_id": 207,
+  "dataset": "gsm8k",
+  "question": "Joe's bag of Halloween candy has 25 chocolate bars and 80 candied apples. Each chocolate bar weighs twice as much as each candied apple. If each chocolate bar weighs 40g, how much does Joe's bag of candy weigh, in grams?",
+  "ground_truth": "2600",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the total weight of Joe's bag of Halloween candy by calculating the weight of the chocolate bars and the candied apples separately and then summing them up.\n\nGiven:\n- Joe's bag contains 25 chocolate bars.\n- Joe's bag contains 80 candied apples.\n- Each chocolate bar weighs 40 grams.\n- Each chocolate bar weighs twice as much as each candied apple.\n\nFirst, let's find the weight of one candied apple.\n\nSince each chocolate bar weighs twice as much as each candied apple, and each chocolate bar weighs 40 grams:\n\\[ \\text{Weight of one candied apple} = \\frac{40 \\text{ grams}}{2} = 20 \\text{ grams} \\]\n\nNext, we calculate the total weight of the chocolate bars:\n\\[ \\text{Total weight of chocolate bars} = 25 \\text{ chocolate bars} \\times 40 \\text{ grams per chocolate bar} = 1000 \\text{ grams} \\]\n\nThen, we calculate the total weight of the candied apples:\n\\[ \\text{Total weight of candied apples} = 80 \\text{ candied apples} \\times 20 \\text{ grams per candied apple} = 1600 \\text{ grams} \\]\n\nFinally, we sum the weights of the chocolate bars and the candied apples to find the total weight of Joe's bag of candy:\n\\[ \\text{Total weight of Joe's bag of candy} = 1000 \\text{ grams} + 1600 \\text{ grams} = 2600 \\text{ grams} \\]\n\nThe answer is \\boxed{2600 \\text{ grams}}.",
+  "boxed_answers": [
+    "2600 \\text{ grams}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 22.768906593322754,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2600",
+    "ground_truth_clean": "2600"
+  },
+  "error": null
+}

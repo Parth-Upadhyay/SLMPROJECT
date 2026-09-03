@@ -1,0 +1,27 @@
+{
+  "sample_id": 213,
+  "dataset": "math500",
+  "question": "Compute\n\\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\]where $F_n$ denotes the $n$th Fibonacci number, so $F_0 = 0$ and $F_1 = 1.$",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To compute the sum \\[\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}},\\] we can start by expressing the terms in the sum as a ratio of consecutive Fibonacci numbers.\n\nStep 1: Using the definition of Fibonacci numbers, we have\n\\[\\frac{F_{n+1}}{F_nF_{n+2}} = \\frac{F_{n+1}}{F_{n+1}+F_{n}} \\cdot \\frac{F_{n+1}+F_{n}}{F_{n+1}+F_{n+1}}.\\]\n\nStep 2: Simplifying further,\n\\[\\frac{F_{n+1}}{F_n F_{n+2}} = \\frac{F_{n+1}}{F_{n+1}+F_{n}} \\cdot \\frac{F_{n+1}+F_{n}}{2F_{n+1}}.\\]\n\nStep 3: Using the Cassini's identity for Fibonacci numbers, which states that $F_n^2 - F_{n+1}F_{n-1} = (-1)^n$, we have\n\\[F_{n+1}F_{n+1} - F_nF_n = -F_{n+1}F_{n-1}.\\]\nTherefore, the expression becomes\n\\[\\frac{F_{n+1}}{F_n F_{n+2}} = \\frac{F_n}{F_{n-1}F_n} - \\frac{F_n}{F_{n+1}F_n}.\\]\n\nStep 4: By telescoping, we obtain\n\\begin{align*}\n\\sum_{n = 1}^\\infty \\frac{F_{n + 1}}{F_n F_{n + 2}} & = \\sum_{n = 1}^\\infty \\left(\\frac{1}{F_{n-1}F_n} - \\frac{1}{F_nF_{n+1}}\\right)\\\\\n& = \\lim_{N\\to\\infty}\\sum_{n=1}^{N}\\left(\\frac{1}{F_{n-1}F_n} - \\frac{1}{F_nF_{n+1}}\\right)\\\\\n& = \\lim_{N\\to\\infty} \\left(\\frac{1}{F_0F_1} - \\frac{1}{F_NF_{N+1}}\\right)\\\\\n& = \\lim_{N\\to\\infty} \\left(1 - \\frac{1}{F_NF_{N+1}}\\right)\\\\\n& = 1.\n\\end{align*}\n\nThe answer is \\boxed{1}.",
+  "boxed_answers": [
+    "\\frac{1}{\\sqrt{5}}",
+    "1",
+    "1"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 68.78030157089233,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

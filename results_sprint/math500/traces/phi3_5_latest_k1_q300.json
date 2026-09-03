@@ -1,0 +1,25 @@
+{
+  "sample_id": 300,
+  "dataset": "math500",
+  "question": "Four distinct circles are drawn in a plane. What is the maximum number of points where at least two of the circles intersect?",
+  "ground_truth": "12",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: To find the maximum number of intersection points, we need to consider the case where each pair of circles intersects at exactly two points.\n\nStep 1: Calculate the number of unique pairs of circles.\nSince we have 4 distinct circles, we can choose 2 circles at a time. This can be calculated using the combination formula: C(n, k) = n! / (k!(n-k)!)\nC(4, 2) = 4! / (2! * 2!) = (4 * 3) / (2 * 2) = 6\n\nStep 2: Each pair of circles can intersect at exactly two points.\nSo, for each of the 6 pairs, there are 2 intersection points.\n\nStep 3: Multiply the number of pairs by the number of intersection points per pair.\n6 pairs * 2 intersection points per pair = 12 intersection points\n\nThe maximum number of intersection points where at least two of the circles intersect is 12.\n\nThe answer is \\boxed{12}\n\n\n",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.44005036354065,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 369,
+  "question": "What is the number of square centimeters in the area of this trapezoid?\n\n[asy]\ndefaultpen(linewidth(0.7));\ndraw((0,0)--(27,0)--(15,9)--(0,9)--cycle);\nlabel(\"5 cm\",(21,4.5),NE);\nlabel(\"5 cm\",(7.5,9),N);\nlabel(\"3 cm\",(0,4.5),W);\nlabel(\"9 cm\",(13.5,0),S);\ndraw(rightanglemark((0,9),(0,0),(27,0),35));\ndraw(rightanglemark((0,0),(0,9),(15,9),35));\n[/asy]",
+  "predicted_answer": "This problem involves a trapezoid with given side lengths. The area of a trapezoid can be calculated using the formula:\n\nArea = (1/2) * (sum of the lengths of the two bases) * height\n\nIn the given trapezoid, we have the following measurements:\nBase 1 (left side): 5 cm\nBase 2 (right side): 9 cm\nHeight: 5 cm\n\nNow, let's apply the formula:\n\nArea = (1/2) * (5 + 9) * 5\nArea = (1/2) * 14 * 5\nArea = 7 * 5\nArea = 35 square centims\n\nThe answer is \\boxed{35}.",
+  "ground_truth": "21",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "35",
+    "35"
+  ],
+  "latency_seconds": 29.97768259048462
+}

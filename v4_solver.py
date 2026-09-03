@@ -167,6 +167,19 @@ class V4Solver:
         Generate solution AND capture real-time telemetry natively via HF Generate.
         """
         prompt = FEW_SHOT_PROMPT + f"Question: {question}"
+        if self.is_ollama:
+            start_time = time.time()
+            answer = self._ollama_generate(prompt, temperature=0.7, max_tokens=2048)
+            total_latency = time.time() - start_time
+            telemetry = {
+                "tokens": [],
+                "margin_history": [],
+                "entropy_history": [],
+                "step_times": [],
+                "latency": total_latency
+            }
+            return answer, telemetry
+
         inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
         
         telemetry_processor = PCSETelemetryProcessor()
@@ -540,7 +553,46 @@ class V4Solver:
         answers = []
         k_used = 2
         
-        # Step 1: always generate exactly 2 samples first
+        # Single-pass BASELINE (k_max == 1)
+        if k_max == 1:
+            if self.is_ollama:
+                print(f"\n       [Baseline k=1] Generating 1 path...", end="", flush=True)
+                resp_text = self._ollama_generate(prompt, temperature=0.0, max_tokens=2048)
+                print(" ✓ Done", flush=True)
+                answers = [resp_text]
+            else:
+                inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
+                with torch.no_grad():
+                    outputs = self.model.generate(
+                        **inputs,
+                        max_new_tokens=2048,
+                        temperature=0.0,
+                        do_sample=False,
+                        pad_token_id=self.tokenizer.eos_token_id,
+                    )
+                gen = outputs[0][inputs.input_ids.shape[1]:]
+                answers = [self.tokenizer.decode(gen, skip_special_tokens=True)]
+                del inputs, outputs
+                torch.cuda.empty_cache()
+                gc.collect()
+
+            boxed = [extract_boxed_answer(a) for a in answers]
+            latency = time.time() - start
+            return {
+                "majority_answer": answers[0],
+                "boxed_answers": boxed,
+                "agreement_rate": 1.0,
+                "k_max": 1,
+                "samples_used": 1,
+                "confidence_tier": "BASELINE",
+                "tie_break_applied": False,
+                "force_continue_applied": False,
+                "prm_mode": "off",
+                "prm_calls_made": 0,
+                "latency_seconds": latency
+            }
+
+        # Step 1: always generate exactly 2 samples first for k_max >= 2
         if self.is_ollama:
             for idx in range(2):
                 print(f"\n       [Self-Consistency] Generating path {idx+1}/{k_max}...", end="", flush=True)

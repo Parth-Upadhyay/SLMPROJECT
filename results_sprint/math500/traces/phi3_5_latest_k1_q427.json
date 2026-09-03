@@ -1,0 +1,25 @@
+{
+  "sample_id": 427,
+  "dataset": "math500",
+  "question": "Three pencils and a jumbo eraser cost $\\$1.24$. Five pencils and a jumbo eraser cost $\\$1.82$. No prices include tax. In cents, what is the cost of a pencil?",
+  "ground_truth": "29",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can set up a system of linear equations based on the given information. Let's denote the cost of a pencil as \"p\" (in cents) and the cost of a jumbo eraser as \"e\" (in cents).\n\nEquation 1 (from the first scenario): 3p + e = 124\nEquation 2 (from the second scenario): 5p + e = 182\n\nNow, we can solve this system of equations step by step.\n\nStep 1: Solve for \"e\" in terms of \"p\" using Equation 1:\ne = 124 - 3p\n\nStep 2: Substitute the expression for \"e\" from Step 1 into Equation 2:\n5p + (124 - 3p) = 182\n\nStep 3: Simplify and solve for \"p\":\n2p = 182 - 124\n2p = 58\np = 29\n\nThe cost of a pencil is 29 cents.\n\nThe answer is \\boxed{29}.",
+  "boxed_answers": [
+    "29"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.866868257522583,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "29",
+    "predicted_normalized": "29",
+    "gt_normalized": "29"
+  },
+  "error": null
+}

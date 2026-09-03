@@ -1,0 +1,26 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the equation of the line, we can start by using the projection formula:\n\n\\[\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\|\\mathbf{u}\\|^2} \\mathbf{u}\\]\n\nIn this case, we have:\n\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}}{\\left\\|\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\right\\|^2} \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]\n\nWe can simplify the equation by multiplying both sides by $\\left\\|\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\right\\|^2 = 5$:\n\n\\[\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0\\]\n\nLet $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$. Then, we can rewrite the equation as:\n\n\\[\\begin{pmatrix} x \\\\ y \\end{pmatrix} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0\\]\n\nExpanding the dot product, we get:\n\n\\[2x + y = 0\\]\n\nRearranging the equation, we get:\n\n\\[y = -2x\\]\n\nThe equation of the line is $y = -2x$.\n\n\\boxed{y = -2x}",
+  "boxed_answers": [
+    "y = -2x",
+    "y = -2x"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.66357135772705,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

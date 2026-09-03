@@ -1,0 +1,27 @@
+{
+  "sample_id": 29,
+  "dataset": "math500",
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "ground_truth": "225",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The problem requires us to find the number of different battalions that can be sent, given the constraints on the number of upper and lower class soldiers.\n\nStep 1: We need to determine the number of ways to choose the required number of upper class soldiers.\nThe number of upper class soldiers required is 4. Since there are 5 upper class soldiers available, we can form different combinations of 4 upper class soldiers from 5. This is a combination problem: C(n, k) = n! / (k!(n-k)!).\nStep 1: C(5, 4) = 5! / (4! * 1!)\nStep 2: = (5 * 4 * 3 * 2 * 1) / (4 * 3 * 2 * 1 * 1) = 5\n\nStep 2: Now we need to determine the number of ways to choose the required number of lower class soldiers.\nThe number of lower class soldiers required is 8. Since there are 10 lower class soldiers available, we can form different combinations of 8 lower class soldiers from 10. This is a combination problem: C(n, k) = n! / (k!(n-k)!).\nStep 1: C(10, 8) = 10! / (8! * 2!)\nStep 2: = (10 * 9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1) / ((8 * 7 * 6 * 5 * 4 * 3 * 2 * 1) * (2 * 1)) = 45\n\nStep 3: To find the total number of different battalions that can be sent, we multiply the number of ways to choose the upper class soldiers by the number of ways to choose the lower class soldiers.\nTotal number of different battalions = C(5, 4) * C(10, 8) = 5 * 45 = 225\n\nThe answer is \\boxed{225}.",
+  "boxed_answers": [
+    "225",
+    "900",
+    "225"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 31.893197536468506,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "225",
+    "predicted_normalized": "225",
+    "gt_normalized": "225"
+  },
+  "error": null
+}

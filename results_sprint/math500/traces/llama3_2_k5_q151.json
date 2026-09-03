@@ -1,0 +1,26 @@
+{
+  "sample_id": 151,
+  "dataset": "math500",
+  "question": "Let $x_1,$ $x_2,$ $x_3,$ $y_1,$ $y_2,$ and $y_3$ be real numbers such that\n\\begin{align*}\n(x_1 - x_2)^2 + (y_1 - y_2)^2 &= 9, \\\\\n(x_1 - x_3)^2 + (y_1 - y_3)^2 &= 16, \\\\\n(x_2 - x_3)^2 + (y_2 - y_3)^2 &= 25.\n\\end{align*}Find $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2.$",
+  "ground_truth": "144",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We can solve this problem using the properties of determinants and the given equations.\n\nThe equation $(x_1 - x_2)^2 + (y_1 - y_2)^2 = 9$ can be rewritten as:\n\n$$\\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix}^2 + \\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_1 \\end{vmatrix}^2 = 9$$\n\nUsing the property of determinants that $\\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix} = \\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix}$, we get:\n\n$$\\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix}^2 + \\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix}^2 = 9$$\n\nSubtracting the last equation from the first equation, we get:\n\n$$\\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix}^2 - \\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix}^2 = 0$$\n\nThis implies that:\n\n$$\\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix} = \\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix}$$\n\nSimilarly, we can obtain the following three equations:\n\n$$\\begin{vmatrix} x_1 & y_1 \\\\ x_3 & y_3 \\end{vmatrix} = \\begin{vmatrix} x_3 & y_3 \\\\ x_1 & y_1 \\end{vmatrix}$$\n\n$$\\begin{vmatrix} x_2 & y_2 \\\\ x_3 & y_3 \\end{vmatrix} = \\begin{vmatrix} x_3 & y_3 \\\\ x_2 & y_2 \\end{vmatrix}$$\n\n$$\\begin{vmatrix} x_2 & y_2 \\\\ x_3 & y_3 \\end{vmatrix} = \\begin{vmatrix} x_1 & y_1 \\\\ x_3 & y_3 \\end{vmatrix}$$\n\nNow, we can evaluate the determinant:\n\n$$\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = \\begin{vmatrix} x_1 & y_1 \\\\ x_2 & y_2 \\end{vmatrix} - \\begin{vmatrix} x_2 & y_2 \\\\ x_1 & y_1 \\end{vmatrix} + \\begin{vmatrix} x_2 & y_2 \\\\ x_3 & y_3 \\end{vmatrix} - \\begin{vmatrix} x_3 & y_3 \\\\ x_1 & y_1 \\end{vmatrix} + \\begin{vmatrix} x_3 & y_3 \\\\ x_2 & y_2 \\end{vmatrix} - \\begin{vmatrix} x_1 & y_1 \\\\ x_3 & y_3 \\end{vmatrix}$$\n\nUsing the above equations, we can simplify the determinant to:\n\n$$\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$$\n\nNow, squaring the determinant, we get:\n\n$$\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 = 0$$\n\nThe answer is \\boxed{0}",
+  "boxed_answers": [
+    "0",
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 79.35594463348389,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "144"
+  },
+  "error": null
+}

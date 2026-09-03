@@ -1,0 +1,25 @@
+{
+  "sample_id": 317,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "ground_truth": "0",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the degree of the polynomial, we first need to simplify the expression for $p(x)$. Let's simplify each term separately:\n\nTerm 1:\n\\[\\frac{(x - b)(x - c)}{(a - b)(a - c)} = \\frac{(x^2 - (b + c)x + bc)}{(a - b)(a - c)}\\]\n\nTerm 2:\n\\[\\frac{(x - a)(x - c)}{(b - a)(b - c)} = \\frac{(x^2 - (a + c)x + ac)}{(b - a)(b - c)}\\]\n\nTerm 3:\n\\[\\frac{(x - a)(x - b)}{(c - a)(c - b)} = \\frac{(x^2 - (a + b)x + ab)}{(c - a)(c - b)}\\]\n\nNow, let's add the three terms together:\n\n\\[\\frac{(x^2 - (b + c)x + bc) + (x^2 - (a + c)x + ac) + (x^2 - (a + b)x + ab)}{(a - b)(a - c)(b - a)(b - c)(c - a)(c - b)}\\]\n\nCombine the terms in the numerator:\n\n\\[\\frac{3x^2 - 2(ax + bx + cx) + (ab + ac + bc)}{(a - b)(a - c)(b - a)(b - c)(c - a)(c - b)}\\]\n\nNow, we can factor out an $x$ from the numerator:\n\n\\[\\frac{x(3x - 2(a + b + c) + (ab + ac + bc))}{(a - b)(a - c)(b - a)(b - c)(c - a)(c - b)}\\]\n\nSince the degree of the polynomial is determined by the highest power of $x$ in the numerator, we can see that the degree of the numerator is 2. The denominator is a product of five linear factors, which means its degree is also 2.\n\nThus, the degree of the polynomial $p(x)$ is 2.\n\nThe answer is \\boxed{2}.\n\nThe answer is: 2",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 38.11542105674744,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "0"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 272,
+  "dataset": "gsm8k",
+  "question": "A mother goes shopping. She buys cocoa at $4.20, laundry at $9.45 and a package of pasta at $1.35. She pays $20. How much change does the cashier give back?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how much change the cashier gives back, we need to follow these steps:\n\n1. Calculate the total amount spent by adding the prices of the items.\n2. Subtract the total amount spent from the amount paid to find the change.\n\nStep 1: Calculate the total amount spent.\n- Cocoa: $4.20\n- Laundry: $9.45\n- Pasta: $1.35\n\nTotal amount spent = $4.20 + $9.45 + $1.35\nTotal amount spent = $15.00\n\nStep 2: Subtract the total amount spent from the amount paid.\nAmount paid = $20.00\nChange = Amount paid - Total amount spent\nChange = $20.00 - $15.00\nChange = $5.00\n\nThe cashier gives back \\boxed{5.00}.",
+  "boxed_answers": [
+    "5.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.085688591003418,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5.00",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

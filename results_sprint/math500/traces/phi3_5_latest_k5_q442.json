@@ -1,0 +1,26 @@
+{
+  "sample_id": 442,
+  "dataset": "math500",
+  "question": "Let $f(x) = 2^x.$ Find $\\sqrt{f(f(f(f(1))))}.$",
+  "ground_truth": "256",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution:\nStep 1: Find $f(1)$:\n$f(1) = 2^1 = 2$\n\nStep 2: Find $f(f(1))$ (i.e., $f(2)$):\n$f(2) = 2^2 = 4$\n\nStep 3: Find $f(f(f(1)))$ (i.e., $f(4)$):\n$f(4) = 2^4 = 16$\n\nStep 4: Find $f(f(f(f(1))))$ (i.e., $f(16)$):\n$f(16) = 2^{16} = 65536$\n\nStep 5: Find $\\sqrt{f(f(f(f(1))))}$ (i.e., $\\sqrt{65536}$):\n$\\sqrt{65536} = 256$\n\nThe answer is \\boxed{256}\n\n\n",
+  "boxed_answers": [
+    "256",
+    "256"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.68300986289978,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "256",
+    "predicted_normalized": "256",
+    "gt_normalized": "256"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 435,
+  "dataset": "math500",
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the domain of the function, we need to consider when the denominator is defined. The denominator is a square root, so we must ensure that the expression inside the square root is non-negative.\n\nThe expression inside the square root is $x^2-5x+6$, which can be factored as $(x-2)(x-3)$.\n\nTo be non-negative, we need $(x-2)(x-3) \\geq 0$. This inequality is true when either both factors are non-negative or both factors are non-positive.\n\nWhen both factors are non-negative, we have $x \\geq 2$ and $x \\geq 3$, which implies $x \\geq 3$.\n\nWhen both factors are non-positive, we have $x \\leq 2$ and $x \\leq 3$, which implies $x \\leq 2$.\n\nTherefore, the domain of the function is $x \\leq 2$ or $x \\geq 3$.\n\nThe answer is $\\boxed{(-\\infty, 2] \\cup [3, \\infty)}$.",
+  "boxed_answers": [
+    "(-\\infty, 2] \\cup [3, \\infty)",
+    "(-\\infty, 2) \\cup (3, \\infty)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.115983963012695,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "(-\\infty, 2] \\cup [3, \\infty)",
+    "predicted_normalized": "(-\\infty, 2] \\cup [3, \\infty)",
+    "gt_normalized": "(-\\infty, 2) \\cup (3, \\infty)"
+  },
+  "error": null
+}

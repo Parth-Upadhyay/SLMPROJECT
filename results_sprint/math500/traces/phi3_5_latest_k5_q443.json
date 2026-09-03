@@ -1,0 +1,26 @@
+{
+  "sample_id": 443,
+  "dataset": "math500",
+  "question": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?",
+  "ground_truth": "45",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this, we need to recognize that this is an arithmetic sequence, which means that the difference between each consecutive term is constant.\n\nSolution:\nStep 1: Identify the common difference (d) of the arithmetic sequence.\nThe common difference can be calculated as: d = (3^4 - 3^2) / 2 = (81 - 9) / 2 = 72 / 2 = 36\n\nStep 2: Use the common difference to find the missing term (x).\nSince the common difference is 36, and the difference between the first term and the third term is 72 (36 * 2), we can find the middle term by averaging the first and third term: x = (3^2 + 3^4) / 2 = (9 + 81) / 2 = 90 / 2 = 45\n\nThe answer is \\boxed{45}.\n\nThe answer is: 45.",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.5468487739563,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "45",
+    "predicted_normalized": "45",
+    "gt_normalized": "45"
+  },
+  "error": null
+}

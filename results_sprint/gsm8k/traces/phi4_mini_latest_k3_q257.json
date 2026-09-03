@@ -1,0 +1,25 @@
+{
+  "sample_id": 257,
+  "dataset": "gsm8k",
+  "question": "Each solid 10-foot section of a redwood tree weighs 400 pounds. Termites ate 30% of this redwood's wood. If the redwood is 200 feet tall, how much does it weigh?",
+  "ground_truth": "5600",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to follow a series of steps:\n\n1. Calculate the total height of the redwood tree in feet: 200 feet.\n2. Determine the number of 10-foot sections in 200 feet: 200 / 10 = 20 sections.\n3. Calculate the total weight of the entire redwood tree before termite damage: 20 sections * 400 pounds per section = 8000 pounds.\n4. Calculate the weight of the redwood that was eaten by termites: 30% of 8000 pounds = 0.30 * 8000 = 2400 pounds.\n5. Subtract the weight lost to termites from the total weight: 8000 pounds - 2400 pounds = 5600 pounds.\n\nThe weight of the redwood tree after termite damage is \\boxed{5600} pounds.",
+  "boxed_answers": [
+    "5600",
+    "5600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.186796188354492,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5600",
+    "ground_truth_clean": "5600"
+  },
+  "error": null
+}

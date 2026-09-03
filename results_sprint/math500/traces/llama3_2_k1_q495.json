@@ -1,0 +1,25 @@
+{
+  "sample_id": 495,
+  "dataset": "math500",
+  "question": "What is the domain of the function $f(x) = \\frac{2-x}{\\log(2-\\log(x-2))}$, where $\\log$ is the base $10$ logarithm function? Express your answer in interval notation.",
+  "ground_truth": "(2,12) \\cup (12,102)",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the domain of the function $f(x) = \\frac{2-x}{\\log(2-\\log(x-2))}$, we need to consider the restrictions on the input values of $x$ that make the function defined.\n\nStep 1: The argument of the logarithm function $\\log(x-2)$ must be positive, so we need to solve the inequality $x-2 > 0$.\n\nSolution: $x-2 > 0 \\Rightarrow x > 2$\n\nStep 2: The argument of the logarithm function $2-\\log(x-2)$ must also be positive, so we need to solve the inequality $2-\\log(x-2) > 0$.\n\nSolution: $2-\\log(x-2) > 0 \\Rightarrow \\log(x-2) < 2 \\Rightarrow x-2 < 10 \\Rightarrow x < 12$\n\nStep 3: The denominator of the fraction cannot be equal to zero, so we need to solve the inequality $2-x \\neq 0$.\n\nSolution: $2-x \\neq 0 \\Rightarrow x \\neq 2$\n\nStep 4: The domain of the function is the set of all values of $x$ that satisfy the inequalities $x > 2$ and $x < 12$, and also $x \\neq 2$.\n\nCombining these restrictions, we get that the domain of the function is $(2, 12)$.\n\nThe answer is \\boxed{(2, 12)}",
+  "boxed_answers": [
+    "(2, 12)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.180324792861938,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(2, 12)",
+    "predicted_normalized": "(2, 12)",
+    "gt_normalized": "(2,12) \\cup (12,102)"
+  },
+  "error": null
+}

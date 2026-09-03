@@ -1,0 +1,24 @@
+{
+  "sample_id": 473,
+  "dataset": "gsm8k",
+  "question": "Benny saw a 10-foot shark with 2 6-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Convert the lengths of the remoras from inches to feet.\n2. Find the total length of the remoras in feet.\n3. Calculate the percentage of the shark's body length that the remoras represent.\n\nStep 1: Convert the lengths of the remoras from inches to feet.\n- Each remora is 6 inches long.\n- There are 12 inches in a foot.\n- Therefore, 6 inches = 6 / 12 = 0.5 feet.\n\nStep 2: Find the total length of the remoras in feet.\n- Benny saw 2 remoras.\n- Total length of the remoras = 2 * 0.5 feet = 1 foot.\n\nStep 3: Calculate the percentage of the shark's body length that the remoras represent.\n- The shark's body length is 10 feet.\n- Percentage = (Total length of remoras / Shark's body length) * 100\n- Percentage = (1 / 10) * 100 = 10%\n\nThe answer is \\boxed{10\\%}.",
+  "boxed_answers": [
+    "10\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.66921067237854,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

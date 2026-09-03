@@ -1,0 +1,25 @@
+{
+  "sample_id": 63,
+  "dataset": "gsm8k",
+  "question": "Aleena subscribed to a streaming service that charges her $140 per month. If the streaming company charged her the initial amount for the first half of the year and then charged her 10% less money on the other half of the year, calculate the total amount she had paid for the streaming service by the end of the year.",
+  "ground_truth": "1596",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's start by calculating the total amount Aleena paid for the first half of the year and then the second half of the year separately.\n\nFirst Half of the Year (January to June):\nSince there are 6 months in the first half of the year and the subscription costs $140 per month, we calculate the cost for the first half of the year as follows:\nCost for first half = Monthly cost \u00d7 Number of months\nCost for first half = $140 \u00d7 6\nCost for first half = $840\n\nSecond Half of the Year (July to December):\nIn the second half of the year, she was charged 10% less. So, we first need to calculate the 10% discount on the monthly fee.\nDiscounted monthly fee = Original monthly fee - (10% of original monthly fee)\nDiscounted monthly fee = $140 - (0.10 \u00d7 $140)\nDiscounted monthly fee = $140 - $14\nDiscounted monthly fee = $126\n\nNow, we calculate the cost for the second half of the year using the discounted monthly fee:\nCost for second half = Discounted monthly fee \u00d7 Number of months\nCost for second half = $126 \u00d7 6\nCost for second half = $756\n\nTotal Cost for the Year:\nTotal cost = Cost for first half + Cost for second half\nTotal cost = $840 + $756\nTotal cost = $1596\n\nThe total amount Aleena paid for the streaming service by the end of the year is \\boxed{$1596}.",
+  "boxed_answers": [
+    "$1596",
+    "1596"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.518654346466064,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1596",
+    "ground_truth_clean": "1596"
+  },
+  "error": null
+}

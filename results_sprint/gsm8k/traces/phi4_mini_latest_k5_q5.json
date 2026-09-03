@@ -1,0 +1,25 @@
+{
+  "sample_id": 5,
+  "dataset": "gsm8k",
+  "question": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5, but every second glass costs only 60% of the price. Kylar wants to buy 16 glasses. How much does he need to pay for them?",
+  "ground_truth": "64",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost Kylar will incur when buying 16 glasses, with every second glass costing 60% of the price of the first glass.\n\nLet's break this down step by step:\n\n1. Kylar wants to buy 16 glasses.\n2. The first glass costs $5.\n3. Every second glass costs 60% of $5.\n\nFirst, let's determine the cost of every second glass:\n- Cost of the second glass = 60% of $5 = 0.60 * $5 = $3.\n\nNow we will calculate the total cost for 16 glasses:\n- Half of the glasses will cost $5 each (since every second glass costs this amount).\n- The other half will cost $3 each.\n\nNumber of glasses costing $5 each = 16 / 2 = 8\nNumber of glasses costing $3 each = 16 / 2 = 8\n\nNow calculate the total cost for each set of glasses:\n- Total cost for glasses costing $5 each = 8 * $5 = $40\n- Total cost for glasses costing $3 each = 8 * $3 = $24\n\nFinally, we add these two amounts together to get the total cost Kylar needs to pay:\n- Total cost = $40 + $24 = $64\n\nThe total amount Kylar needs to pay for 16 glasses is \\boxed{$64}.",
+  "boxed_answers": [
+    "$64",
+    "64"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.72100257873535,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "64",
+    "ground_truth_clean": "64"
+  },
+  "error": null
+}

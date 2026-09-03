@@ -1,0 +1,20 @@
+{
+  "sample_id": 29,
+  "question": "The Greek army contained two types of soldiers: the upper class and the lower class soldiers. If there were a total of 5 upper class soldiers, and 10 lower class soldiers in a certain part of Athens, and the battle of Thermopylae demands a force of 4 upper class soldiers and 8 lower class soldiers, how many different battalions can be sent?",
+  "predicted_answer": "\nThis problem is about combinations, as we want to find out how many different combinations of battalions can be formed given the different types of soldiers and the requirements for each battalion.\n\nFor each type of soldier, we need to calculate the combinations separately and then multiply them together to find the total number of different battalions.\n\nStep 1: Calculate combinations for the upper class soldiers: We need 4 soldiers from a pool of 5. Using the combination formula: C(n, k) = n! / (k!(n-k)!), where n is the total number of soldiers and k is the number of soldiers needed, we get: C(5, 4) = 5! / (4!(5-4)!) = 5.\n\nStep 2: Calculate combinations for the lower class soldiers: We need 8 soldiers from a pool of 10. Using the same combination formula, we get: C(10, 8) = 10! / (8!(10-8)!) = 45.\n\nStep 3: Multiply the combinations of each type of soldiers to get the total number of different battalions: 5 (upper class) * 45 (lower class) = 225.\n\nThe answer is \\boxed{225}.\n\nSo, there are 225 different battalions that can be formed given the constraints.",
+  "ground_truth": "225",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "225",
+    "225"
+  ],
+  "latency_seconds": 33.3569700717926
+}

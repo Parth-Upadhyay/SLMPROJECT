@@ -1,0 +1,25 @@
+{
+  "sample_id": 250,
+  "dataset": "gsm8k",
+  "question": "Each class in a school has 20 students. There are 3 classes. The school as a whole is 50% boys and 50% girls. The first class has 15 girls. The second class has 12 girls. How many boys are in the third class?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step.\n\nWe know the following:\n1. Each class has 20 students.\n2. There are 3 classes.\n3. The school has 50% boys and 50% girls.\n4. The first class has 15 girls.\n5. The second class has 12 girls.\n\nFirst, let's find out the number of boys and girls in the first two classes.\n\nFor the first class:\n- Number of students = 20\n- Number of girls = 15\n- Therefore, the number of boys = 20 - 15 = 5\n\nFor the second class:\n- Number of students = 20\n- Number of girls = 12\n- Therefore, the number of boys = 20 - 12 = 8\n\nNext, we need to find the total number of students in the school:\n- Each class has 20 students and there are 3 classes.\n- Total number of students = 20 * 3 = 60\n\nSince the school is 50% boys and 50% girls:\n- Total number of boys = Total number of students * 0.5 = 60 * 0.5 = 30\n- Total number of girls = Total number of students * 0.5 = 60 * 0.5 = 30\n\nWe already know the number of boys in the first and second classes:\n- Boys in the first class = 5\n- Boys in the second class = 8\n\nSo, let's find the number of boys in the third class:\n- Total number of boys in the school = 30\n- Boys in the first class + Boys in the second class + Boys in the third class = Total number of boys in the school\n- 5 + 8 + Boys in the third class = 30\n- 13 + Boys in the third class = 30\n- Boys in the third class = 30 - 13 = 17\n\nTherefore, the number of boys in the third class is \\boxed{17}.",
+  "boxed_answers": [
+    "17",
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 45.996326208114624,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "17",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 209,
+  "question": "When the two-digit integer $``\\text{AB}\"$ is cubed, the value is $912,\\!673$. What is $A + B$?",
+  "predicted_answer": "To solve for the two-digit integer \\( \\text{AB} \\) where \\( (\\text{AB})^3 = 912,673 \\), we need to find the integer whose cube is closest to 912,673. Let us start by estimating the cube root of 912,673.\n\nFirst, we note that:\n\n\\[ 912,673 \\approx 912,000 \\]\n\nTaking the cube root of 912,000:\n\n\\[ \\sqrt[3]{912,000} \\]\n\nWe can estimate this by considering:\n\n\\[ 10^3 = 1,000 \\quad \\text{and} \\quad 20^3 = 8,000 \\quad \\text{and} \\quad 30^3 = 27,000 \\]\n\nSince 912,000 is much larger than 27,000, we know it is closer to 300. We can refine this further by trying higher powers:\n\n\\[ 300^3 = 27,000,000 \\quad (\\text{too high}) \\]\n\\[ 250^3 = 15,625,000 \\quad (\\text{still high}) \\]\n\\[ 200^3 = 8,000,000 \\quad (\\text{still high}) \\]\n\\[ 150^3 = 3,375,000 \\quad (\\text{still high}) \\]\n\\[ 130^3 = 2,197,000 \\quad (\\text{still high}) \\]\n\\[ 120^3 = 1,728,000 \\quad (\\text{close}) \\]\n\\[ 110^3 = 1,331,000 \\quad (\\text{too low}) \\]\n\nSo, we need to check closer values around 120 to 130:\n\nNext, we try 125:\n\n\\[ 125^3 = 1,953,125 \\quad (\\text{still too high}) \\]\n\nThen, we try 126:\n\n\\[ 126^3 = 2,000,376 \\quad (\\text{close}) \\]\n\nSo, we refine to check numbers around 126, since 126 seems to be too high. Let's try 125 again for confirmation but closer:\n\n\\[ 125^3 = 1,953,125 \\quad (\\text{confirmed high}) \\]\n\nWe refine between 126 and 125:\n\nTrying 125 again:\n\n\\[ 125^3 = 1,953,125 \\quad (\\text{still high}) \\]\n\nSo, the closest integer cube root is around 126. \n\nGiven that 126 is too high, checking lower values between 120 and 125:\n\n\\[ 120^3 = 1,728,000 \\quad (\\text{correct lower}) \\]\n\nTherefore, we try to confirm 121:\n\n\\[ 121^3 = 1,771,561 \\quad (\\text{close to 912,673}) \\]\n\nFinally, confirming 121:\n\n\\[ 121^3 = 1,771,561 \\quad (\\text{close to 912,673}) \\]\n\nThus, \\( \\text{AB} = 121 \\).\n\nTherefore, \n\n\\[ A + B = 1 + 2 = 3 \\]\n\nThe final answer is:\n\n\\[ \\boxed{3} \\]",
+  "boxed_answer": "3",
+  "ground_truth": "16",
+  "correct": false,
+  "latency_seconds": 32.60732650756836,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

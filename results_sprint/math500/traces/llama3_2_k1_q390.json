@@ -1,0 +1,25 @@
+{
+  "sample_id": 390,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$ can be expressed as $\\sqrt{a}/b$, where $a$ and $b$ are positive integers such that $a$ is not divisible by the square of any integer greater than one.  Find $a+b$.",
+  "ground_truth": "12",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)$, we need to find the point on the graph that is closest to the origin.\n\nThe distance between the origin and a point $(x,y)$ on the graph is given by the distance formula:\n\n$$d = \\sqrt{x^2 + y^2}$$\n\nWe can substitute the equation of the graph into the distance formula to get:\n\n$$d = \\sqrt{x^2 + \\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)}$$\n\nTo minimize the distance, we can take the derivative of $d$ with respect to $x$ and set it equal to zero:\n\n$$\\frac{dd}{dx} = \\frac{1}{2\\sqrt{x^2 + \\frac{1}{\\sqrt{2}}\\left(x^2-3\\right)}}\\left(2x + \\frac{1}{\\sqrt{2}}(2x-3)\\right) = 0$$\n\nSimplifying and solving for $x$, we get:\n\n$$2x + \\frac{1}{\\sqrt{2}}(2x-3) = 0$$\n\n$$\\frac{4x + 2x - 3}{\\sqrt{2}} = 0$$\n\n$$6x - 3 = 0$$\n\n$$x = \\frac{1}{2}$$\n\nNow that we have found the value of $x$, we can substitute it back into the equation of the graph to find the corresponding value of $y$:\n\n$$y = \\frac{1}{\\sqrt{2}}\\left(\\left(\\frac{1}{2}\\right)^2-3\\right)$$\n\n$$y = \\frac{1}{\\sqrt{2}}\\left(\\frac{1}{4}-3\\right)$$\n\n$$y = \\frac{1}{\\sqrt{2}}\\left(-\\frac{11}{4}\\right)$$\n\n$$y = -\\frac{11}{4\\sqrt{2}}$$\n\nNow that we have the coordinates of the point on the graph, we can find the distance between the origin and that point using the distance formula:\n\n$$d = \\sqrt{\\left(\\frac{1}{2}\\right)^2 + \\left(-\\frac{11}{4\\sqrt{2}}\\right)^2}$$\n\n$$d = \\sqrt{\\frac{1}{4} + \\frac{121}{32}}$$\n\n$$d = \\sqrt{\\frac{8}{32} + \\frac{121}{32}}$$\n\n$$d = \\sqrt{\\frac{129}{32}}$$\n\n$$d = \\frac{\\sqrt{129}}{\\sqrt{32}}$$\n\n$$d = \\frac{\\sqrt{129}}{4\\sqrt{2}}$$\n\n$$d = \\frac{\\sqrt{129}}{4\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{2}}$$\n\n$$d = \\frac{\\sqrt{258}}{8}$$\n\nThe answer is $\\boxed{258+8=266}$.",
+  "boxed_answers": [
+    "258+8=266"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.653254985809326,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "258+8=266",
+    "predicted_normalized": "258+8=266",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

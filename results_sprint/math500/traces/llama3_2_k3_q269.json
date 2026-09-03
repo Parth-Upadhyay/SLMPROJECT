@@ -1,0 +1,26 @@
+{
+  "sample_id": 269,
+  "dataset": "math500",
+  "question": "A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?\n\nSolution: We need to find the number of ways to arrange 2 identical medals of one type (IMO) and 2 identical medals of another type (IPhO).\nStep 1: We can think of this problem as placing 2 identical IPhO medals and 2 identical IMO medals in a row, and then dividing by the number of ways to arrange the IPhO medals among themselves, since they are identical. \nStep 2: There are 4 spaces for the medals, and we need to choose 2 of them to place the IPhO medals, while the remaining 2 spaces will be filled with the IMO medals. This can be done in ${4 \\choose 2} = 6$ ways.\nStep 3: Alternatively, we can think of this problem as choosing 2 spots to place the IPhO medals from 4 available spots, and then the IMO medals will take the remaining 2 spots. The order of the medals of the same type doesn't matter since they are identical.\n\nThe answer is \\boxed{6}",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.05699610710144,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

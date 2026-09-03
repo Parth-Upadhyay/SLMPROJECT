@@ -1,0 +1,21 @@
+{
+  "sample_id": 276,
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "predicted_answer": "\nTo solve this problem, we need to find values of $x$ for which the expression $\\sqrt{120-\\sqrt{x}}$ is an integer.\n\nStep 1: Since it's an integer, we can say that $120 - \\sqrt{x}$ must be a perfect square.\n\nStep 2: Let's assume $120 - \\sqrt{x} = y^2$, where $y$ is an integer.\n\nStep 3: Solving this equation for $x$, we get $x = (120 - y^2)$.\n\nStep 4: Now, we need to check for which values of $y$ is the expression under the square root a perfect square and, at the same time, $x$ a non-negative real number (since square root of a negative number is not a real number).\n\nStep 5: The smallest possible value for $y$ (since we are subtracting it from 120) is 0, which gives $x = 120$. The largest possible value for $y$ (since the square root of a number has to be less than or equal to the number itself) is $\\sqrt{120}$ which is approximately 10.95.\n\nStep 6: Now we check each integer value of $y$ within the range [0, 10] to see if $(120 - y^2)$ results in a perfect square.\n\nWe find that when $y = 0, 4, 8$ (because these are the perfect squares less than or equal to 120), we get:\n\n- For $y = 0$: $x = 120$, which is a perfect square ($120 = 10^2$),\n- For $y = 4$: $x = 112$, which is not a perfect square,\n- For $y = 8$: $x = 104$, which is not a perfect square.\n\nSo, there are only two possible real values for $x$ (namely 0 and 120) that satisfy the given equation.\n\nThe answer is \\boxed{2}.\n\nNote: The interpretation here assumes that the range of $y$ is integers, as suggested by the nature of the problem involving square roots and integers. If we were to consider non-integer $y$, the solution set would be infinite, but the problem asks for \"real values of $x$\", which typically implies real numbers, not including complex numbers.\n\nThe answer is: 2.\nWait, let me double check this.\nLet's re-evaluate the problem step bys. The equation $\\sqrt{120 - \\sqrt{x}}$ must yield an integer when evaluated. We will determine for which real values of $x$ this condition holds true.\n\nStep 1: Let'sin the expression under the outer square root be a perfect square, say $z^2$. So, we have $120 - \\sqrt{x} = z^2$.\n\nStep 2: Isolating $\\sqrt{x}$, we get $\\sqrt{x} = 120 - z^2$.\n\nStep 3: Squaring both sides to remove the square root, we get $x = (120 - z^2)^2$.\n\nStep 4: We will find values of $z$ such that $120 - z^2 \\geq 0$ (to ensure $x$ is real and non-negative) and $(120 - z^2)^2$ is a perfect square.\n\nStep 5: The smallest value of $z$ is 0, which means $x = 120^2 = 14400$, and the largest value of $z$ is $\\sqrt{120}$ (approximately 10.95), which means $x$ would be negative, and thus not a valid solution.\n\nStep 6: We now need to find the integer values of $z$ where $120 - z^2$ is a non-negative perfect square. Let's calculate these values.\n\nFor $z = 0$, $x = 120$, which is a perfect square ($120 = 2^3 * 3 * 5$).\n\nFor $z = 1$, $x = 120 - 1^2 = 119$, which is not a perfect square.\n\nFor $z = 2$, $x = 120 - 2^2 = 116$, which is not a perfect square.\n\nThis process continues until we reach a non-negative perfect square for $x$.\n\nUpon checking values of $z$, we find that there are no integer values of $z$ between 1 and 10 (since for $z = 11$, $x$ becomes negative) that",
+  "ground_truth": "11",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "9",
+    "8"
+  ],
+  "latency_seconds": 164.00380206108093
+}

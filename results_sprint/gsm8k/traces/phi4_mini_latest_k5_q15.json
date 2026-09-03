@@ -1,0 +1,28 @@
+{
+  "sample_id": 15,
+  "dataset": "gsm8k",
+  "question": "A merchant wants to make a choice of purchase between 2 purchase plans: jewelry worth $5,000 or electronic gadgets worth $8,000. His financial advisor speculates that the jewelry market will go up 2.5% while the electronic gadgets market will rise 1.2% within the same month. If the merchant is looking to maximize profit at the end of this month by making a choice, how much profit would this be?",
+  "ground_truth": "125",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "The merchant has two options: purchasing jewelry worth $5,000 or electronic gadgets worth $8,000. To maximize profit, we need to calculate the expected profit for each option at the end of the month based on the predicted market increase for each type of item.\n\n**Option 1: Jewelry**\n- Initial cost: $5,000\n- Predicted increase: 2.5%\n\nTo calculate the expected profit:\n1. Find the increase amount: \\( \\text{Increase amount} = \\$5,000 \\times 0.025 = \\$125 \\)\n2. Add this increase to the initial cost: \\( \\text{Final value} = \\$5,000 + \\$125 = \\$5,125 \\)\n\nThe profit would be \\( \\$5,125 - \\$5,000 = \\$125 \\)\n\n**Option 2: Electronic Gadgets**\n- Initial cost: $8,000\n- Predicted increase: 1.2%\n\nTo calculate the expected profit:\n1. Find the increase amount: \\( \\text{Increase amount} = \\$8,000 \\times 0.012 = \\$96 \\)\n2. Add this increase to the initial cost: \\( \\text{Final value} = \\$8,000 + \\$96 = \\$8,096 \\)\n\nThe profit would be \\( \\$8,096 - \\$8,000 = \\$96 \\)\n\nComparing the profits from both options, the merchant would maximize profit by choosing the jewelry, which yields a profit of $125.\n\nThe final answer is \\boxed{125}.",
+  "boxed_answers": [
+    "125",
+    "2971",
+    "125",
+    "125",
+    "125"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 76.19429683685303,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "125",
+    "ground_truth_clean": "125"
+  },
+  "error": null
+}

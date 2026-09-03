@@ -1,0 +1,25 @@
+{
+  "sample_id": 432,
+  "dataset": "math500",
+  "question": "If\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]for $n \\ge 1,$ and $f(1) = f(1986),$ compute\n\\[f(1) + f(2) + f(3) + \\dots + f(1985).\\]",
+  "ground_truth": "331",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given a recursive formula for f(n):\n\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]\n\nWe are also given that f(1) = f(1986).\n\nWe can start by computing the first few values of f(n):\n\n\\[f(2) = (-1)^{2 + 1} 1 - 2f(1) = -1 - 2f(1)\\]\n\\[f(3) = (-1)^{3 + 1} 2 - 2f(2) = 2 - 2(-1 - 2f(1)) = 4 + 4f(1)\\]\n\\[f(4) = (-1)^{4 + 1} 3 - 2f(3) = -3 - 2(4 + 4f(1)) = -11 - 8f(1)\\]\n\nNotice a pattern? The coefficient of f(1) is alternating between -2 and 4, and the constant term is alternating between -1 and -3.\n\nWe can prove this pattern by induction. Assume that the pattern holds for some n:\n\n\\[f(n) = a_n f(1) + b_n\\]\n\nWe can compute f(n+1) using the recursive formula:\n\n\\[f(n+1) = (-1)^{n+1} n - 2f(n)\\]\n\\[= (-1)^{n+1} n - 2(a_n f(1) + b_n)\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) - 2b_n\\]\n\nWe can rewrite this as:\n\n\\[f(n+1) = (-1)^{n+1} n - 2a_n f(1) - 2b_n\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) - 2(-1)^{n-1} (n-1)\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n - 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1)^{n-1}\\]\n\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1",
+  "boxed_answers": [
+    "\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 65.98040246963501,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1",
+    "predicted_normalized": "\\[= (-1)^{n+1} n - 2a_n f(1) + 2(-1)^{n-1} n + 2(-1",
+    "gt_normalized": "331"
+  },
+  "error": null
+}

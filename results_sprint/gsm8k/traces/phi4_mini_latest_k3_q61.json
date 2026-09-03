@@ -1,0 +1,25 @@
+{
+  "sample_id": 61,
+  "dataset": "gsm8k",
+  "question": "Janet buys a brooch for her daughter.  She pays $500 for the material to make it and then another $800 for the jeweler to construct it.  After that, she pays 10% of that to get it insured.  How much did she pay?",
+  "ground_truth": "1430",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the costs step by step:\n\n1. Cost of material: $500\n2. Cost for the jeweler to construct it: $800\n3. Total cost before insurance = $500 + $800 = $1300\n4. Insurance cost = 10% of $1300 = 0.10 * $1300 = $130\n\nNow, add the insurance cost to the total cost before insurance:\n\nTotal cost = $1300 + $130 = $1430\n\nJanet paid \\boxed{1430} in total.",
+  "boxed_answers": [
+    "1430",
+    "1430"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 16.327364206314087,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1430",
+    "ground_truth_clean": "1430"
+  },
+  "error": null
+}

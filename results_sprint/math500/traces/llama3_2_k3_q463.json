@@ -1,0 +1,26 @@
+{
+  "sample_id": 463,
+  "dataset": "math500",
+  "question": "For how many values of $x$ is the expression $\\frac{x-5}{x^2-9}$  not defined?",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Step 1: Determine when the expression is undefined.\nThe expression is undefined when the denominator is equal to zero, i.e., when $x^2-9=0$.\n\nStep 2: Solve the equation $x^2-9=0$.\nWe can factor the equation as $(x+3)(x-3)=0$, so $x=-3$ or $x=3$.\n\nStep 3: Count the number of values of x that make the expression undefined.\nThere are two values of x that make the expression undefined: $x=-3$ and $x=3$.\n\nThe answer is \\boxed{2}",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 11.679856300354004,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

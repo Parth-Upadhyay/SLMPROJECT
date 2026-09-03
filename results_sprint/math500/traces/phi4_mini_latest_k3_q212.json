@@ -1,0 +1,21 @@
+{
+  "sample_id": 212,
+  "question": "Recently, Frank took a one-hundred question aptitude test where each correct answer scored $5$ points, each incorrect answer scored $-2$ points, and each question not answered scored zero points. Frank answered $80$ questions and scored $232$ points. How many questions did he answer correctly?",
+  "predicted_answer": "Let's denote the number of questions Frank answered correctly as \\( x \\), the number of questions he answered incorrectly as \\( y \\), and the number of questions he did not answer as \\( z \\).\n\nWe are given the following information:\n1. Frank answered a total of 80 questions: \n\\[ x + y + z = 80 \\]\n\n2. Frank scored a total of 232 points. Points are calculated as follows:\n- Each correct answer scores 5 points.\n- Each incorrect answer scores -2 points.\n- Each unanswered question scores 0 points.\n\nThus, the total points equation is:\n\\[ 5x - 2y = 232 \\]\n\nSince the total number of answered questions is 80, we have:\n\\[ x + y + z = 80 \\]\n\nTo solve for \\( x \\) and \\( y \\), we will eliminate \\( z \\) from the equations.\n\nFirst, note that since \\( z \\) represents unanswered questions, it must satisfy:\n\\[ z = 80 - x - y \\]\n\nWe now have the following system of equations:\n1. \\( x + y + z = 80 \\)\n2. \\( 5x - 2y = 232 \\)\n\nSubstitute \\( z = 80 - x - y \\) into the first equation:\n\\[ x + y + (80 - x - y) = 80 \\]\n\nSimplify this to see it's always true:\n\\[ 80 = 80 \\]\n\nSo the first equation reduces to \\( z = 80 - x - y \\), which confirms that if we solve for \\( x \\) and \\( y \\), we can find \\( z \\).\n\nNow we need to solve the second equation:\n\\[ 5x - 2y = 232 \\]\n\nWe can express \\( y \\) in terms of \\( x \\):\n\\[ 2y = 5x - 232 \\]\n\\[ y = \\frac{5x - 232}{2} \\]\n\nSince \\( x \\) and \\( y \\) must be whole numbers (number of questions answered), we need to find an \\( x \\) value that makes \\( y \\) a non-negative integer.\n\nLet\u2019s try solving for possible values of \\( x \\):\n\n1. Check \\( x = 50 \\):\n\\[ y = \\frac{5(50) - 232}{2} \\]\n\\[ y = \\frac{250 - 232}{2} = \\frac{18}{2} = 9 \\]\n\nSo, if \\( x = 50 \\), \\( y = 9 \\). We need to check if these values are consistent with \\( x + y + z = 80 \\):\n\n\\[ x + y + z = 50 + 9 + 25 = 80 \\]\n\nThe values are consistent. So, Frank answered correctly \\( x = 50 \\) questions.\n\nThe final answer is:\n\\[\n\\boxed{50}\n\\]\nWait, let me double check this.Let's verify the solution step by step:\n\n1. Frank answered a total of 80 questions:\n\\[ x + y + z = 80 \\]\n\n2. Frank scored 232 points:\n\\[ 5x - 2y = 232 \\]\n\nWe need to find the values of \\( x \\) (correct answers) and \\( y \\) (incorrect answers).\n\nFirst, let's express \\( y \\) in terms of \\( x \\):\n\\[ 5x - 2y = 232 \\]\n\\[ -2y = 232 - 5x \\]\n\\[ y = \\frac{5x - 232}{2} \\]\n\nWe need \\( y \\) to be an integer. Therefore, \\( 5x - 232 \\) must be even. Let's check for values of \\( x \\):\n\nSince \\( x \\) and \\( y \\) must sum up to 80 minus the unanswered questions (which doesn't affect the equation directly), we need \\( y \\) to be an integer.\n\nLet's test possible values for \\( x \\):\n\n1. Check \\( x = 50 \\):\n\\[ y = \\frac{5(50) - 232}{2} \\]\n\\[ y = \\frac{250 - 232}{2} = \\frac{18}{2} = 9 \\]\n\nSo, if \\( x = 50 \\), \\( y = 9 \\). Now check if these values are consistent with \\( x + y + z = 80 \\):\n\n\\[ x + y + z = 50 + 9 + (80 - 50 - 9) = 50 + 9 + 21 = 80 \\]\n\nThe values are consistent. Therefore, Frank answered correctly \\( x = 50 \\) questions.\n\nThe final answer is:\n\\[\n\\boxed{50}\n\\]",
+  "ground_truth": "56",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "50",
+    "56",
+    "48"
+  ],
+  "latency_seconds": 107.9676878452301
+}

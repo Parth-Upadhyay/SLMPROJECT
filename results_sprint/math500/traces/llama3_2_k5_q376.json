@@ -1,0 +1,26 @@
+{
+  "sample_id": 376,
+  "dataset": "math500",
+  "question": "Determine the coordinates of the point $P$ on the line $y=-x+6$ such that $P$ is equidistant from the points $A(10,-10)$ and $O(0,0)$ (that is, so that $PA=PO$).  Express your answer as an ordered pair $(a,b)$.",
+  "ground_truth": "(8,-2)",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find the coordinates of point P on the line y = -x + 6 such that P is equidistant from points A(10, -10) and O(0, 0). \n\nWe can start by setting up the equation for the distance between P and A, and the equation for the distance between P and O.\n\nLet P have coordinates (x, y). Then, the equation of the line is y = -x + 6.\n\nThe distance between P and A is given by:\n\nd(P, A) = sqrt((x - 10)^2 + (y + 10)^2)\n\nThe distance between P and O is given by:\n\nd(P, O) = sqrt((x - 0)^2 + (y - 0)^2)\n\nSince P is equidistant from A and O, we can set up the equation:\n\nd(P, A) = d(P, O)\n\nSquaring both sides of the equation, we get:\n\n(x - 10)^2 + (y + 10)^2 = x^2 + y^2\n\nExpanding the equation, we get:\n\nx^2 - 20x + 100 + y^2 + 20y + 100 = x^2 + y^2\n\nSimplifying the equation, we get:\n\n-20x + 20y + 200 = 0\n\nSubstituting y = -x + 6 into the equation, we get:\n\n-20x + 20(-x + 6) + 200 = 0\n\nExpanding the equation, we get:\n\n-20x - 20x + 120 + 200 = 0\n\nSimplifying the equation, we get:\n\n-40x + 320 = 0\n\nSubtracting 320 from both sides of the equation, we get:\n\n-40x = -320\n\nDividing both sides of the equation by -40, we get:\n\nx = 8\n\nNow that we have the x-coordinate, we can substitute it into the equation of the line to find the y-coordinate:\n\ny = -x + 6\ny = -8 + 6\ny = -2\n\nTherefore, the coordinates of point P are (8, -2).\n\n\\boxed{(8, -2)}",
+  "boxed_answers": [
+    "(8, -2)",
+    "(8, -2)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.70136475563049,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "(8, -2)",
+    "predicted_normalized": "(8, -2)",
+    "gt_normalized": "(8,-2)"
+  },
+  "error": null
+}

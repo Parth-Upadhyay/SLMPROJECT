@@ -1,0 +1,25 @@
+{
+  "sample_id": 32,
+  "dataset": "gsm8k",
+  "question": "John takes care of 10 dogs.  Each dog takes .5 hours a day to walk and take care of their business.  How many hours a week does he spend taking care of dogs?",
+  "ground_truth": "35",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we'll need to break it down into smaller steps:\n\n1. Determine the total amount of time spent per day on taking care of all the dogs.\n2. Convert this daily total into a weekly total.\n\nStep 1: Calculate the total time spent per day for all dogs.\n- Each dog takes 0.5 hours per day.\n- John takes care of 10 dogs.\n\nTotal time per day = Number of dogs * Time per dog\n= 10 dogs * 0.5 hours/dog\n= 5 hours/day\n\nStep 2: Convert the daily total into a weekly total.\n- There are 7 days in a week.\n\nTotal time per week = Total time per day * Number of days per week\n= 5 hours/day * 7 days/week\n= 35 hours/week\n\nThe answer is \\boxed{35} hours per week.",
+  "boxed_answers": [
+    "35",
+    "35"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.652238130569458,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "35",
+    "ground_truth_clean": "35"
+  },
+  "error": null
+}

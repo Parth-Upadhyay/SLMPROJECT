@@ -1,0 +1,25 @@
+{
+  "sample_id": 192,
+  "dataset": "gsm8k",
+  "question": "Tom plants 10 trees a year.  Every year he also chops down 2 trees a year.  He starts with 50 trees.  After 10 years 30% of the trees die.  How many trees does he have left?",
+  "ground_truth": "91",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find the number of trees Tom has left after 10 years, let's break down the problem step by step.\n\n1. Initial number of trees: 50\n2. Number of trees planted per year: 10\n3. Number of trees chopped down per year: 2\n4. Net number of trees planted per year: 10 - 2 = 8\n5. Number of years: 10\n\nFirst, we calculate the total number of trees planted and chopped down over 10 years:\n\n\\[\n\\text{Total trees planted over 10 years} = 10 \\text{ trees/year} \\times 10 \\text{ years} = 100 \\text{ trees}\n\\]\n\n\\[\n\\text{Total trees chopped down over 10 years} = 2 \\text{ trees/year} \\times 10 \\text{ years} = 20 \\text{ trees}\n\\]\n\nNext, we find the net change in the number of trees over 10 years:\n\n\\[\n\\text{Net change in trees} = 100 \\text{ trees planted} - 20 \\text{ trees chopped down} = 80 \\text{ trees}\n\\]\n\nStarting with 50 trees and adding the net change:\n\n\\[\n\\text{Total trees after 10 years} = 50 \\text{ initial trees} + 80 \\text{ net change} = 130 \\text{ trees}\n\\]\n\nAccording to the problem, 30% of the trees die after 10 years. We need to calculate 30% of 130 trees:\n\n\\[\n\\text{Number of trees that die} = 0.30 \\times 130 = 39 \\text{ trees}\n\\]\n\nFinally, we subtract the number of trees that die from the total number of trees after 10 years:\n\n\\[\n\\text{Number of trees left} = 130 \\text{ trees} - 39 \\text{ trees} = 91 \\text{ trees}\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{91}\n\\]",
+  "boxed_answers": [
+    "91",
+    "91"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.522003412246704,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "91",
+    "ground_truth_clean": "91"
+  },
+  "error": null
+}

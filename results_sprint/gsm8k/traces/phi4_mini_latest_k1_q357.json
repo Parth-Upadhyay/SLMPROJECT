@@ -1,0 +1,24 @@
+{
+  "sample_id": 357,
+  "dataset": "gsm8k",
+  "question": "Morgan's dad said that she had $90 budgeted for her birthday party. She wants to make sure she and her friends all get to play one round of mini-golf, have $5 in arcade tokens, and get to ride the go-karts twice. A round of mini-golf is $5. The Go-karts cost $10 a ride. How many friends can she invite?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the costs step by step and determine how many friends Morgan can invite.\n\n1. **Cost of mini-golf for Morgan and her friends:**\n   - A round of mini-golf costs $5.\n   - Morgan and her friends will play one round of mini-golf.\n   - Total cost for mini-golf = $5.\n\n2. **Cost of arcade tokens:**\n   - Morgan wants $5 in arcade tokens.\n   - Total cost for arcade tokens = $5.\n\n3. **Cost of go-karts:**\n   - Morgan wants to ride the go-karts twice.\n   - Each ride costs $10.\n   - Total cost for go-karts = 2 rides * $10 per ride = $20.\n\n4. **Total cost for Morgan:**\n   - Total cost for Morgan = $5 (mini-golf) + $5 (arcade tokens) + $20 (go-karts) = $30.\n\n5. **Budget remaining for friends:**\n   - Morgan's total budget = $90.\n   - Subtract Morgan's total cost from the budget: $90 - $30 = $60.\n\n6. **Cost per friend:**\n   - Each friend will also need to pay for mini-golf, arcade tokens, and go-karts.\n   - Total cost per friend = $5 (mini-golf) + $5 (arcade tokens) + $20 (go-karts) = $30.\n\n7. **Number of friends Morgan can invite:**\n   - Divide the remaining budget by the cost per friend: $60 / $30 per friend = 2 friends.\n\nMorgan can invite \\boxed{2} friends.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.517892360687256,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

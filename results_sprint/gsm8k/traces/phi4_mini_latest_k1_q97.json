@@ -1,0 +1,24 @@
+{
+  "sample_id": 97,
+  "dataset": "gsm8k",
+  "question": "When Freda cooks canned tomatoes into sauce, they lose half their volume. Each 16 ounce can of tomatoes that she uses contains three tomatoes. Freda\u2019s last batch of tomato sauce made 32 ounces of sauce. How many tomatoes did Freda use?",
+  "ground_truth": "12",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to work backwards from the amount of sauce Freda made to determine how many tomatoes she used.\n\nStep 1: Determine the original volume of tomatoes before cooking.\nSince Freda loses half their volume when cooking, the 32 ounces of sauce must have come from 64 ounces of tomatoes (because 32 ounces is half of 64 ounces).\n\nStep 2: Determine how many cans of tomatoes Freda used.\nEach can of tomatoes is 16 ounces, so to get 64 ounces, Freda would have needed 64 / 16 = 4 cans of tomatoes.\n\nStep 3: Determine how many tomatoes are in the cans Freda used.\nEach can contains three tomatoes, so for 4 cans, Freda would have used 4 * 3 = 12 tomatoes.\n\nThe answer is \\boxed{12}. Freda used 12 tomatoes to make 32 ounces of tomato sauce.",
+  "boxed_answers": [
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.24461317062378,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "12"
+  },
+  "error": null
+}

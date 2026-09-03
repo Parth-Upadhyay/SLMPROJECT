@@ -1,0 +1,29 @@
+{
+  "sample_id": 251,
+  "dataset": "math500",
+  "question": "Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nNote that if the first car turns left and the second goes straight, this is considered different from the first car going straight and the second car turning left. In other words, the cars are distinguishable, but pull up to the intersection in a fixed order.",
+  "ground_truth": "540",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nSolution: We need to count the number of ways to select the lanes for the cars. There are 6 cars, and we need to select 3 lanes (one for each car).\n\nStep 1: For the left-turn lane, we have 6 choices (any of the 6 cars).\nStep 2: For the straight-going lane, we have 5 remaining choices (any of the 5 remaining cars).\nStep 3: For the right-turn lane, we have 4 remaining choices (any of the 4 remaining cars).\n\nStep 4: However, since the cars are distinguishable, we need to multiply the number of choices for each lane to get the total number of ways:\n\n6 * 5 * 4 = 120\n\nBut this counts each possible arrangement multiple times. Since the cars are distinguishable, we need to divide by the number of ways to arrange the 3 cars in the selected lanes. There are 3! = 6 ways to arrange 3 cars in 3 lanes.\n\nStep 5: Divide the total number of ways by 6 to get the final answer:\n\n120 / 6 = 20\n\nThe answer is \\boxed{20}.\nWait, let me double check this.Question: Six cars pull up to a red light, one at a time. At the light, there are three lanes, one left-turn lane, one straight-going lane, and one right-turn lane. How many ways can the cars stack up so that all three lanes are occupied?\n\nSolution: We need to count the number of ways to select the lanes for the cars. There are 6 cars, and we need to select 3 lanes (one for each car).\n\nStep 1: For the left-turn lane, we have 6 choices (any of the 6 cars).\nStep 2: For the straight-going lane, we have 5 remaining choices (any of the 5 remaining cars).\nStep 3: For the right-turn lane, we have 4 remaining choices (any of the 4 remaining cars).\n\nStep 4: However, since the cars are distinguishable, we need to multiply the number of choices for each lane to get the total number of ways:\n\n6 * 5 * 4 = 120\n\nBut this counts each possible arrangement multiple times. Since the cars are distinguishable, we need to divide by the number of ways to arrange the 3 cars in the selected lanes. There are 3! = 6 ways to arrange 3 cars in 3 lanes.\n\nStep 5: Divide the total number of ways by 6 to get the final answer:\n\n120 / 6 = 20\n\nTo double check, we can use the following reasoning:\n\n- There are 6 possible choices for the left turn lane.\n- For each choice of the left turn lane, there are 5 choices for the straight lane.\n- For each combination of left and straight lane, there are 4 choices for the right lane.\n\nWe can then multiply the number of choices for each lane together to get the total number of ways:\n\n6 (left lane) * 5 (straight lane) * 4 (right lane) = 120\n\nHowever, this counts each possible arrangement multiple times, because the same arrangement can be achieved in different orders. For example, the cars L-S-R can be arranged as L-S-R, S-L-R, or R-L-S.\n\nSince there are 3! = 6 ways to arrange 3 cars in 3 lanes, we need to divide the total number of ways by 6 to get the final answer:\n\n120 / 6 = 20\n\nThe answer is \\boxed{20}.",
+  "boxed_answers": [
+    "20",
+    "27",
+    "729",
+    "---",
+    "18"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 61.32799673080444,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "20",
+    "predicted_normalized": "20",
+    "gt_normalized": "540"
+  },
+  "error": null
+}

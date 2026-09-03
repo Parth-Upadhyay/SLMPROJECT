@@ -1,0 +1,25 @@
+{
+  "sample_id": 491,
+  "dataset": "math500",
+  "question": "Tom got a Mr. Potato Head for his birthday. It came with 3 hairstyles, 2 sets of eyebrows, 1 pair of googly eyes, 2 sets of ears, and 2 sets of lips, a pair of regular shoes, and a bonus pair of clown shoes. If a complete Mr. Potato Head personality includes eyebrows, eyes, ears, lips, shoes and optionally hair, how many different wacky personalities can Tom come up with? Note that Mr. Potato Head can be bald.\n\nNote: You cannot \"mix and match\".  For example, you cannot take the left eyebrow from one pair and the right eyebrow from the other pair.",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to consider each part of Mr. Potato Head separately:\n\n1. Hair: There are 3 hairstyle options, but since Mr. Potato Head can also be bald, we have 4 options (3 hairstyles + bald).\n\n2. Eyes: There is 1 pair of regular eyes and 2 sets of googly eyes. Since we can choose between these two options, we have 2 options for eyes.\n\n3. Ears: There are 2 sets of ears, so we have 2 options for ears.\n\n4. Lips: There are 2 sets of lips, so we have 2 options for lips.\n\n5. Shoes: There are 2 options for shoes (regular shoes and clown shoes).\n\nNow, to find the total number of different wacky personalities, we multiply the number of options for each part:\n\nTotal personalities = Hair options * Eye options * Ear options * Lip options * Shoe options\n\nTotal personalities = 4 * 2 * 2 * 2 * 2 = 32\n\nThe answer is \\boxed{32}.\n",
+  "boxed_answers": [
+    "32"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.274566173553467,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "32",
+    "predicted_normalized": "32",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

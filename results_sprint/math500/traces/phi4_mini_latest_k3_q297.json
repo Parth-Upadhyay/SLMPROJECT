@@ -1,0 +1,20 @@
+{
+  "sample_id": 297,
+  "question": "A book is said to have $n$ leaves if it is composed of $n$ pieces of paper. On the other hand, the number of pages is twice the number of leaves because each side of a piece of paper is defined as a page.\n\nIf the number of pages in a book is $3$ more than a multiple of $7$, and the number of leaves is greater than $100$, then what is the smallest possible number of leaves?",
+  "predicted_answer": "Given the conditions for the book:\n\n1. The number of pages is twice the number of leaves.\n2. The number of pages is \\(3\\) more than a multiple of \\(7\\).\n3. The number of leaves is greater than \\(100\\).\n\nLet \\( L \\) represent the number of leaves.\nThen, the number of pages \\( P \\) is given by:\n\\[ P = 2L \\]\n\nSince \\( P \\) is \\( 3 \\) more than a multiple of \\( 7 \\), we can write:\n\\[ 2L = 7k + 3 \\]\nfor some integer \\( k \\).\n\nWe are also given that \\( L > 100 \\). Let's solve for the smallest possible \\( L \\):\n\n1. Rearrange the equation:\n\\[ 2L = 7k + 3 \\]\n\n2. Isolate \\( L \\):\n\\[ L = \\frac{7k + 3}{2} \\]\n\nFor \\( L \\) to be an integer, \\( 7k + 3 \\) must be even. Since \\( 7k \\) is always odd (as 7 is odd and \\( k \\) is an integer), \\( 7k + 3 \\) is always even (odd + odd = even). Therefore, \\( L \\) will always be an integer.\n\nWe need the smallest \\( L > 100 \\), thus:\n\\[ L > 100 \\]\n\nFind the smallest \\( k \\) such that \\( L > 100 \\):\n\\[ \\frac{7k + 3}{2} > 100 \\]\n\\[ 7k + 3 > 200 \\]\n\\[ 7k > 197 \\]\n\\[ k > \\frac{197}{7} \\]\n\\[ k > 28.142857 \\]\n\nSince \\( k \\) must be an integer, the smallest integer greater than \\( 28.142857 \\) is \\( k = 29 \\).\n\nNow substitute \\( k = 29 \\) back into the equation for \\( L \\):\n\\[ L = \\frac{7 \\cdot 29 + 3}{2} \\]\n\\[ L = \\frac{203 + 3}{2} \\]\n\\[ L = \\frac{206}{2} \\]\n\\[ L = 103 \\]\n\nThus, the smallest possible number of leaves is:\n\\[\n\\boxed{103}\n\\]",
+  "ground_truth": "103",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "103",
+    "103"
+  ],
+  "latency_seconds": 51.484020709991455
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 436,
+  "dataset": "gsm8k",
+  "question": "Rory makes a cake that weighs 20 ounces. She cuts into 8 pieces. Rory and her mom each have a piece. How much does the remaining cake weigh?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we'll follow these steps:\n\n1. Determine the total weight of the cake.\n2. Find out how much weight is left after Rory and her mom each take a piece.\n3. Calculate the remaining weight of the cake.\n\nStep 1: Rory's cake weighs 20 ounces.\n\nStep 2: Rory cuts the cake into 8 pieces. Each piece weighs:\n\\[ \\text{Weight of each piece} = \\frac{20 \\text{ ounces}}{8} = 2.5 \\text{ ounces} \\]\n\nStep 3: Rory and her mom each take one piece, so they take 2 pieces in total. The total weight taken by Rory and her mom is:\n\\[ 2 \\times 2.5 \\text{ ounces} = 5 \\text{ ounces} \\]\n\nStep 4: Subtract the weight taken by Rory and her mom from the total weight of the cake to find the remaining weight:\n\\[ 20 \\text{ ounces} - 5 \\text{ ounces} = 15 \\text{ ounces} \\]\n\nThe remaining weight of the cake is \\(\\boxed{15 \\text{ ounces}}\\).",
+  "boxed_answers": [
+    "15 \\text{ ounces}",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.029525995254517,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

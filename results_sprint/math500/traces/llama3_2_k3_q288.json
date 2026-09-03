@@ -1,0 +1,27 @@
+{
+  "sample_id": 288,
+  "dataset": "math500",
+  "question": "One line is defined by\n\\[\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}.\\]Another line is defined by\n\\[\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}.\\]These two lines are parallel.  Find the distance between these two lines.",
+  "ground_truth": "7",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the distance between the two lines, we can use the fact that the lines are parallel, which means that the direction vectors are proportional. Therefore, we can set up a proportionality equation between the direction vectors.\n\nThe direction vectors are \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} and \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}. Let's set up a proportionality equation:\n\n\\begin{align*}\n\\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} &= k \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}\\\\\n\\Rightarrow\\quad \\frac{2}{4} &= \\frac{-9}{-18}\\\\\n\\Rightarrow\\quad \\frac{1}{2} &= \\frac{1}{2}\\\\\n\\end{align*}\n\nThis shows that the direction vectors are proportional, which is consistent with the fact that the lines are parallel.\n\nNow, we need to find a point on each line. We can do this by plugging in t = 0 and u = 0:\n\nFor the first line, we have:\n\n$$\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix}$$\n\nSo, a point on the first line is \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix}.\n\nFor the second line, we have:\n\n$$\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix} = \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix}$$\n\nSo, a point on the second line is \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix}.\n\nNext, we need to find the vector between the two points:\n\n$$\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} - \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -7 \\\\ -5 \\end{pmatrix}$$\n\nNow, we need to find the vector that is orthogonal to both lines. This can be done by taking the cross product of the direction vectors:\n\n$$\\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 2 & -9 & -2 \\\\ 4 & -18 & -4 \\end{vmatrix} = -14\\mathbf{i} + 4\\mathbf{j} + 18\\mathbf{k}$$\n\nSo, the vector that is orthogonal to both lines is \\begin{pmatrix} -14 \\\\ 4 \\\\ 18 \\end{pmatrix}.\n\nThe distance between the two lines is given by the formula:\n\n$$d = \\frac{\\left| \\begin{pmatrix} 8 \\\\ -7 \\\\ -5 \\end{pmatrix} \\cdot \\begin{pmatrix} -14 \\\\ 4 \\\\ 18 \\end{pmatrix} \\right|}{\\left\\| \\begin{pmatrix} -14 \\\\ 4 \\\\ 18 \\end{pmatrix} \\right\\|}$$\n\n$$d = \\frac{\\left| -112 -28 -90 \\right|}{\\sqrt{(-14)^2 + 4^2 + 18^2}} = \\frac{\\left| -230 \\right|}{\\sqrt{784}} = \\frac{230}{28}$$\n\n$$d = \\frac{115}{14}$$\n\nThe answer is \\boxed{\\frac{115}{14}}.\nWait, let me double check this.The calculation for the distance between the two lines is correct, but the final result should be simplified. Here's the corrected solution:\n\nThe direction vectors are \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} and \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}. Let's set up a proportionality equation:\n\n\\begin{align*}\n\\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} &= k \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}\\\\\n\\Rightarrow\\quad \\frac{2}{4} &= \\frac{-9}{-18}\\\\\n\\Rightarrow\\quad \\frac{1}{2} &= \\frac{1}{2}\\\\\n\\end{align*}\n\nThis shows that the direction vectors are proportional, which is consistent with the fact that the lines are parallel.\n\nNow, we need to find a point on each line. We can do this by plugging in t = 0 and u = 0:\n\nFor the first line, we have:\n\n$$\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix}$$\n\nSo, a point on the first line is \\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix}.\n\nFor the second line, we have:\n\n$$\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix} = \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix}$$\n\nSo, a point on the second line is \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix}.\n\nNext, we need to find the vector between the two points:\n\n$$\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} - \\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -7 \\\\ -5 \\end{pmatrix}$$",
+  "boxed_answers": [
+    "\\frac{115}{14}",
+    "\\sqrt{387}",
+    "7"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 94.47713041305542,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{115}{14}",
+    "predicted_normalized": "\\frac{115}{14}",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

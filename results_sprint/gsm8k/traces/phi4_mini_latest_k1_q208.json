@@ -1,0 +1,24 @@
+{
+  "sample_id": 208,
+  "dataset": "gsm8k",
+  "question": "Rose went to the store on Monday and bought 4 cakes. Tuesday she went to a different store and bought three times that number of cakes. On Wednesday she went to another store and bought 5 times the number of cakes she did on Tuesday. How many cakes did she buy after all three days?",
+  "ground_truth": "76",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. On Monday, Rose bought 4 cakes.\n2. On Tuesday, she bought three times the number of cakes she bought on Monday. So, she bought \\( 3 \\times 4 = 12 \\) cakes.\n3. On Wednesday, she bought five times the number of cakes she bought on Tuesday. So, she bought \\( 5 \\times 12 = 60 \\) cakes.\n\nNow, we need to find the total number of cakes she bought over the three days:\n\n\\[\n4 \\text{ (Monday)} + 12 \\text{ (Tuesday)} + 60 \\text{ (Wednesday)} = 76\n\\]\n\nThe total number of cakes Rose bought after all three days is \\(\\boxed{76}\\).",
+  "boxed_answers": [
+    "76"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.068504810333252,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "76",
+    "ground_truth_clean": "76"
+  },
+  "error": null
+}

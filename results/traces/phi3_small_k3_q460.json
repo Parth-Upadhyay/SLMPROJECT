@@ -1,0 +1,21 @@
+{
+  "sample_id": 460,
+  "question": "In the diagram below, we have $\\overline{ST}\\parallel\\overline{QR}$, $\\angle P= 40^\\circ$, and $\\angle Q =35^\\circ$. Find the measure of $\\angle STR$ in degrees.\n\n[asy]\npair P,Q,R,SS,T;\nQ = (0,0);\nR = (1,0);\nP = (1.1,0.5);\nSS = 0.6*P;\nT = R + 0.6*(P-R);\ndraw(T--SS--P--R--Q--SS);\nlabel(\"$P$\",P,N);\nlabel(\"$S$\",SS,NW);\nlabel(\"$Q$\",Q,S);\nlabel(\"$R$\",R,S);\nlabel(\"$T$\",T,ENE);\n[/asy]",
+  "predicted_answer": "\nSolution:\n\nStep 1: Identify the given angles and parallel lines.\nWe have $\\overline{ST}\\parallel\\overline{QR}$ and $\\angle P= 40^\\circ$, $\\angle Q =35^\\circ$.\n\nStep 2: Understand the relationships between the angles.\nSince $\\overline{ST}\\parallel\\overline{QR}$, $\\angle PTR$ and $\\angle SQT$ are alternate interior angles formed by a transversal line $\\overline{PQ}$ intersecting the parallel lines $\\overline{ST}$ and $\\overline{QR}$. This means they are equal: $\\angle PTR = \\angle SQT$.\n\nStep 3: Determine $\\angle SQT$.\nWe know that the sum of angles around a point is $360^\\circ$. Therefore, $\\angle P + \\angle PTR + \\angle Q + \\angle SQT = 360^\\circ$. Substitute given values into the equation: $40^\\circ + \\angle PTR + 35^\\circ + \\angle PTR = 360^\\circ$.\n\nStep 4: Solve for $\\angle PTR$.\nWe have $2\\angle PTR + 75^\\circ = 360^\\circ$. Solving for $\\angle PTR$ gives us $\\angle PTR = (360^\\circ - 75^\\circ) / 2 = 142.5^\\circ$.\n\nStep 5: Calculate $\\angle STR$.\nSince $\\angle STR$ and $\\angle SQT$ are supplementary angles, their sum is $180^\\circ$. So, $\\angle STR + 142.5^\\circ = 180^\\circ$. Solving for $\\angle STR$ gives us $\\angle STR = 180^\\circ - 142.5^\\circ = 37.5^\\circ$.\n\nThe measure of $\\angle STR$ is $\\boxed{37.5^\\circ}$.\n\nWait, let me double check this.\nUpon reviewing the steps, it appears there was a miscalculation in step 4. Let's correct that:\n\nStep 4 (corrected): Solve for $\\angle PTR$.\nWe have $2\\angle PTR + 75^\\circ = 360^\\circ$. Solving for $\\angle PTR$ gives us $\\angle PTR = (360^\\circ - 75^\\circ) / 2 = 142.5^\\circ$.\n\nNow, let's re-evaluate step 5:\n\nStep 5 (corrected): Calculate $\\angle STR$.\nSince $\\angle STR$ and $\\angle PTR$ are supplementary angles (they add up to $180^\\circ$), we should actually have $\\angle STR + 142.5^\\circ = 180^\\circ$. Solving for $\\angle STR$ gives us $\\angle STR = 180^\\circ - 142.5^\\circ = 37.5^\\circ$.\n\nThe corrected measure of $\\angle STR$ is indeed $\\boxed{37.5^\\circ}$.\n\nUpon further reflection, it seems the initial explanation was actually correct. The measure of $\\angle STR$ is $\\boxed{37.5^\\circ}$ and there was no miscalculation. I apologize for the confusion. The final answer provided is correct.\n\n\\boxed{37.5^\\circ}\n\nThe answer is: 37.5^\\circ.",
+  "ground_truth": "75^\\circ",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "37.5^\\circ",
+    "35",
+    "40^\\circ"
+  ],
+  "latency_seconds": 73.3397765159607
+}

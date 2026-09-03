@@ -1,0 +1,25 @@
+{
+  "sample_id": 141,
+  "dataset": "gsm8k",
+  "question": "There are 700 bees in a hive. There are twice as many worker bees as baby bees, and there are twice as many babies as queens.  How many worker bees are there?",
+  "ground_truth": "400",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's define the variables and solve the problem step by step.\n\n1. Let the number of baby bees be \\( B \\).\n2. According to the problem, the number of queens is half the number of baby bees. So, the number of queens is \\( Q = \\frac{B}{2} \\).\n3. There are twice as many worker bees as baby bees. So, the number of worker bees is \\( W = 2B \\).\n\nWe know that the total number of bees in the hive is 700. Therefore, we have:\n\n\\[ B + W + Q = 700 \\]\n\nSubstitute the expressions for \\( W \\) and \\( Q \\):\n\n\\[ B + 2B + \\frac{B}{2} = 700 \\]\n\nCombine the terms on the left side:\n\n\\[ 3B + \\frac{B}{2} = 700 \\]\n\nTo combine these terms, we need a common denominator. The common denominator for 2 and 1 is 2. Rewrite each term with this common denominator:\n\n\\[ 3B = \\frac{6B}{2} \\]\n\\[ \\frac{6B}{2} + \\frac{B}{2} = 700 \\]\n\nCombine the fractions:\n\n\\[ \\frac{7B}{2} = 700 \\]\n\nTo isolate \\( B \\), multiply both sides by 2:\n\n\\[ 7B = 1400 \\]\n\nNow, divide both sides by 7:\n\n\\[ B = \\frac{1400}{7} = 200 \\]\n\nSo, there are 200 baby bees. To find the number of worker bees:\n\n\\[ W = 2B = 2 \\times 200 = 400 \\]\n\nTherefore, the number of worker bees is \\( \\boxed{400} \\).",
+  "boxed_answers": [
+    "400",
+    "400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.477082014083862,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "400",
+    "ground_truth_clean": "400"
+  },
+  "error": null
+}

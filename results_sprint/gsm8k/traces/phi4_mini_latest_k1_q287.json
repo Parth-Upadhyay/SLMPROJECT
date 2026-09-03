@@ -1,0 +1,24 @@
+{
+  "sample_id": 287,
+  "dataset": "gsm8k",
+  "question": "A 76-star flag has three rows of 8 stars, two rows of 6 stars and the rest are 5-star rows. How many rows of 5 stars are there altogether on the flag?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how many rows of 5 stars are there on the flag.\n\nFirst, let's break down the given information:\n- There are 3 rows of 8 stars.\n- There are 2 rows of 6 stars.\n- The rest of the stars are in rows of 5 stars.\n\nWe know the total number of stars on the flag is 76.\n\nStep 1: Calculate the total number of stars in the rows of 8 stars.\n\\[ 3 \\times 8 = 24 \\]\n\nStep 2: Calculate the total number of stars in the rows of 6 stars.\n\\[ 2 \\times 6 = 12 \\]\n\nStep 3: Add the stars from the rows of 8 stars and the rows of 6 stars.\n\\[ 24 + 12 = 36 \\]\n\nStep 4: Subtract this total from the total number of stars on the flag to find the number of stars in the rows of 5 stars.\n\\[ 76 - 36 = 40 \\]\n\nStep 5: Determine how many rows of 5 stars there are by dividing the remaining stars by 5.\n\\[ \\frac{40}{5} = 8 \\]\n\nTherefore, there are \\(\\boxed{8}\\) rows of 5 stars on the flag.",
+  "boxed_answers": [
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.725675106048584,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

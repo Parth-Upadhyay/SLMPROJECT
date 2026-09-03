@@ -1,0 +1,25 @@
+{
+  "sample_id": 113,
+  "dataset": "math500",
+  "question": "What is the value of $(26^2 - 24^2 - 10)^2 - 10^2$?",
+  "ground_truth": "8000",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: We can simplify this expression by recognizing that it's in the form of (a^2 - b^2 - c^2) - d^2, which can be rewritten as (a - b - d)^2 using the difference of squares formula.\n\nStep 1: Identify a, b, c, and d: a = 26, b = 24, c = 10, d = 10\nStep 2: Substitute these values into the formula: (26 - 24 - 10)^2 - 10^2\nStep 3: Simplify inside the parentheses: (2 - 10)^2 - 10^2 = (-8)^2 - 10^2\nStep 4: Square the numbers: 64 - 100\nStep 5: Subt0tract: -36\n\nThe answer is \\boxed{-36}\n\n\n",
+  "boxed_answers": [
+    "-36"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.266332387924194,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-36",
+    "predicted_normalized": "-36",
+    "gt_normalized": "8000"
+  },
+  "error": null
+}

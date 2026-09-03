@@ -1,0 +1,21 @@
+{
+  "sample_id": 94,
+  "question": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2);\ndraw( (0,0)--(2,4) -- (7,4) -- (7, -2)-- cycle);\nlabel(\"$A$\", A, SW);\nlabel(\"$B$\", B, NW);\nlabel(\"$C$\", C, NE);\nlabel(\"$D$\", D, SE);\npair E, F;\nE = (4.5-.2,1-.2); F = (5, 3);\ndraw(A--E--D); draw(A--F--D);\nlabel(\"$E$\", E, N); label(\"$F$\", F, NW);\ndot(A);dot(B);dot(C);dot(D);dot(E);dot(F);\nlabel(\"$x$\", (1, 1.5), S); label(\"$x$\", (2, 1), S+W); label(\"$x$\", (2, -1), N+N+N+W);\nlabel(\"$y$\", (5.5+.3, .5-.3), S); label(\"$y$\", (6.5+.3, 0)); label(\"$y$\", (5+.5, -1.5+.3));\nlabel(\"$110^{\\circ}$\",(2.5,3.5)); label(\"$100^{\\circ}$\",(6.5-.2,3.5));\n[/asy]",
+  "predicted_answer": "\nStep 1: Identify given information\n\nWe are given a quadrilateral $ABCD$, where angle $BAD$ and angle $CDA$ are trisected, which means each angle is divided into three equal parts. Also, we are given that angle $BAD = 110^{\\circ}$ and angle $CDA = 100^{\\circ}$. \n\nStep 2: Calculate the angles of the trisected parts\n\nSince the angles are trisected, each part of angle $BAD$ is $110^{\\circ}/3 \\approx 36.67^{\\circ}$ and each part of angle $CDA$ is $100^{\\circ}/3 \\approx 33.33^{\\circ}$.\n\nStep 3: Identify the angles in triangle $AFD$\n\nIn triangle $AFD$, we have one angle that is $33.33^{\\circ}$ (from the trisected angle $CDA$), two angles that are each $36.67^{\\circ}$ (from the trisected angle $BAD$), and the remaining angle $AFD$.\n\nStep 4: Use the sum of angles in a triangle to find $AFD$\n\nThe sum of angles in a triangle is $180^{\\circ}$. Therefore, we can set up the equation:\n\n$33.33^{\\circ} + 36.67^{\\circ} + 36.67^{\\circ} + AFD = 180^{\\circ}$\n\nStep 5: Solve for $AFD$\n\nCombine like terms:\n\n$106.67^{\\circ} + AFD = 180^{\\circ}$\n\nSubt0tract $106.67^{\\circ}$ from both sides:\n\n$AFD = 180^{\\circ} - 106.67^{\\circ} \\approx 73.33^{\\circ}$\n\nThe answer is \\boxed{73.33^{\\circ}}\n\nNote: The decimal representation is approximate because we divided the original angles into three equal parts, which results in a slight loss of precision. The exact answer would involve the use of the trisection angles as fractions instead of decimals, but for simplicity, we used approximate decimal values.\nWait, let me double check this.\nUpon reviewing the steps, it seems there was a miscalculation in the final step. Let's correct that.\n\nStep 4 (corrected): Use the sum of angles in a triangle to find $AFD$\n\nThe sum of angles in a triangle is $180^{\\circ}$. Therefore, we can set up the equation:\n\n$33.33^{\\circ} + 36.67^{\\circ} + 36.67^{\\circ} + AFD = 180^{\\circ}$\n\nStep 5 (corrected): Solve for $AFD$\n\nCombine like terms:\n\n$106.67^{\\circ} + AFD = 180^{\\circ$\n\nSubtract $106.67^{\\circ}$ from both sides:\n\n$AFD = 180^{\\circ} - 106.67^{\\circ}$\n\n$AFD = 73.33^{\\circ}$\n\nThe correct final answer, considering the precision of the given angles, should be calculated using exact fractions rather than decimals. Since $110^{\\circ}$ divided by 3 is $110/3^{\\circ}$ and $100^{\\circ}$ divided by 3 is $100/3^{\\circ}$, the exact calculation for $AFD$ should be:\n\n$AFD = 180^{\\circ} - (110/3^{\\circ} + 3 \\times 100/3^{\\circ})$\n\n$AFD = 180^{\\circ} - (110/3^{\\circ} + 300/3^{\\circ})$\n\n$AFD = 180^{\\circ} - 410/3^{\\circ}$\n\n$AFD = 540/3^{\\circ} - 410/3^{\\circ}$\n\n$AFD = 130/3^{\\circ}$\n\nThe corrected final answer is \\boxed{\\frac{130}{3}^{\\circ}}\n\nThis ensures that we maintain the exactness of the trisection angles in the calculation.\n\nFinal Answer: \\boxed{\\frac{130}{3}^{\\circ}}\n\nThis final answer maintains the precision of the trise",
+  "ground_truth": "80",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "73.33^{\\circ}",
+    "\\frac{860}{3}",
+    "\\frac{220}{3}"
+  ],
+  "latency_seconds": 143.82155990600586
+}

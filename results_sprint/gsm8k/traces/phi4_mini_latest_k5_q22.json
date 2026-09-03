@@ -1,0 +1,25 @@
+{
+  "sample_id": 22,
+  "dataset": "gsm8k",
+  "question": "Billy sells DVDs. He has 8 customers on Tuesday. His first 3 customers buy one DVD each.  His next 2 customers buy 2 DVDs each.  His last 3 customers don't buy any DVDs. How many DVDs did Billy sell on Tuesday?",
+  "ground_truth": "7",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve the problem step by step:\n\nStep 1: Determine the number of DVDs sold to the first 3 customers.\nThe first 3 customers each buy 1 DVD.\nSo, the total number of DVDs sold to these customers is:\n3 customers * 1 DVD/customer = 3 DVDs\n\nStep 2: Determine the number of DVDs sold to the next 2 customers.\nThe next 2 customers each buy 2 DVDs.\nSo, the total number of DVDs sold to these customers is:\n2 customers * 2 DVDs/customer = 4 DVDs\n\nStep 3: Determine the number of DVDs sold to the last 3 customers.\nThe last 3 customers don't buy any DVDs.\nSo, the total number of DVDs sold to these customers is:\n3 customers * 0 DVDs/customer = 0 DVDs\n\nStep 4: Add up the total number of DVDs sold.\nTotal DVDs sold = DVDs sold to first 3 customers + DVDs sold to next 2 customers + DVDs sold to last 3 customers\nTotal DVDs sold = 3 DVDs + 4 DVDs + 0 DVDs = 7 DVDs\n\nThe answer is \\boxed{7}",
+  "boxed_answers": [
+    "7",
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.80709981918335,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "7",
+    "ground_truth_clean": "7"
+  },
+  "error": null
+}

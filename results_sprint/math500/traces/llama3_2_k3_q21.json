@@ -1,0 +1,27 @@
+{
+  "sample_id": 21,
+  "dataset": "math500",
+  "question": "Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)",
+  "ground_truth": "13535",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We can expand $(\\sqrt{7} + \\sqrt{5})^6$ using the binomial theorem.\n\n$(\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7})^6 + 6(\\sqrt{7})^5\\sqrt{5} + 15(\\sqrt{7})^4(\\sqrt{5})^2 + 20(\\sqrt{7})^3(\\sqrt{5})^3 + 15(\\sqrt{7})^2(\\sqrt{5})^4 + 6(\\sqrt{7})(\\sqrt{5})^5 + (\\sqrt{5})^6$\n\nThis expression is very large and difficult to compute by hand.\n\nHowever, we notice that $(\\sqrt{7} + \\sqrt{5})^2 = 7 + 2\\sqrt{35}$, so $(\\sqrt{7} + \\sqrt{5})^6 = (7 + 2\\sqrt{35})^3.$\n\nWe can expand $(7 + 2\\sqrt{35})^3$ by treating $7$ and $2\\sqrt{35}$ as two separate numbers and using the binomial theorem again.\n\n$(7 + 2\\sqrt{35})^3 = 7^3 + 3 \\cdot 7^2 \\cdot 2\\sqrt{35} + 3 \\cdot 7 \\cdot (2\\sqrt{35})^2 + (2\\sqrt{35})^3$\n\nThis expression is still very large and difficult to compute by hand.\n\nHowever, we can simplify it further by noticing that $(2\\sqrt{35})^2 = 140$, so we can write\n\n$(2\\sqrt{35})^3 = (2\\sqrt{35})^2 \\cdot 2\\sqrt{35} = 140 \\cdot 2\\sqrt{35} = 280\\sqrt{35}$.\n\nNow we can write\n\n$(7 + 2\\sqrt{35})^3 = 343 + 294\\sqrt{35} + 420 \\cdot 35 + 280 \\sqrt{35}$\n\nCombining like terms, we get\n\n$(7 + 2\\sqrt{35})^3 = 343 + 420 \\cdot 35 + 574\\sqrt{35}$\n\n$(7 + 2\\sqrt{35})^3 = 343 + 14700 + 574\\sqrt{35}$\n\n$(7 + 2\\sqrt{35})^3 = 14743 + 574\\sqrt{35}$\n\nNow we need to find the greatest integer less than this expression.\n\nWe can do this by finding the greatest integer less than $14743$ and $574\\sqrt{35}$. We know that $\\sqrt{35} \\approx 5.9168$, so $574\\sqrt{35} \\approx 34080.39$.\n\nSo, the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6$ is the same as the greatest integer less than $14743 + 34080.39$, which is $14743$.\n\nThe answer is \\boxed{14743}\nWait, let me double check this.Question: Find the greatest integer less than $(\\sqrt{7} + \\sqrt{5})^6.$  (Do not use a calculator!)We can expand $(\\sqrt{7} + \\sqrt{5})^6$ using the binomial theorem.\n\n$(\\sqrt{7} + \\sqrt{5})^6 = (\\sqrt{7})^6 + 6(\\sqrt{7})^5\\sqrt{5} + 15(\\sqrt{7})^4(\\sqrt{5})^2 + 20(\\sqrt{7})^3(\\sqrt{5})^3 + 15(\\sqrt{7})^2(\\sqrt{5})^4 + 6(\\sqrt{7})(\\sqrt{5})^5 + (\\sqrt{5})^6$\n\nThis expression is very large and difficult to compute by hand.\n\nHowever, we notice that $(\\sqrt{7} + \\sqrt{5})^2 = 7 + 2\\sqrt{35}$, so $(\\sqrt{7} + \\sqrt{5})^6 = (7 + 2\\sqrt{35})^3.$\n\nWe can expand $(7 + 2\\sqrt{35})^3$ by treating $7$ and $2\\sqrt{35}$ as two separate numbers and using the binomial theorem again.\n\n$(7 + 2\\sqrt{35})^3 = 7^3 + 3 \\cdot 7^2 \\cdot 2\\sqrt{35} + 3 \\cdot 7 \\cdot (2\\sqrt{35})^2 + (2\\sqrt{35})^3$\n\nThis expression is still very large and difficult to compute by hand.\n\nHowever, we can simplify it further by noticing that $(2\\sqrt{35})^2 = 140$, so we can write\n\n$(2\\sqrt{35})^3 = (2\\sqrt{35})^2 \\cdot 2\\sqrt{35} = 140 \\cdot 2\\sqrt{35} = 280\\sqrt{35}$.\n\nNow we can write\n\n$(7 + 2\\sqrt{35})^3 = 343 + 294\\sqrt{35} + 420 \\cdot 35 + 280 \\sqrt{35}$\n\nCombining like terms, we get\n\n$(7 + 2\\sqrt{35})^3 = 343 + 420 \\cdot 35 + 574",
+  "boxed_answers": [
+    "14743",
+    "115",
+    "13567"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 100.60944676399231,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "14743",
+    "predicted_normalized": "14743",
+    "gt_normalized": "13535"
+  },
+  "error": null
+}

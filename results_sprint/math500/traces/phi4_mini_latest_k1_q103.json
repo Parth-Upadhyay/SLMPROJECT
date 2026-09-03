@@ -1,0 +1,15 @@
+{
+  "sample_id": 103,
+  "question": "Let $\\lambda$ be a constant, $0 \\le \\lambda \\le 4,$ and let $f : [0,1] \\to [0,1]$ be defined by\n\\[f(x) = \\lambda x(1 - x).\\]Find the values of $\\lambda,$ $0 \\le \\lambda \\le 4,$ for which there exists an $x \\in [0,1]$ such that $f(x) \\neq x$ but $f(f(x)) = x.$",
+  "predicted_answer": "To solve this problem, we need to identify the values of \\(\\lambda\\) within the range \\(0 \\leq \\lambda \\leq 4\\) for which there exists some \\(x \\in [0, 1]\\) such that \\(f(x) \\neq x\\) but \\(f(f(x)) = x\\).\n\nFirst, let's rewrite the function \\(f(x)\\):\n\\[ f(x) = \\lambda x (1 - x). \\]\n\nNext, we need to find \\(f(f(x))\\). Let's start by substituting \\(y = f(x)\\) into the function:\n\\[ y = f(x) = \\lambda x (1 - x). \\]\n\nNow, we substitute \\(y\\) back into the function \\(f\\):\n\\[ f(y) = f(\\lambda x (1 - x)). \\]\n\nTo find \\(f(\\lambda x (1 - x))\\), we need to express \\(\\lambda x (1 - x)\\) in terms of itself:\n\\[ f(y) = f(\\lambda x (1 - x)) = \\lambda (\\lambda x (1 - x)) (1 - \\lambda x (1 - x)). \\]\n\nWe will simplify \\(f(f(x))\\):\n\\[ f(f(x)) = \\lambda (\\lambda x (1 - x)) (1 - \\lambda x (1 - x)). \\]\n\\[ = \\lambda^2 x (1 - x) (1 - \\lambda x + \\lambda x^2). \\]\n\\[ = \\lambda^2 x (1 - x) (1 - \\lambda x + \\lambda x^2). \\]\n\\[ = \\lambda^2 x (1 - x) - \\lambda^3 x^2 (1 - x) + \\lambda^4 x^3 (1 - x). \\]\n\nWe need \\(f(f(x)) = x\\), which implies:\n\\[ \\lambda^2 x (1 - x) - \\lambda^3 x^2 (1 - x) + \\lambda^4 x^3 (1 - x) = x. \\]\n\nFor the equation above to hold for some \\(x \\in [0, 1]\\), let's consider the fixed points of \\(f\\), where \\(f(x) = x\\):\n\\[ x = \\lambda x (1 - x). \\]\n\nRewriting this, we get:\n\\[ x (\\lambda - \\lambda x + x) = 0. \\]\n\\[ x (\\lambda - \\lambda x + x) = 0. \\]\n\\[ x (\\lambda + x - \\lambda x) = 0. \\]\n\nThis equation has two solutions:\n1. \\(x = 0\\),\n2. \\(\\lambda + x - \\lambda x = 0 \\Rightarrow x (\\lambda - \\lambda x + x) = 0 \\Rightarrow x (\\lambda + x - \\lambda x) = 0\\).\n\nSolving for \\(x\\), we get:\n\\[ x (\\lambda + x - \\lambda x) = 0 \\Rightarrow \\lambda + x - \\lambda x = 0 \\Rightarrow x(\\lambda + 1 - \\lambda x) = 0. \\]\n\nThis equation implies:\n\\[ x (\\lambda + 1 - \\lambda x) = 0. \\]\nSo:\n\\[ x = 0 \\quad \\text{or} \\quad \\lambda + 1 - \\lambda x = 0. \\]\n\nSolving \\(\\lambda + 1 - \\lambda x = 0\\):\n\\[ \\lambda + 1 = \\lambda x \\Rightarrow x = \\frac{\\lambda + 1}{\\lambda}. \\]\n\nThis value of \\(x\\) must lie in the interval \\([0, 1]\\):\n\\[ 0 \\leq \\frac{\\lambda + 1}{\\lambda} \\leq 1. \\]\n\\[ 0 \\leq \\lambda + 1 \\leq \\lambda. \\]\n\nHowever, this would lead to contradictions for \\(\\lambda\\), thus \\(\\lambda = 1\\).\n\nTherefore, the value of \\(\\lambda\\) for which there exists an \\(x \\in [0,1]\\) such that \\(f(x) \\neq x\\) but \\(f(f(x)) = x\\) is:\n\\[\n\\boxed{1}.\n\\]",
+  "boxed_answer": "1",
+  "ground_truth": "(3,4]",
+  "correct": false,
+  "latency_seconds": 45.54224109649658,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 152,
+  "dataset": "math500",
+  "question": "The medians $AD$, $BE$, and $CF$ of triangle $ABC$ intersect at the centroid $G$.  The line through $G$ that is parallel to $BC$ intersects $AB$ and $AC$ at $M$ and $N$, respectively.  If the area of triangle $ABC$ is 144, then find the area of triangle $ENG$.",
+  "ground_truth": "8",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the area of triangle ENG, we need to understand the properties of the centroid and medians of a triangle.\n\nStep 1: The centroid G divides each median into segments with a 2:1 ratio, with the longer segment being closer to the vertex.\nStep 2: The line through G that is parallel to BC will also intersect with the medians AD and BE, creating similar triangles.\nStep 3: The triangles ENG and ABC are similar because they share a common angle at E, and the line through G is parallel to BC, making their sides proportional.\nStep 4: The ratio of the areas of similar triangles is equal to the square of the ratio of their sides.\nStep 5: Since the medians intersect at a 2:1 ratio, the sides of the smaller triangle ENG are 1/3 the length of the sides of the larger triangle ABC.\nStep 6: The ratio of the areas of similar triangles ENG and ABC is (1/3)^2 = 1/9.\n\nStep 7: The area of triangle ABC is 144, so the area of triangle ENG is (1/9) * 144 = \\boxed{16}",
+  "boxed_answers": [
+    "24",
+    "16",
+    "16"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 29.908225059509277,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "8"
+  },
+  "error": null
+}

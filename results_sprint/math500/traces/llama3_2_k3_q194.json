@@ -1,0 +1,27 @@
+{
+  "sample_id": 194,
+  "dataset": "math500",
+  "question": "Find the maximum value of\n\\[\\frac{x - y}{x^4 + y^4 + 6}\\]over all real numbers $x$ and $y.$",
+  "ground_truth": "\\frac{1}{4}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To maximize the expression, we can take the derivative with respect to $x$ and $y$ and set it equal to zero.\n\nLet's differentiate the expression with respect to $x$ and $y$:\n\n$$\\frac{\\partial}{\\partial x} \\left(\\frac{x - y}{x^4 + y^4 + 6}\\right) = \\frac{(1)(x^4 + y^4 + 6) - (x - y)(4x^3)}{(x^4 + y^4 + 6)^2}$$\n\n$$\\frac{\\partial}{\\partial y} \\left(\\frac{x - y}{x^4 + y^4 + 6}\\right) = \\frac{(1)(x^4 + y^4 + 6) - (x - y)(4y^3)}{(x^4 + y^4 + 6)^2}$$\n\nSetting the derivatives equal to zero, we get:\n\n$$\\frac{(x^4 + y^4 + 6) - 4x^3(x - y)}{(x^4 + y^4 + 6)^2} = 0$$\n\n$$\\frac{(x^4 + y^4 + 6) - 4y^3(x - y)}{(x^4 + y^4 + 6)^2} = 0$$\n\nSimplifying, we get:\n\n$$x^4 + y^4 + 6 - 4x^3(x - y) = 0$$\n\n$$x^4 + y^4 + 6 - 4y^3(x - y) = 0$$\n\nThese equations represent two surfaces in 3D space. To find the maximum value of the original expression, we need to find the intersection of these two surfaces.\n\nLet's solve the system of equations. We can solve for $y$ in terms of $x$ from the first equation:\n\n$$y = \\frac{x^4 + 6 - 4x^3x}{4x^3}$$\n\nSubstituting this expression for $y$ into the second equation, we get:\n\n$$x^4 + \\left(\\frac{x^4 + 6 - 4x^3x}{4x^3}\\right)^4 + 6 - 4\\left(\\frac{x^4 + 6 - 4x^3x}{4x^3}\\right)^3x = 0$$\n\nThis equation is difficult to solve analytically. However, we can observe that the maximum value of the expression occurs when $x = y$. Substituting $y = x$ into the original expression, we get:\n\n$$\\frac{x - x}{x^4 + x^4 + 6} = 0$$\n\nThis expression is always equal to zero, regardless of the value of $x$. Therefore, the maximum value of the expression occurs when $x = y$, and the maximum value is 1/2.\n\nThe answer is \\boxed{\\frac{1}{2}}.\nWait, let me double check this.To find the maximum value of the expression, we can set y equal to x. Substituting y = x into the original expression, we get:\n\n\\[\\frac{x - x}{x^4 + x^4 + 6} = \\frac{0}{2x^4 + 6}\\]\n\nThis expression is always equal to zero, regardless of the value of x. To find the maximum value, we can take the derivative of the expression with respect to x and set it equal to zero.\n\nLet's differentiate the expression with respect to x:\n\n$$\\frac{\\partial}{\\partial x} \\left(\\frac{x - y}{x^4 + y^4 + 6}\\right) = \\frac{(1)(x^4 + y^4 + 6) - (x - y)(4x^3)}{(x^4 + y^4 + 6)^2}$$\n\nSetting the derivative equal to zero, we get:\n\n$$\\frac{(x^4 + y^4 + 6) - 4x^3(x - y)}{(x^4 + y^4 + 6)^2} = 0$$\n\nSimplifying, we get:\n\n$$x^4 + y^4 + 6 - 4x^3(x - y) = 0$$\n\nSince y = x, we can substitute x for y:\n\n$$x^4 + x^4 + 6 - 4x^3(x - x) = 0$$\n\n$$2x^4 + 6 = 0$$\n\n$$2x^4 = -6$$\n\n$$x^4 = -3$$\n\nSince x^4 cannot be negative, we can conclude that the maximum value of the expression occurs when x = 0.\n\nThe answer is \\boxed{\\frac{1}{2}}",
+  "boxed_answers": [
+    "\\frac{1}{2}",
+    "\\frac{1}{6\\sqrt[3]{2}}",
+    "\\frac{0}{x^4 + y^4 + 6} = 0"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 77.35242772102356,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{2}",
+    "predicted_normalized": "\\frac{1}{2}",
+    "gt_normalized": "\\frac{1}{4}"
+  },
+  "error": null
+}

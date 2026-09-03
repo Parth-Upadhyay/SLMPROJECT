@@ -1,0 +1,25 @@
+{
+  "sample_id": 408,
+  "dataset": "math500",
+  "question": "A reflection takes $\\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix}$ to $\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}.$  Which vector does the reflection take $\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ to?",
+  "ground_truth": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to understand how reflections work in a coordinate plane. A reflection across the y-axis changes the sign of the x-coordinate, while a reflection across the x-axis changes the sign of the y-coordinate.\n\nGiven that the reflection takes $\\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix}$ to $\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix},$ we can deduce that the reflection is across the line y = x. This is because the x-coordinate becomes the y-coordinate and vice versa.\n\nNow, we need to find the reflection of $\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ across the line y = x.\n\nStep 1: Swap the x and y coordinates.\n$\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ becomes $\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}$\n\nThe answer is $\\boxed{\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}}$.\n\nNote: The reflection does not change the magnitude of the vector, only its direction. The reflected vector still has the same length as the original vector, but its direction is mirrored across the line y = x.\n\nThe answer is: \\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}.",
+  "boxed_answers": [
+    "\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.59746026992798,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 445,
+  "dataset": "math500",
+  "question": "The circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$ have two common tangents, forming four points of tangency.  Find the area of the quadrilateral formed by the four points of tangency.\n\n[asy]\nunitsize(0.8 cm);\n\nreal upperparab (real x) {\n  return (sqrt(8*x));\n}\n\nreal lowerparab (real x) {\n  return (-sqrt(8*x));\n}\n\npair A, B, C, D;\n\nA = (-1,1);\nB = (2,4);\nC = (-1,-1);\nD = (2,-4);\n\ndraw(graph(upperparab,0,3));\ndraw(graph(lowerparab,0,3));\ndraw(Circle((0,0),sqrt(2)));\ndraw(interp(A,B,-0.2)--interp(A,B,1.2));\ndraw(interp(C,D,-0.2)--interp(C,D,1.2));\ndraw(A--C);\ndraw(B--D);\n\ndot(A);\ndot(B);\ndot(C);\ndot(D);\n[/asy]",
+  "ground_truth": "15",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Identify the equations of the circle and parabola.\nThe equation of the circle is $x^2 + y^2 = 2$ and the equation of the parabola is $y^2 = 8x$.\n\nStep 2: Find the points of tangency.\nTo find the points of tangency, we need to solve the system of equations formed by the circle and parabola.\n\nSubstitute $y^2$ from the parabola equation into the circle equation:\n$x^2 + 8x = 2$\n\nRearrange the equation:\n$x^2 + 8x - 2 = 0$\n\nThis is a quadratic equation. We can solve it using the quadratic formula:\n$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, where $a = 1$, $b = 8$, and $c = -2$.\n\n$x = \\frac{-8 \\pm \\sqrt{8^2 - 4(1)(-2)}}{2(1)}$\n\n$x = \\frac{-8 \\pm \\sqrt{68}}{2}$\n\n$x = \\frac{-8 \\pm 2\\sqrt{17}}{2}$\n\n$x = -4 \\pm \\sqrt{17}$\n\nSo, we have two values for $x$: $x_1 = -4 + \\sqrt{17}$ and $x_2 = -4 - \\sqrt{17}$.\n\nStep 3: Find the corresponding $y$ values for each $x$.\nSubstitute $x_1$ and $x_2$ into the parabola equation to find the corresponding $y$ values:\n\n$y_1 = \\sqrt{8(-4 + \\sqrt{17})$\n$y_2 = -\\sqrt{8(-4 + \\sqrt{17})$\n\nStep 4: Identify the points of tangency.\nThe points of tangency are:\n$P_1 = (-4 + \\sqrt{17}, \\sqrt{8(-4 + \\sqrt{17}))}$\n$P_2 = (-4 + \\sqrt{17}, -\\sqrt{8(-4 + \\sqrt{17}))}$\n$P_3 = (-4 - \\sqrt{17}, \\sqrt{8(-4 - \\sqrt{17}))}$\n$P_4 = (-4 - \\sqrt{17}, -\\sqrt{8(-4 - \\sqrt{17}))}$\n\nStep 5: Calculate the distance between consecutive points of tangency.\nThe distance between consecutive points of tangency is the same for all pairs, and it is equal to the length of the common tangent.\n\nLet's calculate the distance between $P_1$ and $P_2$:\n\n$d = \\sqrt{((-4 + \\sqrt{17}) - (-4 + \\sqrt{17}))^2 + ((\\sqrt{8(-4 + \\sqrt{17})) - (-\\sqrt{8(-4 + \\sqrt{17})))^2}$\n\n$d = \\sqrt{(2\\sqrt{17})^2 + (2\\sqrt{8(4 - \\sqrt{17})})^2}$\n\n$d = \\sqrt{68 + 32(4 - \\sqrt{17})^2}$\n\n$d = \\sqrt{68 + 32(16 - 8\\sqrt{17} + 17)}$\n\n$d = \\sqrt{68 + 512 - 408\\sqrt{17} + 544}$\n\n$d = \\sqrt{1124 - 408\\sqrt{17}}$\n\nStep 0: Simplify the expression under the square root:\n\n$d = \\sqrt{1124 - 408\\sqrt{17}}$\n\n$d = \\sqrt{4(281 - 102\\sqrt{17})}$\n\n$d = 2\\sqrt{281 - 102\\sqrt{17}}$\n\nStep 1: Calculate the area of the quadrilateral formed by the four points of tangency.\nThe quadrilateral formed by the four points of tangency is a rhombus, and its area can be calculated using the formula:\n\nArea = $d^2$\n\nArea = $(2\\sqrt{281 - 102\\sqrt{17}})^2$\n\nArea = $4(281 - 102\\sqrt{17})$\n\nArea = $1124 - 408\\sqrt{17}$\n\nThe final answer is \\boxed{1124 - 408\\sqrt{17}}.",
+  "boxed_answers": [
+    "1124 - 408\\sqrt{17}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 74.74816799163818,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1124 - 408\\sqrt{17}",
+    "predicted_normalized": "1124 - 408\\sqrt{17}",
+    "gt_normalized": "15"
+  },
+  "error": null
+}

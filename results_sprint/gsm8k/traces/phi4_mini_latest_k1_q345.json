@@ -1,0 +1,24 @@
+{
+  "sample_id": 345,
+  "dataset": "gsm8k",
+  "question": "A restaurant has 40 tables with 4 legs and 50 tables with 3 legs. Calculate the total number of legs the restaurant's tables have.",
+  "ground_truth": "310",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the total number of legs for all the tables in the restaurant, we need to calculate the number of legs for the tables with 4 legs and the tables with 3 legs separately, and then add them together.\n\nStep 1: Calculate the total number of legs for the tables with 4 legs.\nNumber of tables with 4 legs = 40\nNumber of legs per table = 4\nTotal legs for tables with 4 legs = 40 * 4 = 160\n\nStep 2: Calculate the total number of legs for the tables with 3 legs.\nNumber of tables with 3 legs = 50\nNumber of legs per table = 3\nTotal legs for tables with 3 legs = 50 * 3 = 150\n\nStep 3: Add the total number of legs from both types of tables.\nTotal number of legs = 160 + 150 = 310\n\nThe answer is \\boxed{310}",
+  "boxed_answers": [
+    "310"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.538379669189453,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "310",
+    "ground_truth_clean": "310"
+  },
+  "error": null
+}

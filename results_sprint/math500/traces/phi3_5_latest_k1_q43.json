@@ -1,0 +1,25 @@
+{
+  "sample_id": 43,
+  "dataset": "math500",
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "ground_truth": "70 \\sqrt{2}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the minimum value of the given expression, we can use the Cauchy-Schwarz Inequality. The inequality states that for any real numbers $a_i$ and $b_i$,\n\n\\[(a_1^2 + a_2^2 + \\dots + a_n^2)(b_1^2 + b_2^2 + \\dots + b_n^2) \\ge (a_1b_1 + a_2b_2 + \\dots + a_nb_n)^2.\\]\n\nIn our case, we have $n = 3$, and we can choose\n\n\\[a_1 = x, \\quad a_2 = 20, \\quad a_3 = 1,\\]\n\\[b_1 = \\frac{x}{20}, \\quad b_2 = \\frac{y}{10}, \\quad b_3 = 1.\\]\n\nNow, applying the Cauchy-Schwarz Inequality, we get\n\n\\[(x^2 + 400)((\\frac{x}{20})^2 + (\\frac{y}{10})^2 + 1^2) \\ge (\\frac{x^2}{4} + \\frac{xy}{10} + 1)^2.\\]\n\nSimplifying the left side, we have\n\n\\[x^2 + 400 \\ge (\\frac{x^2}{4} + \\frac{xy}{10} + 1)^2.\\]\n\nExpanding the right side, we get\n\n\\[x^2 + 400 \\ge \\frac{x^4}{16} + \\frac{2x^3y}{10} + \\frac{x^2y^2}{100} + \\frac{2x^2}{10} + \\frac{2xy}{10} + 1.\\]\n\nNow, we want to minimize the original expression, which is\n\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]\n\nNotice that the expression inside the square root of the third term can be rewritten as\n\n\\[x^2 + y^2 - 80x - 100y + 4100 = (x^2 + 400) + (y^2 + 900) - (80x + 100y) = (x + 20)^2 + (y + 10)^2 - 80(x + y) + 1300.\\]\n\nCompleting the square for $x$ and $y$, we get\n\n\\[(x + 20)^2 - 80x + (y + 10)^2 - 100y + 1300 = (x - 20)^2 + (y - 10)^2 - 80(x + y) + 1300.\\]\n\nNow, we can rewrite the original expression as\n\n\\[\\sqrt{(x - 20)^2} + \\sqrt{(y - 10)^2} + \\sqrt{(x + 20)^2 + (y + 10)^2 - 80(x + y) + 1300}.\\]\n\nSince $(x - 20)^2 \\ge 0$ and $(y - 10)^2 \\ge 0$, the minimum value of the expression occurs when $(x - 20)^2 = 0$ and $(y - 10)^2 = 0$. This happens when $x = 20$ and $y = 10$.\n\nPlugging these values into the expression, we get\n\n\\[\\sqrt{0} + \\sqrt{0} + \\sqrt{600 + 100 - 80(20 + 10) + 1300} = \\sqrt{600 + 100 - 2800 + 1300} = \\sqrt{-1000}.\\]\n\nHowever, since we are dealing with real numbers, the square root of a negative number is not defined. Thus, there is no minimum value for the given expression within the given domain.\n\nThe answer is \\boxed{\\text{No minimum value}} or \\boxed{\\text{Undefined}}.\n\nThe answer is: \\text{No minimum value} or \\text{Undefined}.",
+  "boxed_answers": [
+    "\\text{Undefined}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 61.61062264442444,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\text{Undefined}",
+    "predicted_normalized": "Undefined",
+    "gt_normalized": "70 \\sqrt{2}"
+  },
+  "error": null
+}

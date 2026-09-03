@@ -1,0 +1,25 @@
+{
+  "sample_id": 240,
+  "dataset": "math500",
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "ground_truth": "116",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given a diagram with angles labeled. We need to find the measure of angle PQR.\n\nStep 1: Since PT is parallel to QR, we know that angle P and angle Q are corresponding angles, so they are congruent. Therefore, angle P = angle Q = 2x.\n\nStep 2: We also know that angle P + angle Q + angle R = 180 degrees. Substituting the values we know, we get 2x + 2x + 128 = 180.\n\nStep 3: Combine like terms: 4x + 128 = 180.\n\nStep 4: Subtract 128 from both sides: 4x = 52.\n\nStep 5: Divide both sides by 4: x = 13.\n\nStep 6: Now that we know x, we can find angle PQR. Since angle PQR is the sum of angle P and angle Q, we have angle PQR = 2x = 2(13) = 26.\n\nThe answer is \\boxed{26}.",
+  "boxed_answers": [
+    "26"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.539674997329712,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "26",
+    "predicted_normalized": "26",
+    "gt_normalized": "116"
+  },
+  "error": null
+}

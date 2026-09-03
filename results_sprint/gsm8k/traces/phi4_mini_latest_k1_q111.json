@@ -1,0 +1,24 @@
+{
+  "sample_id": 111,
+  "dataset": "gsm8k",
+  "question": "Julia\u2019s boat sprang a leak while she was out on the lake. The boat was taking on two liters of water for every ten feet she rowed back towards shore. It took her sixteen seconds to row twenty feet. The shore was 64 seconds away. How much water had the boat taken on by the time Julia reached shore?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine how much water Julia's boat took on as she rowed back towards shore. We know the following:\n\n- The boat takes on 2 liters of water for every 10 feet rowed.\n- Julia rows 20 feet in 16 seconds.\n- The total distance to shore is 64 feet.\n\nFirst, let's find out how many 10-foot segments are in 64 feet:\n\\[ \\frac{64 \\text{ feet}}{10 \\text{ feet/segment}} = 6.4 \\text{ segments} \\]\n\nNext, we calculate how much water the boat takes on for 6.4 segments:\n\\[ 6.4 \\text{ segments} \\times 2 \\text{ liters/segment} = 12.8 \\text{ liters} \\]\n\nTherefore, by the time Julia reaches shore, the boat has taken on \\(\\boxed{12.8}\\) liters of water.",
+  "boxed_answers": [
+    "12.8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.356201648712158,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12.8",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 291,
+  "dataset": "math500",
+  "question": "Consider the rectangular region with the following points as vertices: $$(5,4), (-5,4), (-5,-4), (5,-4).$$ How many points with integer coordinates will be strictly in the interior of this rectangular region?",
+  "ground_truth": "63",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: The given points form a rectangle with sides parallel to the x and y axes. The rectangle's vertices are at (5,4), (-5,4), (-5,-4), and (5,-4). The length of the rectangle along the x-axis is 10 units (from -5 to 5), and the width along the y-axis is 8 units (from -4 to 4).\n\nStep 1: Identify the range of integer x-coordinates within the rectangle. The x-coordinates range from -5 to 5, inclusive.\n\nStep 2: Identify the range of integer y-coordinates within the rectangle. The y-coordinates range from -4 to 4, inclusive.\n\nStep 3: Calculate the total number of integer coordinate points within the rectangle. Since each x-coordinate can pair with each y-coordinate, we multiply the number of x-coordinates by the number of y-coordinates.\n\nNumber of x-coordinates = 11 (including -5 and 5)\nNumber of y-coordinates = 9 (including -4 and 4)\n\nTotal integer coordinate points = 11 * 9 = 99\n\nThe answer is \\boxed{99}\n\n\n",
+  "boxed_answers": [
+    "99"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.070886373519897,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "99",
+    "predicted_normalized": "99",
+    "gt_normalized": "63"
+  },
+  "error": null
+}

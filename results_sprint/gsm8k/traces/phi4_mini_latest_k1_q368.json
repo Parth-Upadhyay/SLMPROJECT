@@ -1,0 +1,24 @@
+{
+  "sample_id": 368,
+  "dataset": "gsm8k",
+  "question": "After scoring 14 points, Erin now has three times more points than Sara, who scored 8. How many points did Erin have before?",
+  "ground_truth": "18",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote Erin's initial points as \\( E \\) and Sara's points as \\( S \\).\n\nFrom the problem, we know:\n1. Sara scored 8 points.\n2. Erin now has three times more points than Sara after scoring 14 points.\n\nFirst, let's find out how many points Erin currently has after scoring 14 points:\n\\[ E + 14 \\]\n\nAccording to the problem, Erin now has three times more points than Sara:\n\\[ E + 14 = 3 \\times S \\]\n\nWe know Sara scored 8 points:\n\\[ S = 8 \\]\n\nSubstitute \\( S = 8 \\) into the equation:\n\\[ E + 14 = 3 \\times 8 \\]\n\\[ E + 14 = 24 \\]\n\nNow, solve for \\( E \\):\n\\[ E = 24 - 14 \\]\n\\[ E = 10 \\]\n\nSo, Erin had 10 points before scoring the additional 14 points.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.72718596458435,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "18"
+  },
+  "error": null
+}

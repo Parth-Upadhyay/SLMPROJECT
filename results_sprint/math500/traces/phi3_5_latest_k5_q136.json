@@ -1,0 +1,29 @@
+{
+  "sample_id": 136,
+  "dataset": "math500",
+  "question": "Let $(a_1, a_2, \\dots, a_n)$ be a sequence of positive real numbers, such that\n\\[\\sum_{i = 1}^n a_i = 96, \\quad \\sum_{i = 1}^n a_i^2 = 144, \\quad \\sum_{i = 1}^n a_i^3 = 216.\\]Find the sum of all possible values of $n.$",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we will use the Cauchy-Schwarz inequality and algebraic manipulation.\n\nFirst, let's rewrite the given equations using summation notation:\n\n1) \\(\\sum_{i = 1}^n a_i = 96\\)\n2) \\(\\sum_{i = 1}^n a_i^2 = 144\\)\n3) \\(\\sum_{i = 1}^n a_i^3 = 216\\)\n\nWe know that for positive real numbers, the following inequality holds:\n\n\\[(\\sum_{i = 1}^n a_i)^2 \\leq (\\sum_{i = 1}^n a_i^2)(\\sum_{i = 1}^n 1) = (\\sum_{i = 1}^n a_i^2)n\\]\n\nPlugging the given values, we get:\n\n\\(96^2 \\leq 144n\\)\n\n\\(9216 \\leq 144n\\)\n\n\\(n \\geq 64\\)\n\nNow we know that \\(n\\) must be at least 64. Next, we will use the Cauchy-Schwarz inequality:\n\n\\[(\\sum_{i = 1}^n a_i^2)^2 \\geq (\\sum_{i = 1}^n a_i)^2\\]\n\n\\(144^2 \\geq 96^2\\)\n\n\\(20736 \\geq 9216\\)\n\nSince the inequality holds, we can conclude that there are possible values of \\(n\\). We need to find the sum of all possible values of \\(n\\).\n\nNotice that when \\(n = 64\\), the inequality becomes an equality. Therefore, the minimum possible value of \\(n\\) is 64, which satisfies the given conditions.\n\nThus, the sum of all possible values of \\(n\\) is simply 64.\n\nThe answer is \\boxed{64}.\n\nNote: The problem states that the numbers are distinct positive real numbers, but this information is not necessary for finding the sum of all possible values of \\(n\\). The solution solely relies on the given conditions and algebraic manipulation.\n\n\n",
+  "boxed_answers": [
+    "The answer is: 0",
+    "64",
+    "12",
+    "64",
+    "64"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 172.677086353302,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "64",
+    "predicted_normalized": "64",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

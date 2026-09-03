@@ -1,0 +1,25 @@
+{
+  "sample_id": 434,
+  "dataset": "math500",
+  "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+  "ground_truth": "32",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to understand the properties of an isosceles right triangle. In such a triangle, the two legs are of equal length, and the angles between them are both 45 degrees. The altitude to the hypotenuse bisects the right angle and also bisects the hypotenuse into two equal parts.\n\nLet's denote the length of each leg as 'a'. The altitude 'h' forms two right triangles within the isosceles right triangle, each of which is also a 45-45-90 triangle. In such a triangle, the hypotenuse is \u221a2 times the length of each leg.\n\nGiven that the altitude 'h' is $4\\sqrt{2}$, we can set up the following equation using the properties of a 45-45-90 triangle:\n\nh = a/\u221a2\n\nSubstituting the given value of 'h', we get:\n\n4\u221a2 = a/\u221a2\n\nSolving for 'a', we find:\n\na = 4\u221a2 * \u221a2 = 8\n\nNow, we know that the area of a triangle is given by the formula:\n\nArea = 1/2 * base * height\n\nIn this case, the base and height are both equal to the length of the leg 'a', so:\n\nArea = 1/2 * 8 * 8 = 32\n\nThe answer is \\boxed{32}.",
+  "boxed_answers": [
+    "32"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.96481442451477,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "32",
+    "predicted_normalized": "32",
+    "gt_normalized": "32"
+  },
+  "error": null
+}

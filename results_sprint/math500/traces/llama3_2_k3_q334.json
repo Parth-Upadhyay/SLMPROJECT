@@ -1,0 +1,27 @@
+{
+  "sample_id": 334,
+  "dataset": "math500",
+  "question": "If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?",
+  "ground_truth": "-120",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given a system of three linear equations with three variables. \n\nStep 1: Solve the first equation for a: a = 8 - b\n\nStep 2: Substitute the expression for a into the third equation: (8 - b) + c = -5\n\nStep 3: Combine like terms: 8 + c - b = -5\n\nStep 4: Rearrange to get c - b = -13\n\nStep 5: Solve the second equation for c: c = -3 - b\n\nStep 6: Substitute the expression for c into the equation c - b = -13: (-3 - b) - b = -13\n\nStep 7: Combine like terms: -3 - 2b = -13\n\nStep 8: Add 3 to both sides: -2b = -10\n\nStep 9: Divide by -2: b = 5\n\nStep 10: Now substitute the value of b into one of the original equations to solve for a. Using a + b = 8:\n\na + 5 = 8\n\nStep 11: Subtract 5 from both sides: a = 3\n\nStep 12: Substitute the values of a and b into one of the original equations to solve for c. Using a + c = -5:\n\n3 + c = -5\n\nStep 13: Subtract 3 from both sides: c = -8\n\nStep 14: Now that we have the values of a, b, and c, we can calculate the product abc:\n\nabc = 3 * 5 * -8 = -120\n\nThe answer is \\boxed{-120}.\nWait, let me double check this.Question: If $a+b=8$, $b+c=-3$, and $a+c=-5$, what is the value of the product $abc$?\n\nSolution: We are given a system of three linear equations with three variables. \n\nStep 1: Solve the first equation for a: a = 8 - b\n\nStep 2: Substitute the expression for a into the third equation: (8 - b) + c = -5\n\nStep 3: Combine like terms: 8 + c - b = -5\n\nStep 4: Rearrange to get c - b = -13\n\nStep 5: Solve the second equation for c: c = -3 - b\n\nStep 6: Substitute the expression for c into the equation c - b = -13: (-3 - b) - b = -13\n\nStep 7: Combine like terms: -3 - 2b = -13\n\nStep 8: Add 3 to both sides: -2b = -10\n\nStep 9: Divide by -2: b = 5\n\nStep 10: Now substitute the value of b into one of the original equations to solve for a. Using a + b = 8:\n\na + 5 = 8\n\nStep 11: Subtract 5 from both sides: a = 3\n\nStep 12: Substitute the values of a and b into one of the original equations to solve for c. Using a + c = -5:\n\n3 + c = -5\n\nStep 13: Subtract 3 from both sides: c = -8\n\nStep 14: Now that we have the values of a, b, and c, we can calculate the product abc:\n\nabc = 3 * 5 * -8 = -120\n\nThe answer is \\boxed{-120}.",
+  "boxed_answers": [
+    "-120",
+    "-150",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 39.30778241157532,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-120",
+    "predicted_normalized": "-120",
+    "gt_normalized": "-120"
+  },
+  "error": null
+}

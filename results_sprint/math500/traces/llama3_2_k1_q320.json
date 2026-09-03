@@ -1,0 +1,25 @@
+{
+  "sample_id": 320,
+  "dataset": "math500",
+  "question": "In the diagram below, we have $\\sin \\angle RPQ = \\frac{7}{25}$.  What is $\\cos \\angle RPS$?\n\n[asy]\n\npair R,P,Q,SS;\n\nSS = (-2,0);\n\nP = (0,0);\n\nQ = (2,0);\n\nR = rotate(aSin(7/25))*(1.5,0);\n\ndot(\"$S$\",SS,S);\n\ndot(\"$Q$\",Q,S);\n\ndot(\"$R$\",R,N);\n\ndot(\"$P$\",P,S);\n\ndraw(Q--SS);\n\ndraw(P--R);\n\n[/asy]",
+  "ground_truth": "-\\frac{24}{25}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $\\sin \\angle RPQ = \\frac{7}{25}$. We need to find $\\cos \\angle RPS$.\n\nStep 1: Recall the trigonometric identity $\\sin^2 \\theta + \\cos^2 \\theta = 1$.\n\nStep 2: We can use this identity to find $\\cos \\angle RPQ$.\n\n$\\cos^2 \\angle RPQ = 1 - \\sin^2 \\angle RPQ = 1 - \\left(\\frac{7}{25}\\right)^2 = 1 - \\frac{49}{625} = \\frac{576}{625}$\n\nStep 3: Since $\\cos \\angle RPS = \\cos (180^\\circ - \\angle RPQ)$, we can use the identity $\\cos (180^\\circ - \\theta) = -\\cos \\theta$.\n\n$\\cos \\angle RPS = -\\cos \\angle RPQ = -\\sqrt{\\frac{576}{625}} = -\\frac{24}{25}$\n\nThe answer is \\boxed{-\\frac{24}{25}}.",
+  "boxed_answers": [
+    "-\\frac{24}{25}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.75899600982666,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-\\frac{24}{25}",
+    "predicted_normalized": "-\\frac{24}{25}",
+    "gt_normalized": "-\\frac{24}{25}"
+  },
+  "error": null
+}

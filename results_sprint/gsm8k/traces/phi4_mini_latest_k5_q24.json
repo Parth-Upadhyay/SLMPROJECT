@@ -1,0 +1,25 @@
+{
+  "sample_id": 24,
+  "dataset": "gsm8k",
+  "question": "Kyle bought last year's best-selling book for $19.50. This is with a 25% discount from the original price. What was the original price of the book?",
+  "ground_truth": "26",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To find the original price of the book, we need to use the information given about the discount.\n\nLet the original price of the book be \\( P \\).\n\nGiven that Kyle bought the book for $19.50 with a 25% discount, we can express this as:\n\\[ 19.50 = P - 0.25P \\]\n\\[ 19.50 = 0.75P \\]\n\nNow, we need to solve for \\( P \\):\n\\[ P = \\frac{19.50}{0.75} \\]\n\nCalculate the division:\n\\[ P = 26 \\]\n\nSo, the original price of the book was \\(\\boxed{26}\\) dollars.",
+  "boxed_answers": [
+    "26",
+    "26"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.9923095703125,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "26",
+    "ground_truth_clean": "26"
+  },
+  "error": null
+}

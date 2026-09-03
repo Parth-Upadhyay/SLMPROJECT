@@ -1,0 +1,26 @@
+{
+  "sample_id": 92,
+  "dataset": "math500",
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "ground_truth": "\\frac{448}{15625}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?\n\nSolution: We can use the binomial probability formula: P(X = k) = C(n, k) * p^k * (1-p)^(n-k)\nStep 1: Find the number of ways to choose 4 islands from 7: C(7, 4) = 7! / (4! * 3!)\nStep 2: Calculate C(7, 4): = (7 * 6 * 5) / (3 * 2 * 1) = 35\nStep 3: Find the probability of exactly 4 islands having treasure: P(X = 4) = C(7, 4) * (1/5)^4 * (4/5)^3\nStep 4: Calculate P(X = 4): = 35 * (1/625) * (64/125) = 35 * (64/78125) = 2240/78125\n\nThe answer is \\boxed{\\frac{2240}{78125}}",
+  "boxed_answers": [
+    "\\frac{2240}{78125}",
+    "2240/78125"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.13959050178528,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{2240}{78125}",
+    "predicted_normalized": "\\frac{2240}{78125}",
+    "gt_normalized": "\\frac{448}{15625}"
+  },
+  "error": null
+}

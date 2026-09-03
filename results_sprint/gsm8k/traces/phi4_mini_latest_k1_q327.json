@@ -1,0 +1,24 @@
+{
+  "sample_id": 327,
+  "dataset": "gsm8k",
+  "question": "Oscar has 24 lollipops and eats 2 on his way to school.  He passes 14 out to his friends.  He buys twice as many lollipops on his way home as he gave to his friends.  He eats 3 more that night and 2 more in the morning.  How many lollipops does Oscar have?",
+  "ground_truth": "31",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Oscar starts with 24 lollipops.\n2. He eats 2 lollipops on his way to school.\n   \\[\n   24 - 2 = 22\n   \\]\n3. He passes 14 lollipops to his friends.\n   \\[\n   22 - 14 = 8\n   \\]\n4. He buys twice as many lollipops as he gave to his friends on his way home.\n   \\[\n   2 \\times 14 = 28\n   \\]\n   Adding these to his current total:\n   \\[\n   8 + 28 = 36\n   \\]\n5. He eats 3 more lollipops that night.\n   \\[\n   36 - 3 = 33\n   \\]\n6. He eats 2 more lollipops in the morning.\n   \\[\n   33 - 2 = 31\n   \\]\n\nSo, Oscar has \\(\\boxed{31}\\) lollipops left.",
+  "boxed_answers": [
+    "31"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.855980634689331,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31",
+    "ground_truth_clean": "31"
+  },
+  "error": null
+}

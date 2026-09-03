@@ -1,0 +1,23 @@
+{
+  "sample_id": 15,
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "predicted_answer": "To find $w$, we need to rotate $z$ around $c$ by $\\frac{\\pi}{4}$ counter-clockwise. We can use the rotation formula:\n\n\\[ w = c + (z - c) \\cdot e^{i\\theta} \\]\n\nwhere $\\theta = \\frac{\\pi}{4}$, and $e^{i\\theta}$ is the complex unit representing rotation by $\\theta$.\n\nFirst, let's find $z - c$:\n\n\\[ z - c = (2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i) - (2 - 3i) \\]\n\\[ = \\sqrt{2} - (3 + 3 \\sqrt{2})i + 3i \\]\n\\[ = \\sqrt{2} + 0i - 3i \\]\n\nNow, let's compute $e^{i\\theta}$:\n\n\\[ e^{i\\theta} = e^{i\\frac{\\pi}{4}} \\]\n\\[ = \\cos\\left(\\frac{\\pi}{4}\\right) + i\\sin\\left(\\frac{\\pi}{4}\\right) \\]\n\\[ = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\]\n\nNow, we can find $w$:\n\n\\[ w = c + (z - c) \\cdot e^{i\\theta} \\]\n\\[ = (2 - 3i) + ((\\sqrt{2} - 3i) \\cdot (\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2})) \\]\n\\[ = 2 - 3i + \\frac{\\sqrt{2}}{2}(2 - 3i) + i\\frac{\\sqrt{2}}{2}(2 - 3i) \\]\n\\[ = 2 - 3i + \\sqrt{2} - \\frac{3\\sqrt{2}}{2}i - \\sqrt{2}i + \\frac{3i^2}{2} \\]\n\\[ = 2 - 3i + \\sqrt{2} - \\frac{3\\sqrt{2}}{2}i - \\sqrt{2}i - \\frac{3}{2} \\]\n\\[ = \\frac{1}{2} - \\frac{3}{2} + 2 - 3i - \\frac{3\\sqrt{2}}{2}i - \\sqrt{2}i \\]\n\\[ = \\frac{3}{2} - \\frac{3}{2} - \\frac{6}{2}i - \\frac{3\\sqrt{2}}{2}i - \\sqrt{2}i \\]\n\\[ = 0 - \\frac{6 + 3\\sqrt{2} + 2\\sqrt{2}i}{2} \\]\n\\[ = -3 - \\frac{3\\sqrt{2}}{2} - \\frac{2\\sqrt{2}}{2}i \\]\n\nThe answer is \\boxed{-3 - \\frac{3\\sqrt{2}}{2} - \\frac{2\\sqrt{2}}{2}i}.\n\nThe answer is: -3 - \\frac{3\\sqrt{2}}{2} - \\frac{2\\sqrt{2}}{2}i.\nWait, let me double check this.\nUpon reevaluation, it seems there was an error in the initial calculation. Let's correct the process:\n\nGiven:\n\\[ z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i \\]\n\\[ c = 2 - 3i \\]\n\nWe want to find $w = c + (z - c) \\cdot e^{i\\theta}$, with $\\theta = \\frac{\\pi}{4}$.\n\nFirst, let's correct the calculation for $z - c$:\n\n\\[ z - c = (2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i) - (2 - 3i) \\]\n\\[ = \\sqrt{2} - (3 + 3 \\sqrt{2})i + 3i \\]\n\\[ = \\sqrt{2} - 3i - 3 \\sqrt{2}i \\]\n\\[ = \\sqrt{2} - 3(\\sqrt{2} + 1)i \\]\n\nNow, let's compute $e^{i\\theta}$ correctly:\n\n\\[ e^{i\\theta} = e^{i\\frac{\\pi}{4}} = \\cos\\left(\\frac{\\pi}{4}\\right) + i\\sin\\left(\\frac{\\pi}{4}\\right) = \\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2} \\]\n\nNow, we can find $w$:\n\n\\[ w = c + (z - c) \\cdot e^{i\\theta} \\]\n\\[ = (2 - 3i) + (\\sqrt{2} - 3(\\sqrt{2} + dict(i)\\frac{\\sqrt{2}}{2}) \\]\n\\[ = 2 - 3i + \\sqrt{2} - (3 + 3)i\\frac{\\sqrt{2}}{2} \\]\n\\[ = 2 + \\sqrt{2} - 3i - \\frac{3\\sqrt{2}}{2}i - 3i\\frac{\\sqrt{2}}{2} \\]\n\\[ = (2 + \\sqrt{2}) - \\left(\\frac{6}{2} + \\frac{3\\sqrt{2}}{2}\\right)i \\]\n\\[ = 2 +",
+  "ground_truth": "6 - 5i",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "-3 - \\frac{3\\sqrt{2}}{2} - \\frac{2\\sqrt{2}}{2}i",
+    "(2 - 2\\sqrt{2}(\\cos(\\arctan(-3) + \\frac{\\pi}{4})) + i(-3 + 2\\sqrt{2}(\\sin(\\arctan(-3) + \\frac{\\pi}{4})))$\n\nThis is the complex number $w$ after rotating $z$ counterclockwise around $c$ by $\\frac{\\pi}{4}$. To get the exact numerical value, you would need to use a calculator to compute the cosine and sine of the angle $(\\arctan(-3) + \\frac{\\pi}{4})$.\n\nThe answer is: (2 - 2\\sqrt{2}(\\cos(\\arctan(-3) + \\frac{\\pi}{4})) + i(-3 + 2\\sqrt{2}(\\sin(\\arctan(-3) + \\frac{\\pi}{4}))).",
+    "w = -\\frac{17\\sqrt{2}}{2} + \\frac{1}{2} - i\\frac{9}{2}",
+    "-3\\sqrt{2} + 3 - (5 + 3\\sqrt{2})i",
+    "\\left(\\frac{4 - \\sqrt{2}}{2}, -\\frac{5\\sqrt{2}}{2} - 6\\right)"
+  ],
+  "latency_seconds": 310.2679913043976
+}

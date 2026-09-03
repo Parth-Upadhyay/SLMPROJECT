@@ -1,0 +1,27 @@
+{
+  "sample_id": 429,
+  "dataset": "math500",
+  "question": "Let $a$ and $b$ be positive real numbers such that $ab^2 = 5.$  Find the minimum value of $a^4 + b^8.$",
+  "ground_truth": "50",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the minimum value of \\(a^4 + b^8\\) given that \\(ab^2 = 5\\), we can use the AM-GM inequality, which states that the arithmetic mean of a set of non-negative real numbers is always greater than or equal to the geometric mean of the same set of numbers.\n\nStep 1: Express \\(b^8\\) in terms of \\(b^4\\) using the given relation.\nSince \\(ab^2 = 5\\), we can express \\(a\\) in terms of \\(b^2\\) as \\(a = \\frac{5}{b^2}\\).\nStep 2: Substitute \\(a = \\frac{5}{b^2}\\) into the expression for \\(a^4 + b^8\\).\n\\(a^4 + b^8 = \\left(\\frac{5}{b^2}\\right)^4 + b^8 = \\frac{625}{b^{8}} + b^8\\)\n\nStep 3: Apply AM-GM inequality.\nThe inequality can be applied to the expression \\(\\frac{625}{b^{8}} + b^8\\) as follows:\n\\(\\frac{\\frac{625}{b^{8}} + b^8}{2} \\geq \\sqrt{\\frac{625}{b^{8}} \\times b^8}\\)\nStep 4: Simplify the right-hand side of the inequality.\n\\(\\frac{\\frac{625}{b^{8}} + b^8}{2} \\geq \\sqrt{625} = 25\\)\n\nStep 5: Solve for the minimum value of \\(a^4 + b^8\\).\n\\(\\frac{625}{b^{8}} + b^8 \\geq 2 \\times 25 = 50\\)\nTherefore, the minimum value of \\(a^4 + b^8\\) is 50.\n\n\\boxed{50}",
+  "boxed_answers": [
+    "20",
+    "50",
+    "50"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 36.41766667366028,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "50",
+    "predicted_normalized": "50",
+    "gt_normalized": "50"
+  },
+  "error": null
+}

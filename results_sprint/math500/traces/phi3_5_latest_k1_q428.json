@@ -1,0 +1,25 @@
+{
+  "sample_id": 428,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the Cauchy-Schwarz inequality, which states that for any real numbers $x_1, x_2, \\dots, x_n$ and $y_1, y_2, \\dots, y_n$, the following inequality holds:\n\n$(x_1y_1 + x_2y_2 + \\dots + x_ny_n)^2 \\leq (x_1^2 + x_2^2 + \\dots + x_n^2)(y_1^2 + y_2^2 + \\dots + y_n^2)$.\n\nIn our case, we can set $x_1 = \\frac{1}{\\sqrt{a}}$, $x_2 = \\frac{1}{\\sqrt{b}}$, $x_3 = 2$, and $x_4 = 4$. Similarly, we can set $y_1 = \\sqrt{a}$, $y_2 = \\sqrt{b}$, $y_3 = 1$, and $y_4 = 4$.\n\nNow, applying the Cauchy-Schwarz inequality, we get:\n\n$(\\frac{1}{\\sqrt{a}} \\cdot \\sqrt{a} + \\frac{1}{\\sqrt{b}} \\cdot \\sqrt{b} + 2 \\cdot 1 + 4 \\cdot 4)^2 \\leq (1 + 1 + 4 + 16)(a + b + c + d)$\n\nSimplifying, we have:\n\n$(1 + 1 + 2 + 16)^2 \\leq (22)(1)$\n\n$11^2 \\leq 22$\n\n$121 \\leq 22$\n\nThis inequality is not true, which means that the equality case of the Cauchy-Schwarz inequality must hold. This occurs when the ratios of corresponding terms are equal, i.e.,\n\n$\\frac{1}{\\sqrt{a}} = \\frac{1}{\\sqrt{b}} = 2 = \\frac{4}{d}$\n\nFrom the first and third equations, we get $a = b$. From the second and fourth equations, we get $d = 8$. Since $a + b + c + d = 1$, we have $2a + c + 8 = 1$, which gives $c = -14 + 1 - 2a = -13 + 1 - 2a$.\n\nNow, we can rewrite the expression we want to minimize as:\n\n$\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} = \\frac{1}{a} + \\frac{1}{a} + \\frac{4}{-13 + 1 - 2a} + \\frac{16}{8}$\n\nSimplifying further, we get:\n\n$\\frac{2}{a} - \\frac{4}{12 - 2a} + 2$\n\nTo minimize this expression, we can take the derivative with respect to $a$ and set it equal to zero:\n\n$\\frac{d}{da}(\\frac{2}{a} - \\frac{4}{12 - 2a} + 2) = -\\frac{2}{a^2} + \\frac{8}{(12 - 2a)^2} = 0$\n\nMultiplying both sides by $a^2(12 - 2a)^2$, we get:\n\n$-2(12 - 2a)^2 + 8a^2 = 0$\n\nExpanding and simplifying, we have:\n\n$32a^2 - 576 = 0$\n\n$a^2 = 18$\n\nSince $a$ is a positive real number, we have $a = \\sqrt{18} = 3\\sqrt{2}$.\n\nThus, $b = 3\\sqrt{2}$, $c = -13 + 1 - 2(3\\sqrt{2}) = -25 - 6\\sqrt{2}$, and $d = 8$.\n\nThe minimum value of the expression is:\n\n$\\frac{2}{3\\sqrt{2}} - \\frac{4}{-25 - 6\\sqrt{2}} + 2 = \\frac{2}{3\\sqrt{2}} + \\frac{4}{25 + 6\\sqrt{2}} + 2$\n\nMultiplying the first two terms by the conjugate, we get:\n\n$\\frac{2(25 + 6\\sqrt{2})}{45} + \\frac{4(3\\sqrt{2} - 25)}{45} + 2 = \\frac{50 + 12\\sqrt{2} - 12\\sqrt{2} + 100}{45} + 2 = \\frac{150}{45} + 2 = \\frac{10}{3} + 2 = \\frac{16}{3}$\n\nThe minimum value is $\\boxed{\\frac{16}{3}}$.\n\nThe answer is: \\frac{16}{3}",
+  "boxed_answers": [
+    "\\frac{16}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 77.20912075042725,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{16}{3}",
+    "predicted_normalized": "\\frac{16}{3}",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

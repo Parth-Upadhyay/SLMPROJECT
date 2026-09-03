@@ -1,0 +1,24 @@
+{
+  "sample_id": 132,
+  "dataset": "gsm8k",
+  "question": "Pam and Fred went to a carnival. Pam rode the roller coaster 2 times while Fred rode it 4 times. After that, each of them decided to ride the luge 2 times. If each ride cost 6 tickets, how many tickets did they use that day?",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to calculate the total number of tickets Pam used.\n\nPam rode the roller coaster 2 times and the luge 2 times.\n- Each roller coaster ride costs 6 tickets.\n- Each luge ride costs 6 tickets.\n\nSo, Pam's total ticket usage is:\n- Roller coaster: 2 rides * 6 tickets/ride = 12 tickets\n- Luge: 2 rides * 6 tickets/ride = 12 tickets\n\nTotal tickets used by Pam = 12 + 12 = 24 tickets\n\nNext, we calculate the total number of tickets Fred used.\n\nFred rode the roller coaster 4 times and the luge 2 times.\n- Each roller coaster ride costs 6 tickets.\n- Each luge ride costs 6 tickets.\n\nSo, Fred's total ticket usage is:\n- Roller coaster: 4 rides * 6 tickets/ride = 24 tickets\n- Luge: 2 rides * 6 tickets/ride = 12 tickets\n\nTotal tickets used by Fred = 24 + 12 = 36 tickets\n\nFinally, we add the total tickets used by Pam and Fred to get the total number of tickets used that day.\n\nTotal tickets used = Pam's tickets + Fred's tickets\nTotal tickets used = 24 + 36 = 60 tickets\n\nThe answer is \\boxed{60}.",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.173120021820068,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "60",
+    "ground_truth_clean": "60"
+  },
+  "error": null
+}

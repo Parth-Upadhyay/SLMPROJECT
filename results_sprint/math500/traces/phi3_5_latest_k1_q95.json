@@ -1,0 +1,25 @@
+{
+  "sample_id": 95,
+  "dataset": "math500",
+  "question": "The projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\\]Find $y.$",
+  "ground_truth": "-4",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the value of $y$, we need to use the formula for the projection of one vector onto another. The projection of vector $\\mathbf{a}$ onto vector $\\mathbf{b}$ is given by:\n\n\\[\\text{proj}_{\\mathbf{b}}(\\mathbf{a}) = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\|\\mathbf{b}\\|^2} \\mathbf{b}\\]\n\nwhere $\\mathbf{a} \\cdot \\mathbf{b}$ is the dot product of the two vectors, and $\\|\\mathbf{b}\\|$ is the magnitude of vector $\\mathbf{b}$.\n\nGiven the projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is $\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$, we can set up the following equation:\n\n\\[\\frac{\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}}{\\left\\| \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} \\right\\|^2} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}\\]\n\nFirst, let's find the dot product and the magnitude of the second vector:\n\n$\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = 2(1) + y(-2) + (-5)(1) = 2 - 2y - 5 = -3 - 2y$\n\n$\\left\\| \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} \\right\\|^2 = 1^2 + (-2)^2 + 1^2 = 1 + 4 + 1 = 6$\n\nNow, we can rewrite the equation as:\n\n$\\frac{-3 - 2y}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix} = \\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\n\nTo find the value of $y$, we can equate the corresponding components:\n\n$\\frac{-3 - 2y}{6} = \\frac{5}{6}$\n\n$-3 - 2y = 5$\n\n$-2y = 8$\n\n$y = -4$\n\nThe answer is \\boxed{-4}.\n\nThe answer is: -4",
+  "boxed_answers": [
+    "-4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 33.69721579551697,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-4",
+    "predicted_normalized": "-4",
+    "gt_normalized": "-4"
+  },
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": 129,
+  "question": "In triangle $ABC$, $AB = 17$, $AC = 8$, and $BC = 15$.  Let $D$ be the foot of the altitude from $C$ to $AB$.  Find the area of triangle $ACD$.",
+  "predicted_answer": "Solution: Let $h$ be the length of the altitude from $C$ to $AB$. We can use the Pythagorean theorem to find $h$.\n\nStep 1: $AD = \\sqrt{AC^2 - h^2} = \\sqrt{8^2 - h^2} = \\sqrt{64 - h^2}$.\nStep 2: $BD = AB - AD = 17 - \\sqrt{64 - h^2}$.\nStep 3: Using the Pythagorean theorem again for triangle $BCD$, we have $BC^2 = BD^2 + h^2$. Substituting known values, we get $15^2 = (17 - \\sqrt{64 - h^2})^2 + h^2$.\nStep 4: Expanding and simplifying, we get $h^2 = 144$ and $h = 12$.\n\nNow that we have $h$, we can find the area of triangle $ACD$ using the formula $\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}$.\n\nStep 1: The base of triangle $ACD$ is $AC = 8$.\nStep 2: The height of triangle $ACD$ is $h = 12$.\nStep 3: Therefore, the area of triangle $ACD$ is $\\frac{1}{2} \\times 8 \\times 12 = 48$ square units.\n\nThe answer is \\boxed{48}.\nWait, let me double check this.Sure, let's double-check and solve the problem step-by-step again to ensure accuracy.\n\nWe are given a triangle \\(ABC\\) with \\(AB = 17\\), \\(AC = 8\\), and \\(BC = 15\\). We need to find the area of triangle \\(ACD\\), where \\(D\\) is the foot of the altitude from \\(C\\) to \\(AB\\).\n\n### Step-by-Step Solution:\n\n1. **Determine the Length of the Altitude (h):**\n   We use the Pythagorean theorem to find the length of the altitude \\(h\\) from \\(C\\) to \\(AB\\).\n   \n   Let's denote:\n   - \\(AD = x\\)\n   - \\(BD = AB - AD = 17 - x\\)\n   \n   By applying the Pythagorean theorem to triangles \\(ACD\\) and \\(BCD\\):\n   \n   \\[\n   AC^2 = AD^2 + h^2\n   \\]\n   \\[\n   8^2 = x^2 + h^2 \\quad \\Rightarrow \\quad 64 = x^2 + h^2\n   \\]\n   \n   \\[\n   BC^2 = BD^2 + h^2\n   \\]\n   \\[\n   15^2 = (17 - x)^2 + h^2 \\quad \\Rightarrow \\quad 225 = (17 - x)^2 + h^2\n   \\]\n   \n2. **Solve for \\(h\\):**\n   We have two equations:\n   \\[\n   64 = x^2 + h^2 \\quad \\text{(1)}\n   \\]\n   \\[\n   225 = (17 - x)^2 + h^2 \\quad \\text{(2)}\n   \\]\n\n   Subtract equation (1) from equation (2):\n   \\[\n   225 - 64 = (17 - x)^2 + h^2 - (x^2 + h^2)\n   \\]\n   \\[\n   161 = (17 - x)^2 - x^2\n   \\]\n\n   Simplify the equation:\n   \\[\n   161 = 289 - 34x + x^2 - x^2\n   \\]\n   \\[\n   161 = 289 - 34x\n   \\]\n   \\[\n   34x = 289 - 161\n   \\]\n   \\[\n   34x =",
+  "ground_truth": "\\frac{3840}{289}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "48",
+    "\\frac{480}{17}",
+    "13.33"
+  ],
+  "latency_seconds": 117.71338486671448
+}

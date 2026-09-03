@@ -1,0 +1,25 @@
+{
+  "sample_id": 371,
+  "dataset": "gsm8k",
+  "question": "A shoe store was having a weekend sale on a brand of popular tennis shoes. On Friday the store sold 14 pairs of tennis shoes. The next day they sold double that number of shoes. On the last day of the sale they sold one-half the amount that they did the day before, but six people returned their pairs because they didn't fit. How many tennis shoes were sold by the end of the sale?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. On Friday, the store sold 14 pairs of tennis shoes.\n\\[ \\text{Friday's sales} = 14 \\text{ pairs} \\]\n\n2. On Saturday, they sold double the number of shoes sold on Friday.\n\\[ \\text{Saturday's sales} = 2 \\times 14 = 28 \\text{ pairs} \\]\n\n3. On Sunday, they sold one-half the number of pairs sold on Saturday.\n\\[ \\text{Sunday's sales before returns} = \\frac{28}{2} = 14 \\text{ pairs} \\]\n\n4. Six people returned their pairs on Sunday, which means 6 pairs were returned.\n\\[ \\text{Sunday's sales after returns} = 14 - 6 = 8 \\text{ pairs} \\]\n\n5. Now, we add up the total number of pairs sold over the three days.\n\\[ \\text{Total pairs sold} = \\text{Friday's sales} + \\text{Saturday's sales} + \\text{Sunday's sales after returns} \\]\n\\[ \\text{Total pairs sold} = 14 + 28 + 8 = 50 \\text{ pairs} \\]\n\nSo, the total number of tennis shoes sold by the end of the sale is:\n\\[\n\\boxed{50}\n\\]",
+  "boxed_answers": [
+    "50",
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.46431851387024,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

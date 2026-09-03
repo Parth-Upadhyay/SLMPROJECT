@@ -1,0 +1,26 @@
+{
+  "sample_id": 40,
+  "dataset": "math500",
+  "question": "A regular octagon has the same perimeter as the regular hexagon shown here with side length 16 cm.  How long is each side of the octagon? [asy]size(80); pair A = dir(120); pair B=dir(60); pair M=(A+B)/2; draw(dir(360)--B--A--dir(180)--dir(240)--dir(300)--cycle); label(\"16 cm\", M, N);[/asy]",
+  "ground_truth": "12",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to first find the perimeter of the regular hexagon. Since all sides of a regular polygon have the same length, the perimeter is 6 times the side length. \n\nThe perimeter of the regular hexagon is $6 \\times 16 = 96$ cm.\n\nWe are given that the perimeter of the regular octagon is the same as that of the regular hexagon. A regular octagon has 8 sides, so its perimeter is $8s$, where $s$ is the side length of the octagon.\n\nSetting up an equation, we get $8s = 96$. \n\nNow, we solve for $s$.\nStep 1: Divide both sides by 8: $s = 96/8 = 12$\n\nThe answer is \\boxed{12}",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 13.496001243591309,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

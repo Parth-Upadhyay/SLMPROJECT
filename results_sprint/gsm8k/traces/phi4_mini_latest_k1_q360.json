@@ -1,0 +1,24 @@
+{
+  "sample_id": 360,
+  "dataset": "gsm8k",
+  "question": "Carver just turned 45 years old, which makes him 5 years less than twice the age of his son.  How old is his son, in years?",
+  "ground_truth": "25",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote Carver's age as \\( C \\) and his son's age as \\( S \\).\n\nWe know from the problem statement:\n1. Carver's age \\( C = 45 \\) years.\n2. Carver's age is 5 years less than twice his son's age.\n\nWe can write this relationship as an equation:\n\\[ C = 2S - 5 \\]\n\nSubstitute Carver's age into the equation:\n\\[ 45 = 2S - 5 \\]\n\nNow, solve for \\( S \\):\n\nStep 1: Add 5 to both sides of the equation:\n\\[ 45 + 5 = 2S \\]\n\\[ 50 = 2S \\]\n\nStep 2: Divide both sides by 2:\n\\[ S = \\frac{50}{2} \\]\n\\[ S = 25 \\]\n\nSo, Carver's son is \\( \\boxed{25} \\) years old.",
+  "boxed_answers": [
+    "25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.47197151184082,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "25",
+    "ground_truth_clean": "25"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 235,
+  "dataset": "math500",
+  "question": "Compute: $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$. Express your answer as a common fraction.",
+  "ground_truth": "\\frac 59",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to convert the repeating decimals into fractions.\n\nStep 1: Convert $0.\\overline{7}$ into a fraction.\nLet x = $0.\\overline{7}$. Then, 10x = 7.\\overline{7}$.\nSubtracting these two equations, we get:\n9x = 7\nx = 7/9\n\nStep 2: Convert $0.\\overline{4}$ into a fraction.\nLet y = $0.\\overline{4}$. Then, 10y = 4.\\overline{4}$.\nSubtracting these two equations, we get:\n9y = 4\ny = 4/9\n\nStep 3: Convert $0.\\overline{2}$ into a fraction.\nLet z = $0.\\overline{2}$. Then, 10z = 2.\\overline{2}$.\nSubtracting these two equations, we get:\n9z = 2\nz = 2/9\n\nNow, we can compute the expression:\n$0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$ = 7/9 - 4/9 + 2/9\n\nStep 4: Perform the arithmetic operation.\n= (7 - 4 + 2) / 9\n= 5 / 9\n\nThe answer is \\boxed{\\frac{5}{9}}.",
+  "boxed_answers": [
+    "\\frac{5}{9}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.95493984222412,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{5}{9}",
+    "predicted_normalized": "\\frac{5}{9}",
+    "gt_normalized": "\\frac{5}{9}"
+  },
+  "error": null
+}

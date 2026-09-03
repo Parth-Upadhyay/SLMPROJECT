@@ -1,0 +1,29 @@
+{
+  "sample_id": 342,
+  "dataset": "math500",
+  "question": "What integer $x$ satisfies $\\frac{1}{4}<\\frac{x}{7}<\\frac{1}{3}$?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the integer $x$ that satisfies the inequality $\\frac{1}{4}<\\frac{x}{7}<\\frac{1}{3}$, we first find the critical points of the inequality by multiplying all parts by 7 (to eliminate the denominator).\n\nThis gives us $1.75 < x < 2.333...$.\n\nFrom here, since we want integer solutions for $x$, we look at the integers between these two values. The integers between these two values are 2.\n\nSo, the integer $x$ that satisfies the inequality is $x=2$.\n\nThe answer is \\boxed{2}\n. \n\nNote: Always ensure you understand the range of the inequality to correctly identify the integer solutions. Here, the inequality was simple enough for direct inspection. More complicated inequalities may require additional steps.\n\n\n",
+  "boxed_answers": [
+    "[3,4,5,6]",
+    "2, 3",
+    "2",
+    "2",
+    "2"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 82.84720015525818,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

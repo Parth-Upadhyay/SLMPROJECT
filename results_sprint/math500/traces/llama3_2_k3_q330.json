@@ -1,0 +1,27 @@
+{
+  "sample_id": 330,
+  "dataset": "math500",
+  "question": "A Senate committee has 8 Republicans and 6 Democrats.  In how many ways can we form a subcommittee of 5 members that has at least one member from each party?",
+  "ground_truth": "1940",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: A Senate committee has 8 Republicans and 6 Democrats. In how many ways can we form a subcommittee of 5 members that has at least one member from each party?\n\nSolution: First, we'll find the total number of ways to choose 5 members from the entire committee. Then, we'll subtract the number of ways to choose a subcommittee with all members from the same party.\n\nStep 1: Total number of ways to choose 5 members from the entire committee\nC(14, 5) = 14! / (5! * (14-5)!)\nStep 2: = (14 * 13 * 12 * 11 * 10) / (5 * 4 * 3 * 2 * 1) = 2002\n\nStep 2: Number of ways to choose a subcommittee with all members from the same party\n- Number of ways to choose a subcommittee of 5 from the Republicans\nC(8, 5) = 8! / (5! * (8-5)!)\nStep 2: = (8 * 7 * 6 * 5 * 4) / (5 * 4 * 3 * 2 * 1) = 56\n\n- Number of ways to choose a subcommittee of 5 from the Democrats\nC(6, 5) = 6! / (5! * (6-5)!)\nStep 2: = (6 * 5 * 4 * 3 * 2) / (5 * 4 * 3 * 2 * 1) = 6\n\nStep 3: Total number of ways to choose a subcommittee with all members from the same party\n= 56 + 6 = 62\n\nStep 4: Number of ways to form a subcommittee of 5 members that has at least one member from each party\n= Total number of ways to choose 5 members - Total number of ways to choose a subcommittee with all members from the same party\n= 2002 - 62\n= 1940\n\nThe answer is \\boxed{1940}\nWait, let me double check this.Question: A Senate committee has 8 Republicans and 6 Democrats. In how many ways can we form a subcommittee of 5 members that has at least one member from each party?\n\nSolution: First, we'll find the total number of ways to choose 5 members from the entire committee. Then, we'll subtract the number of ways to choose a subcommittee with all members from the same party.\n\nStep 1: Total number of ways to choose 5 members from the entire committee\nC(14, 5) = 14! / (5! * (14-5)!)\nStep 1: = (14 * 13 * 12 * 11 * 10) / (5 * 4 * 3 * 2 * 1) = 2002\n\nStep 2: Number of ways to choose a subcommittee with all members from the same party\n- Number of ways to choose a subcommittee of 5 from the Republicans\nC(8, 5) = 8! / (5! * (8-5)!)\nStep 2: = (8 * 7 * 6 * 5 * 4) / (5 * 4 * 3 * 2 * 1) = 56\n\n- Number of ways to choose a subcommittee of 5 from the Democrats\nC(6, 5) = 6! / (5! * (6-5)!)\nStep 2: = (6 * 5 * 4 * 3 * 2) / (5 * 4 * 3 * 2 * 1) = 6\n\nStep 3: Total number of ways to choose a subcommittee with all members from the same party\n= 56 + 6 = 62\n\nStep 4: Number of ways to form a subcommittee of 5 members that has at least one member from each party\n= Total number of ways to choose 5 members - Total number of ways to choose a subcommittee with all members from the same party\n= 2002 - 62\n= 1940\n\nThe answer is \\boxed{1940}",
+  "boxed_answers": [
+    "1940",
+    "2002",
+    "3396"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 46.58941841125488,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1940",
+    "predicted_normalized": "1940",
+    "gt_normalized": "1940"
+  },
+  "error": null
+}

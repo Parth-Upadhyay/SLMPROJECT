@@ -1,0 +1,29 @@
+{
+  "sample_id": 168,
+  "dataset": "math500",
+  "question": "There is a total of 70 squares of three sizes whose vertices are points on this rectangular $3\\times n$ grid of points. What is the value of $n$?\n\n[asy]\n\nunitsize(0.4 inch);\n\ndot((0,0),linewidth(9bp));\ndot((1,0),linewidth(9bp));\ndot((2,0),linewidth(9bp));\ndot((0,1),linewidth(9bp));\ndot((0,2),linewidth(9bp));\ndot((1,1),linewidth(9bp));\ndot((2,1),linewidth(9bp));\ndot((1,2),linewidth(9bp));\ndot((2,2),linewidth(9bp));\n\nfilldraw((2.95,-0.05)--(3.05,-0.05)--(3.05,0.05)--(2.95,0.05)--cycle,black);\nfilldraw((2.45,-0.05)--(2.55,-0.05)--(2.55,0.05)--(2.45,0.05)--cycle,black);\nfilldraw((3.45,-0.05)--(3.55,-0.05)--(3.55,0.05)--(3.45,0.05)--cycle,black);\n\nfilldraw((2.95,0.95)--(3.05,0.95)--(3.05,1.05)--(2.95,1.05)--cycle,black);\nfilldraw((2.45,0.95)--(2.55,0.95)--(2.55,1.05)--(2.45,1.05)--cycle,black);\nfilldraw((3.45,0.95)--(3.55,0.95)--(3.55,1.05)--(3.45,1.05)--cycle,black);\n\nfilldraw((2.95,1.95)--(3.05,1.95)--(3.05,2.05)--(2.95,2.05)--cycle,black);\nfilldraw((2.45,1.95)--(2.55,1.95)--(2.55,2.05)--(2.45,2.05)--cycle,black);\nfilldraw((3.45,1.95)--(3.55,1.95)--(3.55,2.05)--(3.45,2.05)--cycle,black);\n\ndot((4,0),linewidth(9bp));\ndot((5,0),linewidth(9bp));\ndot((4,1),linewidth(9bp));\ndot((5,1),linewidth(9bp));\ndot((4,2),linewidth(9bp));\ndot((5,2),linewidth(9bp));\n\n[/asy]",
+  "ground_truth": "19",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve for n, let's analyze the situation. There are 70 squares in total. We can see that there are 3 rows, and the number of columns in each row is equal to the sum of the number of squares on the border of the smaller and larger rectangles.\n\nStep 1: The number of squares on the border of the smaller rectangle is 2. The number of squares on the border of the larger rectangle is 4. The number of squares on the border of the larger rectangle is 4.\n\nStep 2: Let's assume the number of columns in the larger rectangle is x. Then, the number of squares on the border of the larger rectangle is 2x.\n\nStep 3: The total number of squares is the sum of the number of squares in the smaller rectangle, the number of squares in the larger rectangle, and the number of squares on the border of the larger rectangle. This gives us the equation: 2 + 4 + 2x = 70.\n\nStep 4: Now we can simplify the equation: 6 + 2x = 70.\n\nStep 5: Subtracting 6 from both sides, we get: 2x = 64.\n\nStep 6: Dividing both sides by 2, we get: x = 32.\n\nStep 7: So, the number of columns in the larger rectangle is 32.\n\nStep 8: Since the total number of squares is 70, the total number of squares on the border of the smaller and larger rectangles is 2 + 4 + 2(32) = 70.\n\nStep 9: Now we can check our answer. We can see that the number of squares on the border of the larger rectangle is indeed 2(32) = 64.\n\nStep 10: Since 2(32) = 64, we can conclude that the number of columns in the larger rectangle is 32.\n\nThe final answer is: $\\boxed{32}$\nWait, let me double check this.We are given that the total number of squares is 70. We know that the number of squares in the smaller rectangle is 2 + 4 = 6. The number of squares on the border of the larger rectangle is 2x, where x is the number of columns in the larger rectangle.\n\nStep 1: The number of squares on the border of the larger rectangle is 2x.\n\nStep 2: The number of squares in the larger rectangle is (x-2)(2) = 2x - 4.\n\nStep 3: The total number of squares is the sum of the number of squares in the smaller rectangle, the number of squares in the larger rectangle, and the number of squares on the border of the larger rectangle. This gives us the equation: 6 + 2x - 4 + 2x = 70.\n\nStep 4: Now we can simplify the equation: 2 + 4x = 70.\n\nStep 5: Subtracting 2 from both sides, we get: 4x = 68.\n\nStep 6: Dividing both sides by 4, we get: x = 17.\n\nStep 7: So, the number of columns in the larger rectangle is 17.\n\nStep 8: Since the total number of squares is 70, the total number of squares on the border of the smaller and larger rectangles is 2 + 4 + 2(17) = 42.\n\nStep 9: Now we can check our answer. We can see that the number of squares on the border of the larger rectangle is indeed 2(17) = 34.\n\nStep 10: Since 2(17) = 34, we can conclude that the number of columns in the larger rectangle is 17.\n\nThe final answer is: $\\boxed{17}$",
+  "boxed_answers": [
+    "32",
+    "67",
+    "7",
+    "5",
+    "14"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 124.69421863555908,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "17",
+    "predicted_normalized": "17",
+    "gt_normalized": "19"
+  },
+  "error": null
+}

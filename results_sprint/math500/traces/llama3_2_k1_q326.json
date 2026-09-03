@@ -1,0 +1,25 @@
+{
+  "sample_id": 326,
+  "dataset": "math500",
+  "question": "Evaluate\n\\[\\sin (\\arcsin 0.4 + \\arcsin 0.5) \\cdot \\sin (\\arcsin 0.5 - \\arcsin 0.4).\\]",
+  "ground_truth": "\\frac{9}{100}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to use the angle addition and subtraction formulas for sine.\n\nStep 1: Evaluate \\(\\arcsin 0.4 + \\arcsin 0.5\\)\n\nLet \\(\\alpha = \\arcsin 0.4\\) and \\(\\beta = \\arcsin 0.5\\). Then \\(\\sin \\alpha = 0.4\\) and \\(\\sin \\beta = 0.5\\).\n\nStep 2: Use the angle addition formula for sine: \\(\\sin (\\alpha + \\beta) = \\sin \\alpha \\cos \\beta + \\cos \\alpha \\sin \\beta\\)\n\nStep 3: Find \\(\\cos \\alpha\\) and \\(\\cos \\beta\\)\n\n\\(\\cos^2 \\alpha = 1 - \\sin^2 \\alpha = 1 - 0.4^2 = 1 - 0.16 = 0.84\\)\n\n\\(\\cos \\alpha = \\sqrt{0.84} = 0.916\\)\n\n\\(\\cos^2 \\beta = 1 - \\sin^2 \\beta = 1 - 0.5^2 = 1 - 0.25 = 0.75\\)\n\n\\(\\cos \\beta = \\sqrt{0.75} = 0.866\\)\n\nStep 4: Evaluate \\(\\sin (\\alpha + \\beta)\\)\n\n\\(\\sin (\\alpha + \\beta) = \\sin \\alpha \\cos \\beta + \\cos \\alpha \\sin \\beta\\)\n\n\\(= 0.4 \\cdot 0.866 + 0.916 \\cdot 0.5\\)\n\n\\(= 0.3464 + 0.458\\)\n\n\\(= 0.8044\\)\n\nStep 5: Evaluate \\(\\arcsin 0.5 - \\arcsin 0.4\\)\n\nLet \\(\\gamma = \\arcsin 0.5 - \\arcsin 0.4\\). Then \\(\\sin \\gamma = \\sin (\\arcsin 0.5 - \\arcsin 0.4)\\).\n\nStep 6: Use the angle subtraction formula for sine: \\(\\sin (\\alpha - \\beta) = \\sin \\alpha \\cos \\beta - \\cos \\alpha \\sin \\beta\\)\n\nStep 7: Find \\(\\cos \\gamma\\)\n\n\\(\\cos^2 \\gamma = \\cos^2 (\\arcsin 0.5) - \\sin^2 (\\arcsin 0.5)\\)\n\n\\(= 0.75 - 0.25\\)\n\n\\(= 0.5\\)\n\n\\(\\cos \\gamma = \\sqrt{0.5} = 0.707\\)\n\nStep 8: Evaluate \\(\\sin (\\arcsin 0.5 - \\arcsin 0.4)\\)\n\n\\(\\sin (\\arcsin 0.5 - \\arcsin 0.4) = \\sin (\\arcsin 0.5) \\cos (\\arcsin 0.4) - \\cos (\\arcsin 0.5) \\sin (\\arcsin 0.4)\\)\n\n\\(= 0.5 \\cdot 0.916 - 0.866 \\cdot 0.4\\)\n\n\\(= 0.458 - 0.3464\\)\n\n\\(= 0.1116\\)\n\nStep 9: Evaluate \\(\\sin (\\arcsin 0.4 + \\arcsin 0.5) \\cdot \\sin (\\arcsin 0.5 - \\arcsin 0.4)\\)\n\n\\(= 0.8044 \\cdot 0.1116\\)\n\n\\(= 0.0901\\)\n\nThe answer is \\boxed{0.0901}",
+  "boxed_answers": [
+    "0.0901"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.2884464263916,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0.0901",
+    "predicted_normalized": "0.0901",
+    "gt_normalized": "\\frac{9}{100}"
+  },
+  "error": null
+}

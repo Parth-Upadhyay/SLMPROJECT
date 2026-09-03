@@ -1,0 +1,25 @@
+{
+  "sample_id": 210,
+  "dataset": "gsm8k",
+  "question": "Sara wants to buy herself a new jacket and 2 pairs of shoes. The jacket she wants costs $30 and each pair of shoes cost $20. Sara babysits the neighbor's kids 4 times, earning $5 each time she babysits them. Her parents pay her $4 each time she mows the lawn. If Sara already had $10 saved before she started babysitting, how many times must she mow the lawn before she can afford the jacket and shoes?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how many times Sara needs to mow the lawn to afford the jacket and shoes, we'll calculate her total savings and expenses, and then find the number of times she needs to mow the lawn to make up the difference.\n\n1. Calculate Sara's total earnings from babysitting:\n   Sara babysits 4 times and earns $5 each time:\n   Earnings from babysitting = 4 * $5 = $20\n\n2. Add the money Sara already had saved before babysitting:\n   Total savings from babysitting = $20 + $10 = $30\n\n3. Calculate the total cost of the jacket and shoes:\n   Cost of the jacket = $30\n   Cost of 2 pairs of shoes = 2 * $20 = $40\n   Total cost = $30 + $40 = $70\n\n4. Determine how much more money Sara needs:\n   Additional money needed = Total cost - Total savings\n   Additional money needed = $70 - $30 = $40\n\n5. Calculate how many times Sara needs to mow the lawn to earn the additional $40:\n   She earns $4 each time she mows the lawn.\n   Number of times she needs to mow the lawn = Additional money needed / Earnings per lawn mowing\n   Number of times she needs to mow the lawn = $40 / $4 = 10\n\nThe answer is \\boxed{10}. Sara needs to mow the lawn 10 times to afford the jacket and shoes.",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.801029920578003,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

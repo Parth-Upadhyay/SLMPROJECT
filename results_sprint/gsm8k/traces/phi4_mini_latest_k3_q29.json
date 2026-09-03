@@ -1,0 +1,25 @@
+{
+  "sample_id": 29,
+  "dataset": "gsm8k",
+  "question": "Gloria is shoe shopping when she comes across a pair of boots that fit her shoe budget. However, she has to choose between the boots and two pairs of high heels that together cost five dollars less than the boots. If one pair of heels costs $33 and the other costs twice as much, how many dollars are the boots?",
+  "ground_truth": "104",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the cost of the boots as \\( x \\) dollars.\n\nAccording to the problem, the total cost of the two pairs of heels is five dollars less than the cost of the boots. We also know that one pair of heels costs $33 and the other costs twice as much, which means the other pair costs $66.\n\nThe total cost of the two pairs of heels together is:\n\\[ 33 + 66 = 99 \\text{ dollars} \\]\n\nThe problem states that this total cost is $5 less than the cost of the boots. Therefore, we can set up the following equation:\n\\[ x - 5 = 99 \\]\n\nTo find the cost of the boots (\\( x \\)), we solve this equation step-by-step:\n1. Add 5 to both sides of the equation to isolate \\( x \\):\n\\[ x = 99 + 5 \\]\n\n2. Perform the addition:\n\\[ x = 104 \\]\n\nTherefore, the cost of the boots is \\( \\boxed{104} \\) dollars.",
+  "boxed_answers": [
+    "104",
+    "104"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.697855710983276,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "104",
+    "ground_truth_clean": "104"
+  },
+  "error": null
+}

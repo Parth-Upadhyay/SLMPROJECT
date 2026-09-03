@@ -1,0 +1,26 @@
+{
+  "sample_id": 322,
+  "dataset": "math500",
+  "question": "Let $f(x) = x - 3$ and $q(x) = bx +1$.  If $f(q(1)) = -3$, what is $b$?",
+  "ground_truth": "-1",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the value of $b$ given that $f(q(1)) = -3$. \nStep 1: We know that $q(1) = b*1 + 1 = b + 1$\nStep 2: Substitute $q(1)$ into the function $f(x)$: $f(q(1)) = f(b + 1) = (b + 1) - 3$\nStep 3: Equate the result to -3: (b + 1) - 3 = -3\nStep 4: Solve for $b$: b + 1 - 3 = -3\nStep 5: Simplify: b - 2 = -3\nStep 6: Add 2 to both sides: b = -3 + 2\nStep 7: Simplify: b = -1\n\nThe answer is \\boxed{-1}.",
+  "boxed_answers": [
+    "-1",
+    "-1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.143661499023438,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-1",
+    "predicted_normalized": "-1",
+    "gt_normalized": "-1"
+  },
+  "error": null
+}

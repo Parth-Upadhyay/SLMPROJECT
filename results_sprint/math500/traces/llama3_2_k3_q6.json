@@ -1,0 +1,27 @@
+{
+  "sample_id": 6,
+  "dataset": "math500",
+  "question": "What is the smallest positive perfect cube that can be written as the sum of three consecutive integers?",
+  "ground_truth": "27",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can start by expressing the sum of three consecutive integers in terms of a variable. Let the first integer be x. The next two consecutive integers are x+1 and x+2. The sum of these three consecutive integers is:\n\nx + (x+1) + (x+2) = 3x + 3\n\nSince we are looking for the smallest positive perfect cube that can be expressed as the sum of three consecutive integers, we can set 3x + 3 equal to a perfect cube, say n^3. Therefore, we have:\n\n3x + 3 = n^3\n\nWe can now try to find the smallest value of n such that n^3 - 3 is a multiple of 3. By trial and error, we can find that:\n\nn = 6\n\nn^3 = 216\n\n3x + 3 = 216\n\n3x = 213\n\nx = 71\n\nNow, we need to check if 71 is a positive integer. It is indeed an integer, so 216 is the smallest positive perfect cube that can be written as the sum of three consecutive integers.\n\nThe answer is \\boxed{216}.\nWait, let me double check this.To solve for x, we need to isolate x in the equation 3x + 3 = n^3. We can do this by subtracting 3 from both sides:\n\n3x = n^3 - 3\n\nNow, we can divide both sides by 3 to solve for x:\n\nx = (n^3 - 3) / 3\n\nWe are given that n = 6, so we can substitute this value into the equation:\n\nx = (6^3 - 3) / 3\nx = (216 - 3) / 3\nx = 213 / 3\nx = 71\n\nSo, the answer is \\boxed{71}.",
+  "boxed_answers": [
+    "216",
+    "9",
+    "27"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 40.64389157295227,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "71",
+    "predicted_normalized": "71",
+    "gt_normalized": "27"
+  },
+  "error": null
+}

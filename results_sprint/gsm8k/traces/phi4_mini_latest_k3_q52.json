@@ -1,0 +1,25 @@
+{
+  "sample_id": 52,
+  "dataset": "gsm8k",
+  "question": "Uriah's book bag is getting too heavy for him. He needs to remove 15 pounds from it. His comic books weigh 1/4 pound each and his toys weigh 1/2 pound each. If he removes 30 comic books, how many toys does he need to remove?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of toys Uriah needs to remove as \\( T \\).\n\nFirst, we know that Uriah wants to remove 15 pounds in total. He is removing 30 comic books, and since each comic book weighs 1/4 pound, we can calculate the weight of the comic books he is removing:\n\nWeight of comic books = Number of comic books * Weight per comic book\nWeight of comic books = 30 * (1/4) pounds\nWeight of comic books = 30/4 pounds\nWeight of comic books = 7.5 pounds\n\nNow, we need to find out how many toys he needs to remove to reach the total weight of 15 pounds. Since he has already removed 7.5 pounds of weight with the comic books, we subtract this from the total weight he wants to remove:\n\nRemaining weight to remove = Total weight to remove - Weight of comic books removed\nRemaining weight to remove = 15 pounds - 7.5 pounds\nRemaining weight to remove = 7.5 pounds\n\nSince each toy weighs 1/2 pound, we can calculate the number of toys he needs to remove by dividing the remaining weight by the weight of each toy:\n\nNumber of toys = Remaining weight to remove / Weight per toy\nNumber of toys = 7.5 pounds / (1/2) pounds\nNumber of toys = 7.5 * 2\nNumber of toys = 15\n\nTherefore, Uriah needs to remove \\( \\boxed{15} \\) toys to remove a total of 15 pounds from his book bag.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.726916551589966,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

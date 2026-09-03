@@ -1,0 +1,24 @@
+{
+  "sample_id": 171,
+  "dataset": "gsm8k",
+  "question": "Jake is walking through the Museum of Entomology. He sees 80 spiders with 8 legs each, 90 insects with 6 legs each, and 3 rare mutant invertebrates with 10 legs each. How many legs does Jake see total?",
+  "ground_truth": "1210",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the total number of legs Jake sees, we need to calculate the number of legs for each type of creature and then sum them up.\n\n1. Calculate the total number of legs for the spiders:\n   - Number of spiders = 80\n   - Legs per spider = 8\n   - Total legs for spiders = 80 * 8 = 640\n\n2. Calculate the total number of legs for the insects:\n   - Number of insects = 90\n   - Legs per insect = 6\n   - Total legs for insects = 90 * 6 = 540\n\n3. Calculate the total number of legs for the rare mutant invertebrates:\n   - Number of rare mutant invertebrates = 3\n   - Legs per rare mutant invertebrate = 10\n   - Total legs for rare mutant invertebrates = 3 * 10 = 30\n\n4. Sum up the total number of legs from all creatures:\n   - Total legs = 640 (spiders) + 540 (insects) + 30 (rare mutant invertebrates) = 1210\n\nThe total number of legs Jake sees is \\boxed{1210}.",
+  "boxed_answers": [
+    "1210"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.993113279342651,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1210",
+    "ground_truth_clean": "1210"
+  },
+  "error": null
+}

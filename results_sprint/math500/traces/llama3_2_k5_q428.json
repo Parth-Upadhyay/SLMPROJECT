@@ -1,0 +1,26 @@
+{
+  "sample_id": 428,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "ground_truth": "64",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "The problem is a classic application of the Cauchy-Schwarz inequality.\n\nStep 1: \nApply the Cauchy-Schwarz inequality, which states that for all real numbers a_1, a_2, ..., a_n and b_1, b_2, ..., b_n,\n\\[(a_1^2 + a_2^2 + ... + a_n^2)(b_1^2 + b_2^2 + ... + b_n^2) \\ge (a_1b_1 + a_2b_2 + ... + a_nb_n)^2.\n\nIn this problem, let $a_1 = 1/\\sqrt{a},$ $a_2 = 1/\\sqrt{b},$ $a_3 = 2/\\sqrt{c},$ $a_4 = 4/\\sqrt{d}$ and $b_1 = \\sqrt{a},$ $b_2 = \\sqrt{b},$ $b_3 = \\sqrt{c},$ $b_4 = \\sqrt{d}.$\n\nStep 2: \nBy the Cauchy-Schwarz inequality, we have\n\n\\[(a_1^2 + a_2^2 + a_3^2 + a_4^2)(b_1^2 + b_2^2 + b_3^2 + b_4^2) \\ge (a_1b_1 + a_2b_2 + a_3b_3 + a_4b_4)^2.\n\nApplying the Cauchy-Schwarz inequality to our specific values for $a_i$ and $b_i$, we get:\n\n\\[(1/a + 1/b + 4/c + 16/d)(a + b + c + d) \\ge (1/\\sqrt{a} * \\sqrt{a} + 1/\\sqrt{b} * \\sqrt{b} + 2/\\sqrt{c} * \\sqrt{c} + 4/\\sqrt{d} * \\sqrt{d})^2\n\nStep 3: \nUsing the fact that $a + b + c + d = 1,$ simplify the above equation:\n\n\\[(1/a + 1/b + 4/c + 16/d)(1) \\ge (1 + 1 + 2 + 4)^2\n\n\\[(1/a + 1/b + 4/c + 16/d) \\ge 64\n\nStep 4: \nTo find the minimum value of the expression, we take the reciprocal of both sides of the inequality, which gives us\n\n\\[1/(1/a + 1/b + 4/c + 16/d) \\le 1/64\n\nStep 5: \nTherefore, the minimum value of $1/a + 1/b + 4/c + 16/d$ is $64$.\n\n\\boxed{64}",
+  "boxed_answers": [
+    "64",
+    "64"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 38.0700249671936,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "64",
+    "predicted_normalized": "64",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 259,
+  "dataset": "gsm8k",
+  "question": "Andrea has 8 more apples than Jamal and half as many bananas as Jamal. Jamal has 4 more bananas than apples. How many fruits are there if Andrea has 52 apples?",
+  "ground_truth": "168",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's start by defining the variables based on the problem statement:\n\n1. Let \\( A_a \\) represent the number of apples Andrea has.\n2. Let \\( A_b \\) represent the number of bananas Andrea has.\n3. Let \\( J_a \\) represent the number of apples Jamal has.\n4. Let \\( J_b \\) represent the number of bananas Jamal has.\n\nFrom the problem, we know:\n\n- Andrea has 52 apples: \\( A_a = 52 \\).\n- Andrea has 8 more apples than Jamal: \\( A_a = J_a + 8 \\).\n- Andrea has half as many bananas as Jamal: \\( A_b = \\frac{1}{2} J_b \\).\n- Jamal has 4 more bananas than apples: \\( J_b = J_a + 4 \\).\n\nWe need to find the total number of fruits Andrea and Jamal have together.\n\nFirst, let's find Jamal's number of apples (\\( J_a \\)):\n\nFrom \\( A_a = J_a + 8 \\), and given \\( A_a = 52 \\):\n\n\\[ 52 = J_a + 8 \\]\n\\[ J_a = 52 - 8 \\]\n\\[ J_a = 44 \\]\n\nNow we know Jamal has 44 apples.\n\nNext, let's find Jamal's number of bananas (\\( J_b \\)):\n\nFrom \\( J_b = J_a + 4 \\):\n\n\\[ J_b = 44 + 4 \\]\n\\[ J_b = 48 \\]\n\nNow we know Jamal has 48 bananas.\n\nNext, let's find Andrea's number of bananas (\\( A_b \\)):\n\nFrom \\( A_b = \\frac{1}{2} J_b \\):\n\n\\[ A_b = \\frac{1}{2} \\times 48 \\]\n\\[ A_b = 24 \\]\n\nNow we know Andrea has 24 bananas.\n\nFinally, let's find the total number of fruits:\n\n- Andrea has 52 apples and 24 bananas: \\( 52 + 24 = 76 \\).\n- Jamal has 44 apples and 48 bananas: \\( 44 + 48 = 92 \\).\n\nThe total number of fruits is:\n\n\\[ 76 + 92 = 168 \\]\n\nThe answer is \\boxed{168}.",
+  "boxed_answers": [
+    "168",
+    "168"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 41.81916427612305,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "168",
+    "ground_truth_clean": "168"
+  },
+  "error": null
+}

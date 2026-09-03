@@ -1,0 +1,29 @@
+{
+  "sample_id": 212,
+  "dataset": "math500",
+  "question": "Recently, Frank took a one-hundred question aptitude test where each correct answer scored $5$ points, each incorrect answer scored $-2$ points, and each question not answered scored zero points. Frank answered $80$ questions and scored $232$ points. How many questions did he answer correctly?",
+  "ground_truth": "56",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nThis problem can be solved using a system of equations. We have three unknowns:\n\n1. \\(x\\) - the number of questions Frank answered correctly.\n2. \\(y\\) - the number of questions Frank answered incorrectly.\n3. \\(z\\) - the number of questions Frank did not answer.\n\nWe can write the following equations:\n\n1. \\(x + y + z = 100\\) (since Frank answered 100 questions in total)\n2. \\(5x - 2y = 232\\) (because each correct answer scores $5$ points and each incorrect one scores $-2$ points)\n\nAs Frank answered 80 questions, we can also write:\n\n3. \\(x + y = 80\\) (since \\(z = 100 - 80 = 20\\) questions not answered)\n\nNow we have a system of two equations with two unknowns:\n\n1. \\(x + y = 80\\)\n2. \\(5x - 2y = 232\\)\n\nLet's solve this system:\n\nFrom the first equation, we can express \\(y\\) as \\(y = 80 - x\\).\n\nSubstitute this expression for \\(y\\) into the second equation:\n\n\\(5x - 2(80 - x) = 232\\)\n\nSimplify:\n\n\\(5x - 160 + 2x = 232\\)\n\nCombine like terms:\n\n\\(7x = 392\\)\n\nDivide by 7:\n\n\\(x = 56\\)\n\nSo, Frank answered 56 questions correctly.\n\nThe answer is \\boxed{56}.",
+  "boxed_answers": [
+    "If we adjust the problem slightly, we can make it consistent:",
+    "56",
+    "56",
+    "56",
+    "56"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 111.6774959564209,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "56",
+    "predicted_normalized": "56",
+    "gt_normalized": "56"
+  },
+  "error": null
+}

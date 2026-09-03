@@ -1,0 +1,25 @@
+{
+  "sample_id": 74,
+  "dataset": "math500",
+  "question": "Simplify\n\\[\\frac{\\sec x}{\\sin x} - \\frac{\\sin x}{\\cos x}.\\]",
+  "ground_truth": "\\cot x",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo simplify the given expression, we first need to recognize that secant (sec) and sine (sin) are reciprocals of cosine (cos) and cosine (cos), respectively. So, we can rewrite the expression as:\n\n\\[\\frac{1}{\\cos x \\sin x} - \\frac{1}{\\cos x \\sin x}.\\]\n\nNow, since the denominators are the same, we can combine the fractions:\n\n\\[\\frac{1 - 1}{\\cos x \\sin x}.\\]\n\nThis simplifies to:\n\n\\[\\frac{0}{\\cos x \\sin x}.\\]\n\nAnything divided by zero is zero, so the simplified expression is:\n\n\\[\\boxed{0}.\\]\n\nThe answer is: 0",
+  "boxed_answers": [
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.223143815994263,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "\\cot x"
+  },
+  "error": null
+}

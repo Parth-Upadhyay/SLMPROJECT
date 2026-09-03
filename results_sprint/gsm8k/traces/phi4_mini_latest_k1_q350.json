@@ -1,0 +1,24 @@
+{
+  "sample_id": 350,
+  "dataset": "gsm8k",
+  "question": "Peyton scheduled after-work activities of a one hour yoga class on Monday, a cooking class that lasts three times as long as Monday\u2019s yoga on Tuesday, a half-hour cheese-tasting event on Wednesday, a museum tour that takes half as long as the cooking class on Thursday, and two hours of errands on Friday. How many hours will all Peyton\u2019s after-work activities take?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down Peyton's after-work activities step by step and calculate the total time spent.\n\n1. Monday: Yoga class - 1 hour\n2. Tuesday: Cooking class - 3 times as long as Monday's yoga class\n   - Cooking class = 3 * 1 hour = 3 hours\n3. Wednesday: Cheese-tasting event - 0.5 hours (half-hour)\n4. Thursday: Museum tour - half as long as the cooking class\n   - Museum tour = 0.5 * 3 hours = 1.5 hours\n5. Friday: Errands - 2 hours\n\nNow, let's add up all the hours spent on these activities:\n\nTotal hours = Monday's yoga + Tuesday's cooking + Wednesday's cheese-tasting + Thursday's museum tour + Friday's errands\nTotal hours = 1 hour + 3 hours + 0.5 hours + 1.5 hours + 2 hours\nTotal hours = 8 hours\n\nThe answer is \\boxed{8}.",
+  "boxed_answers": [
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.762252807617188,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

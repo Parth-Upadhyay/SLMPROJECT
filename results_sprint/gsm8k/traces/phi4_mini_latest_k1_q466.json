@@ -1,0 +1,24 @@
+{
+  "sample_id": 466,
+  "dataset": "gsm8k",
+  "question": "Becky bought 20 apples for 45 cents each and received a $1 discount. Kelly bought 20 apples for 50 cents each and received a 10 percent discount. How much more did Kelly pay than Becky?",
+  "ground_truth": "1",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we calculate the total cost for Becky:\n- Becky bought 20 apples at 45 cents each.\n- Total cost before discount: \\( 20 \\times 0.45 = 9 \\) dollars.\n- Becky received a $1 discount.\n- Total cost after discount: \\( 9 - 1 = 8 \\) dollars.\n\nNext, we calculate the total cost for Kelly:\n- Kelly bought 20 apples at 50 cents each.\n- Total cost before discount: \\( 20 \\times 0.50 = 10 \\) dollars.\n- Kelly received a 10 percent discount.\n- Discount amount: \\( 10 \\times 0.10 = 1 \\) dollar.\n- Total cost after discount: \\( 10 - 1 = 9 \\) dollars.\n\nFinally, we find out how much more Kelly paid than Becky:\n- Kelly paid: 9 dollars.\n- Becky paid: 8 dollars.\n- Difference: \\( 9 - 8 = 1 \\) dollar.\n\nThe answer is \\boxed{1}. Kelly paid 1 dollar more than Becky.",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.05859637260437,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1",
+    "ground_truth_clean": "1"
+  },
+  "error": null
+}

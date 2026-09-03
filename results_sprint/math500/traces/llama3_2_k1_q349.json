@@ -1,0 +1,25 @@
+{
+  "sample_id": 349,
+  "dataset": "math500",
+  "question": "In how many ways can 8 people be seated around a square table with 2 people on a side?  (Two configurations are considered equivalent if one is a rotation of another.)",
+  "ground_truth": "10080",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: In how many ways can 8 people be seated around a square table with 2 people on a side?\n\nSolution: We can treat the 8 people as 4 pairs of people, with each pair sitting on a side of the square table. We can arrange these 4 pairs in 4! = 24 ways.\n\nHowever, since two configurations are considered equivalent if one is a rotation of another, we need to divide by 4 to account for the rotational symmetry of the square table. This is because there are 4 possible rotations (0\u00b0, 90\u00b0, 180\u00b0, and 270\u00b0) that result in the same configuration.\n\nStep 1: Calculate the number of distinct arrangements: 24 / 4 = 6\n\nStep 2: Since each pair of people can be arranged in 2 ways (2 people on a side), we need to multiply the number of distinct arrangements by 2^4 = 16.\n\nStep 3: Calculate the total number of ways: 6 * 16 = 96\n\nThe answer is \\boxed{96}",
+  "boxed_answers": [
+    "96"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.468186855316162,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "96",
+    "predicted_normalized": "96",
+    "gt_normalized": "10080"
+  },
+  "error": null
+}

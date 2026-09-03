@@ -1,0 +1,24 @@
+{
+  "sample_id": 389,
+  "dataset": "gsm8k",
+  "question": "David and Dasha went to the carnival, where there are 9 rides.  Each ride costs 2 ride tickets at $2 per ticket.  You can also buy a ride bracelet for $30 which gives you 9 rides.  If David buys a ride bracelet and Dasha buys tickets, and they ride all 9 rides, how much money does David save?",
+  "ground_truth": "6",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Calculate the total cost if Dasha buys tickets for all 9 rides.\n   - Each ride costs 2 tickets.\n   - Each ticket costs $2.\n   - Total tickets needed for 9 rides = 9 rides * 2 tickets/ride = 18 tickets.\n   - Total cost for 18 tickets = 18 tickets * $2/ticket = $36.\n\n2. Calculate the cost if David buys a ride bracelet.\n   - The ride bracelet costs $30 and gives 9 rides.\n\n3. Determine how much money David saves by buying the ride bracelet instead of buying tickets.\n   - Cost of tickets for 9 rides = $36.\n   - Cost of the ride bracelet = $30.\n   - Savings = Cost of tickets - Cost of the ride bracelet = $36 - $30 = $6.\n\nDavid saves \\boxed{6} dollars by buying the ride bracelet.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.155158281326294,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6",
+    "ground_truth_clean": "6"
+  },
+  "error": null
+}

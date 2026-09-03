@@ -1,0 +1,25 @@
+{
+  "sample_id": 48,
+  "dataset": "gsm8k",
+  "question": "Tracy used a piece of wire 4 feet long to support tomato plants in the garden. The wire was cut into pieces 6 inches long. How many pieces did she obtain?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we need to convert the units to make them consistent and then divide the total length of the wire by the length of each piece.\n\nFirst, let's convert the total length of the wire from feet to inches. Since 1 foot equals 12 inches:\n\\[ 4 \\text{ feet} \\times 12 \\text{ inches/foot} = 48 \\text{ inches} \\]\n\nTracy wants to cut the wire into pieces that are each 6 inches long.\n\nNext, we divide the total length of the wire by the length of each piece:\n\\[ \\frac{48 \\text{ inches}}{6 \\text{ inches/piece}} = 8 \\text{ pieces} \\]\n\nThe answer is \\boxed{8}. Tracy obtained 8 pieces of wire.",
+  "boxed_answers": [
+    "8",
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.771687269210815,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 192,
+  "dataset": "gsm8k",
+  "question": "Tom plants 10 trees a year.  Every year he also chops down 2 trees a year.  He starts with 50 trees.  After 10 years 30% of the trees die.  How many trees does he have left?",
+  "ground_truth": "91",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Tom starts with 50 trees.\n2. Each year, Tom plants 10 trees and chops down 2 trees.\n3. Net increase in trees per year = 10 - 2 = 8 trees.\n4. Over 10 years, the total increase in trees = 8 trees/year * 10 years = 80 trees.\n5. Total number of trees after 10 years = initial trees + increase in trees = 50 + 80 = 130 trees.\n6. After 10 years, 30% of the trees die.\n7. Number of trees that die = 30% of 130 = 0.30 * 130 = 39 trees.\n8. Number of trees left after 10 years = total trees after 10 years - trees that die = 130 - 39 = 91 trees.\n\nThe final answer is \\boxed{91}.",
+  "boxed_answers": [
+    "91"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.400559663772583,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "91",
+    "ground_truth_clean": "91"
+  },
+  "error": null
+}

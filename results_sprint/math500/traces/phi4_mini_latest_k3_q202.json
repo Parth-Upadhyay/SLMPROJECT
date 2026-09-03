@@ -1,0 +1,21 @@
+{
+  "sample_id": 202,
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "predicted_answer": "To find the probability that Alice wins the game, we need to analyze the possible outcomes step by step:\n\n1. Alice's first turn: She wins if she flips heads (H).\n   - Probability Alice wins on her first turn: P(Alice wins on first turn) = P(H) = 1/2\n\n2. Alice's first turn fails (she flips tails, T):\n   - Probability Alice flips tails: P(T) = 1/2\n\n3. It becomes Bob's turn:\n   - Bob's first turn: Bob wins if he flips tails (T).\n     - Probability Bob wins on his first turn: P(Bob wins on first turn) = P(T) = 1/2\n   - Probability Bob flips heads: P(H) = 1/2\n   - Bob's flip is heads, so it goes back to Alice's turn:\n     - Probability Alice wins on her second turn: P(Alice wins on second turn) = P(H) = 1/2\n   - Probability Alice flips tails again: P(T) = 1/2\n   - It becomes Alice's second turn:\n     - Probability Alice wins on her second turn: P(Alice wins on second turn) = P(H) = 1/2\n   - Probability Alice flips tails again: P(T) = 1/2\n   - It becomes Bob's second turn:\n     - Probability Bob wins on his second turn: P(Bob wins on second turn) = P(T) = 1/2\n     - Probability Bob flips heads: P(H) = 1/2\n     - Bob's flip is heads, so it goes back to Alice's turn:\n       - Probability Alice wins on her third turn: P(Alice wins on third turn) = P(H) = 1/2\n       - Probability Alice flips tails: P(T) = 1/2\n       - Alice wins on her third turn: P(Alice wins on third turn) = P(H) = 1/2\n       - Probability Alice flips tails again: P(T) = 1/2\n       - It becomes Bob's third turn:\n         - Probability Bob wins on his third turn: P(Bob wins on third turn) = P(T) = 1/2\n         - Probability Bob flips heads: P(H) = 1/2\n         - Bob's flip is heads, so it goes back to Alice's fourth turn:\n           - Probability Alice wins on her fourth turn: P(Alice wins on fourth turn) = P(H) = 1/2\n\nNotice that each round of turns resets the situation to the same state of probabilities. Therefore, Alice's winning probabilities follow a geometric series.\n\nLet P(Alice wins) = p.\nFrom the first turn:\np = P(H) + (P(T) * (P(Alice wins on second turn) + P(Bob wins on second turn) + P(Alice wins on third turn) + P(Bob wins on third turn) + ...))\n\nSince every round is independent, we have:\np = 1/2 + (1/2 * p)\n=> p - 1/2 * p = 1/2\n=> (1 - 1/2) * p = 1/2\n=> 1/2 * p = 1/2\n=> p = 1\n\nTherefore, the probability that Alice wins the game is:\n\\boxed{1}",
+  "ground_truth": "\\frac{2}{3}",
+  "correct": false,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1",
+    "\\frac{2}{3}",
+    "1"
+  ],
+  "latency_seconds": 124.81823778152466
+}

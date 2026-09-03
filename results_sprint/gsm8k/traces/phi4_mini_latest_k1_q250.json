@@ -1,0 +1,24 @@
+{
+  "sample_id": 250,
+  "dataset": "gsm8k",
+  "question": "Each class in a school has 20 students. There are 3 classes. The school as a whole is 50% boys and 50% girls. The first class has 15 girls. The second class has 12 girls. How many boys are in the third class?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, we need to determine the total number of students in the school. Since there are 3 classes and each class has 20 students:\n\\[ 3 \\times 20 = 60 \\text{ students} \\]\n\n2. Since the school is 50% boys and 50% girls, there are:\n\\[ 60 \\times 0.5 = 30 \\text{ boys} \\]\n\\[ 60 \\times 0.5 = 30 \\text{ girls} \\]\n\n3. We know the number of girls in the first and second classes:\n\\[ \\text{First class: } 15 \\text{ girls} \\]\n\\[ \\text{Second class: } 12 \\text{ girls} \\]\n\n4. Calculate the total number of girls in the first and second classes:\n\\[ 15 + 12 = 27 \\text{ girls} \\]\n\n5. Since there are 30 girls in total, the number of girls in the third class is:\n\\[ 30 - 27 = 3 \\text{ girls} \\]\n\n6. Since each class has 20 students, the number of boys in the third class is:\n\\[ 20 - 3 = 17 \\text{ boys} \\]\n\nThe answer is \\boxed{17}.",
+  "boxed_answers": [
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.598283052444458,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "17",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

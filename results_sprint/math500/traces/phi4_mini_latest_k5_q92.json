@@ -1,0 +1,20 @@
+{
+  "sample_id": 92,
+  "question": "A pirate searches seven islands for buried treasure. If each island has a $\\frac{1}{5}$ chance of having treasure, what is the probability that exactly 4 of the islands have treasure?",
+  "predicted_answer": "To solve this problem, we can use the binomial probability formula, which is:\n\n\\[ P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k} \\]\n\nwhere:\n- \\( P(X = k) \\) is the probability of getting exactly \\( k \\) successes in \\( n \\) trials,\n- \\( \\binom{n}{k} \\) is the binomial coefficient, which represents the number of ways to choose \\( k \\) successes out of \\( n \\) trials,\n- \\( p \\) is the probability of success on a single trial, and\n- \\( (1-p) \\) is the probability of failure on a single trial.\n\nIn this case, we want to find the probability that exactly 4 out of 7 islands have treasure, so \\( n = 7 \\), \\( k = 4 \\), and \\( p = \\frac{1}{5} \\).\n\nStep 1: Calculate the binomial coefficient \\( \\binom{n}{k} \\):\n\\[ \\binom{7}{4} = \\frac{7!}{4!(7-4)!} = \\frac{7!}{4!3!} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35 \\]\n\nStep 2: Calculate \\( p^k \\) and \\( (1-p)^{n-k} \\):\n\\[ p^k = \\left(\\frac{1}{5}\\right)^4 = \\frac{1}{625} \\]\n\\[ (1-p)^{n-k} = \\left(1 - \\frac{1}{5}\\right)^{7-4} = \\left(\\frac{4}{5}\\right)^3 = \\frac{64}{125} \\]\n\nStep 3: Put it all together:\n\\[ P(X = 4) = \\binom{7}{4} p^k (1-p)^{n-k} = 35 \\times \\frac{1}{625} \\times \\frac{64}{125} \\]\n\\[ P(X = 4) = 35 \\times \\frac{64}{625 \\times 125} \\]\n\\[ P(X = 4) = 35 \\times \\frac{64}{78125} \\]\n\\[ P(X = 4) = \\frac{2240}{78125} \\]\n\nThe final answer is:\n\\[ \\boxed{\\frac{2240}{78125}} \\]",
+  "ground_truth": "\\frac{448}{15625}",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{2240}{78125}",
+    "\\frac{2240}{78125}"
+  ],
+  "latency_seconds": 64.74404978752136
+}

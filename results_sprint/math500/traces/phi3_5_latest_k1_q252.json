@@ -1,0 +1,25 @@
+{
+  "sample_id": 252,
+  "dataset": "math500",
+  "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+  "ground_truth": "81",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the maximum value of the function $f(x) = 4(x + 7)(2 - x)$, we first need to understand its structure. This is a quadratic function, which is a parabola. The coefficient of $x^2$ is negative, which means the parabola opens downwards, and thus has a maximum value.\n\nStep 1: Expand the function:\n$f(x) = 4(x + 7)(2 - x) = 4(2x - x^2 + 14 - 7x) = -4x^2 - 28x + 56$\n\nStep 2: Convert the quadratic function into vertex form, which is $f(x) = a(x - h)^2 + k$, where (h, k) is the vertex of the parabola.\n\nTo do this, complete the square:\n\n$f(x) = -4(x^2 + 7x) + 56 = -4[(x^2 + 7x) + 14] = -4[(x + 7/2)^2 - 49/4] + 56 = -4(x + 7/2)^2 + 116$\n\nSo, the vertex form of the function is $f(x) = -4(x + 0.35)^2 + 116$.\n\nStep 3: The vertex of the parabola is at (h, k) = (-0.35, 116). Since the parabola opens downwards, this vertex represents the maximum point.\n\nThe maximum value of the function $4(x + 7)(2 - x)$ over all real numbers $x$ is 116.\n\nThe answer is \\boxed{116}\n\nNote: The original function was simplified by factoring out the common factor of 4, and then completing the square to convert it into vertex form. The vertex of the parabola gives the maximum value, as the parabola opens downwards.\n",
+  "boxed_answers": [
+    "116"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.047083616256714,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "116",
+    "predicted_normalized": "116",
+    "gt_normalized": "81"
+  },
+  "error": null
+}

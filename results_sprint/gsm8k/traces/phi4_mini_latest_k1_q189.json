@@ -1,0 +1,24 @@
+{
+  "sample_id": 189,
+  "dataset": "gsm8k",
+  "question": "Three friends spent $20.25 on 3 tickets to the fair. They also spent $4.50 less on food than on the tickets. They also went on 2 different rides which costs $33 for each ride. If they agreed to split all the costs evenly, how much did each of them pay?",
+  "ground_truth": "34",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. **Total cost of tickets:**\n   The total cost for 3 tickets is $20.25.\n\n2. **Total cost of food:**\n   They spent $4.50 less on food than on the tickets.\n   So, the cost of food = $20.25 - $4.50 = $15.75.\n\n3. **Total cost of rides:**\n   They went on 2 different rides, each costing $33.\n   So, the total cost for the rides = 2 * $33 = $66.\n\n4. **Total cost of all expenses:**\n   Total cost = Cost of tickets + Cost of food + Cost of rides\n   Total cost = $20.25 + $15.75 + $66 = $102.\n\n5. **Cost per person:**\n   They agreed to split all the costs evenly among 3 friends.\n   So, each person's share = Total cost / Number of friends\n   Each person's share = $102 / 3 = $34.\n\nThe answer is \\boxed{34}.",
+  "boxed_answers": [
+    "34"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.9625244140625,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "34",
+    "ground_truth_clean": "34"
+  },
+  "error": null
+}

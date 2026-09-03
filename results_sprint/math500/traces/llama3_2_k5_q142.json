@@ -1,0 +1,29 @@
+{
+  "sample_id": 142,
+  "dataset": "math500",
+  "question": "A Senate committee has 5 Democrats, 5 Republicans, and 1 Independent.  In how many ways can they sit around a circular table if all the members of each party all sit next to each other?  (Two seatings are considered equivalent if one is a rotation of the other.)",
+  "ground_truth": "28800",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Determine the number of ways to arrange the parties around the table. Since the parties are considered distinct and the table is circular, there are (3-1)! = 2! = 2 ways to arrange the parties.\n\nStep 2: Calculate the number of ways to arrange the members within each party. There are 5! ways to arrange the Democrats, 5! ways to arrange the Republicans, and 1! way to arrange the Independent.\n\nStep 3: Apply the multiplication principle: Multiply the number of ways to arrange the parties by the number of ways to arrange the members within each party: 2 * 5! * 5! * 1!\n\nStep 4: Simplify the calculation: 2 * 5! * 5! * 1! = 2 * 120 * 120 = 2 * 14400 = 28800\n\nThe answer is \\boxed{28800}\nWait, let me double check this.Question: A Senate committee has 5 Democrats, 5 Republicans, and 1 Independent. In how many ways can they sit around a circular table if all the members of each party all sit next to each other?\n\nSolution: Step 1: Determine the number of ways to arrange the parties around the table. Since the parties are considered distinct and the table is circular, there are (3-1)! = 2! = 2 ways to arrange the parties.\n\nStep 2: Calculate the number of ways to arrange the members within each party. There are 5! ways to arrange the Democrats, 5! ways to arrange the Republicans, and 1! way to arrange the Independent.\n\nStep 3: Apply the multiplication principle: Multiply the number of ways to arrange the parties by the number of ways to arrange the members within each party: 2 * 5! * 5! * 1!\n\nStep 4: Simplify the calculation: 2 * 5! * 5! * 1! = 2 * 120 * 120 = 2 * 14400 = 28800\n\nThe answer is \\boxed{28800}",
+  "boxed_answers": [
+    "Here's the solution to the problem:",
+    "86400",
+    "28800",
+    "28800",
+    "27648"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 51.24705195426941,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28800",
+    "predicted_normalized": "28800",
+    "gt_normalized": "28800"
+  },
+  "error": null
+}

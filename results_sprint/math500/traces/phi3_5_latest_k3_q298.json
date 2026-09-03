@@ -1,0 +1,21 @@
+{
+  "sample_id": 298,
+  "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ $\\mathbf{c}$ be three vectors such that\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix}, \\quad \\mathbf{a} \\times \\mathbf{c} = \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix}, \\quad \\mathbf{b} \\times \\mathbf{c} = \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix}.\\]Compute $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}).$",
+  "predicted_answer": "\nTo solve this problem, we need to use the properties of the cross product and vector operations. Let's expand the expression $(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a})$:\n\n\\[(2 \\mathbf{b} - \\mathbf{a}) \\times (3 \\mathbf{c} + \\mathbf{a}) = 2 (\\mathbf{b} \\times (3 \\mathbf{c} + \\mathbf{a})) - (\\mathbf{a} \\times (3 \\mathbf{c} + \\mathbf{a}))\\]\n\nNow, let's distribute the cross products:\n\n\\[2 (\\mathbf{b} \\times 3 \\mathbf{c}) + 2 (\\mathbf{b} \\times \\mathbf{a}) - (\\mathbf{a} \\times 3 \\mathbf{c}) - (\\mathbf{a} \\times \\mathbf{a})\\]\n\nSince the cross product is distributive and anticommutative, $(\\mathbf{b} \\times \\mathbf{a}) = -(\\mathbf{a} \\times \\mathbf{b})$, and $(\\mathbf{a} \\times \\mathbf{c}) = 3(\\mathbf{a} \\times \\mathbf{c})$, we can simplify further:\n\n\\[2 (-3) (\\mathbf{b} \\times \\mathbf{c}) + 2 (\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c}) - (\\mathbf{a} \\times \\mathbf{a})\\]\n\nNow, we know that the cross product of a vector with itself is always the zero vector:\n\n\\[-6 (\\mathbf{b} \\times \\mathbf{c}) + 2 (\\mathbf{b} \\times \\mathbf{a}) - 3(\\mathbf{a} \\times \\mathbf{c})\\]\n\nNext, we can substitute the given cross products:\n\n\\[-6 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end0.75\n\nThe answer is \\boxed{\\begin{pmatrix} -108 \\\\ 63 \\\\ 48 \\end{pmatrix}}.\n\nNote: To ensure accuracy, you may want to re-calculate the cross products and verify the final result.\n\n\nWait, let me double check this.\nUpon re-evaluation, let's correct the calculation:\n\nFirst, we need to use the scalar multiplication property of the cross product:\n\n\\[2 (\\mathbf{b} \\times \\mathbf{c}) = 2 \\begin{pmatrix} 1 \\\\ -7 \\\\ 18 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ -14 \\\\ 36 \\end{pmatrix}\\]\n\nAnd:\n\n\\[3 (\\mathbf{a} \\times \\mathbf{c}) = 3 \\begin{pmatrix} 4 \\\\ 7 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 12 \\\\ 21 \\\\ 6 \\end{pmatrix}\\]\n\nNow, let's substitute these into our expanded expression:\n\n\\[\\begin{pmatrix} -108 \\\\ 63 \\\\ 48 \\end{pmatrix} + 2 (\\mathbf{b} \\times \\mathbf{a}) - \\begin{pmatrix} 12 \\\\ 21 \\\\ 6 \\end{pmatrix}\\]\n\nBut we still need to find $(\\mathbf{b} \\times \\mathbf{a})$. Using the anticommutative property:\n\n\\[(\\mathbf{b} \\times \\mathbf{a}) = -(\\mathbf{a} \\times \\mathbf{b}) = -\\begin{pmatrix} 6 \\\\ -7 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} -6 \\\\ 7 \\\\ -3 \\end{pmatrix}\\]\n\nNow we substitute this into our expression:\n\n\\[\\begin{pmatrix} -108 \\\\ 63 \\\\ 48 \\end{pmatrix} + 2 \\begin{pmatrix} -6 \\\\ 7 \\\\ -3 \\end{pmatrix} - \\begin{pmatrix} 12 \\\\ 21 \\\\ 6 \\end{pmatrix}\\]\n\nPerforming the scalar multiplications and vector addition/subtraction:\n\n\\[\\begin{pmatrix} -108 - 12 + (-6) \\\\ 63 + 14 - 21 \\\\ 48 - 6 - 6 \\end{pmatrix} = \\begin{pmatrix} -126 \\\\ 56 \\\\ 36 \\end{pmatrix}\\]\n\nThe correct final answer is:\n\n\\[\\boxed{\\",
+  "ground_truth": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\begin{pmatrix} -108 \\\\ 63 \\\\ 48 \\end{pmatrix}",
+    "The answer cannot be determined with the given information.",
+    "\\begin{pmatrix} -22 \\\\ -91 \\\\ 60 \\end{pmatrix}"
+  ],
+  "latency_seconds": 173.82898330688477
+}

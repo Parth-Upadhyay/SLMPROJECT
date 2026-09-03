@@ -1,0 +1,26 @@
+{
+  "sample_id": 492,
+  "dataset": "math500",
+  "question": "The set of vectors $\\mathbf{v}$ such that\n\\[\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]lie on a line.  Enter the equation of this line in the form \"$y = mx + b$\".",
+  "ground_truth": "y = -2x",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to understand the concept of vector projection. The projection of vector $\\mathbf{v}$ onto another vector is given by:\n\n\\[\\operatorname{proj}_{\\mathbf{u}}(\\mathbf{v}) = \\left( \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\right) \\mathbf{u}\\]\n\nIn this case, $\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}$. We are given that the projection of $\\mathbf{v}$ onto $\\mathbf{u}$ is the zero vector:\n\n\\[\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\]\n\nThis means that the dot product of $\\mathbf{v}$ and $\\mathbf{u}$ must be zero:\n\n\\[\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0\\]\n\nLet $\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\end{pmatrix}$. Then, we have the equation:\n\n\\[2v_1 + v_2 = 0\\]\n\nNow, we can express $v_2$ in terms of $v_1$:\n\n\\[v_2 = -2v_1\\]\n\nThis equation represents a line passing through the origin with a slope of -2. In the form \"$y = mx + b$\", the equation is:\n\n\\[y = -2x + 0\\]\n\nSo, the equation of the line that contains all vectors $\\mathbf{v}$ satisfying the given condition is:\n\nThe answer is \\boxed{y = -2x}\n\nThis line has a slope of -2 and passes through the origin (0,0).\n\nNote that we used the fact that the dot product of two vectors is equal to the product of their magnitudes and the cosine of the angle between them. In this case, the angle is 90 degrees, and the cosine of 90 degrees is 0, making the dot product zero, which means the vectors are orthogonal (perpendicular) to each other. Therefore, $\\mathbf{v}$ must lie on a line that is perpendicular to $\\mathbf{u}$, which is why the equation has a negative slope.\n\nHere's the final answer in LaTeX:\n\n\\boxed{y = -2x}\n\nThe answer is: y = -2x.",
+  "boxed_answers": [
+    "y = -2x",
+    "y = -2x"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 62.96656036376953,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -2x",
+    "predicted_normalized": "-2x",
+    "gt_normalized": "-2x"
+  },
+  "error": null
+}

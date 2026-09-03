@@ -1,0 +1,23 @@
+{
+  "sample_id": 419,
+  "question": "There are an infinite number of vectors $\\mathbf{v}$ such that\n\\[\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}.\\]Find the vector $\\mathbf{v}$ that has the smallest magnitude.",
+  "predicted_answer": "Given the cross product equation:\n\n\\[\n\\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix} \\times \\mathbf{v} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\n\\]\n\nLet \\(\\mathbf{u} = \\begin{pmatrix} 1 \\\\ 2 \\\\ -5 \\end{pmatrix}\\) and \\(\\mathbf{w} = \\begin{pmatrix} 90 \\\\ 30 \\\\ 30 \\end{pmatrix}\\).\n\nWe seek \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix}\\) such that:\n\n\\[\n\\mathbf{u} \\times \\mathbf{v} = \\mathbf{w}\n\\]\n\nThe cross product is given by:\n\n\\[\n\\mathbf{u} \\times \\mathbf{v} = \\begin{vmatrix}\n\\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\\n1 & 2 & -5 \\\\\nv_1 & v_2 & v_3\n\\end{vmatrix}\n= \\mathbf{i}(2v_3 - (-5v_2)) - \\mathbf{j}(1v_3 - (-5v_1)) + \\mathbf{k}(1v_2 - 2v_1)\n\\]\n\nSimplifying, we have:\n\n\\[\n\\mathbf{u} \\times \\mathbf{v} = \\begin{pmatrix}\n2v_3 + 5v_2 \\\\\n- v_3 + 5v_1 \\\\\nv_2 - 2v_1\n\\end{pmatrix}\n\\]\n\nWe set this equal to \\(\\mathbf{w}\\):\n\n\\[\n\\begin{pmatrix}\n2v_3 + 5v_2 \\\\\n- v_3 + 5v_1 \\\\\nv_2 - 2v_1\n\\end{pmatrix}\n=\n\\begin{pmatrix}\n90 \\\\\n30 \\\\\n30\n\\end{pmatrix}\n\\]\n\nThis gives us three equations:\n\n1. \\(2v_3 + 5v_2 = 90\\)\n2. \\(-v_3 + 5v_1 = 30\\)\n3. \\(v_2 - 2v_1 = 30\\)\n\nWe need to find \\(\\mathbf{v} = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix}\\) with the smallest magnitude. We solve these equations step-by-step.\n\nFrom equation 3:\n\n\\[\nv_2 = 30 + 2v_1\n\\]\n\nSubstitute \\(v_2 = 30 + 2v_1\\) into equation 1:\n\n\\[\n2v_3 + 5(30 + 2v_1) = 90\n\\]\n\\[\n2v_3 + 150 + 10v_1 = 90\n\\]\n\\[\n2v_3 + 10v_1 = -60\n\\]\n\\[\nv_3 + 5v_1 = -30 \\quad \\text{(Equation 4)}\n\\]\n\nNow use equation 2 and equation 4 together:\n\n\\[\n-v_3 + 5v_1 = 30\n\\]\n\\[\nv_3 + 5v_1 = -30\n\\]\n\nAdd these equations to eliminate \\(v_3\\):\n\n\\[\n(-v_3 + v_3) + 10v_1 = 0\n\\]\n\\[\n10v_1 = 0\n\\]\n\\[\nv_1 = 0\n\\]\n\nSubstitute \\(v_1 = 0\\) into equation 4:\n\n\\[\nv_3 + 5(0) = -30\n\\]\n\\[\nv_3 = -30\n\\]\n\nSubstitute \\(v_1 = 0\\) into equation 3 to find \\(v_2\\):\n\n\\[\nv_2 - 2(0) = 30\n\\]\n\\[\nv_2 = 30\n\\]\n\nThus, the vector \\(\\mathbf{v}\\) is:\n\n\\[\n\\mathbf{v} = \\begin{pmatrix} 0 \\\\ 30 \\\\ -30 \\end{pmatrix}\n\\]\n\nThe magnitude of \\(\\mathbf{v}\\) is:\n\n\\[\n|\\mathbf{v}| = \\sqrt{0^2 + 30^2 + (-30)^2} = \\sqrt{900 + 900} = \\sqrt{1800} = 30\\sqrt{2}\n\\]\n\nSo the vector \\(\\mathbf{v}\\) with the smallest magnitude is:\n\n\\[\n\\boxed{\\begin{pmatrix} 0 \\\\ 30 \\\\ -30 \\end{pmatrix}}\n\\]",
+  "ground_truth": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+  "correct": false,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\begin{pmatrix} 0 \\\\ 30 \\\\ -30 \\end{pmatrix}",
+    "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "\\begin{pmatrix} 0 \\\\ 30 \\\\ -30 \\end{pmatrix}",
+    "\\begin{pmatrix} -5 \\\\ 40 \\\\ 25 \\end{pmatrix}",
+    "\\begin{pmatrix} 0 \\\\ 30 \\\\ -30 \\end{pmatrix}"
+  ],
+  "latency_seconds": 272.10580492019653
+}

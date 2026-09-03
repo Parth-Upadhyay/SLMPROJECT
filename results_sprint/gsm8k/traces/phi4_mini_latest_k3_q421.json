@@ -1,0 +1,25 @@
+{
+  "sample_id": 421,
+  "dataset": "gsm8k",
+  "question": "There were 50 cats on a rock. Four boats came and carried away 5 cats each, and later, 3/5 of the remaining cats ran after a mouse they'd seen. How many cats were left on the rock?",
+  "ground_truth": "12",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Start with 50 cats.\n2. Four boats each carry away 5 cats.\n\nThe total number of cats carried away by the boats is:\n\\[ 4 \\times 5 = 20 \\]\n\nSubtract this from the initial number of cats:\n\\[ 50 - 20 = 30 \\]\n\n3. 3/5 of the remaining cats ran after seeing a mouse.\n\nFirst, calculate 3/5 of the remaining cats:\n\\[ \\frac{3}{5} \\times 30 = 18 \\]\n\nSubtract this number from the remaining cats:\n\\[ 30 - 18 = 12 \\]\n\nSo, the number of cats left on the rock is:\n\\[ \\boxed{12} \\]",
+  "boxed_answers": [
+    "12",
+    "12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.511523485183716,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "12",
+    "ground_truth_clean": "12"
+  },
+  "error": null
+}

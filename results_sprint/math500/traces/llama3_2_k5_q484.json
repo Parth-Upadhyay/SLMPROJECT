@@ -1,0 +1,29 @@
+{
+  "sample_id": 484,
+  "dataset": "math500",
+  "question": "Solve\n\\[\\sqrt{x + \\sqrt{3x + 6}} + \\sqrt{x - \\sqrt{3x + 6}} = 6.\\]",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve the given equation, we can make use of the following substitution:\n\n\\[u = \\sqrt{x + \\sqrt{3x + 6}}\\]\n\\[v = \\sqrt{x - \\sqrt{3x + 6}}.\\]\n\nTherefore, $u+v=6$ and $u\\cdot v=\\sqrt{x^2-(3x+6)}=\\sqrt{x^2-3x-6}$.\n\nNow,\n\n\\[(u+v)^2=u^2+2uv+v^2=36.\\]\n\nSince\n\n\\[u^2+v^2=x+\\sqrt{3x+6}+x-\\sqrt{3x+6}=2x,\\]\n\n\\[u^2v^2=x^2-3x-6,\\]\n\nwe have\n\n\\[(u^2+v^2)^2=(u^2v^2)^2\\]\n\n\\[4x^2=36x^2-108x-36\\]\n\n\\[32x^2-108x-36=0.\\]\n\nNow, solving the above quadratic equation by using the quadratic formula:\n\n\\[x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\]\n\\[=\\frac{108\\pm\\sqrt{108^2-4(32)(-36)}}{2(32)}\\]\n\n\\[=\\frac{108\\pm\\sqrt{11664+4608}}{64}\\]\n\n\\[=\\frac{108\\pm\\sqrt{16272}}{64}\\]\n\n\\[=\\frac{108\\pm 127.2}{64}\\]\n\n\\[x=\\frac{108+127.2}{64}\\]\n\\[=\\frac{235.2}{64}\\]\n\\[=3.675\\]\n\n\\[x=\\frac{108-127.2}{64}\\]\n\\[=\\frac{-19.2}{64}\\]\n\\[=-0.3\\]\n\nSince $x=-0.3$ is extraneous and hence doesn't satisfy the given equation.\n\n\\[\\therefore\\quad \\boxed{3.675}\\]\n\nNote that this method assumes that the given equation has a solution and doesn't guarantee that the solution is unique.\nWait, let me double check this.---Question: Solve\n\\[\\sqrt{x + \\sqrt{3x + 6}} + \\sqrt{x - \\sqrt{3x + 6}} = 6.\\]To solve the given equation, we can make use of the following substitution:\n\n\\[u = \\sqrt{x + \\sqrt{3x + 6}}\\]\n\\[v = \\sqrt{x - \\sqrt{3x + 6}}.\\]\n\nTherefore, $u+v=6$ and $u\\cdot v=\\sqrt{x^2-(3x+6)}=\\sqrt{x^2-3x-6}$.\n\nNow,\n\n\\[(u+v)^2=u^2+2uv+v^2=36.\\]\n\nSince\n\n\\[u^2+v^2=x+\\sqrt{3x+6}+x-\\sqrt{3x+6}=2x,\\]\n\n\\[u^2v^2=x^2-3x-6,\\]\n\nwe have\n\n\\[(u^2+v^2)^2=(u^2v^2)^2\\]\n\n\\[4x^2=36x^2-108x-36\\]\n\n\\[32x^2-108x-36=0.\\]\n\nNow, solving the above quadratic equation by using the quadratic formula:\n\n\\[x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\]\n\\[=\\frac{108\\pm\\sqrt{108^2-4(32)(-36)}}{2(32)}\\]\n\n\\[=\\frac{108\\pm\\sqrt{11664+4608}}{64}\\]\n\n\\[=\\frac{108\\pm\\sqrt{16272}}{64}\\]\n\n\\[=\\frac{108\\pm 127.2}{64}\\]\n\n\\[x=\\frac{108+127.2}{64}\\]\n\\[=\\frac{235.2}{64}\\]\n\\[=3.675\\]\n\n\\[x=\\frac{108-127.2}{64}\\]\n\\[=\\frac{-19.2}{64}\\]\n\\[=-0.3\\]\n\nSince $x=-0.3$ is extraneous and hence doesn't satisfy the given equation.\n\n\\[\\therefore\\quad \\boxed{3.675}\\]\n\nNote that this method assumes that the given equation has a solution and doesn't guarantee that the solution is unique.",
+  "boxed_answers": [
+    "3.675",
+    "-2",
+    "10",
+    "6",
+    "9"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 134.41399955749512,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3.675",
+    "predicted_normalized": "3.675",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

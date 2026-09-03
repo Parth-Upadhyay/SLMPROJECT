@@ -1,0 +1,24 @@
+{
+  "sample_id": 325,
+  "dataset": "gsm8k",
+  "question": "Jaime is a computer programmer for a company that currently has employed 100 people. Senior programmers are paid $400 more than junior programmers. If the number of Junior programmers is 2/5 of the total number of employees, and they are each paid $2000 per month, calculate the total amount of money the company pays to all the programmers per month.",
+  "ground_truth": "224000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Determine the number of junior programmers:\n   - Total number of employees = 100\n   - Number of junior programmers = \\(\\frac{2}{5}\\) of total employees\n   - Number of junior programmers = \\(\\frac{2}{5} \\times 100 = 40\\)\n\n2. Determine the number of senior programmers:\n   - Total number of employees = 100\n   - Number of junior programmers = 40\n   - Number of senior programmers = Total employees - Junior programmers\n   - Number of senior programmers = 100 - 40 = 60\n\n3. Calculate the monthly salary for junior programmers:\n   - Monthly salary per junior programmer = $2000\n   - Total salary for junior programmers = Number of junior programmers \\(\\times\\) Monthly salary per junior programmer\n   - Total salary for junior programmers = 40 \\(\\times\\) $2000 = $80,000\n\n4. Calculate the monthly salary for senior programmers:\n   - Monthly salary per senior programmer = Monthly salary per junior programmer + $400\n   - Monthly salary per senior programmer = $2000 + $400 = $2400\n   - Total salary for senior programmers = Number of senior programmers \\(\\times\\) Monthly salary per senior programmer\n   - Total salary for senior programmers = 60 \\(\\times\\) $2400 = $144,000\n\n5. Calculate the total amount of money the company pays to all the programmers per month:\n   - Total salary for all programmers = Total salary for junior programmers + Total salary for senior programmers\n   - Total salary for all programmers = $80,000 + $144,000 = $224,000\n\nThe total amount of money the company pays to all the programmers per month is \\(\\boxed{224000}\\).",
+  "boxed_answers": [
+    "224000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.69859290122986,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "224000",
+    "ground_truth_clean": "224000"
+  },
+  "error": null
+}

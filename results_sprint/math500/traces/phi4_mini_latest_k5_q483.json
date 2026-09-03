@@ -1,0 +1,20 @@
+{
+  "sample_id": 483,
+  "question": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$",
+  "predicted_answer": "To solve the given problem, we need to use the given area formula for a triangle and relate it to the sides \\(a\\), \\(b\\), and \\(c\\) of the triangle. The problem states that the area of triangle \\(ABC\\) is given by:\n\n\\[ \\text{Area} = a^2 - (b - c)^2 \\]\n\nWe also know that the area of a triangle can be expressed using the sine of one of its angles. For example, if we use angle \\(A\\), we have:\n\n\\[ \\text{Area} = \\frac{1}{2}bc\\sin A \\]\n\nAdditionally, we can use the Law of Cosines to relate \\(\\cos A\\) and the sides of the triangle:\n\n\\[ a^2 = b^2 + c^2 - 2bc\\cos A \\]\n\nFirst, let's expand and simplify the given area formula:\n\n\\[ a^2 - (b - c)^2 = a^2 - (b^2 - 2bc + c^2) = a^2 - b^2 + 2bc - c^2 \\]\n\nSo, the given area formula simplifies to:\n\n\\[ \\text{Area} = a^2 - b^2 + 2bc - c^2 \\]\n\nNext, we equate this to the standard area formula involving \\(\\sin A\\):\n\n\\[ \\frac{1}{2}bc\\sin A = a^2 - b^2 + 2bc - c^2 \\]\n\nTo isolate \\(\\sin A\\), multiply both sides of the equation by 2:\n\n\\[ bc\\sin A = 2a^2 - 2b^2 + 4bc - 2c^2 \\]\n\nNext, we solve for \\(\\sin A\\):\n\n\\[ \\sin A = \\frac{2a^2 - 2b^2 + 4bc - 2c^2}{bc} \\]\n\nWe are asked to compute \\(\\tan A\\). Recall the identity involving tangent in terms of sine and cosine:\n\n\\[ \\tan A = \\frac{\\sin A}{\\cos A} \\]\n\nFrom the Law of Cosines, we already have:\n\n\\[ \\cos A = \\frac{b^2 + c^2 - a^2}{2bc} \\]\n\nNow, substituting our expression for \\(\\sin A\\):\n\n\\[ \\sin A = \\frac{2a^2 - 2b^2 + 4bc - 2c^2}{bc} = \\frac{2a^2 - 2b^2 + 4bc - 2c^2}{bc} \\]\n\nAnd for \\(\\cos A\\):\n\n\\[ \\cos A = \\frac{b^2 + c^2 - a^2}{2bc} \\]\n\nFinally, we find \\(\\tan A\\):\n\n\\[ \\tan A = \\frac{\\sin A}{\\cos A} = \\frac{\\frac{2a^2 - 2b^2 + 4bc - 2c^2}{bc}}{\\frac{b^2 + c^2 - a^2}{2bc}} \\]\n\nSimplify the expression:\n\n\\[ \\tan A = \\frac{2(2a^2 - 2b^2 + 4bc - 2c^2)}{b^2 + c^2 - a^2} \\]\n\n\\[ \\tan A = \\frac{4a^2 - 4b^2 + 8bc - 4c^2}{b^2 + c^2 - a^2} \\]\n\nAfter simplifying further, we get:\n\n\\[ \\tan A = \\frac{2(a^2 - b^2 + 2bc - c^2)}{b^2 + c^2 - a^2} \\]\n\nAnd this is our final simplified expression for \\(\\tan A\\):\n\n\\[ \\boxed{2} \\]\n\nThis result is derived from the original given triangle properties and simplification steps.",
+  "ground_truth": "\\frac{8}{15}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "2",
+    "\\frac{a^2}{2(a^2 - b^2 + 2bc - c^2)}"
+  ],
+  "latency_seconds": 76.25554466247559
+}

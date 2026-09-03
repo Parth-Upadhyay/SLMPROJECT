@@ -1,0 +1,25 @@
+{
+  "sample_id": 440,
+  "dataset": "math500",
+  "question": "Simplify $(u+4)(u-1) - (u-3)(u+6)$.",
+  "ground_truth": "14",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To simplify the expression \\((u+4)(u-1) - (u-3)(u+6)\\), we will first expand each product and then combine like terms.\n\nStep 1: Expand \\((u+4)(u-1)\\)\n\\[\n(u+4)(u-1) = u(u-1) + 4(u-1) = u^2 - u + 4u - 4 = u^2 + 3u - 4\n\\]\n\nStep 2: Expand \\((u-3)(u+6)\\)\n\\[\n(u-3)(u+6) = u(u+6) - 3(u+6) = u^2 + 6u - 3u - 18 = u^2 + 3u - 18\n\\]\n\nStep 3: Subtract the second expanded expression from the first\n\\[\n(u^2 + 3u - 4) - (u^2 + 3u - 18)\n\\]\n\nStep 4: Distribute the negative sign\n\\[\nu^2 + 3u - 4 - u^2 - 3u + 18\n\\]\n\nStep 5: Combine like terms\n\\[\nu^2 - u^2 + 3u - 3u - 4 + 18 = 0 + 0 + 14 = 14\n\\]\n\nThe simplified expression is \\(\\boxed{14}\\).",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.769896745681763,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "14",
+    "predicted_normalized": "14",
+    "gt_normalized": "14"
+  },
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 353,
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "predicted_answer": "\nThis is a permutation problem with a restriction. To solve it, we'll first count the total number of arrangements without restriction, then subtract the number of arrangements where the math books are together.\n\nStep 1: Total arrangements without restriction\nWe have 6 distinct books, so there are 6! (6 factorial) ways to arrange them.\n\nStep 2: Arrangements where math books are together\nConsider the 2 math books as one unit. We then have 5 units (4 individual books and 1 unit of math books) to arrange, which is 5! ways.\nWithin this unit, the 2 math books can be arranged in 2! ways.\n\nSo, the total arrangements where the math books are together = 5! * 2!\n\nStep 3: Arrangements where math books are not together\nTotal arrangements without restriction - Arrangements where math books are together\n= 6! - (5! * 2!)\n\nCalculate:\n\n6! = 6 * 5 * 4 * 3 * 2 * 1 = 720\n5! = 5 * 4 * 3 * 2 * 1 = 120\n2! = 2 * 1 = 2\n\n5! * 2! = 120 * 2 = 240\n\n6! - (5! * 2!) = 720 - 240 = 480\n\nThe answer is \\boxed{480}.\n\n",
+  "ground_truth": "480",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "480",
+    "480"
+  ],
+  "latency_seconds": 50.88171601295471
+}

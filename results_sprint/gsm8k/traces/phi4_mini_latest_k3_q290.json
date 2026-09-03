@@ -1,0 +1,25 @@
+{
+  "sample_id": 290,
+  "dataset": "gsm8k",
+  "question": "Ali is a superstar counter. He has won 22 medals for counting super fast. His friend Izzy is also a really good counter and has 5 less medals than Ali. Together they have 10 times less medals than have been given out for counting. How many medals have been given out for counting?",
+  "ground_truth": "390",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the given information step by step and solve the problem.\n\n1. Ali has won 22 medals.\n2. Izzy has 5 fewer medals than Ali.\n\nFirst, we calculate the number of medals Izzy has:\n\\[ \\text{Izzy's medals} = \\text{Ali's medals} - 5 = 22 - 5 = 17 \\]\n\nNext, we find the total number of medals Ali and Izzy have together:\n\\[ \\text{Total medals Ali and Izzy have} = \\text{Ali's medals} + \\text{Izzy's medals} = 22 + 17 = 39 \\]\n\nAccording to the problem, Ali and Izzy together have 10 times fewer medals than the total number of medals given out for counting. Therefore, we can set up the following equation:\n\\[ 39 = \\frac{1}{10} \\times \\text{Total medals given out} \\]\n\nSolving for the total number of medals given out:\n\\[ \\text{Total medals given out} = 39 \\times 10 = 390 \\]\n\nThus, the total number of medals given out for counting is \\( \\boxed{390} \\).",
+  "boxed_answers": [
+    "390",
+    "390"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.45538353919983,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "390",
+    "ground_truth_clean": "390"
+  },
+  "error": null
+}

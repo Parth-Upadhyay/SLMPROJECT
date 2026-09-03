@@ -1,0 +1,25 @@
+{
+  "sample_id": 233,
+  "dataset": "math500",
+  "question": "If $\\mathbf{a}$ and $\\mathbf{b}$ are vectors such that $\\|\\mathbf{a}\\| = 2,$ $\\|\\mathbf{b}\\| = 7,$ and\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix},\\]then find the smallest possible angle between $\\mathbf{a}$ and $\\mathbf{b},$ in degrees.",
+  "ground_truth": "30^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $\\mathbf{a}$ and $\\mathbf{b}$ are vectors such that $\\|\\mathbf{a}\\| = 2,$ $\\|\\mathbf{b}\\| = 7,$ and\n\\[\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix}.\\]\nStep 1: Recall that the magnitude of the cross product of two vectors $\\mathbf{a}$ and $\\mathbf{b}$ is given by $\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\|\\|\\mathbf{b}\\|\\sin \\theta,$ where $\\theta$ is the angle between the two vectors.\nStep 2: We can use this formula to find the smallest possible angle between $\\mathbf{a}$ and $\\mathbf{b}.$\nStep 3: First, we need to find the magnitude of the cross product: $\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{49} = 7.$\nStep 4: Now we can use the formula to find $\\sin \\theta$: $\\sin \\theta = \\frac{\\|\\mathbf{a} \\times \\mathbf{b}\\|}{\\|\\mathbf{a}\\|\\|\\mathbf{b}\\|} = \\frac{7}{2 \\cdot 7} = \\frac{1}{2}.$\nStep 5: To find the angle $\\theta$ in degrees, we can use the inverse sine function: $\\theta = \\arcsin \\left(\\frac{1}{2}\\right) = 30^\\circ.$\n\nThe answer is \\boxed{30}",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.185213327407837,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "30",
+    "predicted_normalized": "30",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

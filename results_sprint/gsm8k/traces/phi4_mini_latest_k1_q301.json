@@ -1,0 +1,24 @@
+{
+  "sample_id": 301,
+  "dataset": "gsm8k",
+  "question": "A simple folding newspaper or tabloid can be made by folding a piece of paper vertically and unfolding. Then, say, page 1 is printed on the left back, page 2 is printed on the left front, and then, perhaps page 32 is printed on the right back, and page 31 is printed on the right front. How many pieces of paper would be used in a 32-page tabloid?",
+  "ground_truth": "8",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To determine how many pieces of paper are used in a 32-page tabloid, we need to understand the folding and printing process.\n\n1. Each page of the tabloid is printed on one side of the paper.\n2. The paper is folded vertically, so each sheet of paper will have two printed sides (one on the left back and one on the left front).\n3. The tabloid is printed in pairs: page 1 and page 32, page 2 and page 31, and so on.\n\nLet's break down the process step by step:\n\n- Page 1 and Page 32 are printed on the left back and left front of the first sheet.\n- Page 2 and Page 31 are printed on the left back and left front of the second sheet.\n- This pattern continues until Page 16 and Page 17, which are printed on the left back and left front of the 16th sheet.\n\nSince each sheet of paper contains two printed pages (one on the left back and one on the left front), we can calculate the total number of sheets needed for a 32-page tabloid.\n\n- There are 32 pages in total.\n- Each sheet contains 2 pages.\n- Therefore, the number of sheets needed is 32 / 2 = 16 sheets.\n\nThe answer is \\boxed{16}.",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.932512044906616,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "8"
+  },
+  "error": null
+}

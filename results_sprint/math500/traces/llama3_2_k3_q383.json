@@ -1,0 +1,27 @@
+{
+  "sample_id": 383,
+  "dataset": "math500",
+  "question": "For what values of $x$ is it true that $x^2 - 5x - 4 \\le 10$? Express your answer in interval notation.",
+  "ground_truth": "x \\in [-2,7]",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: For what values of $x$ is it true that $x^2 - 5x - 4 \\le 10$?\n\nSolution: To solve this inequality, we need to isolate $x$.\nStep 1: Subtract 10 from both sides: $x^2 - 5x - 14 \\le 0$\nStep 2: Factor the quadratic expression: $(x - 7)(x + 2) \\le 0$\nStep 3: Determine the intervals where the inequality is true. To do this, we need to find the values of $x$ that make each factor equal to zero.\nStep 4: Set each factor equal to zero and solve for $x$: $x - 7 = 0 \\rightarrow x = 7$, $x + 2 = 0 \\rightarrow x = -2$\nStep 5: Create a sign chart to analyze the intervals:\n- When $x < -2$, both $(x - 7)$ and $(x + 2)$ are negative, so the product is positive.\n- When $-2 < x < 7$, $(x - 7)$ is negative and $(x + 2)$ is positive, so the product is negative.\n- When $x > 7$, both $(x - 7)$ and $(x + 2)$ are positive, so the product is positive.\nStep 6: From the sign chart, we can see that the inequality is true when $-2 \\le x \\le 7$. Therefore, the values of $x$ for which the inequality $x^2 - 5x - 4 \\le 10$ is true are in the interval $[-2, 7]$.\n\nThe answer is \\boxed{[-2, 7]}",
+  "boxed_answers": [
+    "[-2, 7]",
+    "[-2, 11]",
+    "(-2, 7]"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 40.581385374069214,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "[-2, 7]",
+    "predicted_normalized": "[-2, 7]",
+    "gt_normalized": "x \\in [-2,7]"
+  },
+  "error": null
+}

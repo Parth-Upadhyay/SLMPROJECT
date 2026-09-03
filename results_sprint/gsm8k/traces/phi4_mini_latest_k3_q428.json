@@ -1,0 +1,26 @@
+{
+  "sample_id": 428,
+  "dataset": "gsm8k",
+  "question": "A food caterer was told to prepare gourmet hot dogs for 36 guests. While most people would only eat one hotdog, he prepared enough for half of the guests to be able to have two hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. How many guests did not get a second hotdog?",
+  "ground_truth": "26",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. The caterer initially prepared gourmet hot dogs for 36 guests. Normally, each guest would eat one hotdog.\n   - So, he prepared 36 hotdogs initially.\n\n2. He also prepared enough hotdogs for half of the guests to have two hotdogs:\n   - Half of 36 guests is 36 / 2 = 18 guests.\n   - These 18 guests will eat 2 hotdogs each.\n   - Thus, for these 18 guests, he prepared 18 * 2 = 36 hotdogs.\n\n3. Summarizing the total preparation:\n   - Initial 36 hotdogs + 36 hotdogs for the 18 guests = 72 hotdogs.\n\n4. 40 guests showed up, and everyone wanted a second hotdog.\n\n5. We need to determine how many guests did not get a second hotdog:\n   - Total guests = 40.\n   - Each guest wants 2 hotdogs.\n   - Total hotdogs needed = 40 * 2 = 80 hotdogs.\n\n6. Compare the total hotdogs prepared with the total hotdogs needed:\n   - Prepared: 72 hotdogs.\n   - Needed: 80 hotdogs.\n   - Shortfall: 80 - 72 = 8 hotdogs.\n\n7. To find how many guests did not get a second hotdog:\n   - Each guest that didn't get a second hotdog corresponds to the shortage of 1 hotdog per person (since 1 hotdog is missing per person).\n   - Thus, 8 guests did not get a second hotdog.\n\nTherefore, the final answer is \\boxed{8}.\nWait, let me double check this.Let's reassess the problem step by step more carefully:\n\n1. The caterer initially prepared 36 gourmet hotdogs for 36 guests.\n2. He prepared enough hotdogs for half of the guests to eat two hotdogs each:\n   - Half of 36 guests = 18 guests.\n   - These 18 guests would eat 36 hotdogs (since each of these 18 guests is to eat 2 hotdogs).\n\n3. Total hotdogs prepared initially:\n   - 36 (for one hotdog each) + 36 (for two hotdogs for half the guests) = 72 hotdogs.\n\n4. 40 guests showed up, and everyone wanted a second hotdog:\n   - Total hotdogs needed = 40 * 2 = 80 hotdogs.\n\n5. Comparing the total hotdogs prepared with the total hotdogs needed:\n   - Prepared: 72 hotdogs.\n   - Needed: 80 hotdogs.\n   - Shortfall: 80 - 72 = 8 hotdogs.\n\n6. Each shortfall of 1 hotdog means 1 guest did not get their desired second hotdog.\n\nTherefore, 8 guests did not get a second hotdog.\n\nThe final answer is \\boxed{8}.",
+  "boxed_answers": [
+    "8",
+    "4",
+    "40"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 63.043309450149536,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8",
+    "ground_truth_clean": "26"
+  },
+  "error": null
+}

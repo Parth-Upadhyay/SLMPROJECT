@@ -1,0 +1,25 @@
+{
+  "sample_id": 80,
+  "dataset": "gsm8k",
+  "question": "Two girls each got 1/6 of the 24 liters of water. Then a boy got 6 liters of water. How many liters of water were left?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step.\n\nStep 1: Determine the total amount of water that the girls received.\n- Each girl received \\( \\frac{1}{6} \\) of the 24 liters.\n- Total water received by one girl: \\( \\frac{1}{6} \\times 24 = 4 \\) liters.\n- Total water received by both girls: \\( 4 \\times 2 = 8 \\) liters.\n\nStep 2: Subtract the water received by the girls from the total amount of water.\n- Total water initially: 24 liters.\n- Water received by girls: 8 liters.\n- Water left after girls received theirs: \\( 24 - 8 = 16 \\) liters.\n\nStep 3: Subtract the amount of water the boy received from the remaining amount.\n- Water received by the boy: 6 liters.\n- Water left after the boy received his share: \\( 16 - 6 = 10 \\) liters.\n\nThe final answer is \\(\\boxed{10}\\).",
+  "boxed_answers": [
+    "10",
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.482665300369263,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

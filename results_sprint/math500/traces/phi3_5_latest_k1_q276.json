@@ -1,0 +1,25 @@
+{
+  "sample_id": 276,
+  "dataset": "math500",
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "ground_truth": "11",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to find the values of $x$ for which $\\sqrt{120-\\sqrt{x}}$ is an integer.\n\nStep 1: Let $y = \\sqrt{120-\\sqrt{x}}$. Since $y$ is an integer, we can write $y^2 = 120 - \\sqrt{x}$.\n\nStep 2: Rearrange the equation to isolate $\\sqrt{x}$: $\\sqrt{x} = 120 - y^2$.\n\nStep 3: Since $x$ must be non-negative (as it's under a square root), we have $0 \\leq y^2 \\leq 120$.\n\nStep 4: The possible integer values of $y^2$ range from 0 to 120. We can list them: 0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121.\n\nStep 5: For each of these values, we can find the corresponding value of $x$:\n\n- For $y^2 = 0$, $x = 120$.\n- For $y^2 = 1$, $x = 119$.\n- For $y^2 = 4$, $x = 116$.\n- For $y^2 = 9$, $x = 111$.\n- For $y^2 = 16$, $x = 104$.\n- For $y^2 = 25$, $x = 99$.\n- For $y^2 = 36$, $x = 93$.\n- For $y^2 = 49$, $x = 75$.\n- For $y^2 = 64$, $x = 56$.\n- For $y^2 = 81$, $x = 40$.\n- For $y^2 = 100$, $x = 20$.\n\nStep 6: We must discard any values of $x$ that are negative, as they are not valid for the original problem.\n\nStep 7: The valid values of $x$ are: 120, 119, 116, 111, 104, 99, 93, 75, 56, 40, 20.\n\nThe answer is \\boxed{11} (there are 11 valid real values of $x$).\n\nNote: The initial answer provided was incorrect. The correct answer is \\boxed{11}.\n\nThe answer is: 11",
+  "boxed_answers": [
+    "11"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 34.29397249221802,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "11",
+    "predicted_normalized": "11",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

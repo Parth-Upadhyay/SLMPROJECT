@@ -1,0 +1,29 @@
+{
+  "sample_id": 99,
+  "dataset": "math500",
+  "question": "If $\\mathbf{a} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix},$ then find the vector $\\mathbf{v}$ such that $\\mathbf{a} \\cdot \\mathbf{v} = 2$ and $\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.$",
+  "ground_truth": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find vector $\\mathbf{v}$, we can start by using the given information that $\\mathbf{a} \\cdot \\mathbf{v} = 2$ and $\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.$\n\nLet $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}.$\n\nStep 1: From the dot product equation, we get:\n$1x + 1y + 1z = 2$\nStep 2: Simplify the equation:\n$x + y + z = 2$\n\nStep 3: From the cross product equation, we get:\n$\\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\nStep 4: Expand the determinant:\n$\\mathbf{i}(z-y) - \\mathbf{j}(z-x) + \\mathbf{k}(y-x) = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\nStep 5: Equate the components of the vectors:\n$z-y = 1$ (from $\\mathbf{i}$ component)\n$z-x = -2$ (from $\\mathbf{j}$ component)\n$y-x = 1$ (from $\\mathbf{k}$ component)\n\nStep 6: Solve the system of equations. We can use the equation $x+y+z=2$ from the dot product.\n\nStep 7: Solve the system of equations:\nFrom $y-x=1$, we can express $y$ as $y=x+1$.\n\nStep 8: Substitute $y=x+1$ into $x+y+z=2$:\n$x + (x+1) + z = 2$\n$2x + z = 1$\n\nStep 9: Substitute $z=y-x=1-x$ into $2x+z=1$:\n$2x + 1 - x = 1$\n$x = 0$\n\nStep 10: Substitute $x=0$ into $y=x+1$:\n$y = 1$\n\nStep 11: Substitute $x=0$ into $z=y-x$:\n$z = 1$\n\nStep 12: Therefore, we have found vector $\\mathbf{v}$:\n$\\mathbf{v} = \\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}$\n\nThe answer is $\\boxed{\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}}$\nWait, let me double check this.Question: Find vector $\\mathbf{v}$ such that $\\mathbf{a} \\cdot \\mathbf{v} = 2$ and $\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\n\nSolution: We start by using the given information that $\\mathbf{a} \\cdot \\mathbf{v} = 2$ and $\\mathbf{a} \\times \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.$\n\nLet $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}.$\n\nStep 1: From the dot product equation, we get:\n$1x + 1y + 1z = 2$\nStep 2: Simplify the equation:\n$x + y + z = 2$\n\nStep 3: From the cross product equation, we get:\n$\\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 1 & 1 \\\\ x & y & z \\end{vmatrix} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\nStep 4: Expand the determinant:\n$\\mathbf{i}(z-y) - \\mathbf{j}(z-x) + \\mathbf{k}(y-x) = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$\nStep 5: Equate the components of the vectors:\n$z-y = 1$ (from $\\mathbf{i}$ component)\n$z-x = -2$ (from $\\mathbf{j}$ component)\n$y-x = 1$ (from $\\mathbf{k}$ component)\n\nStep 6: Solve the system of equations. We can use the equation $x+y+z=2$ from the dot product.\n\nStep 7: Solve the system of equations:\nFrom $y-x=1$, we can express $y$ as $y=x+1$.\n\nStep 8: Substitute $y=x+1$ into $x+y+z=2$:\n$x + (x+1) + z = 2$\n$2x + z = 1$\n\nStep 9: Substitute $z=y-x=1",
+  "boxed_answers": [
+    "\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}",
+    "\\begin{pmatrix} 1/2 \\\\ -1 \\\\ 3/2 \\end{pmatrix}",
+    "\\begin{pmatrix} -\\frac{1}{3} \\\\ \\frac{2}{3} \\\\ \\frac{5}{3} \\end{pmatrix}",
+    "\\begin{pmatrix} \\frac{7}{3} \\\\ -\\frac{1}{3} \\\\ -\\frac{2}{3} \\end{pmatrix}",
+    "\\begin{pmatrix} -\\frac{5}{3} \\\\ \\frac{4}{3} \\\\ \\frac{7}{3} \\end{pmatrix}"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 139.3686385154724,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 295,
+  "dataset": "math500",
+  "question": "The solutions of the equation $z^4+4z^3i-6z^2-4zi-i=0$ are the vertices of a convex polygon in the complex plane.  The area of this polygon can be expressed in the form $p^{a/b},$ where $a,$ $b,$ $p$ are positive integers, $p$ is prime, and $a$ and $b$ are relatively prime.  Find $a + b + p.$",
+  "ground_truth": "11",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "The equation $z^4+4z^3i-6z^2-4zi-i=0$ can be factored as $(z^2+2zi+1)(z^2+2z-1)=0$.\n\nThe roots of $z^2+2zi+1=0$ are $z=-i\\pm\\sqrt{-i^2}=-i\\pm\\sqrt{1}=i\\mp1$.\n\nThe roots of $z^2+2z-1=0$ are $z=-1\\pm\\sqrt{2}$.\n\nThe solutions of the equation are $z=i-1$, $z=i+1$, $z=-1+\\sqrt{2}$, and $z=-1-\\sqrt{2}$.\n\nThe vertices of the convex polygon are $A=i-1$, $B=i+1$, $C=-1+\\sqrt{2}$, and $D=-1-\\sqrt{2}$.\n\nThe area of the polygon is $\\frac{1}{2}|(x_1y_2-x_2y_1)+(x_2y_3-x_3y_2)+(x_3y_4-x_4y_3)+(x_4y_1-x_1y_4)|$.\n\nSubstituting the coordinates of the vertices, we get:\n\n$\\frac{1}{2}|(1-1)+(1-(-1+\\sqrt{2}))(1-(-1-\\sqrt{2})))+((-1+\\sqrt{2})-(-1-\\sqrt{2}))(-1-(-1+\\sqrt{2}))|$\n\n$=\\frac{1}{2}|(0)+(2\\sqrt{2}+2)(2)|$\n\n$=\\frac{1}{2}|4\\sqrt{2}+4|$\n\n$=\\frac{1}{2}|4(\\sqrt{2}+1)|$\n\n$=2(\\sqrt{2}+1)$\n\n$=2\\sqrt{2}+2$\n\n$=(2\\sqrt{2})^2/2+2^2/2$\n\n$=8/2+4/2$\n\n$=4+2$\n\n$=6$\n\nThe answer is \\boxed{6}",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.623310327529907,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "11"
+  },
+  "error": null
+}

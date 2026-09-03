@@ -1,0 +1,26 @@
+{
+  "sample_id": 44,
+  "dataset": "math500",
+  "question": "Bill walks $\\frac{1}{2}$ mile south, then $\\frac{3}{4}$ mile east, and finally $\\frac{1}{2}$ mile south. How many miles is he, in a direct line, from his starting point?  Express your answer as a decimal to the nearest hundredth.",
+  "ground_truth": "1.25",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: Bill walks $\\frac{1}{2}$ mile south, then $\\frac{3}{4}$ mile east, and finally $\\frac{1}{2}$ mile south. How many miles is he, in a direct line, from his starting point?\n\nSolution: We can model Bill's movements as a right triangle, with southward distance as one leg, eastward distance as the other leg, and the direct line distance from the starting point as the hypotenuse.\nStep 1: Find the total distance Bill moved south. This is the sum of the two southward distances: $\\frac{1}{2} + \\frac{1}{2} = 1$ mile.\nStep 2: Find the distance Bill moved east: $\\frac{3}{4}$ mile.\nStep 3: Apply the Pythagorean theorem to find the length of the hypotenuse (c): $c^2 = a^2 + b^2$\n$c^2 = 1^2 + (\\frac{3}{4})^2$\n$c^2 = 1 + \\frac{9}{16}$\n$c^2 = \\frac{16}{16} + \\frac{9}{16}$\n$c^2 = \\frac{25}{16}$\n$c = \\sqrt{\\frac{25}{16}}$\n$c = \\frac{5}{4}$\n\nThe answer is \\boxed{1.25}",
+  "boxed_answers": [
+    "1.25",
+    "1.25"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.871890544891357,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1.25",
+    "predicted_normalized": "1.25",
+    "gt_normalized": "1.25"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2,
+  "dataset": "math500",
+  "question": "If $f(x) = \\frac{3x-2}{x-2}$, what is the value of $f(-2) +f(-1)+f(0)$? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the value of $f(-2) + f(-1) + f(0)$, we need to evaluate the function $f(x)$ at $x = -2$, $x = -1$, and $x = 0$, and then sum the results.\n\nFirst, let's evaluate $f(-2)$:\n$f(-2) = \\frac{3(-2)-2}{(-2)-2} = \\frac{-6-2}{-4} = \\frac{-8}{-4} = 2$\n\nNext, let's evaluate $f(-1)$:\n$f(-1) = \\frac{3(-1)-2}{(-1)-2} = \\frac{-3-2}{-3} = \\frac{-5}{-3} = \\frac{5}{3}$\n\nFinally, let's evaluate $f(0)$:\n$f(0) = \\frac{3(0)-2}{(0)-2} = \\frac{-2}{-2} = 1$\n\nNow, we sum the results:\n$f(-2) + f(-1) + f(0) = 2 + \\frac{5}{3} + 1 = 3 + \\frac{5}{3} = \\frac{9}{3} + \\frac{5}{3} = \\frac{14}{3}$\n\nThe answer is $\\boxed{\\frac{14}{3}}$.",
+  "boxed_answers": [
+    "\\frac{14}{3}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.299389839172363,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{14}{3}",
+    "predicted_normalized": "\\frac{14}{3}",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

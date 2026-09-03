@@ -1,0 +1,29 @@
+{
+  "sample_id": 243,
+  "dataset": "math500",
+  "question": "A triangle has sides measuring 1 unit and 3 units. The length of the third side is an integer value of units. What is the length of the third side, in units?",
+  "ground_truth": "3",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "---Question: A triangle has sides measuring 1 unit and 3 units. The length of the third side is an integer value of units. What is the length of the third side, in units?\n\nSolution: This is a triangle inequality problem. For a triangle to be valid, the sum of the lengths of any two sides must be greater than the length of the third side. So, we can write the following inequalities:\na + b > c\na + c > b\nb + c > a\nStep 1: a + b > c => 1 + 3 > c => 4 > c\nStep 2: a + c > b => 1 + c > 3 => c > 2\nStep 3: b + c > a => 3 + c > 1 => c > -2\nSince c must be a positive integer, the valid range is 3 <= c < 4. The only integer value that satisfies this inequality is c = 3.\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "---",
+    "3",
+    "3",
+    "3 or 4"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 42.646721601486206,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 276,
+  "dataset": "gsm8k",
+  "question": "Carly had 80 cards, 2/5 of the cards had the letter A on them, 1/2 of the remaining had the letter B, 5/8 of the rest had the letter C on them, and the others had the letter D. How many of the cards had the letter D on them?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\nTotal number of cards: 80\n\n1. Number of cards with the letter A:\n   \\(\\frac{2}{5}\\) of 80:\n   \\[\n   \\frac{2}{5} \\times 80 = \\frac{160}{5} = 32\n   \\]\n   So, there are 32 cards with the letter A.\n\n2. Remaining cards after removing those with A:\n   \\[\n   80 - 32 = 48\n   \\]\n\n3. Number of cards with the letter B:\n   \\(\\frac{1}{2}\\) of the remaining 48:\n   \\[\n   \\frac{1}{2} \\times 48 = 24\n   \\]\n   So, there are 24 cards with the letter B.\n\n4. Remaining cards after removing those with B:\n   \\[\n   48 - 24 = 24\n   \\]\n\n5. Number of cards with the letter C:\n   \\(\\frac{5}{8}\\) of the remaining 24:\n   \\[\n   \\frac{5}{8} \\times 24 = \\frac{120}{8} = 15\n   \\]\n   So, there are 15 cards with the letter C.\n\n6. Remaining cards after removing those with C (these will have the letter D):\n   \\[\n   24 - 15 = 9\n   \\]\n\nTherefore, the number of cards that have the letter D on them is \\(\\boxed{9}\\).",
+  "boxed_answers": [
+    "9",
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.682128190994263,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

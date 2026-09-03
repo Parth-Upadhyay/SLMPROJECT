@@ -1,0 +1,20 @@
+{
+  "sample_id": 241,
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of \\( y = \\frac{1}{2}x^2 - 9 \\), we need to minimize the distance function \\( D \\) from the origin \\((0, 0)\\) to a point \\((x, y)\\) on the curve. \n\nThe distance formula is given by:\n\\[\nD = \\sqrt{x^2 + y^2}\n\\]\n\nSince \\( y = \\frac{1}{2}x^2 - 9 \\), substituting \\( y \\) in the distance formula gives us:\n\\[\nD = \\sqrt{x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2}\n\\]\n\nTo minimize \\( D \\), we minimize \\( D^2 \\):\n\\[\nD^2 = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2\n\\]\n\nLet:\n\\[\nf(x) = x^2 + \\left(\\frac{1}{2}x^2 - 9\\right)^2\n\\]\n\nFirst, expand and simplify \\( f(x) \\):\n\\[\nf(x) = x^2 + \\left( \\frac{1}{4}x^4 - 9x^2 + 81 \\right)\n\\]\n\\[\nf(x) = x^2 + \\frac{1}{4}x^4 - 9x^2 + 81\n\\]\n\\[\nf(x) = \\frac{1}{4}x^4 - 8x^2 + 81\n\\]\n\nNow, to find the minimum value of \\( f(x) \\), we take its derivative and set it to zero:\n\\[\nf'(x) = \\frac{d}{dx} \\left( \\frac{1}{4}x^4 - 8x^2 + 81 \\right)\n\\]\n\\[\nf'(x) = x^3 - 16x\n\\]\n\nSetting \\( f'(x) = 0 \\):\n\\[\nx^3 - 16x = 0\n\\]\n\\[\nx(x^2 - 16) = 0\n\\]\n\\[\nx(x - 4)(x + 4) = 0\n\\]\n\nThus, the critical points are \\( x = 0 \\), \\( x = 4 \\), and \\( x = -4 \\). \n\nWe need to check which of these points gives the minimum value of \\( f(x) \\):\n\nFor \\( x = 0 \\):\n\\[\nf(0) = \\frac{1}{4}(0)^4 - 8(0)^2 + 81 = 81\n\\]\n\nFor \\( x = 4 \\):\n\\[\nf(4) = \\frac{1}{4}(4)^4 - 8(4)^2 + 81 = \\frac{1}{4}(256) - 8(16) + 81\n\\]\n\\[\nf(4) = 64 - 128 + 81 = 17\n\\]\n\nFor \\( x = -4 \\):\n\\[\nf(-4) = \\frac{1}{4}(-4)^4 - 8(-4)^2 + 81 = \\frac{1}{4}(256) - 8(16) + 81\n\\]\n\\[\nf(-4) = 64 - 128 + 81 = 17\n\\]\n\nThe minimum value of \\( f(x) \\) occurs at \\( x = 4 \\) and \\( x = -4 \\), and the minimum value is 17.\n\nThus, the smallest distance squared is:\n\\[\na^2 = 17\n\\]\n\nThe final answer is:\n\\[\n\\boxed{17}\n\\]",
+  "ground_truth": "17",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "17",
+    "17"
+  ],
+  "latency_seconds": 82.53676128387451
+}

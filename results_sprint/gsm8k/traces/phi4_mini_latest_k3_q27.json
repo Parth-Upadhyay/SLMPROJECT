@@ -1,0 +1,25 @@
+{
+  "sample_id": 27,
+  "dataset": "gsm8k",
+  "question": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice cream with 15 servings of ice cream per carton at a cost of $4.00 per carton.  After 60 days, how much will she spend on ice cream?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how much Cynthia will spend on ice cream after 60 days, we need to follow these steps:\n\n1. Calculate the total number of servings Cynthia consumes in 60 days.\n2. Determine how many cartons of ice cream Cynthia needs to buy.\n3. Calculate the total cost based on the price of the cartons.\n\nStep 1: Calculate total servings consumed.\nCynthia eats 1 serving of ice cream per night. Over 60 days, she consumes:\n\\[ 1 \\text{ serving/night} \\times 60 \\text{ nights} = 60 \\text{ servings} \\]\n\nStep 2: Determine the number of cartons needed.\nEach carton contains 15 servings. To find out how many cartons Cynthia needs to buy, we divide the total servings by the number of servings per carton:\n\\[ 60 \\text{ servings} \\div 15 \\text{ servings/carton} = 4 \\text{ cartons} \\]\n\nStep 3: Calculate the total cost.\nEach carton costs $4.00. Therefore, the total cost for 4 cartons is:\n\\[ 4 \\text{ cartons} \\times \\$4.00 \\text{ per carton} = \\$16.00 \\]\n\nThe answer is \\boxed{16}. Cynthia will spend $16.00 on ice cream after 60 days.",
+  "boxed_answers": [
+    "16",
+    "16.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.465336322784424,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

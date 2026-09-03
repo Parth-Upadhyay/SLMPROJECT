@@ -1,0 +1,28 @@
+{
+  "sample_id": 8,
+  "dataset": "gsm8k",
+  "question": "John drives for 3 hours at a speed of 60 mph and then turns around because he realizes he forgot something very important at home.  He tries to get home in 4 hours but spends the first 2 hours in standstill traffic.  He spends the next half-hour driving at a speed of 30mph, before being able to drive the remaining time of the 4 hours going at 80 mph.  How far is he from home at the end of those 4 hours?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "Let's solve this step by step:\n\n1. John drives for 3 hours at a speed of 60 mph.\n   Distance traveled = Speed \u00d7 Time\n   Distance1 = 60 mph \u00d7 3 hours = 180 miles\n\n2. He turns around and drives home but spends the first 2 hours in standstill traffic.\n   Distance traveled = Speed \u00d7 Time\n   Distance2 = 0 mph \u00d7 2 hours = 0 miles\n\n3. He drives for the next half-hour at a speed of 30 mph.\n   Distance traveled = Speed \u00d7 Time\n   Distance3 = 30 mph \u00d7 0.5 hours = 15 miles\n\n4. He drives for the remaining time (4 hours - 2 hours - 0.5 hours = 1.5 hours) at a speed of 80 mph.\n   Distance traveled = Speed \u00d7 Time\n   Distance4 = 80 mph \u00d7 1.5 hours = 120 miles\n\nNow, let's calculate the total distance he traveled on his way home:\nTotal distance home = Distance2 + Distance3 + Distance4\nTotal distance home = 0 miles + 15 miles + 120 miles = 135 miles\n\nSince he was 180 miles away from home after the first 3 hours of driving away, and he traveled 135 miles back towards home, the remaining distance to home is:\nRemaining distance = Distance1 - Total distance home\nRemaining distance = 180 miles - 135 miles = 45 miles\n\nSo, John is \\boxed{45} miles from home at the end of those 4 hours.\nWait, let me double check this.Sure, let's re-evaluate this step by step to ensure accuracy.\n\n1. John drives for 3 hours at a speed of 60 mph.\n   \\[\n   \\text{Distance1} = 60 \\text{ mph} \\times 3 \\text{ hours} = 180 \\text{ miles}\n   \\]\n\n2. He turns around but spends the first 2 hours in standstill traffic.\n   \\[\n   \\text{Distance2} = 0 \\text{ mph} \\times 2 \\text{ hours} = 0 \\text{ miles}\n   \\]\n\n3. He drives for the next half-hour at a speed of 30 mph.\n   \\[\n   \\text{Distance3} = 30 \\text{ mph} \\times 0.5 \\text{ hours} = 15 \\text{ miles}\n   \\]\n\n4. He drives for the remaining time (4 hours - 2 hours - 0.5 hours = 1.5 hours) at a speed of 80 mph.\n   \\[\n   \\text{Distance4} = 80 \\text{ mph} \\times 1.5 \\text{ hours} = 120 \\text{ miles}\n   \\]\n\nNow, let's calculate the total distance he traveled on his way home:\n\\[\n\\text{Total distance home} = \\text{Distance2} + \\text{Distance3} + \\text{Distance4} = 0 \\text{ miles} + 15 \\text{ miles} + 120 \\text{ miles} = 135 \\text{ miles}\n\\]\n\nSince he was 180 miles away from home after the first 3 hours of driving away, and he traveled 135 miles back towards home, the remaining distance to home is:\n\\[\n\\text{Remaining distance} = \\text{Distance1} - \\text{Total distance home} = 180 \\text{ miles} - 135 \\text{ miles} = 45 \\text{ miles}\n\\]\n\nSo, John is \\boxed{45} miles from home at the end of those 4 hours. Your initial calculation was correct.",
+  "boxed_answers": [
+    "45",
+    "315",
+    "-75",
+    "45",
+    "135"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 143.8797767162323,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 101,
+  "question": "The equation\n\\[x^{10}+(13x-1)^{10}=0\\,\\]has 10 complex roots $r_1,$ $\\overline{r}_1,$ $r_2,$ $\\overline{r}_2,$ $r_3,$ $\\overline{r}_3,$ $r_4,$ $\\overline{r}_4,$ $r_5,$ $\\overline{r}_5,$ where the bar denotes complex conjugation. Find the value of\n\\[\\frac 1{r_1\\overline{r}_1}+\\frac 1{r_2\\overline{r}_2}+\\frac 1{r_3\\overline{r}_3}+\\frac 1{r_4\\overline{r}_4}+\\frac 1{r_5\\overline{r}_5}.\\]",
+  "predicted_answer": "To solve the problem, we start by analyzing the given equation:\n\n\\[x^{10} + (13x - 1)^{10} = 0.\\]\n\nLet's denote \\(y = 13x - 1\\). Then the equation can be rewritten as:\n\n\\[x^{10} + y^{10} = 0.\\]\n\nSubstituting back \\(y = 13x - 1\\), we obtain:\n\n\\[x^{10} + (13x - 1)^{10} = 0.\\]\n\nThe roots of this equation are complex numbers which come in conjugate pairs because the coefficients of the polynomial are real. Let's denote these roots as \\(r_1, \\overline{r}_1, r_2, \\overline{r}_2, r_3, \\overline{r}_3, r_4, \\overline{r}_4, r_5, \\overline{r}_5\\).\n\nWe are required to find the value of:\n\n\\[\n\\frac{1}{r_1 \\overline{r}_1} + \\frac{1}{r_2 \\overline{r}_2} + \\frac{1}{r_3 \\overline{r}_3} + \\frac{1}{r_4 \\overline{r}_4} + \\frac{1}{r_5 \\overline{r}_5}.\n\\]\n\nSince \\(r_i\\) and \\(\\overline{r}_i\\) are complex conjugates, we have:\n\n\\[r_i \\overline{r}_i = |r_i|^2,\\]\n\nwhere \\(|r_i|\\) is the magnitude (or modulus) of the complex number \\(r_i\\).\n\nThus, the expression becomes:\n\n\\[\n\\frac{1}{|r_1|^2} + \\frac{1}{|r_2|^2} + \\frac{1}{|r_3|^2} + \\frac{1}{|r_4|^2} + \\frac{1}{|r_5|^2}.\n\\]\n\nSince the roots are equally distributed in pairs and symmetrically placed around the unit circle (due to the polynomial's properties), we know that each \\(|r_i|\\) is the same for each root because they are equidistant from the origin on the complex plane.\n\nLet \\(r\\) be the magnitude of each root. Therefore:\n\n\\[\n|r_1| = |r_2| = |r_3| = |r_4| = |r_5| = r.\n\\]\n\nHence, the expression simplifies to:\n\n\\[\n\\frac{1}{r^2} + \\frac{1}{r^2} + \\frac{1}{r^2} + \\frac{1}{r^2} + \\frac{1}{r^2} = 5 \\cdot \\frac{1}{r^2} = \\frac{5}{r^2}.\n\\]\n\nTo find the exact value of \\(r\\), note that the equation \\(x^{10} + (13x - 1)^{10} = 0\\) implies \\(r\\) must be a tenth root of unity. This is because the roots lie on the unit circle in the complex plane.\n\nTherefore, we conclude that:\n\n\\[\nr = 1.\n\\]\n\nThus, substituting \\(r = 1\\) into the expression:\n\n\\[\n\\frac{5}{r^2} = \\frac{5}{1^2} = 5.\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{5}.\n\\]",
+  "ground_truth": "850",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "latency_seconds": 84.78566241264343
+}

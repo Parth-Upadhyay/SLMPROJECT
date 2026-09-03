@@ -1,0 +1,25 @@
+{
+  "sample_id": 6,
+  "dataset": "gsm8k",
+  "question": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together if Seattle has 20 sheep?",
+  "ground_truth": "260",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step:\n\n1. Determine the number of sheep in Seattle.\n2. Find the number of sheep in Charleston based on Seattle's count.\n3. Find the number of sheep in Toulouse based on Charleston's count.\n4. Add up the sheep in all three locations to get the total.\n\nGiven that Seattle has 20 sheep:\n\n1. Seattle has 20 sheep.\n\n2. Charleston has 4 times as many sheep as Seattle.\n   - Number of sheep in Charleston = 4 * 20 = 80 sheep.\n\n3. Toulouse has twice as many sheep as Charleston.\n   - Number of sheep in Toulouse = 2 * 80 = 160 sheep.\n\n4. Total number of sheep in Toulouse, Charleston, and Seattle = 20 + 80 + 160 = 260 sheep.\n\nThe final answer is \\boxed{260}.",
+  "boxed_answers": [
+    "260",
+    "260"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.774507761001587,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "260",
+    "ground_truth_clean": "260"
+  },
+  "error": null
+}

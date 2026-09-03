@@ -1,0 +1,24 @@
+{
+  "sample_id": 430,
+  "dataset": "gsm8k",
+  "question": "Charlotte went into the kitchen supply store knowing she wanted a set of pot and pans for $120.00, a set of mixing bowls for $20.00 and 5 separate utensils at $5.00 each.  At check out, the clerk told her everything was 20% off.  How much was her order?",
+  "ground_truth": "132",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down Charlotte's total order before the discount and then apply the discount.\n\n1. Calculate the total cost of the pot and pans:\n   Pot and pans = $120.00\n\n2. Calculate the total cost of the mixing bowls:\n   Mixing bowls = $20.00\n\n3. Calculate the total cost of the 5 separate utensils:\n   Cost per utensil = $5.00\n   Total cost for utensils = 5 * $5.00 = $25.00\n\n4. Add up all the costs to get the total before the discount:\n   Total before discount = $120.00 + $20.00 + $25.00 = $165.00\n\n5. Calculate the discount amount:\n   Discount = 20% of $165.00\n   Discount = 0.20 * $165.00 = $33.00\n\n6. Subtract the discount from the total before discount to get the final amount:\n   Total after discount = $165.00 - $33.00 = $132.00\n\nThe final amount Charlotte needs to pay is \\boxed{132.00}.",
+  "boxed_answers": [
+    "132.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.645450830459595,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "132.00",
+    "ground_truth_clean": "132"
+  },
+  "error": null
+}

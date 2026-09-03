@@ -1,0 +1,25 @@
+{
+  "sample_id": 400,
+  "dataset": "math500",
+  "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+  "ground_truth": "\\frac{14}{3}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we can use the Pythagorean theorem. Let's call the radius of the smaller semicircle x.\n\nStep 1: The radius of the larger circle is 14 inches, so the distance from Q to the point where the two semicircles meet is 14 inches.\n\nStep 2: The distance from Q to the point where the two semicircles meet is equal to the sum of the radius of the smaller semicircle and the radius of the larger circle. This is because the two semicircles are tangent to each other.\n\nStep 3: Using the Pythagorean theorem, we can set up the equation:\n\nx^2 + (14 - x)^2 = 14^2\n\nStep 4: Expanding the equation, we get:\n\nx^2 + 196 - 28x + x^2 = 196\n\nStep 5: Combining like terms, we get:\n\n2x^2 - 28x = 0\n\nStep 6: Factoring out x, we get:\n\nx(2x - 28) = 0\n\nStep 7: Solving for x, we get:\n\nx = 0 or x = 14\n\nSince x is the radius of the smaller semicircle, it cannot be 0. Therefore, the radius of the smaller semicircle is:\n\nx = 14/2 = \\boxed{7}",
+  "boxed_answers": [
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.403225183486938,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "\\frac{14}{3}"
+  },
+  "error": null
+}

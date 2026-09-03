@@ -1,0 +1,25 @@
+{
+  "sample_id": 212,
+  "dataset": "gsm8k",
+  "question": "Gary likes to walk around the edge of the local park, which is a rectangle that measures 1.5 miles by 6 miles. If he walks at 3 miles/hour, how many hours does he spend walking?",
+  "ground_truth": "5",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many hours Gary spends walking around the park, we first need to find the perimeter of the rectangle and then divide it by his walking speed.\n\nStep 1: Calculate the perimeter of the rectangle.\nThe formula for the perimeter of a rectangle is \\( P = 2 \\times (length + width) \\).\nGiven that the length is 1.5 miles and the width is 6 miles, we have:\n\\[ P = 2 \\times (1.5 + 6) = 2 \\times 7.5 = 15 \\text{ miles} \\]\n\nStep 2: Divide the perimeter by Gary's walking speed to find the time spent walking.\nGary walks at a speed of 3 miles per hour.\nTime = \\(\\frac{\\text{distance}}{\\text{speed}} = \\frac{15 \\text{ miles}}{3 \\text{ miles/hour}} = 5 \\text{ hours}\\)\n\nThe answer is \\(\\boxed{5}\\) hours.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.69820785522461,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "5",
+    "ground_truth_clean": "5"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 18,
+  "dataset": "math500",
+  "question": "$\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. What is the number of degrees represented by $x$?\n\n[asy]\ndraw((0,0)--(10,0));\ndraw((0,3)--(10,3));\ndraw((2,3)--(8,0));\ndraw((2,3)--(4,0));\nlabel(\"$A$\",(2,3),N);\nlabel(\"$B$\",(4,0),S);\nlabel(\"$C$\",(8,0),S);\nlabel(\"$124^{\\circ}$\",(2,3),SW);\nlabel(\"$x^{\\circ}$\",(4.5,3),S);\n[/asy]",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given that $\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. Since $\\overline{BC}$ is parallel to the segment through $A$, we know that corresponding angles are congruent. This means that $\\angle CBA \\cong \\angle BAC$, so we have:\n$$\\angle BAC + \\angle ACB = 180^{\\circ}$$\nSince we are given that $AB = BC$, we know that $\\triangle ABC$ is isosceles. Therefore, $\\angle ACB = \\angle ABC$, so we have:\n$$2\\angle ABC + \\angle BAC = 180^{\\circ}$$\nNow, substitute $\\angle BAC = 124^{\\circ}$ into the equation:\n$$2\\angle ABC + 124^{\\circ} = 180^{\\circ}$$\nSubtract $124^{\\circ}$ from both sides:\n$$2\\angle ABC = 56^{\\circ}$$\nDivide both sides by 2:\n$$\\angle ABC = 28^{\\circ}$$\n\nThe answer is \\boxed{28}.",
+  "boxed_answers": [
+    "124",
+    "28",
+    "28"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 27.65411353111267,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

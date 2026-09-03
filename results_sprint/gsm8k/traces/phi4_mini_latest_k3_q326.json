@@ -1,0 +1,25 @@
+{
+  "sample_id": 326,
+  "dataset": "gsm8k",
+  "question": "Some people got on a bus at the terminal. At the first bus stop, 5 more people got in. Then at the second bus stop, 7 people got down and 8 more got in. If there were a total of 20 people heading to the third stop, how many people got on the bus at the terminal?",
+  "ground_truth": "14",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the number of people who got on the bus at the terminal as \\( x \\).\n\nAccording to the information provided:\n\n1. At the first bus stop, 5 more people got on the bus. So, the total number of people now is \\( x + 5 \\).\n2. At the second bus stop, 7 people got off and 8 people got on. So, the total number of people now becomes \\( (x + 5) - 7 + 8 = x + 6 \\).\n\nWe are given that there were 20 people heading to the third stop. So, we can set up the equation:\n\\[ x + 6 = 20 \\]\n\nTo find \\( x \\), we need to solve for \\( x \\):\n\nStep 1: Subtract 6 from both sides:\n\\[ x + 6 - 6 = 20 - 6 \\]\n\\[ x = 14 \\]\n\nThe number of people who got on the bus at the terminal is \\( \\boxed{14} \\).",
+  "boxed_answers": [
+    "14",
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.945963621139526,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "14",
+    "ground_truth_clean": "14"
+  },
+  "error": null
+}

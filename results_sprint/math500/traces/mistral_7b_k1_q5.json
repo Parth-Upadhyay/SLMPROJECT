@@ -1,0 +1,25 @@
+{
+  "sample_id": 5,
+  "dataset": "math500",
+  "question": "A regular hexagon can be divided into six equilateral triangles. If the perimeter of one of the triangles is 21 inches, what is the perimeter, in inches, of the regular hexagon?",
+  "ground_truth": "42",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " Solution:\n\nStep 1: First, let's find the side length of one equilateral triangle (let's call it s). Since the perimeter of one triangle is 21 inches, we have:\n\ns * 3 = 21\n\nStep 2: Solving for s, we get:\n\ns = 21 / 3 = 7 inches\n\nStep 3: Now that we know the side length of one equilateral triangle, we can find the perimeter of the regular hexagon. Since a regular hexagon has six equal sides, the perimeter is:\n\nPerimeter = 6 * s = 6 * 7 = \\boxed{42 inches}",
+  "boxed_answers": [
+    "42 inches"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.945101499557495,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "42 inches",
+    "predicted_normalized": "42 inches",
+    "gt_normalized": "42"
+  },
+  "error": null
+}

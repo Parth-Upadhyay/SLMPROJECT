@@ -1,0 +1,25 @@
+{
+  "sample_id": 261,
+  "dataset": "math500",
+  "question": "A triangle $\\triangle ABC$ with $\\angle A = 14^\\circ$ is inscribed in a circle where $AB$ is a diameter. How many degrees are in $\\angle B$?",
+  "ground_truth": "76^\\circ",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We know that $\\angle A = 14^\\circ$ and that $\\angle C = 180^\\circ - 14^\\circ - \\angle B$. Since $\\triangle ABC$ is inscribed in a circle where $AB$ is a diameter, we know that $\\angle C = 90^\\circ$.\n\nStep 1: Write an equation for $\\angle C$: $\\angle C = 180^\\circ - 14^\\circ - \\angle B$\nStep 2: Substitute $\\angle C = 90^\\circ$ into the equation: $90^\\circ = 180^\\circ - 14^\\circ - \\angle B$\nStep 3: Solve for $\\angle B$: $\\angle B = 180^\\circ - 90^\\circ - 14^\\circ = 76^\\circ$\n\nThe answer is \\boxed{76}",
+  "boxed_answers": [
+    "76"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.0699567794799805,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "76",
+    "predicted_normalized": "76",
+    "gt_normalized": "76"
+  },
+  "error": null
+}

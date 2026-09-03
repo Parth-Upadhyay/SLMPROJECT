@@ -1,0 +1,25 @@
+{
+  "sample_id": 258,
+  "dataset": "math500",
+  "question": "I have a bag with yellow and blue marbles in it. At the moment, the ratio of blue marbles to yellow marbles is 4:3. If I add 5 blue marbles and remove 3 yellow marbles, the ratio will be 7:3. How many blue marbles were in the bag before I added more?",
+  "ground_truth": "16",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the concept of ratios and proportions.\n\nStep 1: Set up the initial ratio of blue to yellow marbles:\nBlue/Yellow = 4/3\n\nStep 2: Set up the final ratio of blue to yellow marbles after adding 5 blue marbles and removing 3 yellow marbles:\n(Blue + 5)/(Yellow - 3) = 7/3\n\nStep 3: Since the initial ratio of blue to yellow marbles is 4:3, we can represent the number of blue marbles as 4x and the number of yellow marbles as 3x, where x is a positive integer.\n\nStep 4: Substitute the expressions for blue and yellow marbles into the final ratio equation:\n(4x + 5)/(3x - 3) = 7/3\n\nStep 5: Cross-multiply to solve for x:\n3(4x + 5) = 7(3x - 3)\n\nStep 6: Distribute and simplify:\n12x + 15 = 21x - 21\n\nStep 7: Rearrange the equation to isolate x:\n15 + 21 = 21x - 12x\n36 = 9x\n\nStep 8: Solve for x:\nx = 36/9 = 4\n\nStep 9: Calculate the initial number of blue marbles:\n4x = 4 * 4 = 16\n\nThe answer is \\boxed{16} blue marbles were in the bag before adding more.",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.922884464263916,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

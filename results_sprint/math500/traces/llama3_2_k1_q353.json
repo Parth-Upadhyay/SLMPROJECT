@@ -1,0 +1,25 @@
+{
+  "sample_id": 353,
+  "dataset": "math500",
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "ground_truth": "480",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to count the number of ways to stack the books such that the two math books are never next to each other.\n\nStep 1: First, let's count the total number of ways to stack the 6 books without any restrictions. This is a permutation problem, since the order of the books matters.\n\nStep 2: There are 6! = 720 ways to stack the books.\n\nStep 3: Now, let's count the number of ways to stack the books such that the two math books are next to each other. We can treat the two math books as a single unit, so we have 5 \"books\" to arrange.\n\nStep 4: There are 5! = 120 ways to arrange the 5 \"books\".\n\nStep 5: However, within the unit of two math books, there are 2 ways to arrange them (either math book can be on the left). So, we need to multiply the number of ways to arrange the 5 \"books\" by 2.\n\nStep 6: Therefore, there are 120 * 2 = 240 ways to stack the books such that the two math books are next to each other.\n\nStep 7: To find the number of ways to stack the books such that the two math books are never next to each other, we subtract the number of ways they are next to each other from the total number of ways.\n\nStep 8: Therefore, there are 720 - 240 = 480 ways to stack the books such that the two math books are never next to each other.\n\nThe answer is \\boxed{480}.",
+  "boxed_answers": [
+    "480"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.408245086669922,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "480",
+    "predicted_normalized": "480",
+    "gt_normalized": "480"
+  },
+  "error": null
+}

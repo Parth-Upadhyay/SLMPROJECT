@@ -1,0 +1,29 @@
+{
+  "sample_id": 267,
+  "dataset": "math500",
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "ground_truth": "180^\\circ",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1:  First, let's examine the given diagram and problem. We are dealing with a circle $J$ and a secant line passing through $H$ and $J$. The points of tangency are $O$ and $N$.\n\nStep 2:  The problem asks us to find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. To approach this, we need to understand the properties of angles and tangents in a circle.\n\nStep 3:  We know that the tangent to a circle is perpendicular to the radius drawn to the point of tangency. This means that $\\angle JNH$ is a right angle, as $HN$ is the radius of the circle.\n\nStep 4:  Additionally, the angles formed by the secant line and the chord are related to the angles at the circumference of the circle. In this case, $\\angle JNH$ is an inscribed angle that cuts off the same arc as the angle formed by the secant line.\n\nStep 5:  We need to use the Inscribed Angle Theorem, which states that the measure of the inscribed angle is half the measure of the intercepted arc. Since the arcs $\\widehat{NH}$ and $\\widehat{NJ}$ both measure $120^\\circ$, then the measures of $\\angle J$ and $\\angle H$ are equal to half of that, which is $60^\\circ$.\n\nStep 6:  Therefore, the sum of the measures of $\\angle J$ and $\\angle H$ is $60^\\circ+60^\\circ = \\boxed{120}.$\n\nThe final answer is: $\\boxed{120}$\nWait, let me double check this.Step 1:  First, let's examine the given diagram and problem. We are dealing with a circle $J$ and a secant line passing through $H$ and $J$. The points of tangency are $O$ and $N$.\n\nStep 2:  The problem asks us to find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. To approach this, we need to understand the properties of angles and tangents in a circle.\n\nStep 3:  We know that the tangent to a circle is perpendicular to the radius drawn to the point of tangency. This means that $\\angle JNH$ is a right angle, as $HN$ is the radius of the circle.\n\nStep 4:  Additionally, the angles formed by the secant line and the chord are related to the angles at the circumference of the circle. In this case, $\\angle JNH$ is an inscribed angle that cuts off the same arc as the angle formed by the secant line.\n\nStep 5:  We need to use the Inscribed Angle Theorem, which states that the measure of the inscribed angle is half the measure of the intercepted arc. Since the arcs $\\widehat{NH}$ and $\\widehat{NJ}$ both measure $120^\\circ$, then the measures of $\\angle J$ and $\\angle H$ are equal to half of that, which is $60^\\circ$.\n\nStep 6:  Therefore, the sum of the measures of $\\angle J$ and $\\angle H$ is $60^\\circ+60^\\circ = \\boxed{120}.$\n\nThe final answer is: $\\boxed{120}$",
+  "boxed_answers": [
+    "120",
+    "180^{\\circ}",
+    "0",
+    "270",
+    "90"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 72.16475534439087,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "180"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 267,
+  "dataset": "math500",
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "ground_truth": "180^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand some properties of circles and tangents.\n\n1. A tangent to a circle is perpendicular to the radius at the point of tangency.\n2. The sum of angles in a straight line is 180 degrees.\n\nIn the given circle, $HO$ and $HN$ are tangents, so they are perpendicular to the radii $JO$ and $JN$ at points $O$ and $N$, respectively.\n\nNow, we have a straight line $HJ$, and we know that the sum of angles in a straight line is 180 degrees.\n\nSo, $m\\angle J + m\\angle H = 180$ degrees.\n\nThe answer is \\boxed{180}.\n\nNote: The angles $m\\angle J$ and $m\\angle H$ are not given in degrees, but their sum is. The sum of these angles is always 180 degrees, regardless of the specific values of $m\\angle J$ and $m\\angle H$.",
+  "boxed_answers": [
+    "180"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.811559915542603,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "180",
+    "predicted_normalized": "180",
+    "gt_normalized": "180"
+  },
+  "error": null
+}

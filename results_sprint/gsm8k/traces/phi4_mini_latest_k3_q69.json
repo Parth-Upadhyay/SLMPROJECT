@@ -1,0 +1,25 @@
+{
+  "sample_id": 69,
+  "dataset": "gsm8k",
+  "question": "Bailey starts with a certain amount of money. Then she receives a weekly allowance of $5 for 8 weeks. At the end of the 8 weeks, if she has a total of $100, how much money did Bailey start with?",
+  "ground_truth": "60",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's denote the amount of money Bailey initially has as \\( x \\). Each week she receives $5 for 8 weeks. We can set up an equation to find \\( x \\).\n\nFirst, we calculate the total amount Bailey receives from her weekly allowance over 8 weeks:\n\\[ 5 \\text{ dollars/week} \\times 8 \\text{ weeks} = 40 \\text{ dollars} \\]\n\nAccording to the problem, after receiving this allowance, Bailey has a total of $100. So, we can write the equation as follows:\n\\[ x + 40 = 100 \\]\n\nTo find the initial amount \\( x \\), we solve the equation for \\( x \\):\n\\[ x + 40 - 40 = 100 - 40 \\]\n\\[ x = 60 \\]\n\nTherefore, Bailey initially had \\( \\boxed{60} \\) dollars.",
+  "boxed_answers": [
+    "60",
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.271692037582397,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "60",
+    "ground_truth_clean": "60"
+  },
+  "error": null
+}

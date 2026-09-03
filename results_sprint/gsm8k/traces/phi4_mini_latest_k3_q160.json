@@ -1,0 +1,25 @@
+{
+  "sample_id": 160,
+  "dataset": "gsm8k",
+  "question": "A tank of water has a depth of 17 feet on Monday. On Tuesday, the tank had 7 feet more water. On Wednesday, the depth of the water is two thirds of what it was on Tuesday. What is the tank\u2019s water depth on Wednesday?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step:\n\n1. **Determine the depth of water on Tuesday:**\n   - On Monday, the depth of water in the tank is 17 feet.\n   - On Tuesday, the tank had 7 feet more water than on Monday.\n   - Depth on Tuesday = Depth on Monday + 7 feet\n   - Depth on Tuesday = 17 feet + 7 feet = 24 feet\n\n2. **Calculate the depth of water on Wednesday:**\n   - On Wednesday, the depth of the water is two thirds of what it was on Tuesday.\n   - Depth on Wednesday = (2/3) * Depth on Tuesday\n   - Depth on Wednesday = (2/3) * 24 feet = 16 feet\n\nSo the tank\u2019s water depth on Wednesday is \\boxed{16} feet.",
+  "boxed_answers": [
+    "16",
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 18.547813653945923,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

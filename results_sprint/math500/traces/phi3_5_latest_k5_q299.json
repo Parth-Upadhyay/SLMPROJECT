@@ -1,0 +1,29 @@
+{
+  "sample_id": 299,
+  "dataset": "math500",
+  "question": "Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?",
+  "ground_truth": "63",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We need to find integer coordinates that fall strictly inside the given rectangle.\n\nThe rectangle has the following ranges for its coordinates:\n- x-coordinate ranges from -5 to 5 (excluding the edges)\n- y-coordinate ranges from -4 to 4 (excluding the edges)\n\nLet's start with the x-coordinates. Since we are looking for integer coordinates strictly inside the rectangle, the x-coordinates can be -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, and 4. That's a total of 11 possible values for the x-coordinate.\n\nNow, let's consider the y-coordinates. Similarly, the y-coordinates can be -5, -4, -3, -2, -1, 0, 1, 2, and 3. That's a total of 9 possible values for the y-coordinate.\n\nTo get the total number of integer coordinates strictly inside the rectangle, we multiply the number of possible x-coordinates by the number of possible y-coordinates:\n\n11 (possible x-coordinates) * 9 (possible y-coordinates) = 99\n\nThe answer is \\boxed{99}.\n\nNote: These are all the integer coordinates strictly inside the rectangle. We are excluding the edges and the vertices of the rectangle. \n\nThe answer is: 99.",
+  "boxed_answers": [
+    "99",
+    "12",
+    "99",
+    "99",
+    "63"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 93.18903112411499,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "99",
+    "predicted_normalized": "99",
+    "gt_normalized": "63"
+  },
+  "error": null
+}

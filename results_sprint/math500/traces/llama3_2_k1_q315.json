@@ -1,0 +1,25 @@
+{
+  "sample_id": 315,
+  "dataset": "math500",
+  "question": "Positive integers $a$, $b$, and $2009$, with $a<b<2009$, form a geometric sequence with an integer ratio. What is $a$?",
+  "ground_truth": "41",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: We know that the numbers $a$, $b$, and $2009$ form a geometric sequence with an integer ratio. This means that $b = ar$ and $2009 = ar^2$, where $r$ is the common ratio.\n\nStep 2: Since $a$ and $b$ are positive integers, we can write $b = ar = a \\cdot r$. We also know that $a < b < 2009$.\n\nStep 3: We can rewrite the equation $2009 = ar^2$ as $a = \\frac{2009}{r^2}$.\n\nStep 4: Since $a$ is an integer, $r^2$ must be a factor of $2009$. We can find the factors of $2009$ by prime factorization: $2009 = 41 \\cdot 49$.\n\nStep 5: Since $r^2$ is a factor of $2009$, we can try the possible values of $r^2$: $1$, $41$, $49$, and $2009$. We can eliminate $1$ and $2009$ since $r^2$ cannot be $1$ or $2009$.\n\nStep 6: We can try $r^2 = 41$ and $r^2 = 49$. If $r^2 = 41$, then $r = \\pm \\sqrt{41}$. However, $r$ must be an integer, so this is not a valid solution. If $r^2 = 49$, then $r = \\pm 7$. Since $r$ must be positive, we have $r = 7$.\n\nStep 7: Now that we have found $r$, we can find $a$. We have $a = \\frac{2009}{r^2} = \\frac{2009}{49} = 41$.\n\nStep 8: Therefore, the value of $a$ is $41$.\n\nThe answer is \\boxed{41}",
+  "boxed_answers": [
+    "41"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.574810266494751,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "41",
+    "predicted_normalized": "41",
+    "gt_normalized": "41"
+  },
+  "error": null
+}

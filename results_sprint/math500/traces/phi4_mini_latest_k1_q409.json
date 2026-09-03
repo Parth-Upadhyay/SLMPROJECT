@@ -1,0 +1,25 @@
+{
+  "sample_id": 409,
+  "dataset": "math500",
+  "question": "The asymptotes of a hyperbola are $y = 2x - 3$ and $y = 17 - 2x.$  Also, the hyperbola passes through the point $(4,7).$  Find the distance between the foci of the hyperbola.",
+  "ground_truth": "2 \\sqrt{5}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the distance between the foci of the hyperbola. The asymptotes of a hyperbola are given by the equations \\( y = 2x - 3 \\) and \\( y = 17 - 2x \\).\n\nFirst, let's rewrite the equations of the asymptotes in the standard form of a hyperbola's asymptotes. The asymptotes of a hyperbola in the form \\( y = mx + c \\) are given by the equations \\( y = mx + c \\) and \\( y = -mx + d \\).\n\nGiven asymptotes:\n1. \\( y = 2x - 3 \\)\n2. \\( y = 17 - 2x \\)\n\nWe can rewrite the second asymptote as:\n\\[ y = -2x + 17 \\]\n\nThe equations of the asymptotes suggest that the hyperbola is centered at the intersection of these asymptotes. To find the center, we solve for \\( x \\) and \\( y \\) where the asymptotes intersect.\n\nSet the equations equal to each other:\n\\[ 2x - 3 = 17 - 2x \\]\n\\[ 4x = 20 \\]\n\\[ x = 5 \\]\n\nSubstitute \\( x = 5 \\) back into one of the asymptote equations to find \\( y \\):\n\\[ y = 2(5) - 3 = 10 - 3 = 7 \\]\n\nSo, the center of the hyperbola is at \\( (5, 7) \\).\n\nNext, we need to find the distance between the foci of the hyperbola. The distance between the foci is given by \\( 2c \\), where \\( c \\) is the distance from the center to each focus.\n\nThe slopes of the asymptotes are \\( \\pm 2 \\), which means the hyperbola is oriented such that its transverse axis is along the line \\( y = 2x + k \\) and its conjugate axis is along the line \\( y = -2x + m \\).\n\nThe distance between the foci \\( 2c \\) is related to the slopes of the asymptotes by the formula:\n\\[ c = \\sqrt{a^2 + b^2} \\]\n\nFor a hyperbola with asymptotes \\( y = mx + c \\) and \\( y = -mx + d \\), the relationship between \\( a \\) and \\( b \\) is given by:\n\\[ m = \\frac{b}{a} \\]\n\nGiven \\( m = 2 \\), we have:\n\\[ 2 = \\frac{b}{a} \\]\n\\[ b = 2a \\]\n\nThe distance between the foci is:\n\\[ 2c = 2\\sqrt{a^2 + b^2} = 2\\sqrt{a^2 + (2a)^2} = 2\\sqrt{a^2 + 4a^2} = 2\\sqrt{5a^2} = 2a\\sqrt{5} \\]\n\nTo find \\( a \\), we use the fact that the hyperbola passes through the point \\( (4, 7) \\). The standard form of the hyperbola centered at \\( (h, k) \\) with asymptotes \\( y = mx + c \\) and \\( y = -mx + d \\) is:\n\\[ \\frac{(x - h)^2}{a^2} - \\frac{(y - k)^2}{b^2} = 1 \\]\n\nSubstitute \\( (h, k) = (5, 7) \\), \\( m = 2 \\), and \\( b = 2a \\):\n\\[ \\frac{(x - 5)^2}{a^2} - \\frac{(y - 7)^2}{(2a)^2} = 1 \\]\n\nSubstitute the point \\( (4, 7) \\):\n\\[ \\frac{(4 - 5)^2}{a^2} - \\frac{(7 - 7)^2}{(2a)^2} = 1 \\]\n\\[ \\frac{(-1)^2}{a^2} - \\frac{0}{4a^2} = 1 \\]\n\\[ \\frac{1}{a^2} = 1 \\]\n\\[ a^2 = 1 \\]\n\\[ a = 1 \\]\n\nThus, the distance between the foci is:\n\\[ 2c = 2a\\sqrt{5} = 2(1)\\sqrt{5} = 2\\sqrt{5} \\]\n\nThe final answer is:\n\\[\n\\boxed{2\\sqrt{5}}\n\\]",
+  "boxed_answers": [
+    "2\\sqrt{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 56.632378339767456,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2\\sqrt{5}",
+    "predicted_normalized": "2\\sqrt{5}",
+    "gt_normalized": "2 \\sqrt{5}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 112,
+  "dataset": "math500",
+  "question": "Simplify $\\frac{1+\\sqrt{2}}{2+\\sqrt{3}}$. Your solution can be converted to the form $A(1+\\sqrt{B})-(\\sqrt{C}+\\sqrt{D})$, where $A$, $B$, $C$, and $D$ are positive integers. What is $A+B+C+D$?",
+  "ground_truth": "13",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution: To rationalize the denominator, we multiply the numerator and denominator by the conjugate of the denominator, which is $2-\\sqrt{3}$.\n\nStep 1: Multiply the numerator and denominator by the conjugate:\n$\\frac{(1+\\sqrt{2})(2-\\sqrt{3})}{(2+\\sqrt{3})(2-\\sqrt{3})}$\n\nStep 2: Expand the numerator and denominator:\n$\\frac{2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}}{4 - 3}$\n\nStep 3: Simplify the denominator:\n$\\frac{2 - \\sqrt{3} + 2\\sqrt{2} - \\sqrt{6}}{1}$\n\nStep 4: Write the expression in the desired form:\n$(1)(1+\\sqrt{2}) - (\\sqrt{3} + \\sqrt{6})$\n\nSo, $A=1$, $B=2$, $C=3$, and $D=6$.\n\nThe answer is \\boxed{1+2+3+6=12}\n\nThe answer is: 12",
+  "boxed_answers": [
+    "1+2+3+6=12"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.587639093399048,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1+2+3+6=12",
+    "predicted_normalized": "1+2+3+6=12",
+    "gt_normalized": "13"
+  },
+  "error": null
+}

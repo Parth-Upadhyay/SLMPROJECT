@@ -1,0 +1,29 @@
+{
+  "sample_id": 334,
+  "dataset": "math500",
+  "question": "If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?",
+  "ground_truth": "-120",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "--- \nWait, let me double check this.Question: If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?\n\nSolution: We can start by adding the three equations together:\n\nStep 1: ($a+b$) + ($b+c$) + ($a+c$) = 8 + (-3) + (-5)\nStep 2: 2a + 2b + 2c = 0\nStep 3: a + b + c = 0\n\nNow, we can solve for a:\nStep 1: a = -b - c\n\nNow, substitute this value for a in the first equation:\nStep 1: (-b - c) + b = 8\nStep 2: -c = 8\nStep 3: c = -8\n\nNow, substitute this value for c in the second equation:\nStep 1: b + (-8) = -3\nStep 2: b = 5\n\nNow, substitute these values for c and b in the first equation:\nStep 1: a + 5 = 8\nStep 2: a = 3\n\nNow, we can find the product abc:\nStep 1: abc = 3 * 5 * (-8) = -120\n\nThe answer is \\boxed{-120}",
+  "boxed_answers": [
+    "-132",
+    "-30",
+    "---",
+    "---",
+    "-120"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 49.57896113395691,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-120",
+    "predicted_normalized": "-120",
+    "gt_normalized": "-120"
+  },
+  "error": null
+}

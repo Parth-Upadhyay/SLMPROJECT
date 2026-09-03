@@ -1,0 +1,15 @@
+{
+  "sample_id": 43,
+  "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+  "predicted_answer": "To find the minimum value of the expression \n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100},\n\\]\nwe will first analyze and simplify each term individually.\n\nDefine:\n\\[\nf(x, y) = \\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\n\\]\n\n**Step 1: Simplify the third term**\n\nWe start by simplifying the third term:\n\\[\n\\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\n\\]\n\nComplete the square for \\(x\\) and \\(y\\) in the expression inside the square root:\n\\[\nx^2 - 80x = (x - 40)^2 - 1600,\n\\]\n\\[\ny^2 - 100y = (y - 50)^2 - 2500.\n\\]\n\nSubstitute these back into the expression:\n\\[\nx^2 + y^2 - 80x - 100y + 4100 = (x - 40)^2 - 1600 + (y - 50)^2 - 2500 + 4100.\n\\]\n\nSimplify:\n\\[\n(x - 40)^2 + (y - 50)^2 - 1600 - 2500 + 4100 = (x - 40)^2 + (y - 50)^2.\n\\]\n\nThus, the expression reduces to:\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{(x - 40)^2 + (y - 50)^2}.\n\\]\n\n**Step 2: Analyze geometric interpretation**\n\nThe first two terms are:\n\\[\n\\sqrt{x^2 + 400} = \\sqrt{x^2 + 20^2}, \\quad \\sqrt{y^2 + 900} = \\sqrt{y^2 + 30^2}.\n\\]\n\nThese terms represent distances from \\((x, y)\\) to points \\((0, 20)\\) and \\((0, -30)\\), respectively.\n\nThe third term:\n\\[\n\\sqrt{(x - 40)^2 + (y - 50)^2}\n\\]\nis the distance from \\((x, y)\\) to the point \\((40, 50)\\).\n\n**Step 3: Minimize the sum of distances**\n\nWe want to minimize:\n\\[\n\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{(x - 40)^2 + (y - 50)^2}.\n\\]\n\nThe simplest way to minimize such a sum of distances is to choose \\((x, y)\\) such that the total distance is minimized. The simplest candidate is the point \\((x, y) = (40, 50)\\), as this would minimize the third term to zero.\n\nEvaluating at \\((x, y) = (40, 50)\\):\n\\[\n\\sqrt{40^2 + 400} + \\sqrt{50^2 + 900} + \\sqrt{(40 - 40)^2 + (50 - 50)^2}.\n\\]\n\nCalculate each term:\n\\[\n\\sqrt{40^2 + 400} = \\sqrt{1600 + 400} = \\sqrt{2000} = 20\\sqrt{5},\n\\]\n\\[\n\\sqrt{50^2 + 900} = \\sqrt{2500 + 900} = \\sqrt{3400} = 10\\sqrt{34},\n\\]\n\\[\n\\sqrt{(40 - 40)^2 + (50 - 50)^2} = \\sqrt{0 + 0} = 0.\n\\]\n\nThus, the expression evaluates to:\n\\[\n20\\sqrt{5} + 10\\sqrt{34}.\n\\]\n\nTherefore, the minimum value of the given expression is:\n\\[\n\\boxed{20\\sqrt{5} + 10\\sqrt{34}}.\n\\]",
+  "boxed_answer": "20\\sqrt{5} + 10\\sqrt{34}",
+  "ground_truth": "70 \\sqrt{2}",
+  "correct": false,
+  "latency_seconds": 44.13253974914551,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

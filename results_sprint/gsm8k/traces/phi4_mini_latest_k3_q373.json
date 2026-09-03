@@ -1,0 +1,25 @@
+{
+  "sample_id": 373,
+  "dataset": "gsm8k",
+  "question": "A company bought $400000 worth of equipment from a retailer business, but pieces of equipment worth 40% of the total number were faulty. If they returned the faulty pieces of equipment to the seller, calculate the total amount of money spent on functioning pieces of equipment.",
+  "ground_truth": "240000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution:\n\nStep 1: Calculate the total amount of faulty pieces of equipment.\nSince 40% of the total number of equipment is faulty,\n\\[\n\\text{Faulty pieces} = 0.40 \\times 400,000 = 160,000\n\\]\n\nStep 2: Calculate the total amount of money spent on functioning pieces of equipment.\nSince the total amount of faulty equipment is $160,000, the amount spent on functioning equipment is:\n\\[\n\\text{Functioning equipment} = 400,000 - 160,000 = 240,000\n\\]\n\nThe answer is \\boxed{240000}",
+  "boxed_answers": [
+    "240000",
+    "$240,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.927953004837036,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "240000",
+    "ground_truth_clean": "240000"
+  },
+  "error": null
+}

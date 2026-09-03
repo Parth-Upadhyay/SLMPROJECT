@@ -1,0 +1,29 @@
+{
+  "sample_id": 240,
+  "dataset": "math500",
+  "question": "In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\n[asy]\ndraw((0,0)--(10,0),black+linewidth(1));\ndraw((0,0)--(10,0),MidArrow);\ndraw((10,0)--(20,0),black+linewidth(1));\ndraw((0,0)--(-7,10)--(7,10)--(10,0),black+linewidth(1));\ndraw((-5,10)--(7,10),MidArrow);\nlabel(\"$x^{\\circ}$\",(-6,10),SE);\nlabel(\"$2x^{\\circ}$\",(7,10),SW);\nlabel(\"$128^{\\circ}$\",(10,0),NE);\nlabel(\"$P$\",(-7,10),N);\nlabel(\"$T$\",(7,10),N);\nlabel(\"$R$\",(10,0),S);\nlabel(\"$Q$\",(0,0),S);\n[/asy]",
+  "ground_truth": "116",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given a diagram with a line segment $QR$ and a line segment $PT$ that are parallel. We need to find the measure of $\\angle PQR$ in degrees.\n\nBy the properties of parallel lines, we know that corresponding angles are equal. Therefore, $\\angle P$ and $\\angle Q$ are congruent, and the measure of $\\angle PQR$ is the same as the measure of $\\angle Q$. Since $\\angle Q$ and $\\angle T$ are supplementary angles, the measure of $\\angle Q$ is equal to $180^{\\circ}-128^{\\circ}=52^{\\circ}$.\n\nWe are given that $PT$ is parallel to $QR$ and that $\\angle Q=2x^{\\circ}$. By the properties of parallel lines, we know that corresponding angles are equal. Therefore, $\\angle P=2x^{\\circ}$. Since $\\angle P$ and $\\angle Q$ are supplementary angles, the measure of $\\angle P$ is equal to $180^{\\circ}-\\angle Q=180^{\\circ}-52^{\\circ}=128^{\\circ}$. Now, since we are given that $2x^{\\circ}=128^{\\circ}$, we can solve for $x^{\\circ}$ by dividing both sides of the equation by $2$:\n\n$$2x^{\\circ}=128^{\\circ}\\Rightarrow x^{\\circ}=64^{\\circ}.$$\n\nTherefore, the measure of $\\angle PQR$ is equal to $2x^{\\circ}=2 \\times 64^{\\circ}=128^{\\circ}$.\n\nThe answer is \\boxed{128}.\nWait, let me double check this.---Question: In the diagram, $PT$ is parallel to $QR.$ What is the measure of $\\angle PQR$ in degrees?\n\nSolution: By the properties of parallel lines, we know that corresponding angles are equal. Therefore, $\\angle P$ and $\\angle Q$ are congruent, and the measure of $\\angle PQR$ is the same as the measure of $\\angle Q$. Since $\\angle Q$ and $\\angle T$ are supplementary angles, the measure of $\\angle Q$ is equal to $180^{\\circ}-128^{\\circ}=52^{\\circ}$.\n\nWe are given that $PT$ is parallel to $QR$ and that $\\angle Q=2x^{\\circ}$. By the properties of parallel lines, we know that corresponding angles are equal. Therefore, $\\angle P=2x^{\\circ}$. Since $\\angle P$ and $\\angle Q$ are supplementary angles, the measure of $\\angle P$ is equal to $180^{\\circ}-\\angle Q=180^{\\circ}-52^{\\circ}=128^{\\circ}$. Now, since we are given that $2x^{\\circ}=128^{\\circ}$, we can solve for $x^{\\circ}$ by dividing both sides of the equation by $2$:\n\n$$2x^{\\circ}=128^{\\circ}\\Rightarrow x^{\\circ}=64^{\\circ}.$$\n\nSince the measure of $\\angle Q$ is $52^{\\circ}$ and the measure of $\\angle P$ is $128^{\\circ}$, then the measure of $\\angle PQR$ must be $180^{\\circ}-\\angle P=180^{\\circ}-128^{\\circ}=52^{\\circ}$.\n\nThe answer is \\boxed{52}.",
+  "boxed_answers": [
+    "128",
+    "162\\frac{2}{3}",
+    "34.67",
+    "17.333333333333333",
+    "52"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 69.57082200050354,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "52",
+    "predicted_normalized": "52",
+    "gt_normalized": "116"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68,
+  "dataset": "math500",
+  "question": "For some value of $x,$ $0 < x < 180,$\n\\[\\tan 53^\\circ \\tan 81^\\circ \\tan x^\\circ = \\tan 53^\\circ + \\tan 81^\\circ + \\tan x^\\circ.\\]Find $x.$",
+  "ground_truth": "46",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we will use the fact that the tangent of an angle in a right triangle is the ratio of the opposite side to the adjacent side. We will also use the tangent addition formula:\n\n\\[\\tan(A + B) = \\frac{\\tan A + \\tan B - \\tan A \\tan B}{1 - \\tan A \\tan B}.\\]\n\nGiven the equation:\n\n\\[\\tan 53^\\circ \\tan 81^\\circ \\tan x^\\circ = \\tan 53^\\circ + \\tan 81^\\circ + \\tan x^\\circ,\\]\n\nwe can rewrite it as:\n\n\\[\\tan 53^\\circ \\tan 81^\\circ (\\tan x^\\circ - 1) = 0.\\]\n\nSince $0 < x < 180,$ $\\tan x^\\circ$ is not equal to zero. Therefore, we must have:\n\n\\[\\tan 53^\\circ \\tan 81^\\circ = 1.\\]\n\nNow, we will use the tangent addition formula:\n\n\\[\\tan(53^\\circ + 81^\\circ) = \\frac{\\tan 53^\\circ + \\tan 81^\\circ - 1}{\\frac{\\tan 53^\\circ \\tan 81^\\circ - 1}{\\tan 53^\\circ \\tan 81^\\circ}}.\\]\n\nSimplifying, we get:\n\n\\[\\tan 134^\\circ = \\frac{\\tan 53^\\circ + \\tan 81^\\circ - 1}{1}.\\]\n\nSince $\\tan 134^\\circ = -\\tan 46^\\circ,$ we have:\n\n\\[-\\tan 46^\\circ = \\tan 53^\\circ + \\tan 81^\\circ - 1.\\]\n\nNow, we can solve for $x$:\n\n\\[\\tan x^\\circ = 1 - (\\tan 53^\\circ + \\tan 81^\\circ).\\]\n\nSince $\\tan 46^\\circ = -\\tan 46^\\circ,$ we have:\n\n\\[\\tan x^\\circ = -2 \\tan 46^\\circ.\\]\n\nNow, we need to find the value of $x$ such that $0 < x < 180$ and $\\tan x^\\circ = -2 \\tan 46^\\circ.$\n\nSince $\\tan 46^\\circ$ is negative in the second quadrant, and we are looking for a positive value of $x$ in the first quadrant, we can write:\n\n\\[x^\\circ = 180^\\circ - 46^\\circ = 134^\\circ.\\]\n\nThe answer is \\boxed{134}.\n\nThe answer is: 134",
+  "boxed_answers": [
+    "134"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 45.03589081764221,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "134",
+    "predicted_normalized": "134",
+    "gt_normalized": "46"
+  },
+  "error": null
+}

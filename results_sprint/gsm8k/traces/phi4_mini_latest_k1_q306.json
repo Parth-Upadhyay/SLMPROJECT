@@ -1,0 +1,24 @@
+{
+  "sample_id": 306,
+  "dataset": "gsm8k",
+  "question": "A bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning and half of what is left is sold equally in the afternoon and evening. How many loaves of bread are sold in the afternoon?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. First, calculate the number of loaves sold in the morning:\n   \\[\n   \\text{Loaves sold in the morning} = \\frac{2}{3} \\times 60 = 40\n   \\]\n\n2. Next, determine how many loaves are left after the morning sales:\n   \\[\n   \\text{Loaves left after morning} = 60 - 40 = 20\n   \\]\n\n3. Half of the remaining loaves are sold equally in the afternoon and evening:\n   \\[\n   \\text{Loaves sold in the afternoon} = \\frac{1}{2} \\times 20 = 10\n   \\]\n\nTherefore, the number of loaves of bread sold in the afternoon is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.804515838623047,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

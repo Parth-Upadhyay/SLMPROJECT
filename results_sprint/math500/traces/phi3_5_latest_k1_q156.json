@@ -1,0 +1,25 @@
+{
+  "sample_id": 156,
+  "dataset": "math500",
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "ground_truth": "30^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Understand the problem\n\nWe have two runners, A and B, running on a linear track. Runner B is three times faster than runner A. An observer stands at point P, which is perpendicular to the track. We need to find the maximum angle APB.\n\nStep 2: Visualize the situation\n\nDraw a right triangle with vertices at points A, B, and P. The angle at P is the angle APB.\n\nStep 3: Use trigonometry\n\nSince OP is perpendicular to the track, OP is the height of the triangle, and AB is the base. We can use the tangent function to relate the angle APB to the lengths of OP and AB.\n\ntan(APB) = OP / AB\n\nStep 4: Consider the relative speeds of the runners\n\nSince B is three times faster than A, the distance B has run when A has run a certain distance is three times that distance. Let's say A has run a distance of x. Then, B has run a distance of 3x.\n\nStep 5: Express OP in terms of x\n\nSince the runners are on a straight line, OP is the difference in their distances from O. So, OP = 3x - x = 2x.\n\nStep 6: Substitute OP into the tangent function\n\ntan(APB) = (2x) / x = 2\n\nStep 7: Solve for the angle APB\n\nTo find the angle APB, we need to find the arctangent (inverse tangent) of 2.\n\nAPB = arctan(2)\n\nStep 8: Find the maximum angle\n\nThe maximum angle APB occurs when the runners are at their furthsest apart, which is when B has run three times the distance A has run. In this case, the angle APB is arctan(2).\n\nThe maximum angle APB, in degrees, is approximately:\n\nAPB \u2248 arctan(2) * (180/\u03c0) \u2248 63.43 degrees\n\nThe answer is \\boxed{63.43} (rounded to two decimal places).",
+  "boxed_answers": [
+    "63.43"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 32.9607470035553,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "63.43",
+    "predicted_normalized": "63.43",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

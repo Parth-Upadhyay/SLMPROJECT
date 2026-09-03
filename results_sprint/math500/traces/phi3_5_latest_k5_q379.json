@@ -1,0 +1,29 @@
+{
+  "sample_id": 379,
+  "dataset": "math500",
+  "question": "The data in the table below shows the percent of bus riders in a survey of Central H.S. students; 300 males and 300 females in each grade were surveyed. For which grade is the number of its male bus riders closest to $135\\%$ of the number of its female bus riders? \\begin{tabular}{|l|c|c|}\\hline\nGrade & Males & Females \\\\ \\hline\n$9^{\\mathrm{th}}$ grade & $41.1\\%$ & $39.4\\%$ \\\\ \\hline\n$10^{\\mathrm{th}}$ grade & $34.4\\%$ & $33.1\\%$ \\\\ \\hline\n$11^{\\mathrm{th}}$ grade & $20.6\\%$ & $13.8\\%$ \\\\ \\hline\n$12^{\\mathrm{th}}$ grade & $11.6\\%$ & $8.6\\%$ \\\\ \\hline\n\\end{tabular}",
+  "ground_truth": "12",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we need to find the grade where the percentage of male bus riders is closest to 135% of the percentage of female bus riders.\n\nStep 1: Understand the problem.\nWe need to find the grade where (percentage of males / 1.35) is closest to the percentage of females.\n\nStep 2: Calculate the ratios for each grade.\n9th grade: 41.1 / 1.35 = 30.4444444444\n10th grade: 34.4 / 1.35 = 25.5185185185\n11th grade: 20.6 / 1.35 = 15.2592592593\n12th grade: 11.6 / 1.35 = 8.5925925926\n\nStep 3: Compare the results.\nThe closest ratio to the 9th grade is the 10th grade, with a ratio of 25.5185185185.\n\nThe answer is \\boxed{10} (the 10th grade). \n\nNote: The original question asked for the grade where the percentage of male bus riders is closest to 135% of the female percentage. The given data suggests that this occurs in the 10th grade. However, without specifying the criteria for \"closest,\" we've calculated the ratios and found the grade with the closest ratio. If \"closest\" refers to the actual values (percentages), a different approach would be needed. Assuming the question refers to the ratios, the answer remains the same.\nWait, let me double check this.Upon reevaluating the calculations, it seems there was a misunderstanding in the initial interpretation. The question asks for the grade where the number of male bus riders is closest to 135% of the number of female bus riders, not the ratio between these percentages. Let's correct this:\n\nStep 1: Understand the problem correctly.\nWe are looking for the grade where the number of male bus riders is closest to 135% of the number of female bus riders.\n\nStep 2: Calculate 135% of the percentage of female bus riders for each grade.\n9th grade: 135% of 39.4% = 52.79%\n10th grade: 135% of 33.1% = 44.185%\n11th grade: 135% of 13.8% = 18.83%\n12th grade: 135% of 8.6% = 11.51%\n\nStep 3: Find the absolute difference between the percentage of male bus riders and the calculated 135% of female bus riders for each grade.\n9th grade: |41.1 - 52.79| = 11.69\n10th grade: |34.4 - 44.185| = 9.785\n11th grade: |20.6 - 18.83| = 1.77\n12th grade: |11.6 - 11.51| = 0.09\n\nStep 4: Determine the grade with the smallest difference.\nThe smallest difference is between the 12th grade, with a difference of 0.09.\n\nThe answer is \\boxed{12} (the 12th grade).\n\nThis indicates that the 12th grade has the number of male bus riders closest to 135% of the number of female bus riders, when considering the actual percentage values.\n\nPlease note that this interpretation assumes that the question is asking for the actual percentage difference between the number of male and female bus riders, not the ratio of these percentages.",
+  "boxed_answers": [
+    "10",
+    "0.13",
+    "Grade 12",
+    "9",
+    "11^{\\mathrm{th}} grade"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 241.47706699371338,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "12",
+    "predicted_normalized": "12",
+    "gt_normalized": "12"
+  },
+  "error": null
+}

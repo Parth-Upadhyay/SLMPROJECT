@@ -1,0 +1,24 @@
+{
+  "sample_id": 451,
+  "dataset": "gsm8k",
+  "question": "On a certain day, the total cost of filling up 20 helium balloons was $900. Two days later, the cost of filling each balloon was increased by $20. How much did Bentley pay to fill 170 balloons if he went to fill them after the price increase?",
+  "ground_truth": "11050",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Determine the original cost per balloon.\n   - Total cost for 20 balloons = $900\n   - Cost per balloon = Total cost / Number of balloons\n   - Cost per balloon = $900 / 20 = $45\n\n2. Determine the new cost per balloon after the increase.\n   - Increase in cost per balloon = $20\n   - New cost per balloon = Original cost per balloon + Increase\n   - New cost per balloon = $45 + $20 = $65\n\n3. Calculate the total cost to fill 170 balloons at the new price.\n   - Total cost = Number of balloons * New cost per balloon\n   - Total cost = 170 * $65\n\n4. Perform the multiplication to find the total cost.\n   - Total cost = 170 * 65 = 11050\n\nTherefore, Bentley paid \\boxed{11050} dollars to fill 170 balloons after the price increase.",
+  "boxed_answers": [
+    "11050"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.159021854400635,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "11050",
+    "ground_truth_clean": "11050"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 272,
+  "dataset": "math500",
+  "question": "If $0.\\overline{1331}$ is written as a fraction $\\frac{a}{b}$ with $a$ and $b$ being positive integers with a greatest common divisor of 1, what is $a+b$?",
+  "ground_truth": "1030",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To convert the repeating decimal $0.\\overline{1331}$ to a fraction, we can use the following steps:\n\nStep 1: Let x = $0.\\overline{1331}$\nStep 2: Multiply both sides by 1000 to shift the decimal 4 places to the right: 1000x = $1331.\\overline{1331}$\nStep 3: Subtract the original equation from the new equation: 1000x - x = 1331.\\overline{1331} - $0.\\overline{1331}$\nStep 4: Simplify the equation: 999x = 1331\nStep 5: Divide both sides by 999: x = 1331/999\n\nStep 6: The fraction 1331/999 is in simplest form, so a = 1331 and b = 999.\n\nStep 7: Find a + b: a + b = 1331 + 999 = 2330\n\nThe answer is \\boxed{2330}",
+  "boxed_answers": [
+    "101",
+    "2330",
+    "1331+999=2330",
+    "1340",
+    "2330"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 37.86766743659973,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "2330",
+    "predicted_normalized": "2330",
+    "gt_normalized": "1030"
+  },
+  "error": null
+}

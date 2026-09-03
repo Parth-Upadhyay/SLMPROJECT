@@ -1,0 +1,24 @@
+{
+  "sample_id": 266,
+  "dataset": "gsm8k",
+  "question": "Mr. Tan sold his house for $400 000. He paid the transfer fees that amount to 3% of the selling price and also paid a brokerage fee that is 5% of the selling price. If he also paid $250 000 for the remaining loan amount of the house, how much is Mr. Tan's net proceeds from selling the house?",
+  "ground_truth": "118000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find Mr. Tan's net proceeds from selling the house, we need to calculate the total fees he paid and subtract them from the selling price. Then we subtract the remaining loan amount.\n\nStep 1: Calculate the transfer fees.\nTransfer fees = 3% of $400,000 = 0.03 * $400,000 = $12,000\n\nStep 2: Calculate the brokerage fee.\nBrokerage fee = 5% of $400,000 = 0.05 * $400,000 = $20,000\n\nStep 3: Calculate the total fees paid.\nTotal fees = Transfer fees + Brokerage fee = $12,000 + $20,000 = $32,000\n\nStep 4: Subtract the total fees from the selling price to find the amount before paying off the loan.\nAmount before loan = Selling price - Total fees = $400,000 - $32,000 = $368,000\n\nStep 5: Subtract the remaining loan amount to find the net proceeds.\nNet proceeds = Amount before loan - Remaining loan amount = $368,000 - $250,000 = $118,000\n\nThe answer is \\boxed{118000}.",
+  "boxed_answers": [
+    "118000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.009242296218872,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "118000",
+    "ground_truth_clean": "118000"
+  },
+  "error": null
+}

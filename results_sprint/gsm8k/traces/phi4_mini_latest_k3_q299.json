@@ -1,0 +1,25 @@
+{
+  "sample_id": 299,
+  "dataset": "gsm8k",
+  "question": "John hires a driving service to get him to work each day.  His work is 30 miles away and he has to go there and back each day.  He goes to work 5 days a week for 50 weeks a year.  He gets charged $2 per mile driven and he also gives his driver a $150 bonus per month.  How much does he pay a year for driving?",
+  "ground_truth": "31800",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step to find out how much John pays a year for driving.\n\n**Step 1: Calculate the total miles driven in a day.**\nJohn drives 30 miles to work and 30 miles back home, so each day he drives:\n\\[ 30 \\text{ miles} \\times 2 = 60 \\text{ miles} \\]\n\n**Step 2: Calculate the total miles driven in a week.**\nJohn goes to work 5 days a week, so the weekly mileage is:\n\\[ 60 \\text{ miles/day} \\times 5 \\text{ days/week} = 300 \\text{ miles/week} \\]\n\n**Step 3: Calculate the total miles driven in a year.**\nJohn works for 50 weeks a year, so the yearly mileage is:\n\\[ 300 \\text{ miles/week} \\times 50 \\text{ weeks/year} = 15,000 \\text{ miles/year} \\]\n\n**Step 4: Calculate the cost based on miles driven.**\nJohn is charged $2 per mile, so the total cost for mileage is:\n\\[ 15,000 \\text{ miles/year} \\times $2/\\text{mile} = $30,000 \\]\n\n**Step 5: Calculate the cost based on the monthly bonus.**\nJohn gives his driver a $150 bonus per month. Over 12 months in a year, the total bonus cost is:\n\\[ $150/\\text{month} \\times 12 \\text{ months/year} = $1,800 \\]\n\n**Step 6: Calculate the total yearly cost.**\nThe total cost for driving in a year is the sum of the mileage cost and the bonus cost:\n\\[ $30,000 + $1,800 = $31,800 \\]\n\nThe final answer is:\n\\[ \\boxed{31,800} \\]",
+  "boxed_answers": [
+    "31,800",
+    "31800"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.257904052734375,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31800",
+    "ground_truth_clean": "31800"
+  },
+  "error": null
+}

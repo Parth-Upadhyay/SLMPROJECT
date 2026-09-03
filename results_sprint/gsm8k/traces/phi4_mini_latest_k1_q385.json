@@ -1,0 +1,24 @@
+{
+  "sample_id": 385,
+  "dataset": "gsm8k",
+  "question": "Lisa is part of a choir that has 52 members, 50% of which are boys and 50% of which are girls.  The choir decides to perform with just its female members.  On the day of the performance, however, half the people performing can't make it to the show because their bus breaks down.  The choir's 3 teachers then decide to sing with them. How many people sang in the performance?",
+  "ground_truth": "16",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. The choir has 52 members.\n2. 50% of the members are boys and 50% are girls. Therefore, there are 26 boys and 26 girls in the choir.\n\nThe choir decides to perform with just its female members:\n- Number of female members = 26\n\nOn the day of the performance, half of the female members can't make it because their bus breaks down:\n- Number of female members who can't make it = 26 / 2 = 13\n- Number of female members who can make it = 26 - 13 = 13\n\nThe choir's 3 teachers then decide to sing with them:\n- Number of teachers = 3\n\nTotal number of people who sang in the performance:\n- Number of female members who can make it + Number of teachers = 13 + 3 = 16\n\nThe answer is \\boxed{16}.",
+  "boxed_answers": [
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.73314881324768,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "16",
+    "ground_truth_clean": "16"
+  },
+  "error": null
+}

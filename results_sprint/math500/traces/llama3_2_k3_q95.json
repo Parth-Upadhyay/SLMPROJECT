@@ -1,0 +1,26 @@
+{
+  "sample_id": 95,
+  "dataset": "math500",
+  "question": "The projection of $\\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ onto $\\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}$ is\n\\[\\frac{5}{6} \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.\\]Find $y.$",
+  "ground_truth": "-4",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find y, we can use the formula for the projection of a vector onto another vector.\n\nLet $\\mathbf{v} = \\begin{pmatrix} 2 \\\\ y \\\\ -5 \\end{pmatrix}$ and $\\mathbf{u} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 1 \\end{pmatrix}.$\n\nThe projection of $\\mathbf{v}$ onto $\\mathbf{u}$ is given by\n\n$$\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\|\\mathbf{u}\\|^2} \\mathbf{u}.$$\n\nWe are given that\n\n$$\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{5}{6} \\mathbf{u}.$$\n\nEquating the two expressions for the projection, we have\n\n$$\\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\|\\mathbf{u}\\|^2} \\mathbf{u} = \\frac{5}{6} \\mathbf{u}.$$\n\nSince $\\mathbf{u}$ is a nonzero vector, we can cancel it from both sides, giving\n\n$$\\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\|\\mathbf{u}\\|^2} = \\frac{5}{6}.$$\n\nNow, we need to find the dot product $\\mathbf{v} \\cdot \\mathbf{u}$. We have\n\n$$\\mathbf{v} \\cdot \\mathbf{u} = (2)(1) + (y)(-2) + (-5)(1) = 2 - 2y - 5 = -3 - 2y.$$\n\nWe also need to find the norm $\\|\\mathbf{u}\\|^2$, which is\n\n$$\\|\\mathbf{u}\\|^2 = (1)^2 + (-2)^2 + (1)^2 = 1 + 4 + 1 = 6.$$\n\nSubstituting these expressions into the equation above, we get\n\n$$\\frac{-3 - 2y}{6} = \\frac{5}{6}.$$\n\nMultiplying both sides by 6, we get\n\n$$-3 - 2y = 5.$$\n\nSubtracting -3 from both sides, we get\n\n$$-2y = 8.$$\n\nDividing both sides by -2, we get\n\n$$y = -4.$$\n\nTherefore, the final answer is:\n\n\\boxed{-4}",
+  "boxed_answers": [
+    "-4",
+    "-4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 36.35951375961304,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-4",
+    "predicted_normalized": "-4",
+    "gt_normalized": "-4"
+  },
+  "error": null
+}

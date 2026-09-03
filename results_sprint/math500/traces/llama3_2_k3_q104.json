@@ -1,0 +1,27 @@
+{
+  "sample_id": 104,
+  "dataset": "math500",
+  "question": "The graphs of $x^2 + y^2 + 6x - 24y + 72 = 0$ and $x^2 - y^2 + 6x + 16y - 46 = 0$ intersect at four points.  Compute the sum of the distances from these four points to the point $(-3,2).$",
+  "ground_truth": "40",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the problem, we need to first find the coordinates of the intersection points of the two circles.\n\nThe equation of a circle can be written in the form (x - h)^2 + (y - k)^2 = r^2, where (h, k) is the center of the circle and r is the radius. We can rewrite the given equations in this form:\n\n1) x^2 + y^2 + 6x - 24y + 72 = 0\n   (x^2 + 6x + 9) + (y^2 - 24y + 144) = 9 + 144 - 72\n   (x + 3)^2 + (y - 12)^2 = 81\n\n2) x^2 - y^2 + 6x + 16y - 46 = 0\n   (x^2 + 6x + 9) + ((-y)^2 - 16y + 64) = 9 + 64 - 46\n   (x + 3)^2 + (y - 8)^2 = 27\n\nThe centers of the two circles are (-3, 12) and (-3, 8), and the radii are 9 and 3 sqrt(3) respectively.\n\nThe distance between the point (-3, 2) and the center of each circle is:\n\nd1 = sqrt((-3 - (-3))^2 + (2 - 12)^2) = sqrt(0 + (-10)^2) = 10\n\nd2 = sqrt((-3 - (-3))^2 + (2 - 8)^2) = sqrt(0 + (-6)^2) = 6\n\nNow we can use the formula for the distance between a point and a circle: d = sqrt((x - h)^2 + (y - k)^2) - r.\n\nLet's first find the points on the circle centered at (-3, 12) with radius 9, which are closest and farthest from the point (-3, 2).\n\nThe distance from (-3, 2) to the center (-3, 12) is 10. The distance from (-3, 2) to the circle centered at (-3, 12) with radius 9 is 10 - 9 = 1. The distance from (-3, 2) to the center of the circle is 10, and the distance from (-3, 2) to the closest point on the circle is 10 - 9 = 1.\n\nThe distance from (-3, 2) to the center (-3, 8) is 6. The distance from (-3, 2) to the circle centered at (-3, 8) with radius 3 sqrt(3) is 6 - 3 sqrt(3).\n\nThe distance from (-3, 2) to the center of the circle is 6, and the distance from (-3, 2) to the closest point on the circle is 6 - 3 sqrt(3).\n\nWe can now use the formula for the sum of the distances of the closest and farthest points to find the total distance:\n\nd1 + d2 + d3 + d4 = 2 * (d1 - d2 + d3 - d4)\n\nThe sum of the distances is:\n\n2 * (1 + (6 - 3 sqrt(3)) - (10 - 9 - 1)) = 2 * (6 - 3 sqrt(3)) = 12 - 6 sqrt(3)\n\nThe answer is \\boxed{12 - 6 sqrt(3)}.\nWait, let me double check this.Question: The graphs of $x^2 + y^2 + 6x - 24y + 72 = 0$ and $x^2 - y^2 + 6x + 16y - 46 = 0$ intersect at four points.  Compute the sum of the distances from these four points to the point $(-3,2).$\n\nSolution: To solve the problem, we need to first find the coordinates of the intersection points of the two circles.\n\nThe equation of a circle can be written in the form (x - h)^2 + (y - k)^2 = r^2, where (h, k) is the center of the circle and r is the radius. We can rewrite the given equations in this form:\n\n1) x^2 + y^2 + 6x - 24y + 72 = 0\n   (x^2 + 6x + 9) + (y^2 - 24y + 144) = 9 + 144 - 72\n   (x + 3)^2 + (y - 12)^2 = 81\n\n2) x^2 - y^2 + 6x + 16y - 46 = 0\n   (x^2 + 6x + 9) + ((-y)^2 - 16y + 64) = 9 + 64 - 46\n   (x + 3)^2 + (y - 8)^2 = 27\n\nThe centers of the two circles are (-3, 12) and (-3, 8), and the radii are 9 and 3 sqrt(3) respectively.\n\nThe distance between the point (-3, 2) and the center of each circle is:\n\nd1 = sqrt((-3 - (-3))^2 + (2 - 12)^2) = sqrt(0 + (-10)^2) = 10\n\nd2 = sqrt((-3 - (-3))^2 + (2 - 8)^2) = sqrt(0 + (-6)^2) = 6\n\nNow we can use the formula for the distance between a point and a circle: d = sqrt((x - h)^2 + (y - k)^2) - r.\n\nLet's first find the points on the circle centered at (-3, 12) with radius 9, which are closest and farthest from the point (-3,",
+  "boxed_answers": [
+    "12 - 6 sqrt(3)",
+    "54",
+    "32"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 124.81541085243225,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "12 - 6 sqrt(3)",
+    "predicted_normalized": "12 - 6 sqrt(3)",
+    "gt_normalized": "40"
+  },
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": 376,
+  "question": "Determine the coordinates of the point $P$ on the line $y=-x+6$ such that $P$ is equidistant from the points $A(10,-10)$ and $O(0,0)$ (that is, so that $PA=PO$).  Express your answer as an ordered pair $(a,b)$.",
+  "predicted_answer": "We need to find the coordinates of the point \\( P \\) such that \\( P \\) lies on the line \\( y = -x + 6 \\) and is equidistant from the points \\( A(10, -10) \\) and \\( O(0, 0) \\).\n\nLet the coordinates of \\( P \\) be \\( (x, -x + 6) \\).\n\nFirst, we find the distance \\( PA \\):\n\\[\nPA = \\sqrt{(x - 10)^2 + (-x + 6 + 10)^2} = \\sqrt{(x - 10)^2 + (-x + 16)^2}\n\\]\nSimplifying inside the square root,\n\\[\n(x - 10)^2 + (-x + 16)^2 = (x - 10)^2 + (x - 16)^2\n\\]\nExpanding and simplifying,\n\\[\n(x - 10)^2 + (x - 16)^2 = (x^2 - 20x + 100) + (x^2 - 32x + 256) = 2x^2 - 52x + 356\n\\]\nThus,\n\\[\nPA = \\sqrt{2x^2 - 52x + 356}\n\\]\n\nNext, we find the distance \\( PO \\):\n\\[\nPO = \\sqrt{x^2 + (-x + 6)^2}\n\\]\nSimplifying inside the square root,\n\\[\n(-x + 6)^2 = x^2 - 12x + 36\n\\]\nThus,\n\\[\nPO = \\sqrt{x^2 + x^2 - 12x + 36} = \\sqrt{2x^2 - 12x + 36}\n\\]\n\nSince \\( P \\) is equidistant from \\( A \\) and \\( O \\), we have:\n\\[\nPA = PO\n\\]\n\\[\n\\sqrt{2x^2 - 52x + 356} = \\sqrt{2x^2 - 12x + 36}\n\\]\n\nSquaring both sides to remove the square roots,\n\\[\n2x^2 - 52x + 356 = 2x^2 - 12x + 36\n\\]\n\nSubtracting \\( 2x^2 \\) from both sides,\n\\[\n-52x + 356 = -12x + 36\n\\]\n\nSimplifying further,\n\\[\n-52x + 356 = -12x + 36\n\\]\n\\[\n-52x + 12x = 36 - 356\n\\]\n\\[\n-40x = -320\n\\]\n\nSolving for \\( x \\),\n\\[\nx = \\frac{-320}{-40} = 8\n\\]\n\nSubstituting \\( x = 8 \\) into the equation of the line \\( y = -x + 6 \\),\n\\[\ny = -8 + 6 = -2\n\\]\n\nTherefore, the coordinates of point \\( P \\) are \\( (8, -2) \\).\n\nThe final answer is:\n\\[\n\\boxed{(8, -2)}\n\\]",
+  "ground_truth": "(8,-2)",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "(-2, 8)",
+    "(8, -2)",
+    "(8,-2)",
+    "(8, -2)",
+    "(8,-2)"
+  ],
+  "latency_seconds": 132.24376225471497
+}

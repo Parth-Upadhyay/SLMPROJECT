@@ -1,0 +1,25 @@
+{
+  "sample_id": 275,
+  "dataset": "math500",
+  "question": "Let $f(x) = 2x-3$ and $g(x) = x+1$. What is the value of $g(f(5)-1)$?",
+  "ground_truth": "7",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow the order of operations (PEMDAS):\n\nStep 1: Evaluate f(5)\nf(5) = 2(5) - 3 = 10 - 3 = 7\n\nStep 2: Evaluate g(7)\ng(7) = 7 + 1 = 8\n\nStep 3: Subtract 1 from g(7)\ng(7) - 1 = 8 - 1 = 7\n\nStep 4: Evaluate g(7-1)\ng(f(5)-1) = g(7) = 8\n\nThe answer is \\boxed{8}",
+  "boxed_answers": [
+    "8"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 6.120823860168457,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "8",
+    "predicted_normalized": "8",
+    "gt_normalized": "7"
+  },
+  "error": null
+}

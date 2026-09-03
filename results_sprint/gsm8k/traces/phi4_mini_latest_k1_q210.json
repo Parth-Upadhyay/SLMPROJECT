@@ -1,0 +1,24 @@
+{
+  "sample_id": 210,
+  "dataset": "gsm8k",
+  "question": "Sara wants to buy herself a new jacket and 2 pairs of shoes. The jacket she wants costs $30 and each pair of shoes cost $20. Sara babysits the neighbor's kids 4 times, earning $5 each time she babysits them. Her parents pay her $4 each time she mows the lawn. If Sara already had $10 saved before she started babysitting, how many times must she mow the lawn before she can afford the jacket and shoes?",
+  "ground_truth": "10",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Calculate the total cost of the jacket and shoes:\n   - Cost of the jacket: $30\n   - Cost of one pair of shoes: $20\n   - Cost of two pairs of shoes: 2 * $20 = $40\n   - Total cost of the jacket and shoes: $30 + $40 = $70\n\n2. Calculate Sara's earnings from babysitting:\n   - Earnings per babysitting session: $5\n   - Number of babysitting sessions: 4\n   - Total earnings from babysitting: 4 * $5 = $20\n\n3. Calculate Sara's earnings from mowing the lawn:\n   - Earnings per lawn mowing session: $4\n   - Let \\( x \\) be the number of times Sara needs to mow the lawn.\n   - Total earnings from mowing the lawn: \\( 4x \\)\n\n4. Calculate Sara's total savings before mowing the lawn:\n   - Initial savings: $10\n   - Total savings after babysitting: $10 + $20 = $30\n\n5. Set up the equation to find out how many times Sara needs to mow the lawn to afford the jacket and shoes:\n   - Total savings after mowing the lawn: $30 + $4x\n   - This amount should equal the total cost of the jacket and shoes: $70\n   - Equation: $30 + $4x = $70\n\n6. Solve for \\( x \\):\n   - Subtract $30 from both sides: $4x = $70 - $30\n   - Simplify: $4x = $40\n   - Divide both sides by $4: \\( x = \\frac{40}{4} = 10 \\)\n\nSara must mow the lawn 10 times to afford the jacket and shoes.\n\nThe answer is \\boxed{10}.",
+  "boxed_answers": [
+    "10"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.145622491836548,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "10",
+    "ground_truth_clean": "10"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 166,
+  "dataset": "math500",
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the degree measure of angle BAC.\n\nStep 1: The sum of the interior angles of a regular heptagon is (7-2) * 180 = 5 * 180 = 900 degrees.\n\nStep 2: Since the heptagon is regular, all its interior angles are equal. Therefore, each interior angle of the heptagon measures 900/7 degrees.\n\nStep 3: Angle BAD is equal to 900/7 degrees.\n\nStep 4: Angle CAD is equal to 90 degrees (since it is a right angle).\n\nStep 5: Angle BAC is equal to the difference between angle BAD and angle CAD: 900/7 - 90.\n\nStep 6: To simplify the expression, we can find a common denominator for 7 and 1, which is 7. Therefore, 90 = 90 * 7/7 = 630/7.\n\nStep 7: Now we can subtract: 900/7 - 630/7 = (900 - 630)/7 = 270/7.\n\nThe answer is \\boxed{270/7}.",
+  "boxed_answers": [
+    "270/7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.010051012039185,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "270/7",
+    "predicted_normalized": "270/7",
+    "gt_normalized": "\\frac{270}{7}"
+  },
+  "error": null
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 294,
+  "question": "A palindrome is a number that reads the same forwards and backwards. The sum of a particular set of three consecutive positive integers is a three-digit palindrome. If the sum is less than 220, what is the greatest possible value for the largest of the three integers in the set?",
+  "predicted_answer": "Let's denote the three consecutive positive integers as \\( n \\), \\( n+1 \\), and \\( n+2 \\). The sum of these three integers is:\n\n\\[ S = n + (n+1) + (n+2) \\]\n\\[ S = 3n + 3 \\]\n\nSince the sum is a three-digit palindrome and less than 220, we can express the palindrome as \\( ABA \\), where \\( A \\) and \\( B \\) are digits and \\( A \\) cannot be 0 because the number is less than 220 and greater than 100. Therefore, the largest possible palindrome under 220 is 199.\n\nNow, let's express the palindrome \\( ABA \\) in terms of its digits:\n\n\\[ ABA = 100A + 10B + A \\]\n\\[ ABA = 101A + 10B \\]\n\nSince \\( S = 3n + 3 \\), we can equate \\( 3n + 3 \\) to \\( 101A + 10B \\) and solve for \\( n \\):\n\n\\[ 3n + 3 = 101A + 10B \\]\n\\[ 3n = 101A + 10B - 3 \\]\n\\[ n = \\frac{101A + 10B - 3}{3} \\]\n\nWe are looking for the greatest possible value for \\( n+2 \\) (the largest integer in the set), so we need to find the largest palindrome less than 220. The largest palindrome less than 220 is 199, which can be broken down into \\( 101 \\times 1 + 10 \\times 9 + 1 \\times 1 \\).\n\nSo, \\( A = 1 \\) and \\( B = 9 \\), and the palindrome \\( S \\) is:\n\n\\[ S = 101 \\times 1 + 10 \\times 9 + 1 \\times 1 \\]\n\\[ S = 101 + 90 + 1 \\]\n\\[ S = 192 \\]\n\nNow we can find \\( n \\):\n\n\\[ 3n + 3 = 192 \\]\n\\[ 3n = 189 \\]\n\\[ n = \\frac{189}{3} \\]\n\\[ n = 63 \\]\n\nThe largest integer in the set is \\( n + 2 \\):\n\n\\[ n + 2 = 63 + 2 \\]\n\\[ n + 2 = 65 \\]\n\nTherefore, the greatest possible value for the largest of the three integers in the set is \\( \\boxed{65} \\).",
+  "boxed_answer": "65",
+  "ground_truth": "58",
+  "correct": false,
+  "latency_seconds": 26.35708975791931,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

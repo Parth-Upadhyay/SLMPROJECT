@@ -1,0 +1,26 @@
+{
+  "sample_id": 166,
+  "dataset": "math500",
+  "question": "A square and a regular heptagon  are coplanar and share a common side $\\overline{AD}$, as shown. What is the degree measure of angle $BAC$?  Express your answer as a common fraction.\n\n[asy]\nfor(int i=0; i <=7; ++i) {\ndraw(dir(360*i/7+90)--dir(360*(i+1)/7+90));\n}\npair A = dir(360*3/7+90);\npair F = dir(360*4/7+90);\npair C = A+dir(90)*(F-A);\npair D = C+F-A;\npair B = dir(360*2/7+90);\n\ndraw(A--C--D--F);\n\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,W);\nlabel(\"$C$\",C,SE);\nlabel(\"$D$\",F,S);\n\n[/asy]",
+  "ground_truth": "\\frac{270}7\\text{ degrees}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We can solve this problem by noticing that the internal angles of a regular heptagon add up to 900 degrees. Since we know the angle at vertex A is 135 degrees, we can subtract it from 900 to get the sum of the other angles, which is 765 degrees. \n\nThe sum of the angles around point C is 180 degrees. Therefore, the sum of the angles at vertices B and D is 765 - 180 = 585 degrees. \n\nSince angle BAD is 135 degrees, the angle at vertex B is 585 - 135 = 450 degrees. \n\nSince the internal angles of a regular heptagon are all equal, the angle at vertex D is also 450 degrees. \n\nWe can then draw the diagonal AC to form a triangle ABD. \n\nSince angle BAD is 135 degrees and angle ADB is 90 degrees, the third angle must be 180 - 135 - 90 = 45 degrees. \n\nTherefore, angle BAC is 45 degrees.\n\nThe answer is \\boxed{45}.",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.478651523590088,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "45",
+    "predicted_normalized": "45",
+    "gt_normalized": "\\frac{270}{7}"
+  },
+  "error": null
+}

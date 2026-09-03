@@ -1,0 +1,27 @@
+{
+  "sample_id": 189,
+  "dataset": "math500",
+  "question": "Five points $A$, $B$, $C$, $D$, and $O$ lie on a flat field.  $A$ is directly north of $O$, $B$ is directly west of $O$, $C$ is directly south of $O$, and $D$ is directly east of $O$. The  distance between $C$ and $D$ is 140 m.  A hot-air balloon is positioned in the air at $H$ directly above $O$. The balloon is held in place by four ropes $HA$, $HB$, $HC$, and $HD$.  Rope $HC$ has length 150 m and rope $HD$ has length 130 m. [asy]\nsize(250);\npair A, B, C, D, O, H, W, X, Y, Z;\nO=(0,0);\nA=(1,1);\nD=(1.5,-.3);\nB=(-1.5,.3);\nC=(-1,-1);\nH=(0,2.5);\nW=(5/3)*(A+D);\nX=(5/3)*(A+B);\nY=(-1)*(W);\nZ=(-1)*(X);\ndraw(W--X--Y--Z--W);\ndraw(A--C);\ndraw(B--D);\ndraw(O--H, linewidth(1));\ndraw(A--H, dashed);\ndraw(B--H, dashed);\ndraw(C--H, dashed);\ndraw(D--H, dashed);\ndot(A);\ndot(B);\ndot(C);\ndot(D);\ndot(O);\ndot(H);\nlabel(\"A\", A, NE);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\nlabel(\"D\", D, NE);\nlabel(\"O\", O, SE);\nlabel(\"H\", H, NW);\n[/asy]\n\nTo reduce the total length of rope used, rope $HC$ and rope $HD$ are to be replaced by a single rope $HP$ where $P$ is a point on the straight line between $C$ and $D$. (The balloon remains at the same position $H$ above $O$ as described above.)  Determine the greatest length of rope that can be saved.",
+  "ground_truth": "160",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Let $P$ be the point on the line segment $\\overline{CD}$ such that the new rope $HP$ has length $x+150$, $HP$ has length $130-x$, $HC$ has length $150-x$, and $HD$ has length $130-x$, where $x\\in[0,130]$.\n\n\nIf $x=0$ then $HP$ has length $150$, $HC$ has length $150$, and $HD$ has length $130$. We need to calculate $HP$ using the Pythagorean Theorem: \\begin{align*}\nHP^2&=HO^2+OP^2\\\\\n&=HD^2+OP^2\\\\\n\\Rightarrow \\qquad OP^2&=HP^2-OD^2\\\\\n&=(130-x)^2-5^2\\\\\n\\Rightarrow \\qquad OP&=13-\\sqrt{169-26x}\\\\\n\\Rightarrow \\qquad HP&= \\sqrt{HP^2} = \\sqrt{(130-x)^2 + 25}\\\\\n&=\\sqrt{169-26x}\n\\end{align*}Therefore, $x \\in [0,169/26]$, and we now need to maximize $150 - x - (130 - x) = 20$. We want to maximize $150 - (x+130)$ for $x \\in [0,130]$, so we let $x$ range from $0$ to $130$, and calculate the maximum value of $150 - x - (130-x)$.\n\n$$\\boxed{20}$$\nWait, let me double check this.---Question: Five points $A$, $B$, $C$, $D$, and $O$ lie on a flat field.  $A$ is directly north of $O$, $B$ is directly west of $O$, $C$ is directly south of $O$, and $D$ is directly east of $O$. The  distance between $C$ and $D$ is 140 m.  A hot-air balloon is positioned in the air at $H$ directly above $O$. The balloon is held in place by four ropes $HA$, $HB$, $HC$, and $HD$.  Rope $HC$ has length 150 m and rope $HD$ has length 130 m.\n\nSolution: First, we need to determine the length of $HP$ using the Pythagorean Theorem: \\begin{align*}\nHP^2&=HO^2+OP^2\\\\\n&=HD^2+OP^2\\\\\n\\Rightarrow \\qquad OP^2&=HP^2-OD^2\\\\\n&=(130-x)^2-5^2\\\\\n\\Rightarrow \\qquad OP&=13-\\sqrt{169-26x}\\\\\n\\Rightarrow \\qquad HP&= \\sqrt{HP^2} = \\sqrt{(130-x)^2 + 25}\\\\\n&=\\sqrt{169-26x}\n\\end{align*}We want to calculate $HP$ using the Pythagorean Theorem: \\begin{align*}\nHP^2&=HO^2+OP^2\\\\\n&=(150-x)^2+25\\\\\n\\Rightarrow \\qquad HP&= \\sqrt{(150-x)^2 + 25}\\\\\n&= \\sqrt{17225 -300x + x^2}\n\\end{align*}We also have that $HD^2+DP^2=HP^2$ and $DP=140-PC$ and $HP^2=(130-x)^2+25$ and $HD^2=(130-x)^2$. Therefore, we have that \\begin{align*}\nHP^2&=(130-x)^2+25\\\\\n&=(HD^2+DP^2)\\\\\n&=(130-x)^2+140^2-2*140*PC\\\\\n&=(130-x)^2+16900-280*PC\\\\\n&=(130-x)^2+16900-280*(140-x)\\\\",
+  "boxed_answers": [
+    "20",
+    "Step 31: Substituting $(HA)^2 + (",
+    "Since we also know that $HP = \\sqrt{h^2+x^2}$, we have that $HP \\le \\sqrt{140^2} = 140$, and we also know that $HP = \\sqrt{h^2+y^2}$, so we have that $HP \\le \\sqrt{140^2"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 171.469624042511,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "20",
+    "predicted_normalized": "20",
+    "gt_normalized": "160"
+  },
+  "error": null
+}

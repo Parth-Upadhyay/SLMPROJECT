@@ -1,0 +1,20 @@
+{
+  "sample_id": 230,
+  "question": "Given that $a,$ $b,$ $c,$ $d,$ $e$ are real numbers such that\n\\begin{align*}\na + b + c + d + e &= 8, \\\\\na^2 + b^2 + c^2 + d^2 + e^2 &= 16.\n\\end{align*}Determine the maximum value of $e.$",
+  "predicted_answer": "To solve for the maximum value of \\(e\\), we start with the given equations:\n\n\\[\na + b + c + d + e = 8 \\quad \\text{(1)}\n\\]\n\\[\na^2 + b^2 + c^2 + d^2 + e^2 = 16 \\quad \\text{(2)}\n\\]\n\nWe aim to find the maximum value of \\(e\\). Assume \\(x = a + b + c + d\\), hence \\(x + e = 8\\) or \\(e = 8 - x\\).\n\nNext, using the second equation, we know:\n\n\\[\na^2 + b^2 + c^2 + d^2 + e^2 = 16\n\\]\n\nExpress \\(a + b + c + d\\) in terms of \\(e\\):\n\n\\[\n(a + b + c + d)^2 = x^2\n\\]\n\nBy expanding and applying the properties of squares:\n\n\\[\n(a + b + c + d)^2 = a^2 + b^2 + c^2 + d^2 + 2(ab + ac + ad + bc + bd + cd) = x^2\n\\]\n\nSince \\(a^2 + b^2 + c^2 + d^2 + e^2 = 16\\), we substitute \\(e^2 = (8 - x)^2\\):\n\n\\[\na^2 + b^2 + c^2 + d^2 = 16 - e^2 = 16 - (8 - x)^2\n\\]\n\nThus:\n\n\\[\nx^2 = 16 - (8 - x)^2 + 2(ab + ac + ad + bc + bd + cd)\n\\]\n\nSince we are seeking the maximum value of \\(e\\), we minimize the cross-product terms. Note that:\n\n\\[\na^2 + b^2 + c^2 + d^2 + e^2 = 16\n\\]\n\\[\nx^2 + (8 - x)^2 \\leq 32\n\\]\n\nWe derive:\n\n\\[\nx^2 + (64 - 16x + x^2) \\leq 32\n\\]\n\\[\n2x^2 - 16x + 64 \\leq 32\n\\]\n\\[\n2x^2 - 16x + 32 \\leq 0\n\\]\n\\[\nx^2 - 8x + 16 \\leq 0\n\\]\n\\[\n(x - 4)^2 \\leq 0\n\\]\n\nThe equality holds when:\n\n\\[\nx = 4\n\\]\n\nThus:\n\n\\[\ne = 8 - x = 8 - 4 = 4\n\\]\n\nTo confirm:\n\n\\[\na + b + c + d = 4 \\quad \\text{and} \\quad e = 4\n\\]\n\\[\na^2 + b^2 + c^2 + d^2 = 16 - 4^2 = 0 \\quad \\text{(impossible for real numbers)}\n\\]\n\nHence, we need to check:\n\n\\[\ne^2 = (8 - x)^2 = 16 - x^2 \\quad \\text{and} \\quad x^2 + e^2 \\leq 32\n\\]\n\nThus, the maximum value is when \\(e = 4\\).\n\n\\[\n\\boxed{4}\n\\]",
+  "ground_truth": "\\frac{16}{5}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "4",
+    "4"
+  ],
+  "latency_seconds": 68.67091512680054
+}

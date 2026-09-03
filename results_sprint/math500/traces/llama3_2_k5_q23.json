@@ -1,0 +1,26 @@
+{
+  "sample_id": 23,
+  "dataset": "math500",
+  "question": "Find all values of $x$ that satisfy the equation $x = \\!\\sqrt{11-2x} + 4$.",
+  "ground_truth": "x=5",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve the equation x = \\!\\sqrt{11-2x} + 4, we need to isolate x.\n\nStep 1: Subtract 4 from both sides: x - 4 = \\!\\sqrt{11-2x}\n\nStep 2: Square both sides to eliminate the square root: (x - 4)^2 = 11 - 2x\n\nStep 3: Expand the left side: x^2 - 8x + 16 = 11 - 2x\n\nStep 4: Move all terms to one side: x^2 - 6x + 5 = 0\n\nStep 5: Factor the quadratic equation: (x - 1)(x - 5) = 0\n\nStep 6: Solve for x: x - 1 = 0 or x - 5 = 0\nx = 1 or x = 5\n\nThe answer is \\boxed{1, 5}",
+  "boxed_answers": [
+    "1, 5",
+    "1,5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.948416709899902,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "1, 5",
+    "predicted_normalized": "1, 5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

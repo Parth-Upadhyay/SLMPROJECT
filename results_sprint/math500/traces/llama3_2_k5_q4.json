@@ -1,0 +1,29 @@
+{
+  "sample_id": 4,
+  "dataset": "math500",
+  "question": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy]",
+  "ground_truth": "\\text{Evelyn}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To determine which student has the greatest average speed, we need to calculate the average speed for each student. Speed is defined as distance divided by time.\n\nFrom the graph, we can see that:\n- Evelyn runs 4.5 units in 1 unit of time.\n- Briana runs 2.2 units in 1 unit of time.\n- Carla runs 5.2 units in 1 unit of time.\n- Debra runs 2.8 units in 1 unit of time.\n- Angela runs 1.4 units in 1 unit of time.\n\nTo calculate the average speed for each student, we can use the formula: speed = distance / time. Since the time is 1 unit, we can simply use the distance as the speed.\n\n- Evelyn's speed = 4.5\n- Briana's speed = 2.2\n- Carla's speed = 5.2\n- Debra's speed = 2.8\n- Angela's speed = 1.4\n\nSince 5.2 is the largest speed, the student with the greatest average speed is Carla.\n\n\\boxed{5.2}\nWait, let me double check this.--- Question: The results of a cross-country team's training run are graphed below. Which student has the greatest average speed? [asy]\nfor ( int i = 1; i <= 7; ++i )\n{\n\ndraw((i,0)--(i,6));\n}\n\nfor ( int i = 1; i <= 5; ++i )\n{\n\ndraw((0,i)--(8,i));\n}\ndraw((-0.5,0)--(8,0), linewidth(1));\ndraw((0,-0.5)--(0,6), linewidth(1));\nlabel(\"$O$\", (0,0), SW);\nlabel(scale(.85)*rotate(90)*\"distance\", (0, 3), W);\nlabel(scale(.85)*\"time\", (4, 0), S);\ndot((1.25, 4.5));\nlabel(scale(.85)*\"Evelyn\", (1.25, 4.8), N);\ndot((2.5, 2.2));\nlabel(scale(.85)*\"Briana\", (2.5, 2.2), S);\ndot((4.25,5.2));\nlabel(scale(.85)*\"Carla\", (4.25, 5.2), SE);\ndot((5.6, 2.8));\nlabel(scale(.85)*\"Debra\", (5.6, 2.8), N);\ndot((6.8, 1.4));\nlabel(scale(.85)*\"Angela\", (6.8, 1.4), E);\n[/asy}\nTo determine which student has the greatest average speed, we need to calculate the average speed for each student. Speed is defined as distance divided by time.\n\nFrom the graph, we can see that:\n- Evelyn runs 4.5 units in 1 unit of time.\n- Briana runs 2.2 units in 1 unit of time.\n- Carla runs 5.2 units in 1 unit of time.\n- Debra runs 2.8 units in 1 unit of time.\n- Angela runs 1.4 units in 1 unit of time.\n\nTo calculate the average speed for each student, we can use the formula: speed = distance / time. Since the time is 1 unit, we can simply use the distance as the speed.\n\n- Evelyn's speed = 4.5\n- Briana's speed = 2.2\n- Carla's speed = ",
+  "boxed_answers": [
+    "5.2",
+    "1.22",
+    "1.86",
+    "5.2",
+    "1.7"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 72.04103422164917,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5.2",
+    "predicted_normalized": "5.2",
+    "gt_normalized": "Evelyn"
+  },
+  "error": null
+}

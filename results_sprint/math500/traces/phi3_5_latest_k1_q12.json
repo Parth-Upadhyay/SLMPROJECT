@@ -1,0 +1,25 @@
+{
+  "sample_id": 12,
+  "dataset": "math500",
+  "question": "The proper divisors of 12 are 1, 2, 3, 4 and 6. A proper divisor of an integer $N$ is a positive divisor of $N$ that is less than $N$. What is the sum of the proper divisors of the sum of the proper divisors of 284?",
+  "ground_truth": "284",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nStep 1: Find the proper divisors of 284.\nThe proper divisors of 284 are 1, 2, 142 and 284.\n\nStep 2: Sum the proper divisors of 284.\nSum = 1 + 2 + 142 = 145\n\nStep 3: Find the proper divisors of the sum (145).\nThe proper divisors of 145 are 1 and 5.\n\nStep 4: Sum the proper divisors of the sum (145).\nSum = 1 + 5 = 6\n\nThe answer is \\boxed{6}.",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.659585237503052,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "284"
+  },
+  "error": null
+}

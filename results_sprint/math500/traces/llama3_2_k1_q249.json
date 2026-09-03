@@ -1,0 +1,25 @@
+{
+  "sample_id": 249,
+  "dataset": "math500",
+  "question": "Find the unique $\\textbf{odd}$ integer $t$ such that $0<t<23$ and $t+2$ is the inverse of $t$ modulo $23$.",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find an odd integer $t$ such that $t+2$ is the inverse of $t$ modulo $23$. This means that $(t+2)t \\equiv 1 \\pmod{23}$.\n\nStep 1: We can rewrite the equation as $t^2 + 2t \\equiv 1 \\pmod{23}$.\n\nStep 2: Subtract 1 from both sides: $t^2 + 2t - 1 \\equiv 0 \\pmod{23}$.\n\nStep 3: We can try to factor the quadratic expression, but since we are working modulo 23, we can also try to find a value of $t$ that satisfies the equation by trial and error.\n\nStep 4: We can start by trying values of $t$ from 1 to 22, and see which one satisfies the equation.\n\nStep 5: After trying a few values, we find that $t=7$ satisfies the equation: $7^2 + 2(7) - 1 = 49 + 14 - 1 = 62 \\equiv 1 \\pmod{23}$.\n\nStep 6: Therefore, the unique odd integer $t$ such that $0<t<23$ and $t+2$ is the inverse of $t$ modulo $23$ is $t=7$.\n\nThe answer is \\boxed{7}.",
+  "boxed_answers": [
+    "7"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.411349534988403,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "7",
+    "predicted_normalized": "7",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

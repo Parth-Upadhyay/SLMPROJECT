@@ -1,0 +1,26 @@
+{
+  "sample_id": 443,
+  "dataset": "gsm8k",
+  "question": "Jon runs a triathlon.  It takes him 40 minutes for the swim, an hour and 20 minutes for the bike ride and 50 minutes for the run.  Compared to Jon, James finishes the swim 10% faster but takes 5 minutes longer on the bike.  If Jon won by 10 minutes, how long did it take James to do the run?",
+  "ground_truth": "59",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to calculate the total time it took Jon to complete the triathlon. He took:\n- 40 minutes for the swim,\n- 1 hour and 20 minutes (which is 80 minutes) for the bike ride,\n- 50 minutes for the run.\n\nSo, Jon's total time = 40 minutes + 80 minutes + 50 minutes = 170 minutes.\n\nWe know Jon finished 10 minutes ahead of James, so James' total time = Jon's total time + 10 minutes = 170 minutes + 10 minutes = 180 minutes.\n\nNext, let's calculate the time James took for the swim. Jon's swim time was 40 minutes, and James was 10% faster. A 10% reduction means James took 90% of Jon's time for the swim.\n\nJames' swim time = 90% of Jon's swim time = 0.9 * 40 minutes = 36 minutes.\n\nWe also know James took 5 minutes longer than Jon on the bike. Jon's bike time was 80 minutes, so James' bike time = Jon's bike time + 5 minutes = 80 minutes + 5 minutes = 85 minutes.\n\nNow, let's calculate the time James took for the run. We know the total time for James was 180 minutes, and we have the swim and bike times. So, we subtract the swim and bike times from the total time to get the run time.\n\nJames' run time = Total time - Swim time - Bike time = 180 minutes - 36 minutes - 85 minutes = 59 minutes.\n\nTherefore, it took James \\boxed{59} minutes to complete the run.",
+  "boxed_answers": [
+    "39",
+    "59",
+    "59"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 52.974167823791504,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "59",
+    "ground_truth_clean": "59"
+  },
+  "error": null
+}

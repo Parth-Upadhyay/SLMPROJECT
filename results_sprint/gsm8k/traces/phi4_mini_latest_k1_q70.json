@@ -1,0 +1,24 @@
+{
+  "sample_id": 70,
+  "dataset": "gsm8k",
+  "question": "Judy teaches 5 dance classes, every day, on the weekdays and 8 classes on Saturday.  If each class has 15 students and she charges $15.00 per student, how much money does she make in 1 week?",
+  "ground_truth": "7425",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find out how much money Judy makes in one week, we need to calculate the total number of classes she teaches in a week and then multiply by the number of students per class and the charge per student.\n\nFirst, let's calculate the total number of classes Judy teaches in a week:\n\n- On weekdays (Monday to Friday), she teaches 5 classes per day.\n  Total classes on weekdays = 5 classes/day * 5 days = 25 classes\n\n- On Saturday, she teaches 8 classes.\n  Total classes on Saturday = 8 classes\n\nTotal classes in a week = 25 classes (weekdays) + 8 classes (Saturday) = 33 classes\n\nNext, we calculate the total number of students she teaches in a week:\n\n- Each class has 15 students.\n  Total students in a week = 33 classes * 15 students/class = 495 students\n\nFinally, we calculate the total amount of money she makes in a week:\n\n- She charges $15.00 per student.\n  Total money made in a week = 495 students * $15.00/student = $7425.00\n\nThe answer is \\boxed{7425.00}",
+  "boxed_answers": [
+    "7425.00"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.433654069900513,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "7425.00",
+    "ground_truth_clean": "7425"
+  },
+  "error": null
+}

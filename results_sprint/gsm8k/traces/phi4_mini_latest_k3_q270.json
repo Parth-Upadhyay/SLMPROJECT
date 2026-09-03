@@ -1,0 +1,25 @@
+{
+  "sample_id": 270,
+  "dataset": "gsm8k",
+  "question": "Mary buys 3 bags of M&Ms. The first bag has 300 M&Ms in it. The second bag has 12 more M&Ms than the first, and the third bag has a hole in it, so it only has half the number of M&Ms that the first bag had. How many M&Ms did Mary get total?",
+  "ground_truth": "762",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this step by step:\n\n1. First bag: Mary has 300 M&Ms.\n2. Second bag: This bag has 12 more M&Ms than the first bag.\n   Number of M&Ms in the second bag = 300 + 12 = 312 M&Ms.\n3. Third bag: This bag has half the number of M&Ms that the first bag had.\n   Number of M&Ms in the third bag = 300 / 2 = 150 M&Ms.\n\nNow, we need to find the total number of M&Ms Mary got by summing up the M&Ms from all three bags.\n\nTotal M&Ms = M&Ms in the first bag + M&Ms in the second bag + M&Ms in the third bag\n           = 300 + 312 + 150\n           = 762\n\nThe total number of M&Ms Mary got is \\boxed{762}.",
+  "boxed_answers": [
+    "762",
+    "762"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 22.275532007217407,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "762",
+    "ground_truth_clean": "762"
+  },
+  "error": null
+}

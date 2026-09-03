@@ -1,0 +1,29 @@
+{
+  "sample_id": 255,
+  "dataset": "math500",
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "ground_truth": "\\text{(E)}",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution:\n\nThis equation is in polar form. To identify the curve, we can rewrite the equation using trigonometric identities.\n\nWe know that cos(2\u03b8) can be rewritten as 2cos^2(\u03b8) - 1. Let's substitute this into the equation:\n\n(r^2)(2cos^2(\u03b8) - 1) = 4.\n\nNow, let's rearrange the equation:\n\n2r^2cos^2(\u03b8) - r^2 = 4.\n\nNext, we divide both sides by 2:\n\nr^2cos^2(\u03b8) - (1/2)r^2 = 2.\n\nWe can rewrite this equation as:\n\n(1/2)r^2(2cos^2(\u03b8) - 1) = 2.\n\nNow, we can recognize that the left side of the equation resembles the equation of a circle in Cartesian coordinates:\n\n(x^2 + y^2) - 1 = 2,\n\nwhere x = rcos(\u03b8), and y = rsin(\u03b8).\n\nTo further simplify the equation, we add 1 to both sides:\n\n(1/2)r^2(2cos^2(\u03b8) - 1 + 1) = 3,\n\nwhich simplifies to:\n\nr^2cos^2(\u03b8) = 3.\n\nThus, the equation is that of a circle in polar coordinates with radius \u221a3 and centered at the origin.\n\nThe correct option is:\n\n(B) Circle\n\nThe answer is \\boxed{B}.\nWait, let me double check this.\nUpon reevaluating the solution, let's go through the steps again:\n\nThe original polar equation is:\n\n\\[ r^2 \\cos 2 \\theta = 4. \\]\n\nWe can use the double-angle formula for cosine, which is:\n\n\\[ \\cos 2\\theta = 2\\cos^2 \\theta - 1. \\]\n\nSubstituting this into our equation gives us:\n\n\\[ r^2 (2\\cos^2 \\theta - 1) = 4. \\]\n\nExpanding and rearranging the terms, we get:\n\n\\[ 2r^2 \\cos^2 \\theta - r^2 = 4. \\]\n\nNow, we isolate the term with \\( r^2 \\) and \\( \\cos^2 \\theta \\):\n\n\\[ 2r^2 \\cos^2 \\theta = r^2 + 4. \\]\n\nDivide both sides by \\( 2 \\cos^2 \\theta \\) (noting that \\( \\cos^2 \\theta \\) is always non-negative):\n\n\\[ r^2 = \\frac{r^2}{2\\cos^2 \\theta} + \\frac{4}{2\\cos^2 \\theta}. \\]\n\nSimplifying further, we have:\n\n\\[ r^2 = \\frac{r^2}{2(1 - \\sin^2 \\theta)} + \\frac{4}{2(1 - \\sin^2 \\theta)}, \\]\n\nsince \\( \\sin^2 \\theta = 1 - \\cos^2 \\theta \\).\n\nNow, we can combine the terms:\n\n\\[ r^2 = \\frac{r^2 + 4}{2(1 - \\sin^2 \\theta)}. \\]\n\nMultiplying both sides by \\( 2(1 - \\sin^2 \\theta) \\), we get:\n\n\\[ 2r^2(1 - \\sin^2 \\theta) = r^2 + 4. \\]\n\nExpanding and rearranging terms, we have:\n\n\\[ 2r^4 - r^4 - 2r^2 \\sin^2 \\theta + 4r^2 = 0. \\]\n\nThis simplifies to:\n\n\\[",
+  "boxed_answers": [
+    "B",
+    "E",
+    "E",
+    "(A) Line",
+    "B"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 183.4860486984253,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "B",
+    "predicted_normalized": "B",
+    "gt_normalized": "E"
+  },
+  "error": null
+}

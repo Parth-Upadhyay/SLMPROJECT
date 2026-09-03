@@ -1,0 +1,25 @@
+{
+  "sample_id": 457,
+  "dataset": "gsm8k",
+  "question": "While playing with her friends in their school playground, Katelyn saw 50 fairies flying above the nearby forest. After about twenty minutes, one of her friends saw half as many fairies as Katelyn saw come from the east and join the fairies that were there. Ten minutes later, 30 fairies flew away. How many fairies are remaining?",
+  "ground_truth": "45",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve this problem step by step:\n\n1. **Initial number of fairies Katelyn saw**: 50\n\n2. **Number of fairies that joined from the east**: Half as many as Katelyn saw.\n   - Half of 50 is \\( \\frac{50}{2} = 25 \\).\n\n3. **Total number of fairies after new ones joined**: \n   - Original 50 fairies + 25 new fairies = 50 + 25 = 75 fairies.\n\n4. **Number of fairies that flew away**: 30.\n\n5. **Number of fairies remaining**: \n   - Total fairies after new ones joined - fairies that flew away = 75 - 30 = 45 fairies.\n\nThe final answer is \\(\\boxed{45}\\).",
+  "boxed_answers": [
+    "45",
+    "45"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.36513900756836,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "45",
+    "ground_truth_clean": "45"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 323,
+  "dataset": "math500",
+  "question": "Four points, $A$, $B$, $C$, and $D$, are chosen randomly and independently on the circumference of a circle. What is the probability that segments $AB$ and $CD$ intersect?",
+  "ground_truth": "\\frac{1}{3}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "This problem can be solved by using a geometric argument.\n\nConsider a circle with center O. We can color the circle such that each color class represents the region on one side of the circle's center.\n\nLet the point A be on one side of the center, then B can only be on the other side of the center. This is because if B is on the same side as A, then segments AB and CD will not intersect. In the same way, if C and D are both on one side of the center, then segments AB and CD will not intersect.\n\nNow consider the cases:\n\n1. Both B and C are on the same side of the center as A. In this case, segments AB and CD will not intersect.\n\n2. B is on one side of the center and C is on the other. In this case, segments AB and CD will intersect.\n\nSince there are two possible arrangements of B and C (same side or different side), the probability that segments AB and CD will intersect is half of the total probability. \n\nSince there are 4 points A, B, C, and D, there are 4! = 24 ways to arrange the four points. But for some of these arrangements, B and C are both on the same side of the center (like ABCD or ACDB), and for these cases, segments AB and CD will not intersect. So we need to subtract these cases.\n\nSince there are 4 ways to arrange B and C on the same side of the center, we need to subtract 4 from the total number of arrangements. The total number of arrangements where segments AB and CD do not intersect is 4*3 = 12.\n\nNow we can calculate the probability that segments AB and CD will intersect.\n\nThe probability is given by: 1 - (Number of arrangements where segments do not intersect)/(Total number of arrangements)\n\nSo the probability is:\n\n1 - 12/24 = 12/24 = 1/2\n\nThe answer is \\boxed{\\frac{1}{2}}.\nWait, let me double check this.Question: Four points, $A$, $B$, $C$, and $D$, are chosen randomly and independently on the circumference of a circle. What is the probability that segments $AB$ and $CD$ intersect?\n\nSolution: We can color the circle such that each color class represents the region on one side of the circle's center.\n\nStep 1: Consider the cases:\n1. Both B and C are on the same side of the center as A. In this case, segments AB and CD will not intersect.\n\n2. B is on one side of the center and C is on the other. In this case, segments AB and CD will intersect.\n\nStep 2: Since there are two possible arrangements of B and C (same side or different side), the probability that segments AB and CD will intersect is half of the total probability.\n\nStep 3: Since there are 4 points A, B, C, and D, there are 4! = 24 ways to arrange the four points. But for some of these arrangements, B and C are both on the same side of the center (like ABCD or ACDB), and for these cases, segments AB and CD will not intersect. So we need to subtract these cases.\n\nStep 4: Since there are 4 ways to arrange B and C on the same side of the center, we need to subtract 4 from the total number of arrangements. The total number of arrangements where segments AB and CD do not intersect is 4*3 = 12.\n\nStep 5: Now we can calculate the probability that segments AB and CD will intersect.\n\nThe probability is given by: 1 - (Number of arrangements where segments do not intersect)/(Total number of arrangements)\n\nSo the probability is:\n\n1 - 12/24 = (24 - 12) / 24 = 12/24 = 1/2\n\nThe answer is \\boxed{\\frac{1}{2}}.",
+  "boxed_answers": [
+    "\\frac{1}{2}",
+    "\\frac{1}{8}",
+    "\\frac{7}{16}"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 54.62715029716492,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{1}{2}",
+    "predicted_normalized": "\\frac{1}{2}",
+    "gt_normalized": "\\frac{1}{3}"
+  },
+  "error": null
+}

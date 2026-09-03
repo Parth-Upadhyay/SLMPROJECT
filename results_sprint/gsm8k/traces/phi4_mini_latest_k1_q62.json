@@ -1,0 +1,24 @@
+{
+  "sample_id": 62,
+  "dataset": "gsm8k",
+  "question": "If Marcy works for the same company for 40 years, she gets an annual pension of $50,000/year. Starting after 20 years, she becomes entitled to 5% of the value of the pension per year. If she quits after 30 years, what will her annual pension be?",
+  "ground_truth": "25000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate Marcy's annual pension after 30 years, taking into account the 5% increase starting after 20 years.\n\n1. Marcy works for 20 years and receives a pension of $50,000 per year.\n2. After 20 years, she becomes entitled to 5% of the value of the pension per year.\n\nFirst, let's calculate the total pension Marcy receives for the first 20 years:\n\\[ 20 \\text{ years} \\times \\$50,000/\\text{year} = \\$1,000,000 \\]\n\nNext, we need to calculate the pension for the remaining 10 years (from year 21 to year 30) with a 5% increase each year.\n\nStarting pension after 20 years:\n\\[ \\$50,000 \\times 1.05 = \\$52,500 \\]\n\nFor each subsequent year, the pension increases by 5%. We can calculate the pension for each year from year 21 to year 30 using the formula for compound interest:\n\\[ P_n = P_0 \\times (1 + r)^n \\]\nwhere \\( P_0 \\) is the initial pension amount, \\( r \\) is the rate of increase (5% or 0.05), and \\( n \\) is the number of years after the initial 20 years.\n\nLet's calculate the pension for each year from year 21 to year 30:\n\nYear 21:\n\\[ P_{21} = \\$52,500 \\]\n\nYear 22:\n\\[ P_{22} = \\$52,500 \\times 1.05 = \\$55,125 \\]\n\nYear 23:\n\\[ P_{23} = \\$55,125 \\times 1.05 = \\$57,881.25 \\]\n\nYear 24:\n\\[ P_{24} = \\$57,881.25 \\times 1.05 = \\$60,775.3125 \\]\n\nYear 25:\n\\[ P_{25} = \\$60,775.3125 \\times 1.05 = \\$63,814.078125 \\]\n\nYear 26:\n\\[ P_{26} = \\$63,814.078125 \\times 1.05 = \\$67,004.78203125 \\]\n\nYear 27:\n\\[ P_{27} = \\$67,004.78203125 \\times 1.05 = \\$70,355.0211328125 \\]\n\nYear 28:\n\\[ P_{28} = \\$70,355.0211328125 \\times 1.05 = \\$73,872.7721894531 \\]\n\nYear 29:\n\\[ P_{29} = \\$73,872.7721894531 \\times 1.05 = \\$77,666.4107989258 \\]\n\nYear 30:\n\\[ P_{30} = \\$77,666.4107989258 \\times 1.05 = \\$81,549.7313388721 \\]\n\nFinally, we sum up the pensions for the first 20 years and the last 10 years to get the total pension Marcy receives after 30 years.\n\nTotal pension for the first 20 years:\n\\[ \\$1,000,000 \\]\n\nTotal pension for the last 10 years:\n\\[ \\$52,500 + \\$55,125 + \\$57,881.25 + \\$60,775.3125 + \\$63,814.078125 + \\$67,004.78203125 + \\$70,355.0211328125 + \\$73,872.7721894531 + \\$77,666.4107989258 + \\$81,549.7313388721 \\]\n\nSumming these values:\n\\[ \\$52,500 + \\$55,125 + \\$57,881.25 + \\$60,775.3125 + \\$63,814.078125 + \\$67,004.78203125 + \\$70,355.0211328125 + \\$73,872.7721894531 + \\$77,666.4107989258 + \\$81,549.7313388721 = \\$662,040.976 \\]\n\nTotal pension after 30 years:\n\\[ \\$1,000,000 + \\$662,040.976 = \\$1,662,040.976 \\]\n\nMarcy's annual pension after 30 years is:\n\\[ \\boxed{\\$1,662,040.976} \\]",
+  "boxed_answers": [
+    "\\$1,662,040.976"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 51.25504469871521,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1662040.976",
+    "ground_truth_clean": "25000"
+  },
+  "error": null
+}

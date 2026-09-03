@@ -1,0 +1,25 @@
+{
+  "sample_id": 12,
+  "dataset": "math500",
+  "question": "The proper divisors of 12 are 1, 2, 3, 4 and 6. A proper divisor of an integer $N$ is a positive divisor of $N$ that is less than $N$. What is the sum of the proper divisors of the sum of the proper divisors of 284?",
+  "ground_truth": "284",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " To solve this problem, we first need to find the sum of the proper divisors of 284, then find the sum of the proper divisors of that result, and finally add the original number 284. Here's the step-by-step solution:\n\nStep 1: Find the sum of the proper divisors of 284.\nThe proper divisors of 284 are 1, 2, 4, 71, and 142. So, the sum of the proper divisors of 284 is 1 + 2 + 4 + 71 + 142 = 219.\n\nStep 2: Find the sum of the proper divisors of the sum found in step 1 (219).\nThe proper divisors of 219 are 1, 7, 39, 71, and 219. So, the sum of the proper divisors of 219 is 1 + 7 + 39 + 71 + 219 = 337.\n\nStep 3: Add the original number 284 to the sum found in step 2 (337).\nThe sum of the proper divisors of the sum of the proper divisors of 284 is 284 + 337 = \\boxed{621}.",
+  "boxed_answers": [
+    "621"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 37.01055312156677,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "621",
+    "predicted_normalized": "621",
+    "gt_normalized": "284"
+  },
+  "error": null
+}

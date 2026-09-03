@@ -1,0 +1,25 @@
+{
+  "sample_id": 1,
+  "dataset": "math500",
+  "question": "Define\n\\[p = \\sum_{k = 1}^\\infty \\frac{1}{k^2} \\quad \\text{and} \\quad q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}.\\]Find a way to write\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\]in terms of $p$ and $q.$",
+  "ground_truth": "p - q",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to express the double sum \\(\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3}\\) in terms of \\(p\\) and \\(q\\), where \\(p = \\sum_{k = 1}^\\infty \\frac{1}{k^2}\\) and \\(q = \\sum_{k = 1}^\\infty \\frac{1}{k^3}\\).\n\nFirst, let's rewrite the double sum by changing the order of summation. We can rewrite the double sum as follows:\n\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3} = \\sum_{m = 2}^\\infty \\sum_{j = 1}^{m-1} \\frac{1}{m^3}\n\\]\n\nHere, \\(m = j + k\\) and \\(j\\) ranges from 1 to \\(m-1\\). Notice that for each fixed \\(m\\), there are \\(m-1\\) pairs \\((j, k)\\) such that \\(j + k = m\\).\n\nThus, we can rewrite the double sum as:\n\n\\[\n\\sum_{m = 2}^\\infty \\frac{m-1}{m^3}\n\\]\n\nNext, we simplify the term inside the sum:\n\n\\[\n\\frac{m-1}{m^3} = \\frac{m}{m^3} - \\frac{1}{m^3} = \\frac{1}{m^2} - \\frac{1}{m^3}\n\\]\n\nSo, the double sum becomes:\n\n\\[\n\\sum_{m = 2}^\\infty \\left( \\frac{1}{m^2} - \\frac{1}{m^3} \\right)\n\\]\n\nWe can split this into two separate sums:\n\n\\[\n\\sum_{m = 2}^\\infty \\frac{1}{m^2} - \\sum_{m = 2}^\\infty \\frac{1}{m^3}\n\\]\n\nThe first sum is a shifted version of \\(p\\):\n\n\\[\n\\sum_{m = 2}^\\infty \\frac{1}{m^2} = p - \\frac{1}{1^2} = p - 1\n\\]\n\nThe second sum is a shifted version of \\(q\\):\n\n\\[\n\\sum_{m = 2}^\\infty \\frac{1}{m^3} = q - \\frac{1}{1^3} = q - 1\n\\]\n\nTherefore, we have:\n\n\\[\n\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3} = (p - 1) - (q - 1) = p - q\n\\]\n\nSo, the final answer is:\n\n\\[\n\\boxed{p - q}\n\\]",
+  "boxed_answers": [
+    "p - q"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 30.092990398406982,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "p - q",
+    "predicted_normalized": "p - q",
+    "gt_normalized": "p - q"
+  },
+  "error": null
+}

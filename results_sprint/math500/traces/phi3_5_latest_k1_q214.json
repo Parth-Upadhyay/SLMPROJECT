@@ -1,0 +1,25 @@
+{
+  "sample_id": 214,
+  "dataset": "math500",
+  "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+  "ground_truth": "110",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we can use the principle of inclusion-exclusion and the given information.\n\nStep 1: Identify the given information:\n- Total number of students: 360\n- Students taking calculus (C): 180\n- Students taking physics (P): Unknown\n- Students taking chemistry (H): Twice as many as taking physics\n- Students taking both calculus and physics (C \u2229 P): 30\n- Students taking both calculus and chemistry (C \u2229 H): 75\n- Students taking both physics and chemistry (P \u2229 H): 75\n- Students not taking any of the subjects: 15\n\nStep 2: Set up the equation using the principle of inclusion-exclusion:\nTotal = C + P + H - (C \u2229 P) - (C \u2229 H) - (P \u2229 H) + (C \u2229 P \u2229 H)\n\nStep 3: Substitute the given values into the equation:\n360 = 180 + P + (2P) - 30 - 75 - 75 + 0\n\nStep 4: Simplify the equation:\n360 = 180 + P + 2P - 180\n\nStep 5: Combine like terms:\n360 = 3P\n\nStep 6: Solve for P:\nP = 360 / 3 = 120\n\nThe answer is \\boxed{120}.\n\nSo, 120 students take physics.",
+  "boxed_answers": [
+    "120"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.04694128036499,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "120",
+    "predicted_normalized": "120",
+    "gt_normalized": "110"
+  },
+  "error": null
+}

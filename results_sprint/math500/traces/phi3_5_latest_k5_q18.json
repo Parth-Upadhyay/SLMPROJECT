@@ -1,0 +1,23 @@
+{
+  "sample_id": 18,
+  "question": "$\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$. What is the number of degrees represented by $x$?\n\n[asy]\ndraw((0,0)--(10,0));\ndraw((0,3)--(10,3));\ndraw((2,3)--(8,0));\ndraw((2,3)--(4,0));\nlabel(\"$A$\",(2,3),N);\nlabel(\"$B$\",(4,0),S);\nlabel(\"$C$\",(8,0),S);\nlabel(\"$124^{\\circ}$\",(2,3),SW);\nlabel(\"$x^{\\circ}$\",(4.5,3),S);\n[/asy]",
+  "predicted_answer": "\nGiven that $\\overline{BC}$ is parallel to the segment through $A$, and $AB = BC$, we have an isosceles triangle with $AB$ and $BC$ as the equal sides and $A$ as the vertex opposite the base $BC$.\n\nSince the sum of the angles in any triangle is $180^{\\circ}$, we can set up the following equation for the triangle $ABC$:\n\n$124^{\\circ} + x^{\\circ} + x^{\\circ} = 180^{\\circ}$\n\nThis equation represents the sum of the angles at $A$ and $B$, which are equal.\n\nCombining the $x^{\\circ}$ terms, we get:\n\n$124^{\\circ} + 2x^{\\circ} = 180^{\\circ}$\n\nNow, we solve for $x^{\\circ}$:\n\n$2x^{\\circ} = 180^{\\circ} - 124^{\\circ}$\n$2x^{\\circ} = 56^{\\circ}$\n$x^{\\circ} = 28^{\\circ}$\n\nThe answer is \\boxed{28}.\n\nNote: The image provided shows the angle at $A$ as $124^{\\circ}$ and the angle at $B$ as $x^{\\circ}$. However, since $AB = BC$, the angles at $A$ and $B$ must be equal, so $x = 28^{\\circ}$. The angle at $C$ is not part of the calculation for $x$.",
+  "ground_truth": "28",
+  "correct": true,
+  "agreement_rate": 0.8,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "56",
+    "28",
+    "28",
+    "28",
+    "28"
+  ],
+  "latency_seconds": 126.07533621788025
+}

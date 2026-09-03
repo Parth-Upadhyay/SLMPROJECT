@@ -1,0 +1,25 @@
+{
+  "sample_id": 241,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$, we need to find the point on the graph that is closest to the origin.\n\nThe distance between the origin and a point $(x,y)$ on the graph is given by the distance formula:\n\n$$d = \\sqrt{x^2 + y^2}$$\n\nWe can substitute the equation of the graph into the distance formula to get:\n\n$$d = \\sqrt{x^2 + \\left(\\frac{1}{2}x^2-9\\right)^2}$$\n\nTo find the minimum distance, we can take the derivative of $d$ with respect to $x$ and set it equal to zero:\n\n$$\\frac{dd}{dx} = \\frac{x + \\left(\\frac{1}{2}x^2-9\\right)x}{\\sqrt{x^2 + \\left(\\frac{1}{2}x^2-9\\right)^2}} = 0$$\n\nSimplifying and solving for $x$, we get:\n\n$$x + \\frac{1}{2}x^3 - 9x = 0$$\n\n$$\\frac{1}{2}x^3 - 8x = 0$$\n\n$$x\\left(\\frac{1}{2}x^2 - 8\\right) = 0$$\n\n$$x = 0 \\text{ or } x^2 = 16$$\n\n$$x = 0 \\text{ or } x = \\pm 4$$\n\nSince $x=0$ corresponds to the origin itself, we discard it. Therefore, the critical points are $x = \\pm 4$.\n\nTo determine which of these points corresponds to the minimum distance, we can substitute them into the original equation for $d$:\n\nFor $x = 4$:\n\n$$d = \\sqrt{4^2 + \\left(\\frac{1}{2}(4)^2-9\\right)^2} = \\sqrt{16 + 1^2} = \\sqrt{17}$$\n\nFor $x = -4$:\n\n$$d = \\sqrt{(-4)^2 + \\left(\\frac{1}{2}(-4)^2-9\\right)^2} = \\sqrt{16 + 7^2} = \\sqrt{65}$$\n\nSince $\\sqrt{17} < \\sqrt{65}$, the point $(4, \\frac{1}{2}(4)^2-9) = (4, -5)$ corresponds to the minimum distance.\n\nTherefore, the smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ is $\\sqrt{17}$.\n\nThe answer is \\boxed{17}",
+  "boxed_answers": [
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.81027340888977,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "17",
+    "predicted_normalized": "17",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

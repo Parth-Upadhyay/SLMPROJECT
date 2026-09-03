@@ -1,0 +1,26 @@
+{
+  "sample_id": 154,
+  "dataset": "gsm8k",
+  "question": "On Mondays, Wednesdays, and Fridays, college student Kimo has three 1-hour  classes each day.  On Tuesdays and Thursdays, he has two 2-hour classes each day.  In one semester, there are 16 weeks of school.  In one semester, how many hours does Kimo spend attending classes?",
+  "ground_truth": "272",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out the total number of hours Kimo spends attending classes in one semester, we need to calculate the number of hours for each type of day and then sum them up.\n\nFirst, let's calculate the number of hours Kimo spends on Mondays, Wednesdays, and Fridays:\n\nHe has 3 classes per day, and each class lasts for 1 hour.\nThere are 16 weeks in one semester.\nOn Mondays, Wednesdays, and Fridays, he has classes 3 days a week.\nSo, the total number of class days for this schedule is 3 days/week * 16 weeks = 48 days.\n\nTotal hours for these days = Number of days * Number of classes per day * Hours per class\n= 48 days * 3 classes/day * 1 hour/class\n= 144 hours\n\nNext, let's calculate the number of hours Kimo spends on Tuesdays and Thursdays:\n\nHe has 2 classes per day, and each class lasts for 2 hours.\nThere are 16 weeks in one semester.\nOn Tuesdays and Thursdays, he has classes 2 days a week.\nSo, the total number of class days for this schedule is 2 days/week * 16 weeks = 32 days.\n\nTotal hours for these days = Number of days * Number of classes per day * Hours per class\n= 32 days * 2 classes/day * 2 hours/class\n= 128 hours\n\nFinally, we add up the total hours for both schedules to find the total number of hours Kimo spends attending classes in one semester.\n\nTotal hours spent attending classes = Hours for M/W/F + Hours for T/Th\n= 144 hours + 128 hours\n= 272 hours\n\nThe answer is \\boxed{272}.",
+  "boxed_answers": [
+    "208",
+    "272",
+    "272"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 51.69220018386841,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "272",
+    "ground_truth_clean": "272"
+  },
+  "error": null
+}

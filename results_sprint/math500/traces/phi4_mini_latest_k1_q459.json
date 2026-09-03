@@ -1,0 +1,25 @@
+{
+  "sample_id": 459,
+  "dataset": "math500",
+  "question": "Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?",
+  "ground_truth": "\\$18.90",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the cost components for the gold paint and the concrete for the cubes. Let's break down the costs step by step.\n\n1. **Determine the cost components for the 1 inch cube:**\n   - Volume of a 1 inch cube: \\( V_1 = 1^3 = 1 \\) cubic inch.\n   - Surface area of a 1 inch cube: \\( A_1 = 6 \\times 1^2 = 6 \\) square inches.\n   - Total cost for the 1 inch cube: \\$1.30.\n\n2. **Determine the cost components for the 2 inch cube:**\n   - Volume of a 2 inch cube: \\( V_2 = 2^3 = 8 \\) cubic inches.\n   - Surface area of a 2 inch cube: \\( A_2 = 6 \\times 2^2 = 24 \\) square inches.\n   - Total cost for the 2 inch cube: \\$6.80.\n\n3. **Set up equations for the costs:**\n   - Let \\( C_v \\) be the cost per cubic inch of concrete.\n   - Let \\( C_s \\) be the cost per square inch of gold paint.\n   - For the 1 inch cube: \\( C_v \\times V_1 + C_s \\times A_1 = 1.30 \\).\n     \\[ C_v \\times 1 + C_s \\times 6 = 1.30 \\]\n     \\[ C_v + 6C_s = 1.30 \\quad \\text{(Equation 1)} \\]\n\n   - For the 2 inch cube: \\( C_v \\times V_2 + C_s \\times A_2 = 6.80 \\).\n     \\[ C_v \\times 8 + C_s \\times 24 = 6.80 \\]\n     \\[ 8C_v + 24C_s = 6.80 \\quad \\text{(Equation 2)} \\]\n\n4. **Solve the system of equations:**\n   - Multiply Equation 1 by 4 to align the coefficients of \\( C_v \\):\n     \\[ 4(C_v + 6C_s) = 4 \\times 1.30 \\]\n     \\[ 4C_v + 24C_s = 5.20 \\quad \\text{(Equation 3)} \\]\n\n   - Subtract Equation 3 from Equation 2:\n     \\[ (8C_v + 24C_s) - (4C_v + 24C_s) = 6.80 - 5.20 \\]\n     \\[ 4C_v = 1.60 \\]\n     \\[ C_v = 0.40 \\]\n\n   - Substitute \\( C_v = 0.40 \\) back into Equation 1:\n     \\[ 0.40 + 6C_s = 1.30 \\]\n     \\[ 6C_s = 0.90 \\]\n     \\[ C_s = 0.15 \\]\n\n5. **Calculate the cost for the 3 inch cube:**\n   - Volume of a 3 inch cube: \\( V_3 = 3^3 = 27 \\) cubic inches.\n   - Surface area of a 3 inch cube: \\( A_3 = 6 \\times 3^2 = 54 \\) square inches.\n   - Total cost for the 3 inch cube: \\( C_v \\times V_3 + C_s \\times A_3 \\).\n     \\[ 0.40 \\times 27 + 0.15 \\times 54 \\]\n     \\[ 10.80 + 8.10 = 18.90 \\]\n\nThe cost of a 3 inch cube is \\(\\boxed{18.90}\\).",
+  "boxed_answers": [
+    "18.90"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 42.263750314712524,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "18.90",
+    "predicted_normalized": "18.90",
+    "gt_normalized": "\\$18.90"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 324,
+  "dataset": "gsm8k",
+  "question": "Ralph has a record store where people can trade their own records for new ones. People can trade 2 old records for 1 new one. 5 people come in with old records and leave with 7 new records between them. How many old records did the 5 people bring in?",
+  "ground_truth": "14",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of old records brought in by the 5 people as \\( x \\).\n\nAccording to the problem, 2 old records can be traded for 1 new record. Therefore, if 5 people collectively trade their old records for new ones, they will receive \\( \\frac{x}{2} \\) new records (since each 2 old records get 1 new record).\n\nWe are given that the 5 people collectively leave with 7 new records. Thus, we can set up the following equation:\n\n\\[\n\\frac{x}{2} = 7\n\\]\n\nTo find \\( x \\), we multiply both sides of the equation by 2:\n\n\\[\nx = 7 \\times 2\n\\]\n\n\\[\nx = 14\n\\]\n\nTherefore, the 5 people brought in a total of \\( \\boxed{14} \\) old records.",
+  "boxed_answers": [
+    "14"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.760104179382324,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "14",
+    "ground_truth_clean": "14"
+  },
+  "error": null
+}

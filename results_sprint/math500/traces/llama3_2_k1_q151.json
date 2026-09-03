@@ -1,0 +1,25 @@
+{
+  "sample_id": 151,
+  "dataset": "math500",
+  "question": "Let $x_1,$ $x_2,$ $x_3,$ $y_1,$ $y_2,$ and $y_3$ be real numbers such that\n\\begin{align*}\n(x_1 - x_2)^2 + (y_1 - y_2)^2 &= 9, \\\\\n(x_1 - x_3)^2 + (y_1 - y_3)^2 &= 16, \\\\\n(x_2 - x_3)^2 + (y_2 - y_3)^2 &= 25.\n\\end{align*}Find $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2.$",
+  "ground_truth": "144",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that\n\\begin{align*}\n(x_1 - x_2)^2 + (y_1 - y_2)^2 &= 9, \\\\\n(x_1 - x_3)^2 + (y_1 - y_3)^2 &= 16, \\\\\n(x_2 - x_3)^2 + (y_2 - y_3)^2 &= 25.\n\\end{align*}\n\nStep 1: Expand the determinant\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} &= x_1y_2 - x_2y_1 + y_1 - x_1y_3 + x_2y_3 - x_3y_2 + x_1 - x_2 - x_3\n\\end{align*}\n\nStep 2: Rewrite the determinant as a sum of squares\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} &= (x_1y_2 - x_2y_1) + (y_1 - x_1y_3) + (x_2y_3 - x_3y_2) + (x_1 - x_2) + (x_3 - x_2) + (x_3 - x_1)\n\\end{align*}\n\nStep 3: Use the given equations to simplify the determinant\n\\begin{align*}\n(x_1 - x_2)^2 + (y_1 - y_2)^2 &= 9 \\\\\n(x_1 - x_3)^2 + (y_1 - y_3)^2 &= 16 \\\\\n(x_2 - x_3)^2 + (y_2 - y_3)^2 &= 25\n\\end{align*}\n\nStep 4: Square the determinant\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 &= ((x_1y_2 - x_2y_1) + (y_1 - x_1y_3) + (x_2y_3 - x_3y_2) + (x_1 - x_2) + (x_3 - x_2) + (x_3 - x_1))^2\n\\end{align*}\n\nStep 5: Expand the squared determinant\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 &= (x_1y_2 - x_2y_1)^2 + (y_1 - x_1y_3)^2 + (x_2y_3 - x_3y_2)^2 + (x_1 - x_2)^2 + (x_3 - x_2)^2 + (x_3 - x_1)^2 + 2(x_1y_2 - x_2y_1)(y_1 - x_1y_3) + 2(x_1y_2 - x_2y_1)(x_2y_3 - x_3y_2) + 2(x_1y_2 - x_2y_1)(x_1 - x_2) + 2(x_1y_2 - x_2y_1)(x_3 - x_2) + 2(x_1y_2 - x_2y_1)(x_3 - x_1) + 2(y_1 - x_1y_3)(x_2y_3 - x_3y_2) + 2(y_1 - x_1y_3)(x_1 - x_2) + 2(y_1 - x_1y_3)(x_3 - x_2) + 2(y_1 - x_1y_3)(x_3 - x_1) + 2(x_2y_3 - x_3y_2)(x_1 - x_2) + 2(x_2y_3 - x_3y_2)(x_3 - x_2) + 2(x_2y_3 - x_3y_2)(x_3 - x_1) + 2(x_1 - x_2)(x_2y_3 - x_3y_2) + 2(x_1 - x_2)(x_3 - x_2) + 2(x_1 - x_2)(x_3 - x_1) + 2(x_3 - x_2)(x_3 - x_1)\n\\end{align*}\n\nStep 6: Simplify the squared determinant\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 &= 9 + 16 + 25 + 2(x_1y_2 - x_2y_1)(y_1 - x_1y_3) + 2(x_1y_2 - x_2y_1)(x_2y_3 - x_3y_2) + 2(x_1y_2 - x_2y_1)(x_1 - x_2) + 2(x_1y_2 - x_2y_1)(x_3 - x_2) + 2(x_1y_2 - x_2y_1)(x_3 - x_1) + 2(y_1 - x_1y_3)(x_2y_3 - x_3y_2) + 2(y_1 - x_1y_3)(x_1 - x_2) + 2(y_1 - x_1y_3)(x_3 - x_2) + 2(y_1 - x_1y_3)(x_3 - x_1) + 2(x_2y_3 - x_3y_2)(x_1 - x_2) + 2(x_2y_3 - x_3y_2)(x_3 - x_2) + 2(x_2y_3 - x_3y_2)(x_3 - x_1) + 2(x_1 - x_2)(x_2y_3 - x_3y_2) + 2(x_1 - x_2)(x_3 - x_2) + 2(x_1 - x_2)(x_3 - x_1) + 2(x_3 - x_2)(x_3 - x_1)\n\\end{align*}\n\nStep 7: Simplify the squared determinant further\n\\begin{align*}\n\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 &= 9 + 16 + 25 + 2[(x_1y_2 - x_2y_1)(y_1 - x_1y_3) + (x_1y_2 - x_2y_1)(x_2y_3 - x_3y_2) + (x_1y_2 - x_2y_1)(x_1 - x_2) + (x_1y_2 - x_2y_1)(x_3 - x_2) + (x_1y_2 - x_2y_1)(x_3 - x_1) + (y_1 - x_1y_3)(x_2y_3 - x_3y_2) + (y_1 - x_1y_3)(x_1 - x_2) + (y_1 - x_1y_3)(x_3 - x_2) + (y_1 - x_1y_3)(x_3 - x_1) + (x_2y_3 - x_3y_2)(x_1 - x_2) + (x_2y_3 - x_3y_2)(x_3 - x_2) + (x_2y_3 - x_3y_2)(x_3 - x_1) + (x_1 - x_2)(x_2y_3 - x_3y_2) + (x_1 - x_2)(x_3 - x_2) + (x_1 - x_2)(x_3 - x_1) + (x_3 - x_2)(x_3 - x_1)]\n\\end{align*}\n\nStep 8: Simplify the squared determinant further\n\\begin",
+  "boxed_answers": [
+    "\\begin"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 65.75184369087219,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\begin",
+    "predicted_normalized": "\\begin",
+    "gt_normalized": "144"
+  },
+  "error": null
+}

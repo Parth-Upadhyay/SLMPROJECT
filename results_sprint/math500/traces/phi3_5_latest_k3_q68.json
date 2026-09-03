@@ -1,0 +1,21 @@
+{
+  "sample_id": 68,
+  "question": "For some value of $x,$ $0 < x < 180,$\n\\[\\tan 53^\\circ \\tan 81^\\circ \\tan x^\\circ = \\tan 53^\\circ + \\tan 81^\\circ + \\tan x^\\circ.\\]Find $x.$",
+  "predicted_answer": "\nWe can use the fact that the product of the tangents of three angles in an arithmetic progression equals the sum of the tangents of those angles. This means that our angles must be of the form:\n\n\\[53^\\circ - \\alpha, 53^\\circ, 53^\\circ + \\alpha\\]\n\nfor some positive value of $\\alpha$. Since $\\tan 81^\\circ$ is the largest tangent value, it must correspond to the largest angle in our progression, which is $53^\\circ + \\alpha$. Thus,\n\n\\[\\alpha = 81^\\circ - 53^\\circ = 28^\\circ\\]\n\nSo our angles are $25^\\circ$, $53^\\circ$, and $78^\\circ$.\n\nSince $0 < x < 180$, the only possible value for $x$ that fits this form is $78^\\circ$.\n\nThe answer is \\boxed{78}\n\nThe answer is: 78\nWait, let me double check this.\nUpon reviewing the initial steps, it appears there was a mistake in the interpretation of the tangent product property. Let's correct this and solve the problem accurately.\n\nThe product of the tangents of three angles in an arithmetic progression being equal to the sum of the tangents of those angles implies the following:\n\nIf we denote the angles as $a - \\delta$, $a$, and $a + \\delta$, then the given equation becomes:\n\n\\[\\tan(a - \\delta)\\tan(a)\\tan(a + \\delta) = \\tan(a - \\delta) + \\tan(a) + \\tan(a + \\delta)\\]\n\nGiven that $\\tan(81^\\circ)$ corresponds to the largest angle, we can deduce that $a = 53^\\circ$ and $\\delta = 28^\\circ$. The angles are $53^\\circ - 28^\\circ$, $53^\\circ$, and $53^\\circ + 28^\\circ$.\n\nNow, to find the value of $x$ within the range $0 < x < 180$, we must identify which of these angles corresponds to $x$. The angle that fits this range and the form we established is $53^\\circ + 28^\\circ = 81^\\circ$.\n\nTherefore, the correct value of $x$ is indeed $81^\\circ$.\n\nThe answer is: 81\n\nReviewing the corrected approach, we find that:\n\n\\[\\boxed{81}\\]\n\nThis aligns with the original problem's requirement that $x$ must be between $0$ and $180$ degrees and considering the angles in arithmetic progression as identified.\n\nThe answer is: 81",
+  "ground_truth": "46",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "78",
+    "135",
+    "The answer is: 134."
+  ],
+  "latency_seconds": 132.61606884002686
+}

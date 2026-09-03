@@ -1,0 +1,27 @@
+{
+  "sample_id": 401,
+  "dataset": "math500",
+  "question": "Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]",
+  "ground_truth": "\\frac{13}{4}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We need to find the maximum value of $|1 + z| + |1 - z + z^2|$ given that $|z| = 1.$\n\nBy the Triangle Inequality, we have:\n\n\\begin{align*}\n|1 + z| + |1 - z + z^2| &\\geq |(1 + z) + (1 - z + z^2)|\\\\\n&= |2 + z^2|.\n\\end{align*}\n\nSince $|z| = 1,$ we have $|z^2| = |z|^2 = 1.$ Therefore,\n\n$$|2 + z^2| \\leq |2| + |z^2| = 3.$$\n\nThus, the maximum value of $|1 + z| + |1 - z + z^2|$ is $\\boxed{3}.$\nWait, let me double check this.--- Question: Let $z$ be a complex number such that $|z| = 1.$  Find the maximum value of\n\\[|1 + z| + |1 - z + z^2|.\\]\n\nSolution: We need to find the maximum value of $|1 + z| + |1 - z + z^2|$ given that $|z| = 1.$\n\nStep 1: Apply the Triangle Inequality to $|1 + z| + |1 - z + z^2|$:\n\\begin{align*}\n|1 + z| + |1 - z + z^2| &\\geq |(1 + z) + (1 - z + z^2)|\\\\\n&= |2 + z^2|.\n\\end{align*}\n\nStep 2: Note that $|z| = 1,$ which means $|z^2| = |z|^2 = 1.$\n\nStep 3: Use the properties of absolute values to simplify $|2 + z^2|$:\n\\begin{align*}\n|2 + z^2| &= |2| + |z^2|\\\\\n&= 2 + 1\\\\\n&= 3\n\\end{align*}\n\nStep 4: The maximum value of $|1 + z| + |1 - z + z^2|$ occurs when equality holds in the Triangle Inequality, so the maximum value is:\n\\boxed{3}\n\nNote: Since $|z| = 1,$ the maximum value of $|1 + z| + |1 - z + z^2|$ is achieved when $z$ is a complex number on the unit circle, such that $1 + z$ and $1 - z + z^2$ are collinear and point in the same direction.",
+  "boxed_answers": [
+    "3",
+    "2\\sqrt{2}",
+    "4"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 63.512529134750366,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "\\frac{13}{4}"
+  },
+  "error": null
+}

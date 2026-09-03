@@ -1,0 +1,21 @@
+{
+  "sample_id": 28,
+  "question": "A $90^\\circ$ rotation around the origin in the counter-clockwise direction is applied to $7 + 2i.$  What is the resulting complex number?",
+  "predicted_answer": "Solution: A $90^\\circ$ counter-clockwise rotation in the complex plane can be represented by multiplying the complex number by $e^{i\\theta}$, where $\\theta = \\frac{90\\pi}{180} = \\frac{\\pi}{2}$ radians.\n\nStep 1: Write the complex number in exponential form: $(7 + 2i) = 7e^{i\\arctan\\left(\\frac{2}{7}\\right)} \\cdot e^{\\frac{\\pi}{2}i}$\n\nStep 2: Multiply the two exponential expressions: $7e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}i}$\n\nStep 3: Simplify the exponent: $e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}i} = e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}}$\n\nThe resulting complex number after the rotation is: $7e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}}$\n\nThe answer is \\boxed{7e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}}}.\n\nNote: The expression inside the box is a complex exponential form. If you need to convert it to rectangular form (a + bi), you can use Euler's formula:\n\n$7e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}} = 7\\left(\\cos\\left(\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}\\right) + i\\sin\\left(\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}\\right)\\right)$\n\nThis gives a rectangular form of the complex number after rotation.\nWait, let me double check this.\nUpon reevaluating your steps and using Euler's formula correctly, here's the detailed solution:\n\nStep 1: Write the complex number in exponential form using its real and imaginary parts:\n$(7 + 2i) = 7(\\cos(\\theta) + i\\sin(\\theta))$\nwhere $\\theta = \\arctan\\left(\\frac{2}{7}\\right)$.\n\nStep 2: A $90^\\circ$ rotation is equivalent to multiplying the complex number by $e^{i\\frac{\\pi}{2}}$.\n\nStep 3: The resulting complex number after rotation is:\n$7(\\cos(\\theta) + i\\sin(\\theta)) \\cdot e^{i\\frac{\\pi}{2}}$\n\nStep 4: Using Euler's formula for the exponential part:\n$e^{i\\frac{\\pi}{2}} = \\cos\\left(\\frac{\\pi}{2}\\right) + i\\sin\\left(\\frac{\\pi}{2}\\right) = i$\n\nStep 5: Multiply the complex number by $i$:\n$7(\\cos(\\theta)i + \\sin(\\theta)i^2)$\n\nSince $i^2 = -1$, the expression simplifies to:\n$7(\\cos(\\theta)(i) - \\sin(\\theta))$\n\nStep 6: Distribute the 7:\n$7i\\cos(\\theta) - 7\\sin(\\theta)$\n\nStep 7: Substitute $\\theta = \\arctan\\left(\\frac{2}{7}\\right)$:\n$7i\\cos\\left(\\arctan\\left(\\frac{2}{7}\\right)\\right) - 7\\sin\\left(\\arctan\\left(\\frac{2}{7}\\right)\\right)$\n\nTo convert the trigonometric functions into a rectangular form, we use the following identities:\n$\\cos(\\arctan(x)) = \\frac{1}{\\sqrt{1+x^2}}$ and $\\sin(\\arctan(x)) = \\frac{x}{\\sqrt{1+x^2}}$\n\nStep 8: Substitute $x = \\frac{2}{7}$:\n$7i\\left(\\frac{1}{\\sqrt{1+\\left(\\frac{2}{7}\\right)^2}}\\right) -",
+  "ground_truth": "-2 + 7i",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "7e^{i\\arctan\\left(\\frac{2}{7}\\right) + \\frac{\\pi}{2}}",
+    "-3.74 + 2i",
+    "-2 + 7i"
+  ],
+  "latency_seconds": 134.34246945381165
+}

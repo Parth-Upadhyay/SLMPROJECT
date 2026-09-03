@@ -1,0 +1,21 @@
+{
+  "sample_id": 62,
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "predicted_answer": "\nStep 1: Define the matrix and a general two-dimensional vector:\n\nMatrix, A = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix}\nVector, $\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nStep 2: Multiply the matrix by the vector:\n\nA * $\\mathbf{v}$ = $\\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix}$\n\nStep 3: Calculate the magnitude of the resulting vector:\n\n||$\\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix}$|| = $\\sqrt{(2x + 3y)^2 + (-2y)^2}$ = $\\sqrt{4x^2 + 12xy + 9y^2 + 4y^2}$ = $\\sqrt{4x^2 + 12xy + 13y^2}$\n\nStep 4: Define the magnitude of the original vector:\n\n$|\\mathbf{v}|$ = $\\sqrt{x^2 + y^2}$\n\nStep 5: Set up the inequality:\n\n$\\sqrt{4x^2 + 12xy + 13y^2} \\le C\\sqrt{x^2 + y^2}$\n\nStep 6: Square both sides of the inequality to eliminate the square root:\n\n$4x^2 + 12xy + 13y^2 \\le C^2(x^2 + y^2)$\n\nStep 7: Divide through by $(x^2 + y^2)$ (noting that x and y are real numbers, so their sum is always positive and the inequality is preserved):\n\n$4 + 12\\frac{y}{x} + 13 \\le C^2$\n\nStep 8: To find the smallest positive real number $C$, we want to minimize the right side of the equation while keeping the left side positive. The smallest value the right side can take is when $\\frac{y}{x}$ is as large as possible, which occurs when x is as small as possible (approaching 0) and y is as large as possible.\n\nIn this case, $\\frac{y}{x}$ becomes infinite, and the left side of the inequality becomes $4 + 13 = 17$. However, since we are looking for a finite smallest positive real number, we need to consider the worst-case scenario. If $x = 1$ and $y = 3$ (the maximum value for y keeping the inequality true), then $C^2 = 4 + 12*3 + 13 = 51$, and $C = \\sqrt{51}$.\n\nThe smallest positive real number $C$ for which the inequality holds true for all two-dimensional vectors is $\\boxed{\\sqrt{51}}$.\n\nNote: We consider $x$ and $y$ being integers here for simplicity, and the choice of $x = 1$ and $y = 3$ as extreme scenario. In the general case where $x$ and $y$ are real numbers, the value of $C$ would be approximately equal to 7.14142842854. However, because we are looking for a specific smallest positive real number, we stick with the exact value $\\sqrt{51}$.\n\nAnswer: \\sqrt{51}.\nWait, let me double check this.\nUpon revisiting the solution, let's clarify the steps for finding the smallest positive real number \\( C \\):\n\nGiven the matrix \\( A = \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\), and a general two-dimensional vector \\( \\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix} \\), we proceed as follows:\n\nStep 1: Multiply the matrix by the vector:\n\n\\[ A\\mathbf{v} = \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\]\n\nStep 2: Calculate the magnitude of the resulting vector:\n\n\\[ \\|A\\mathbf{v}\\| = \\sqrt{(2x + 3y)^2 + (-2y)^2} = \\sqrt{4x^2 + 12xy + 9y^2 + 4y^2} = \\sqrt{4x^2 + 12xy + 13y^2} \\]\n\nStep 3: Define the magnitude of the original vector:\n\n\\[ \\|\\mathbf{v}\\| = \\sqrt{x^2 + y^2} \\]\n\nStep 4: Set up the inequality:\n\n\\[ \\sqrt{4x^2 + 12xy + 13y^2} \\le C\\sqrt{x^2 + y^2} \\]\n\nStep 5: Square both sides of the inequality to eliminate the square root:\n\n\\[ 4x^2 + 12xy + 13y^2 \\le C^2(x^2 + y^2) \\]\n\nStep 6: Simplify the inequality:\n\n\\[ (C^2 - 4)x^2 + (12C - 13)y^2 + 12xy \\le 0 \\]\n\nSince \\( x^2 \\) and \\( y^2 \\) are always non-negative, for the inequality to hold true for all \\( x \\) and \\( y \\), the coefficients of \\( x^2 \\) and \\( y^2 \\) must be non-positive. This means that:\n\n\\[ C^2 - 4 \\le 0 \\]\n\\[ 12C - 13",
+  "ground_truth": "4",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\sqrt{51}",
+    "\\sqrt{31}",
+    "2\\sqrt{3}"
+  ],
+  "latency_seconds": 233.35397720336914
+}

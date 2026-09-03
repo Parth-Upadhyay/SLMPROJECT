@@ -1,0 +1,24 @@
+{
+  "sample_id": 407,
+  "dataset": "gsm8k",
+  "question": "Elliott is trying to walk 10,000 steps a day. He finished half of his steps on his walks to and from school and did another 1,000 steps going for a short walk with his friend. He also went for a short jog around the block and realized that after he had finished his jog, he only had 2,000 steps left to take. How many steps did Elliott take during his jog?",
+  "ground_truth": "2000",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Elliott aims to walk 10,000 steps a day.\n2. He finished half of his steps on his walks to and from school. So, he walked:\n   \\[\n   \\frac{10,000}{2} = 5,000 \\text{ steps}\n   \\]\n3. He did another 1,000 steps going for a short walk with his friend. So, he walked:\n   \\[\n   5,000 + 1,000 = 6,000 \\text{ steps}\n   \\]\n4. After his jog, he had 2,000 steps left to take. This means the total steps he had taken before the jog was:\n   \\[\n   10,000 - 2,000 = 8,000 \\text{ steps}\n   \\]\n5. Therefore, the number of steps Elliott took during his jog is:\n   \\[\n   8,000 - 6,000 = 2,000 \\text{ steps}\n   \\]\n\nThe answer is \\boxed{2000}.",
+  "boxed_answers": [
+    "2000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 12.383313417434692,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2000",
+    "ground_truth_clean": "2000"
+  },
+  "error": null
+}

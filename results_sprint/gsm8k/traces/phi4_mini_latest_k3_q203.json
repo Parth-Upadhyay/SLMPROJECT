@@ -1,0 +1,25 @@
+{
+  "sample_id": 203,
+  "dataset": "gsm8k",
+  "question": "Carl\u2019s favorite food is cheese. He ate a sandwich every day this week for lunch and used 2 slices of cheese on each sandwich. He ate cheese and egg omelets for breakfast 3 days in the week using one more slice per omelet than he did per sandwich. He made a big dish of macaroni and cheese to last him several dinners for the week and used 8 slices of cheese in it. How many slices of cheese did he use?",
+  "ground_truth": "31",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the total number of cheese slices Carl used step by step.\n\n1. **Cheese in sandwiches:**\n   - Carl ate a sandwich every day for 7 days.\n   - Each sandwich used 2 slices of cheese.\n   - Total slices of cheese for sandwiches = 7 sandwiches * 2 slices per sandwich = 14 slices.\n\n2. **Cheese in omelets:**\n   - Carl ate cheese and egg omelets for breakfast 3 days.\n   - Each omelet used 1 more slice of cheese than each sandwich.\n   - Each sandwich used 2 slices of cheese, so each omelet used 2 + 1 = 3 slices of cheese.\n   - Total slices of cheese for omelets = 3 days * 3 slices per omelet = 9 slices.\n\n3. **Cheese in macaroni and cheese:**\n   - Carl made a big dish of macaroni and cheese that used 8 slices of cheese.\n\nNow, let's sum up all the slices of cheese used:\n\n- Total cheese used = Cheese in sandwiches + Cheese in omelets + Cheese in macaroni and cheese\n- Total cheese used = 14 slices + 9 slices + 8 slices = 31 slices\n\nThe total number of slices of cheese Carl used is \\boxed{31}.",
+  "boxed_answers": [
+    "31",
+    "31"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.286975145339966,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31",
+    "ground_truth_clean": "31"
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": 172,
+  "dataset": "math500",
+  "question": "If the fourth term of an arithmetic sequence is $200$ and the eighth term is $500$, what is the sixth term?",
+  "ground_truth": "350",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can use the formula for the nth term of an arithmetic sequence: an = a1 + (n-1)d, where an is the nth term, a1 is the first term, n is the term number, and d is the common difference.\n\nWe are given that the fourth term (a4) is 200 and the eighth term (a8) is 500. We can set up two equations using this information:\n\na4 = a1 + (4-1)d = 200\na8 = a1 + (8-1)d = 500\n\nSimplifying these equations, we get:\n\na1 + 3d = 200\na1 + 7d = 500\n\nWe can subtract the first equation from the second equation to eliminate a1:\n\n4d = 300\n\nDividing both sides by 4, we get:\n\nd = 75\n\nNow that we know the common difference, we can find the first term (a1) by substituting d into one of the original equations. We'll use the first equation:\n\na1 + 3(75) = 200\na1 + 225 = 200\n\nSubtracting 225 from both sides, we get:\n\na1 = -25\n\nNow that we know a1, we can find the sixth term (a6) using the formula:\n\na6 = a1 + (6-1)d\n= -25 + (6-1)(75)\n= -25 + 5(75)\n= -25 + 375\n= 350\n\nThe answer is \\boxed{350}.",
+  "boxed_answers": [
+    "350",
+    "350"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 20.525803565979004,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "350",
+    "predicted_normalized": "350",
+    "gt_normalized": "350"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 353,
+  "dataset": "gsm8k",
+  "question": "John decides to do several activities while out on vacation.  He spends 6 hours boating and half that time swimming.  He also watched 3 different shows which were 2 hours each.  This was 30% of the time he spent.  He spent 40% of his time sightseeing.  How much time did he spend sightseeing?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. John's time spent boating is 6 hours.\n2. John spent half that time swimming. So, he spent \\(6 \\div 2 = 3\\) hours swimming.\n3. He watched 3 different shows, each lasting 2 hours. The total time spent watching shows is \\(3 \\times 2 = 6\\) hours.\n4. The total time he spent on boating, swimming, and watching shows is \\(6 + 3 + 6 = 15\\) hours.\n5. This 15 hours is 30% of the total time he spent on vacation. Let's call the total time he spent on vacation \\(T\\). So, \\(0.30T = 15\\). To find \\(T\\), we divide both sides by 0.30: \\(T = 15 \\div 0.30 = 50\\) hours.\n\nNow we know the total time spent on vacation was 50 hours.\n\n6. John spent 40% of his total vacation time sightseeing. Let's call the time he spent sightseeing \\(S\\). So, \\(0.40T = S\\). Plugging in the total time \\(T\\) we found earlier: \\(0.40 \\times 50 = S\\).\n\n7. Now we calculate \\(S\\): \\(S = 20\\) hours.\n\nJohn spent \\(\\boxed{20}\\) hours sightseeing.",
+  "boxed_answers": [
+    "20",
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 33.99039435386658,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

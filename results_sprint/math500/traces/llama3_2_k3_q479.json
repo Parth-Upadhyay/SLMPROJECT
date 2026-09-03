@@ -1,0 +1,27 @@
+{
+  "sample_id": 479,
+  "dataset": "math500",
+  "question": "There are finitely many primes $p$ for which the congruence $$8x\\equiv 1\\pmod{p}$$has no solutions $x$. Determine the sum of all such $p$.",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "We are given the congruence $8x\\equiv 1\\pmod{p}$. \n\nThis congruence has no solutions if and only if $\\gcd(8,p) \\nmid 1$, which is equivalent to $p \\nmid 2^3$. \n\nSince $2^3 = 8$, the only prime numbers $p$ for which this congruence has no solutions are the prime factors of $8$, which are $2$ and $p=8$ itself.\n\nHowever, $8$ is not a prime number. \n\nThe answer is $\\boxed{0}.$",
+  "boxed_answers": [
+    "0",
+    "2",
+    "0"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 36.86170959472656,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

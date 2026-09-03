@@ -1,0 +1,26 @@
+{
+  "sample_id": 198,
+  "dataset": "math500",
+  "question": "In how many ways can 6 girls and 2 boys sit in a row if the 2 boys insist on sitting next to each other?",
+  "ground_truth": "10,\\!080",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: We will first consider the 2 boys as a single entity since they want to sit next to each other. Now, we have a total of 7 entities (6 girls + 1 block of boys) to arrange.\n\nStep 1: Arrange the 7 entities: 7! = 5040 ways\n\nHowever, within the block of boys, there are 2! = 2 ways to arrange the boys.\n\nStep 2: Multiply the arrangements of the block of boys to the arrangements of the 7 entities: 2 * 5040 = 10080 ways\n\nSo, there are 10080 ways for the 6 girls and 2 boys to sit in a row if the boys insist on sitting next to each other.\n\nThe answer is \\boxed{10080}",
+  "boxed_answers": [
+    "10080",
+    "10080"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.507678031921387,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "10080",
+    "predicted_normalized": "10080",
+    "gt_normalized": "10,\\!080"
+  },
+  "error": null
+}

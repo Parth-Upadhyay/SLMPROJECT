@@ -1,0 +1,24 @@
+{
+  "sample_id": 427,
+  "dataset": "gsm8k",
+  "question": "Kenny is selling his Pokemon cards to buy a ticket to an amusement park, which costs $100. He has a collection of cards and plans to sell them for $1.5 each. He keeps 1/3 of them and gets to go to the amusement park with $50 in spending cash. How many cards did he start with?",
+  "ground_truth": "150",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the total number of cards Kenny started with as \\( x \\).\n\nKenny keeps 1/3 of his cards, so he sells 2/3 of them. He sells each card for $1.5, and he needs to earn $50 more to buy the $100 ticket.\n\nThe amount of money Kenny earns from selling 2/3 of his cards is \\( \\frac{2}{3}x \\times 1.5 \\).\n\nHe needs this amount to be $50 more than the $50 he already has, so we can set up the equation:\n\n\\( \\frac{2}{3}x \\times 1.5 = 50 + 50 \\)\n\nNow, let's solve for \\( x \\):\n\n\\( \\frac{2}{3}x \\times 1.5 = 100 \\)\n\n\\( x \\times 1.5 = 100 \\times \\frac{3}{2} \\)\n\n\\( x \\times 1.5 = 150 \\)\n\n\\( x = \\frac{150}{1.5} \\)\n\n\\( x = 100 \\)\n\nSo, Kenny started with \\( \\boxed{100} \\) Pokemon cards.",
+  "boxed_answers": [
+    "100"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.112243413925171,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "100",
+    "ground_truth_clean": "150"
+  },
+  "error": null
+}

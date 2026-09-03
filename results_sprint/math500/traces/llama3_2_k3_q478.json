@@ -1,0 +1,26 @@
+{
+  "sample_id": 478,
+  "dataset": "math500",
+  "question": "Find the sum of all complex solutions of the equation\n\\[\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = 2010x - 4.\\]",
+  "ground_truth": "\\frac{2}{1005}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The given equation can be solved as follows:\n\nStep 1: Multiply both sides of the equation by $(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4)$ to eliminate the denominators:\n\n\\begin{align*}\n(x^2 - 2)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 3) &= (2010x - 4)(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4)\\\\\n(x^2 - 2)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 3) &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\n\\end{align*}\n\nStep 2: Expand the left side of the equation:\n\n\\begin{align*}\n(x^2 - 2)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 3)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 4) + (x^2 - 1)(x^2 - 2)(x^2 - 3) &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\n(x^2 - 2)(x^4 - 9x^2 + 12) + (x^2 - 1)(x^4 - 9x^2 + 12) + (x^2 - 1)(x^4 - 4x^2 + 8) + (x^2 - 1)(x^4 - 2x^2 + 4) &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\nx^6 - 13x^4 + 18x^2 - 8 + x^6 - 13x^4 + 12 + x^6 - 4x^4 + 8 + x^6 - 2x^4 + 4 &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\n3x^6 - 32x^4 + 32x^2 - 4 &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\n\\end{align*}\n\nStep 3: Simplify the right side of the equation:\n\n\\begin{align*}\n3x^6 - 32x^4 + 32x^2 - 4 &= (2010x - 4)(x^4 - 6x^2 + 12)\\\\\n3x^6 - 32x^4 + 32x^2 - 4 &= 2010x^5 - 12176x^3 + 23504x - 12x^4 + 24x^2 - 48\\\\\n3x^6 - 32x^4 + 32x^2 - 4 &= 2010x^5 - 12176x^3 - 12x^4 + 23504x + 24x^2 - 48\\\\\n3x^6 - 32x^4 + 32x^2 - 4 &= 2010x^5 - 12176x^3 - 12x^4 + 23504x + 24x^2 - 48\\\\\n3x^6 - 12x^4 + 32x^2 - 4 - 2010x^5 + 12176x^3 &= 23504x + 24x^2 - 48\\\\\n3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 32x^2 - 23504x - 4 &= 24x^2 - 48\\\\\n3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4 &= 0\\\\\n\\end{align*}\n\nStep 4: We will now factor $3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4$. Factoring by grouping, we have:\n\n\\begin{align*}\n3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4 &= 0\\\\\n(3x^6 - 2010x^5) - (12x^4 - 12176x^3) + (8x^2 - 23504x) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 4(3x^4 - 670x^3 + 3x^3 - 670x^2 + 8x^2 - 23504x) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 4(3x^4 - 670x^3 + 5x^3 - 662x^2 - 23504x) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 4(3x^4 - 665x^3 - 662x^2 - 23504x) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 4(3x^3(x^2 - 665) - 662x(x^2 - 355)) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 4(3x^3(x^2 - 665) - 662x(x - 355)(x + 355)) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 12x^4(x^2 - 665) - 4(662x(x - 355)(x + 355)) - 4 &= 0\\\\\n3x^5(x^2 - 670) - 12x^4(x^2 - 665) - 662(4x(x - 355)(x + 355)) - 4 &= 0\\\\\n\\end{align*}\n\nStep 5: We can factor $(x-355)(x+355)$ out of the left-hand side, since $x^2 + 355^2 = x^2 - 670$:\n\n\\begin{align*}\n3x^5(x^2 - 670) - 12x^4(x^2 - 665) - 662(4x(x - 355)(x + 355)) - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4(x - 670) - 12x^3(670) - 12x^2(665) - 662x(4x - 4)] - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4(x - 670) - 12x^3(670) - 12x^2(665) - 662x(4x - 4)] - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4(x - 670) - 12x^3(670) - 12x^2(665) - 662x(4x - 4)] - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4 - 2010x^3 - 12x^4 + 7956x^3 - 7920x^2 - 2668x^2 + 2668x] - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4 - 2010x^3 - 12x^4 + 7956x^3 - 7920x^2 - 2668x^2 + 2668x] - 4 &= 0\\\\\n(x - 355)(x + 355)[3x^4 - 12x^4 + 7956x^3 - 2010x^3 - 7920x^2 - 2668x^2 + 2668x] - 4 &= 0\\\\\n(x - 355)(x + 355)[-9x^4 + 5946x^3 - 10588x^2 + 2668x] - 4 &= 0\\\\\nWait, let me double check this.To solve the given equation, we need to factor the polynomial $3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4$.\n\nFirst, we can factor out a $3x^2$ from the first term:\n\n\\begin{align*}\n3x^6 - 2010x^5 - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4 &= 0\\\\\n3x^2(x^4 - 670x^3) - 12x^4 + 12176x^3 + 8x^2 - 23504x - 4 &= 0\\\\\n3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x - 4 &= 0\\\\\n3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x - 4 &= 0\\\\\n\\end{align*}\n\nNow, we can factor $(x^2 - 670)$ out of the first term and $(x^4 - 670x^3)$ out of the second term:\n\n\\begin{align*}\n3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x - 4 &= 0\\\\\n3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x - 4 &= 0\\\\\n3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x -",
+  "boxed_answers": [
+    "(x - 355)(x + 355)[-9x^4 + 5946x^3 - 10588x^2 + 2668x] - 4 &= 0\\\\",
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 103.03797483444214,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x -",
+    "predicted_normalized": "3x^2(x^4 - 670x^3) - 4(3x^4 - 670x^3) + 4(x^4 - 670x^3) + 8x^2 - 23504x -",
+    "gt_normalized": "\\frac{2}{1005}"
+  },
+  "error": null
+}

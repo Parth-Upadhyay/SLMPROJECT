@@ -1,0 +1,25 @@
+{
+  "sample_id": 426,
+  "dataset": "gsm8k",
+  "question": "Aleksandra went to a restaurant for dinner. She ordered some soup, a bagel, and a piece of cake. The bagel cost $4, and the soup 25% more. The cake is only half of the price of the bagel. How much did Aleksandra need to pay for the dinner she ordered?",
+  "ground_truth": "11",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much Aleksandra needed to pay for her dinner, we need to determine the cost of each item she ordered and then add them together.\n\nGiven:\n- The cost of the bagel = $4\n- The soup costs 25% more than the bagel.\n- The cake costs half the price of the bagel.\n\nLet's start by calculating the cost of the soup:\n1. First, we need to find 25% of $4.\n   \\( 25\\% \\) of $4 = \\( 0.25 \\times 4 = 1 \\)\n2. Now, add this amount to the original price of the bagel to find the cost of the soup.\n   Cost of the soup = $4 + $1 = $5\n\nNext, we calculate the cost of the cake:\n1. The cake costs half the price of the bagel.\n   Cost of the cake = \\( \\frac{4}{2} = 2 \\)\n\nNow we add up the cost of the soup, the bagel, and the cake to find the total cost.\nTotal cost = Cost of the soup + Cost of the bagel + Cost of the cake\nTotal cost = $5 + $4 + $2\nTotal cost = $11\n\nTherefore, Aleksandra needed to pay \\boxed{11} for her dinner.",
+  "boxed_answers": [
+    "11",
+    "11"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.98397970199585,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "11",
+    "ground_truth_clean": "11"
+  },
+  "error": null
+}

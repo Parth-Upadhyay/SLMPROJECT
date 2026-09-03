@@ -1,0 +1,25 @@
+{
+  "sample_id": 441,
+  "dataset": "gsm8k",
+  "question": "Two sisters, Elizabeth and Margareth, bought beads. Elizabeth bought 1 pack of red and 2 packs of clear beads, while Margareth bought 3 packs of blue and 4 packs of red beads. How many more beads do one sister have than the other, if each pack of beads contains 20 pieces of beads?",
+  "ground_truth": "80",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we need to determine the total number of beads each sister has and then compare them.\n\n**Step 1: Calculate Elizabeth's total beads.**\n\nElizabeth bought:\n- 1 pack of red beads.\n- 2 packs of clear beads.\n\nSince each pack contains 20 pieces:\n- Total red beads = 1 pack * 20 beads/pack = 20 beads.\n- Total clear beads = 2 packs * 20 beads/pack = 40 beads.\n\nTotal beads for Elizabeth = 20 (red) + 40 (clear) = 60 beads.\n\n**Step 2: Calculate Margareth's total beads.**\n\nMargareth bought:\n- 3 packs of blue beads.\n- 4 packs of red beads.\n\nSince each pack contains 20 pieces:\n- Total blue beads = 3 packs * 20 beads/pack = 60 beads.\n- Total red beads = 4 packs * 20 beads/pack = 80 beads.\n\nTotal beads for Margareth = 60 (blue) + 80 (red) = 140 beads.\n\n**Step 3: Compare the total beads.**\n\n- Elizabeth: 60 beads.\n- Margareth: 140 beads.\n\nDifference in beads = 140 (Margareth) - 60 (Elizabeth) = 80 beads.\n\nMargareth has 80 more beads than Elizabeth.\n\nThe final mathematical answer is \\boxed{80}.",
+  "boxed_answers": [
+    "80",
+    "80"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 30.264158010482788,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "80",
+    "ground_truth_clean": "80"
+  },
+  "error": null
+}

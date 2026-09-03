@@ -1,0 +1,25 @@
+{
+  "sample_id": 395,
+  "dataset": "gsm8k",
+  "question": "Erica made 20 Valentine's cards to pass out.  Her dad brought her 2 boxes of pre-made Valentine's cards that had 15 cards each.  She passed out 24 to her classmates, 5 to her family and received 17 from family and friends.  How many Valentine's Day cards does Erica now have?",
+  "ground_truth": "38",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem step by step, we need to keep track of all the Valentine's Day cards Erica has before and after giving some out and receiving some back. \n\n1. Start with Erica's initial Valentine's cards: \n   Erica initially made 20 cards.\n\n2. Add the Valentine's cards Erica received from her dad: \n   Her dad brought 2 boxes of pre-made Valentine's cards, with each box containing 15 cards:\n   \\(2 \\text{ boxes} \\times 15 \\text{ cards per box} = 30 \\text{ cards}\\)\n\n   Total cards after receiving from her dad:\n   \\(20 + 30 = 50 \\text{ cards}\\)\n\n3. Subtract the cards Erica passed out to her classmates: \n   Erica passed out 24 cards to her classmates:\n   \\(50 - 24 = 26 \\text{ cards}\\)\n\n4. Subtract the cards Erica passed out to her family: \n   Erica passed out 5 cards to her family:\n   \\(26 - 5 = 21 \\text{ cards}\\)\n\n5. Add the cards Erica received from family and friends: \n   Erica received 17 cards from family and friends:\n   \\(21 + 17 = 38 \\text{ cards}\\)\n\nTherefore, Erica now has a total of \\(38\\) Valentine's Day cards.\nThe final answer is \\(\\boxed{38}\\).",
+  "boxed_answers": [
+    "38",
+    "38"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.113932132720947,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "38",
+    "ground_truth_clean": "38"
+  },
+  "error": null
+}

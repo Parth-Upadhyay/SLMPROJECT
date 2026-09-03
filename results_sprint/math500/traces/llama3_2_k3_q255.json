@@ -1,0 +1,26 @@
+{
+  "sample_id": 255,
+  "dataset": "math500",
+  "question": "Find the curve defined by the equation\n\\[r^2 \\cos 2 \\theta = 4.\\](A) Line\n(B) Circle\n(C) Parabola\n(D) Ellipse\n(E) Hyperbola\n\nEnter the letter of the correct option.",
+  "ground_truth": "\\text{(E)}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the equation r^2 cos(2\u03b8) = 4, we need to convert it to Cartesian form.\n\nStep 1: Use the trigonometric identity cos(2\u03b8) = 1 - 2sin^2(\u03b8) to rewrite the equation:\n\\[r^2(1 - 2\\sin^2(\\theta)) = 4\\]\n\nStep 2: Substitute r = \u221a(x^2 + y^2) and \u03b8 = arctan(y/x) to get an equation in terms of x and y:\n\\[(x^2 + y^2)(1 - 2\\frac{y^2}{x^2 + y^2}) = 4\\]\n\\[x^2 + y^2 - 2\\frac{y^2}{x^2 + y^2} \\cdot (x^2 + y^2) = 4\\]\n\nStep 3: Simplify the equation:\n\\[x^2 + y^2 - 2y^2 = 4\\]\n\nStep 4: Combine like terms:\n\\[x^2 - y^2 = 4\\]\n\nThe equation x^2 - y^2 = 4 represents a hyperbola.\n\nThe answer is $\\boxed{(E)}$.",
+  "boxed_answers": [
+    "(E)",
+    "(E)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.955227851867676,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "(E)",
+    "predicted_normalized": "(E)",
+    "gt_normalized": "E"
+  },
+  "error": null
+}

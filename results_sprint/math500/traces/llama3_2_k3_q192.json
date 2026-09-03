@@ -1,0 +1,27 @@
+{
+  "sample_id": 192,
+  "dataset": "math500",
+  "question": "In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.",
+  "ground_truth": "30",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can use Apollonius' Theorem, which states that for a median of a triangle, the square of the length of the median is equal to 3/4 of the square of the length of the side it bisects minus the square of half the difference of the squares of the other two sides.\n\nIn this case, let M be the midpoint of PR, and let QM be the median. \n\nApollonius' Theorem states:\n\nAM^2 + BM^2 = 2QM^2 + (PQ)^2/2\n\nSince M is the midpoint of PR, AM = BM = 32/2 = 16. PQ = 34. So we have:\n\n16^2 + 16^2 = 2QM^2 + 34^2/2\n\nStep 1: Simplify:\n\n256 + 256 = 2QM^2 + 289\n\nStep 2: Combine like terms:\n\n512 = 2QM^2 + 289\n\nStep 3: Subtract 289 from both sides:\n\n223 = 2QM^2\n\nStep 4: Divide both sides by 2:\n\nQM^2 = 223/2\n\nStep 5: Take the square root of both sides:\n\nQM = sqrt(223/2)\n\nThe answer is \\boxed{sqrt(223/2)}\nWait, let me double check this.Question: In $\\triangle PQR$, we have $PQ = QR = 34$ and $PR = 32$.  Find the length of median $\\overline{QM}$.To solve this problem, we can use Apollonius' Theorem, which states that for a median of a triangle, the square of the length of the median is equal to 3/4 of the square of the length of the side it bisects minus the square of half the difference of the squares of the other two sides.\n\nIn this case, let M be the midpoint of PR, and let QM be the median. \n\nApollonius' Theorem states:\n\nAM^2 + BM^2 = 2QM^2 + (PQ)^2/2\n\nSince M is the midpoint of PR, AM = BM = 32/2 = 16. PQ = 34. So we have:\n\n16^2 + 16^2 = 2QM^2 + 34^2/2\n\nStep 1: Simplify:\n\n256 + 256 = 2QM^2 + 289\n\nStep 2: Combine like terms:\n\n512 = 2QM^2 + 289\n\nStep 3: Subtract 289 from both sides:\n\n223 = 2QM^2\n\nStep 4: Divide both sides by 2:\n\nQM^2 = 223/2\n\nStep 5: Take the square root of both sides:\n\nQM = sqrt(223/2) = sqrt(111.5)\n\nQM = \\boxed{10.5}",
+  "boxed_answers": [
+    "sqrt(223/2)",
+    "34",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 33.44887018203735,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "10.5",
+    "predicted_normalized": "10.5",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

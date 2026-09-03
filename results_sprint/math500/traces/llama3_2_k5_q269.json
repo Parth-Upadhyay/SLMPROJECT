@@ -1,0 +1,26 @@
+{
+  "sample_id": 269,
+  "dataset": "math500",
+  "question": "A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?",
+  "ground_truth": "6",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Question: A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?\n\nSolution: This is a combination problem: we need to choose the positions for the 2 gold medals, and the rest will be filled with IPhO gold medals.\nStep 1: We have 4 total positions, and we need to choose 2 of them for the IMO medals. Let's say we choose positions 1 and 2 for the IMO medals.\nStep 2: We can choose 2 positions out of 4 in C(4, 2) ways.\nStep 3: C(4, 2) = 4! / (2! * 2!) = (4 * 3) / (2 * 1) = 6\n\nThe answer is \\boxed{6}",
+  "boxed_answers": [
+    "6",
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.159656286239624,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

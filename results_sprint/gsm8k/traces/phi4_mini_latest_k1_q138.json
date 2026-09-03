@@ -1,0 +1,24 @@
+{
+  "sample_id": 138,
+  "dataset": "gsm8k",
+  "question": "Mark took a test yesterday that consisted of 75 questions. He completed the test at a rate of 5 questions per hour. Today, he took another test of 100 questions at the same rate. If Mark had 8 hours to complete the first test and 6 hours to complete the second one, how many questions did he leave incomplete?",
+  "ground_truth": "105",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to determine how many questions Mark completed for each test.\n\n**Test 1:**\n- Mark took 8 hours to complete the test.\n- He completed the test at a rate of 5 questions per hour.\n\nNumber of questions completed in Test 1:\n\\[ 8 \\text{ hours} \\times 5 \\text{ questions/hour} = 40 \\text{ questions} \\]\n\n**Test 2:**\n- Mark took 6 hours to complete the test.\n- He completed the test at a rate of 5 questions per hour.\n\nNumber of questions completed in Test 2:\n\\[ 6 \\text{ hours} \\times 5 \\text{ questions/hour} = 30 \\text{ questions} \\]\n\nNext, we need to find out how many questions Mark left incomplete for each test.\n\n**Test 1:**\n- Total questions: 75\n- Questions completed: 40\n\nQuestions left incomplete for Test 1:\n\\[ 75 - 40 = 35 \\text{ questions} \\]\n\n**Test 2:**\n- Total questions: 100\n- Questions completed: 30\n\nQuestions left incomplete for Test 2:\n\\[ 100 - 30 = 70 \\text{ questions} \\]\n\nFinally, we sum up the questions left incomplete for both tests.\n\nTotal questions left incomplete:\n\\[ 35 + 70 = 105 \\text{ questions} \\]\n\nThe answer is \\boxed{105}.",
+  "boxed_answers": [
+    "105"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.12553596496582,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "105",
+    "ground_truth_clean": "105"
+  },
+  "error": null
+}

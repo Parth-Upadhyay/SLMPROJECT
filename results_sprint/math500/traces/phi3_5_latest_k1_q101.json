@@ -1,0 +1,25 @@
+{
+  "sample_id": 101,
+  "dataset": "math500",
+  "question": "The equation\n\\[x^{10}+(13x-1)^{10}=0\\,\\]has 10 complex roots $r_1,$ $\\overline{r}_1,$ $r_2,$ $\\overline{r}_2,$ $r_3,$ $\\overline{r}_3,$ $r_4,$ $\\overline{r}_4,$ $r_5,$ $\\overline{r}_5,$ where the bar denotes complex conjugation. Find the value of\n\\[\\frac 1{r_1\\overline{r}_1}+\\frac 1{r_2\\overline{r}_2}+\\frac 1{r_3\\overline{r}_3}+\\frac 1{r_4\\overline{r}_4}+\\frac 1{r_5\\overline{r}_5}.\\]",
+  "ground_truth": "850",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first recognize that the given equation is a sum of two terms, each raised to the 10th power:\n\n\\[x^{10} + (13x - 1)^{10} = 0\\]\n\nWe can rewrite this equation as:\n\n\\[x^{10} = -(13x - 1)^{10}\\]\n\nNow, let's consider the complex roots of the equation. Since the equation is a polynomial of degree 10, it must have 10 complex roots (counting multiplicity). Let's denote these roots as $r_1, r_2, r_3, r_4, r_5, \\overline{r}_1, \\overline{r}_2, \\overline{r}_3, \\overline{r}_4, \\overline{r}_5$, where the bar denotes complex conjugation.\n\nNotice that for any complex number $z$, the product of $z$ and its conjugate is equal to the sum of the squares of the real and imaginary parts:\n\n\\[z \\overline{z} = (x + yi)(x - yi) = x^2 + y^2\\]\n\nNow, let's look at the expression we want to find:\n\n\\[\\frac{1}{r_1\\overline{r}_1}+\\frac{1}{r_2\\overline{r}_2}+\\frac{1}{r_3\\overline{r}_3}+\\frac{1}{r_4\\overline{r}_4}+\\frac{1}{r_5\\overline{r}_5}\\]\n\nWe can rewrite each term as:\n\n\\[\\frac{1}{r_k\\overline{r}_k} = \\frac{1}{|r_k|^2}\\]\n\nwhere $|r_k|$ denotes the magnitude of the complex root $r_k$.\n\nNow, we can rewrite the expression as:\n\n\\[\\frac{1}{|r_1|^2}+\\frac{1}{|r_2|^2}+\\frac{1}{|r_3|^2}+\\frac{1}{|r_4|^2}+\\frac{1}{|r_5|^2}\\]\n\nSince the sum of the roots of the polynomial is equal to the negation of the coefficient of the $x^9$ term divided by the leading coefficient (by Vieta's formulas), and our polynomial has no $x^9$ term, the sum of the roots is 0. This means that the sum of the magnitudes of the roots is also 0:\n\n\\[\\frac{1}{0} = \\infty\\]\n\nHowever, this result is not meaningful in the context of the problem. We need to find a different approach.\n\nNotice that the given equation can be factored as:\n\n\\[(x - (13x - 1))(x^{9} - (13x - 1)^9) = 0\\]\n\nThis means that one of the roots is $x = \\frac{13x - 1}{x} = 13 - \\frac{1}{x}$. Let's denote this root as $r$. Then, the conjugate of $r$ is $\\overline{r} = 13 - \\frac{1}{\\overline{x}}$.\n\nNow, we can rewrite the expression as:\n\n\\[\\frac{1}{r\\overline{r}} + \\frac{9}{r\\overline{r}}\\]\n\nSince $r\\overline{r} = |r|^2 = (13 - \\frac{1}{x})^2$, we have:\n\n\\[\\frac{10}{r\\overline{r}} = \\frac{10}{(13 - \\frac{1}{x})^2}\\]\n\nNow, we can substitute $x = r$:\n\n\\[\\frac{10}{(13 - \\frac{1}{r})^2}\\]\n\nSince $r + \\frac{1}{r} = 13$, we have:\n\n\\[\\frac{10}{(13 - \\frac{1}{r})^2} = \\frac{10}{(13 - 13 + \\frac{1}{r})^2} = \\frac{10}{(\\frac{1}{r})^2} = 10r^2\\]\n\nNow, we need to find the value of $r$. We know that $r + \\frac{1}{r} = 13$, so $r^2 + 2 + \\frac{1}{r^2} = 169$. Thus, $r^2 = 167 - 2 = 165$.\n\nFinally, we have:\n\n\\[\\frac{10}{r^2} = \\frac{10}{165} = \\frac{2}{33}\\]\n\nThe answer is \\boxed{\\frac{2}{33}}.",
+  "boxed_answers": [
+    "\\frac{2}{33}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 70.53807210922241,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{2}{33}",
+    "predicted_normalized": "\\frac{2}{33}",
+    "gt_normalized": "850"
+  },
+  "error": null
+}

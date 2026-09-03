@@ -1,0 +1,24 @@
+{
+  "sample_id": 341,
+  "dataset": "gsm8k",
+  "question": "A pink frog weighs the same as a blue beetle, the same as a green toad, 10 pounds less than a yellow snake, but 20 pounds more than a red bird. If the pink frog weighs 50 pounds, calculate the total weight of a container carrying one of each animal if the container also weighs 20 pounds.",
+  "ground_truth": "260",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the weights of the animals as follows:\n- Pink Frog (PF) = 50 pounds\n- Blue Beetle (BB) = PF = 50 pounds\n- Green Toad (GT) = PF = 50 pounds\n- Yellow Snake (YS) = PF + 10 pounds = 50 + 10 = 60 pounds\n- Red Bird (RB) = PF - 20 pounds = 50 - 20 = 30 pounds\n\nThe total weight of the container carrying one of each animal is the sum of the weights of the animals plus the weight of the container.\n\nTotal weight = PF + BB + GT + YS + RB + Weight of container\nTotal weight = 50 + 50 + 50 + 60 + 30 + 20\nTotal weight = 260 pounds\n\nThe answer is \\boxed{260}.",
+  "boxed_answers": [
+    "260"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.08573603630066,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "260",
+    "ground_truth_clean": "260"
+  },
+  "error": null
+}

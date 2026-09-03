@@ -1,0 +1,24 @@
+{
+  "sample_id": 440,
+  "dataset": "gsm8k",
+  "question": "The area of Billie's rectangular bedroom is 360 square feet. If the length of his room is 3 yards, what is the perimeter of the room in feet?",
+  "ground_truth": "98",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Convert the length from yards to feet.\n2. Determine the width of the room using the area.\n3. Calculate the perimeter of the room.\n\nLet's go through these steps one by one.\n\n**Step 1: Convert the length from yards to feet.**\n\nSince 1 yard = 3 feet, we have:\nLength in feet = 3 yards * 3 feet/yard = 9 feet\n\n**Step 2: Determine the width of the room using the area.**\n\nThe area of a rectangle is given by:\nArea = Length * Width\n\nWe know the area is 360 square feet and the length is 9 feet. So we can solve for the width:\n360 square feet = 9 feet * Width\nWidth = 360 square feet / 9 feet\nWidth = 40 feet\n\n**Step 3: Calculate the perimeter of the room.**\n\nThe perimeter of a rectangle is given by:\nPerimeter = 2 * (Length + Width)\n\nUsing the values we found:\nPerimeter = 2 * (9 feet + 40 feet)\nPerimeter = 2 * 49 feet\nPerimeter = 98 feet\n\nThe answer is \\boxed{98} feet.",
+  "boxed_answers": [
+    "98"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.899146556854248,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "98",
+    "ground_truth_clean": "98"
+  },
+  "error": null
+}

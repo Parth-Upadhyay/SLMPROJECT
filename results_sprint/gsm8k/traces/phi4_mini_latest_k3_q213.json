@@ -1,0 +1,25 @@
+{
+  "sample_id": 213,
+  "dataset": "gsm8k",
+  "question": "While at the dollar store, Sloane counts 100 customers entering the store. The next day, she counts 50 more customers than the first day. If the total number of customers by the third day was 500, how many customers did she count on the third day?",
+  "ground_truth": "250",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's go through the steps:\n\n1. First, we know that on the first day, Sloane counted 100 customers.\n2. On the second day, she counted 50 more customers than the first day. So, on the second day, she counted:\n   \\[\n   100 + 50 = 150 \\text{ customers}\n   \\]\n\n3. The total number of customers by the third day was 500.\n\nWe need to find out how many customers Sloane counted on the third day. Let \\( x \\) represent the number of customers she counted on the third day.\n\n4. According to the total count given, we can set up the equation:\n   \\[\n   100 + 150 + x = 500\n   \\]\n\n5. Simplify and solve for \\( x \\):\n   \\[\n   250 + x = 500\n   \\]\n   Subtract 250 from both sides:\n   \\[\n   x = 500 - 250\n   \\]\n   \\[\n   x = 250\n   \\]\n\nSo, Sloane counted \\(\\boxed{250}\\) customers on the third day.",
+  "boxed_answers": [
+    "250",
+    "250"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 23.51516318321228,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "250",
+    "ground_truth_clean": "250"
+  },
+  "error": null
+}

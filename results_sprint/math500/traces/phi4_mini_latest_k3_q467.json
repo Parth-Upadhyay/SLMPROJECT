@@ -1,0 +1,20 @@
+{
+  "sample_id": 467,
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "predicted_answer": "To determine the area of the shaded triangle, we can break it down into smaller triangles.\n\n1. First, identify the vertices of the shaded triangle. The vertices are A(0,0), B(2,3), and C(10,0).\n2. We can use the formula for the area of a triangle given its vertices (x1, y1), (x2, y2), and (x3, y3):\n\n\\[\n\\text{Area} = \\frac{1}{2} \\left| x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2) \\right|\n\\]\n\n3. Substitute the coordinates of points A(0,0), B(2,3), and C(10,0) into the formula:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\left| 0(3 - 0) + 2(0 - 0) + 10(0 - 3) \\right|\n\\]\n\\[\n= \\frac{1}{2} \\left| 0 + 0 - 30 \\right|\n\\]\n\\[\n= \\frac{1}{2} \\left| -30 \\right|\n\\]\n\\[\n= \\frac{1}{2} \\times 30\n\\]\n\\[\n= 15 \\text{ square units}\n\\]\n\nTherefore, the area of the shaded triangle is \\boxed{15}.",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "correct": true,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "15",
+    "15 \\, \\text{cm}^2"
+  ],
+  "latency_seconds": 38.39875841140747
+}

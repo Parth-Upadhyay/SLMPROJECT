@@ -1,0 +1,24 @@
+{
+  "sample_id": 377,
+  "dataset": "gsm8k",
+  "question": "Lucy sells apples from her orchard at $4 per piece. On Monday, she sold all the apples picked. On Tuesday, she picked 12 apples. Come Wednesday, Lucy picked double the number of apples she did the previous day. If Lucy got $56 from selling the apples picked on Monday, how many apples did she pick over the three days?",
+  "ground_truth": "50",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\nFirst, we need to determine how many apples Lucy picked on Monday. We know that she sold all the apples picked on Monday for $56 at $4 per apple.\n\nStep 1: Calculate the number of apples sold on Monday.\n\\[\n\\text{Number of apples sold on Monday} = \\frac{\\text{Total money earned on Monday}}{\\text{Price per apple}} = \\frac{56}{4} = 14 \\text{ apples}\n\\]\n\nNext, we know the number of apples picked on Tuesday and Wednesday.\n\nStep 2: Determine the number of apples picked on Tuesday.\n\\[\n\\text{Apples picked on Tuesday} = 12 \\text{ apples}\n\\]\n\nStep 3: Determine the number of apples picked on Wednesday.\nLucy picked double the number of apples she did on Tuesday.\n\\[\n\\text{Apples picked on Wednesday} = 2 \\times \\text{Apples picked on Tuesday} = 2 \\times 12 = 24 \\text{ apples}\n\\]\n\nFinally, we need to find the total number of apples picked over the three days.\n\nStep 4: Calculate the total number of apples picked over the three days.\n\\[\n\\text{Total apples picked} = \\text{Apples picked on Monday} + \\text{Apples picked on Tuesday} + \\text{Apples picked on Wednesday}\n\\]\n\\[\n\\text{Total apples picked} = 14 + 12 + 24 = 50 \\text{ apples}\n\\]\n\nThe total number of apples Lucy picked over the three days is \\boxed{50}.",
+  "boxed_answers": [
+    "50"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 19.228302001953125,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "50",
+    "ground_truth_clean": "50"
+  },
+  "error": null
+}

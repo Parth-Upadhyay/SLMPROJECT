@@ -1,0 +1,25 @@
+{
+  "sample_id": 15,
+  "dataset": "math500",
+  "question": "Let $z = 2 + \\sqrt{2} - (3 + 3 \\sqrt{2})i$, and let $c = 2 - 3i$.  Let $w$ be the result when $z$ is rotated around $c$ by $\\frac{\\pi}{4}$ counter-clockwise.\n\n[asy]\nunitsize(0.6 cm);\n\npair C, W, Z;\n\nZ = (2 + sqrt(2), -3 - 3*sqrt(2));\nC = (2,-3);\nW = rotate(45,C)*(Z);\n\ndraw(Z--C--W);\n\ndot(\"$c$\", C, N);\ndot(\"$w$\", W, SE);\ndot(\"$z$\", Z, S);\nlabel(\"$\\frac{\\pi}{4}$\", C + (0.6,-1));\n[/asy]\n\nFind $w.$",
+  "ground_truth": "6 - 5i",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to rotate the complex number \\( z \\) around another complex number \\( c \\) by an angle of \\( \\frac{\\pi}{4} \\) counter-clockwise. We will follow these steps:\n\n1. **Translate \\( z \\) and \\( c \\) to the origin**: Subtract \\( c \\) from \\( z \\) to get a new complex number \\( z' \\).\n2. **Rotate \\( z' \\) by \\( \\frac{\\pi}{4} \\)**: Multiply \\( z' \\) by \\( e^{i \\frac{\\pi}{4}} \\).\n3. **Translate back**: Add \\( c \\) to the rotated complex number to get \\( w \\).\n\nLet's go through these steps in detail.\n\n### Step 1: Translate \\( z \\) and \\( c \\) to the origin\nGiven:\n\\[ z = 2 + \\sqrt{2} - (3 + 3\\sqrt{2})i \\]\n\\[ c = 2 - 3i \\]\n\nFirst, we find \\( z' \\):\n\\[ z' = z - c = (2 + \\sqrt{2} - (3 + 3\\sqrt{2})i) - (2 - 3i) \\]\n\\[ z' = (2 + \\sqrt{2} - 2) + (- (3 + 3\\sqrt{2})i + 3i) \\]\n\\[ z' = \\sqrt{2} + (-3\\sqrt{2} + 3)i \\]\n\\[ z' = \\sqrt{2} + (3 - 3\\sqrt{2})i \\]\n\n### Step 2: Rotate \\( z' \\) by \\( \\frac{\\pi}{4} \\)\nThe rotation factor is \\( e^{i \\frac{\\pi}{4}} = \\cos \\frac{\\pi}{4} + i \\sin \\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2} + i \\frac{\\sqrt{2}}{2} \\).\n\nWe multiply \\( z' \\) by this factor:\n\\[ w' = z' \\cdot e^{i \\frac{\\pi}{4}} \\]\n\\[ w' = (\\sqrt{2} + (3 - 3\\sqrt{2})i) \\cdot \\left( \\frac{\\sqrt{2}}{2} + i \\frac{\\sqrt{2}}{2} \\right) \\]\n\nUsing the distributive property:\n\\[ w' = \\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} + \\sqrt{2} \\cdot i \\frac{\\sqrt{2}}{2} + (3 - 3\\sqrt{2})i \\cdot \\frac{\\sqrt{2}}{2} + (3 - 3\\sqrt{2})i \\cdot i \\frac{\\sqrt{2}}{2} \\]\n\\[ w' = 1 + i + (3 - 3\\sqrt{2})i \\cdot \\frac{\\sqrt{2}}{2} + (3 - 3\\sqrt{2})i^2 \\cdot \\frac{\\sqrt{2}}{2} \\]\n\\[ w' = 1 + i + (3 - 3\\sqrt{2})i \\cdot \\frac{\\sqrt{2}}{2} + (3 - 3\\sqrt{2})(-1) \\cdot \\frac{\\sqrt{2}}{2} \\]\n\\[ w' = 1 + i + (3 - 3\\sqrt{2})i \\cdot \\frac{\\sqrt{2}}{2} - (3 - 3\\sqrt{2}) \\cdot \\frac{\\sqrt{2}}{2} \\]\n\nSimplify the real and imaginary parts separately:\nReal part:\n\\[ 1 - (3 - 3\\sqrt{2}) \\cdot \\frac{\\sqrt{2}}{2} \\]\n\\[ 1 - \\frac{3\\sqrt{2}}{2} + \\frac{3 \\cdot 2}{2} \\]\n\\[ 1 - \\frac{3\\sqrt{2}}{2} + 3 \\]\n\\[ 4 - \\frac{3\\sqrt{2}}{2} \\]\n\nImaginary part:\n\\[ i + (3 - 3\\sqrt{2}) \\cdot \\frac{\\sqrt{2}}{2} \\]\n\\[ i + \\frac{3\\sqrt{2}}{2} - \\frac{3 \\cdot 2}{2} \\]\n\\[ i + \\frac{3\\sqrt{2}}{2} - 3 \\]\n\nCombining real and imaginary parts:\n\\[ w' = \\left( 4 - \\frac{3\\sqrt{2}}{2} \\right) + \\left( \\frac{3\\sqrt{2}}{2} - 3 + 1 \\right)i \\]\n\\[ w' = \\left( 4 - \\frac{3\\sqrt{2}}{2} \\right) + \\left( \\frac{3\\sqrt{2}}{2} - 2 \\right)i \\]\n\n### Step 3: Translate back\nAdd \\( c \\) to \\( w' \\):\n\\[ w = w' + c \\]\n\\[ w = \\left( 4 - \\frac{3\\sqrt{2}}{2} \\right) + \\left( \\frac{3\\sqrt{2}}{2} - 2 \\right)i + (2 - 3i) \\]\n\\[ w = \\left( 4 - \\frac{3\\sqrt{2}}{2} + 2 \\right) + \\left( \\frac{3\\sqrt{2}}{2} - 2 - 3 \\right)i \\]\n\\[ w = \\left( 6 - \\frac{3\\sqrt{2}}{2} \\right) + \\left( \\frac{3\\sqrt{2}}{2} - 5 \\right)i \\]\n\nThus, the final result is:\n\\[ w = \\boxed{6 - \\frac{3\\sqrt{2}}{2} + \\left( \\frac{3\\sqrt{2}}{2} - 5 \\right)i} \\]",
+  "boxed_answers": [
+    "6 - \\frac{3\\sqrt{2}}{2} + \\left( \\frac{3\\sqrt{2}}{2} - 5 \\right)i"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 73.9526150226593,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6 - \\frac{3\\sqrt{2}}{2} + \\left( \\frac{3\\sqrt{2}}{2} - 5 \\right)i",
+    "predicted_normalized": "6 - \\frac{3\\sqrt{2}}{2} + \\left( \\frac{3\\sqrt{2}}{2} - 5 \\right)i",
+    "gt_normalized": "6 - 5i"
+  },
+  "error": null
+}

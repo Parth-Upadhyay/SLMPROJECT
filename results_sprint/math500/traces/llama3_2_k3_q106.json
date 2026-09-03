@@ -1,0 +1,26 @@
+{
+  "sample_id": 106,
+  "dataset": "math500",
+  "question": "At what value of $y$ is there a horizontal asymptote for the graph of the equation $y=\\frac{4x^3+2x-4}{3x^3-2x^2+5x-1}$?",
+  "ground_truth": "\\frac43",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the horizontal asymptote, we need to examine the behavior of the function as x approaches infinity.\n\nStep 1: Divide both the numerator and denominator by the highest power of x, which is x^3.\n \ny = (4/3 + 2x^(-2) - 4x^(-3)) / (3 + 2x^(-2) + 5x^(-3) - x^(-4))\n\nStep 2: As x approaches infinity, all terms with x in the denominator approach zero, and the expression simplifies to:\n \ny = (4/3)\n\nStep 3: Since the coefficient of the highest power of x in the numerator is 4/3 and the constant term in the denominator is 3, this indicates that as x goes to infinity, y approaches 4/3.\n\nThe answer is \\boxed{\\frac{4}{3}}",
+  "boxed_answers": [
+    "\\frac{4}{3}",
+    "4/3"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 14.03024959564209,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{4}{3}",
+    "predicted_normalized": "\\frac{4}{3}",
+    "gt_normalized": "\\frac{4}{3}"
+  },
+  "error": null
+}

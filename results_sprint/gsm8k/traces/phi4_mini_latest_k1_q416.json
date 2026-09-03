@@ -1,0 +1,24 @@
+{
+  "sample_id": 416,
+  "dataset": "gsm8k",
+  "question": "A herd consists of camels and dromedaries. There are 180 heads and 304 bumps. How many dromedaries are there if camels have two humps each and dromedaries have one hump each?",
+  "ground_truth": "56",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's denote the number of camels as \\( C \\) and the number of dromedaries as \\( D \\).\n\nWe are given two pieces of information:\n1. The total number of animals (heads) is 180.\n2. The total number of humps is 304.\n\nFrom the first piece of information, we can write the equation:\n\\[ C + D = 180 \\]\n\nFrom the second piece of information, we know that camels have 2 humps each and dromedaries have 1 hump each. Therefore, we can write the equation for the total number of humps as:\n\\[ 2C + D = 304 \\]\n\nNow we have a system of linear equations:\n1. \\( C + D = 180 \\)\n2. \\( 2C + D = 304 \\)\n\nWe can solve this system step by step.\n\nFirst, let's subtract the first equation from the second equation to eliminate \\( D \\):\n\\[ (2C + D) - (C + D) = 304 - 180 \\]\n\\[ 2C + D - C - D = 124 \\]\n\\[ C = 124 \\]\n\nNow that we have \\( C = 124 \\), we can substitute this value back into the first equation to find \\( D \\):\n\\[ 124 + D = 180 \\]\n\\[ D = 180 - 124 \\]\n\\[ D = 56 \\]\n\nTherefore, the number of dromedaries is \\( \\boxed{56} \\).",
+  "boxed_answers": [
+    "56"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.621379375457764,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "56",
+    "ground_truth_clean": "56"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 84,
+  "dataset": "gsm8k",
+  "question": "A football team played 22 games. They won 8 more than they lost. How many did they win?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we'll set up an equation based on the given information and solve for the number of games won.\n\nLet's denote:\nW = number of games won\nL = number of games lost\n\nWe know two things:\n1. The total number of games played is 22.\n2. The number of games won is 8 more than the number of games lost.\n\nFrom the first piece of information, we have:\nW + L = 22\n\nFrom the second piece of information, we have:\nW = L + 8\n\nWe can substitute the second equation into the first equation to find the number of games won. \n\nSubstituting W in the first equation with (L + 8):\n(L + 8) + L = 22\n\nCombine like terms:\n2L + 8 = 22\n\nSubtract 8 from both sides:\n2L = 14\n\nDivide both sides by 2:\nL = 7\n\nNow substitute L back into the second equation to find W:\nW = L + 8\nW = 7 + 8\nW = 15\n\nThe football team won 15 games.\n\nThe final answer is \\boxed{15}.",
+  "boxed_answers": [
+    "15",
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 27.618252992630005,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

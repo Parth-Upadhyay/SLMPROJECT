@@ -1,0 +1,29 @@
+{
+  "sample_id": 499,
+  "dataset": "math500",
+  "question": "Altitudes $\\overline{AD}$ and $\\overline{BE}$ of $\\triangle ABC$ intersect at $H$.  If $\\angle BAC = 54^\\circ$ and $\\angle ABC = 52^\\circ$, then what is $\\angle AHB$?",
+  "ground_truth": "106^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo find the measure of $\\angle AHB$, we first need to determine the measure of $\\angle ACB$ in triangle ABC.\n\nSince the sum of angles in a triangle is 180 degrees, we have:\n\n$\\angle ACB = 180^\\circ - \\angle BAC - \\angle ABC = 180^\\circ - 54^\\circ - 52^\\degree = 74^\\degree$\n\nNow, let's consider the triangle formed by the altitudes AD, BE, and AC, where H is the intersection point of the altitudes. This new triangle is similar to triangle ABC because they are both right triangles, and the angles are the same.\n\nIn triangle ABC, the altitudes AD and BE are perpendicular to the sides AC and AB, respectively. Thus, $\\angle AHD = 90^\\degree$ and $\\angle BHE = 90^\\degree$.\n\nSince triangle ADH is similar to triangle ABC, the ratio of their sides is the same as the ratio of their corresponding sides:\n\n$\\frac{AD}{AB} = \\frac{AH}{AC} = \\frac{HD}{BC}$\n\nSimilarly, triangle BEH is similar to triangle ABC:\n\n$\\frac{BE}{AB} = \\frac{BH}{BC} = \\frac{HE}{AC}$\n\nNow, in triangle AHE, we have:\n\n$\\angle AHE + \\angle AHD + \\angle HEB = 180^\\degree$\n\nSince $\\angle AHD = 90^\\degree$ and $\\angle HEB = 90^\\degree$, we have:\n\n$\\angle AHE = 180^\\degree - 90^\\degree - 90^\\degree = 0^\\degree$\n\nHowever, this implies that line segments AE and BE are collinear, which is not possible in a triangle.\n\nThe mistake arises from considering the wrong triangle for similarity. Instead, we should consider triangle ABH, which is similar to triangle ABC, and triangle ACH, which is similar to triangle ABC:\n\n$\\frac{AB}{AH} = \\frac{AH}{CH}$ and $\\frac{AB}{AH} = \\frac{CH}{BH}$\n\nThis implies that $AH^2 = AB * CH$.\n\nNow, in triangle ABH, we have:\n\n$\\angle AHB + \\angle BAH + \\angle BHA = 180^\\degree$\n\nSubstitute $\\angle BAH = 90^\\degree$ (since AD is an altitude):\n\n$\\angle AHB + 90^\\degree + \\angle BHA = 180^\\degree$\n\nSimplify:\n\n$\\angle AHB + \\angle BHA = 90^\\degree$\n\nSince $\\angle BHA = \\angle ACB = 74^\\degree$, we have:\n\n$\\angle AHB + 74^\\degree = 90^\\degree$\n\n$\\angle AHB = 90^\\degree - 74^\\degree = 16^\\degree$\n\nThe answer is \\boxed{16}.\n\nNote: The fact that $\\angle AHB = 16^\\degree$ means that AD and BE are not just altitudes, but they are also angle bisectors of $\\angle BAC$ and $\\angle ABC$, respectively, which is a special case in a right triangle (isosceles right triangle). In this case, AD and BE are not only altitudes but also medians and angle bisectors, which divides the triangle into four congruent right triangles. So, AD is the hypotenuse of the smaller isosceles right triangles, and BH is a leg of these smaller triangles. The angle AHB is thus half the acute angle of triangle ABC, which is $16^\\degree$.\n\nThe answer is: 16.\nWait, let me double check this.\nUpon reevaluation, there seems to be a mistake in the previous calculation. Let's correct it:\n\nGiven that $\\angle BAC = 54^\\degree$ and $\\angle ABC = 52^\\degree$, we know that $\\angle ACB = 180^\\degree - \\angle BAC - \\angle ABC = 180^\\degree - 54^\\degree - 52^\\degree = 74^\\degree$.\n\nNow, let'dictate that triangle ABH is similar to triangle ABC (since H is the orthocenter of triangle ABC, all altitudes intersect at H and they are all angle bisectors in this case because triangle ABC is a right triangle).\n\nIn triangle ABH, we have:\n\n$\\angle AHB + \\angle BAH + \\angle BHA = 180^\\degree$\n\nSince $\\angle BAH = 90^\\degree$ (because AD is an altitude) and $\\angle BHA = \\angle ACB = 74^\\degree$, we get:\n\n$\\angle AHB + 90^\\degree + 74^\\degree = 180^\\degree$\n\nSimplify:\n\n$\\angle AHB = 180^\\degree - 90^\\degree - 74^\\degree = 16^\\degree$\n\nThis is the same incorrect result I previously provided. The mistake lies in the assumption that BH is a leg of the smaller right triangles, which would not be the case if BH is an altitude.\n\nLet's correct this:\n\nIn the right triangle ABC, the altitude from A to BC (AD) and the altitude from B to AC (BE) meet at H, forming four right triangles within triangle ABC. Since triangle ABC is not an isosceles right triangle, these altitudes are not angle bisectors. Instead, we need to find the angle AHB by considering the properties of right triangles and their altitudes.\n\nThe correct approach is to recognize that $\\angle AHB$ and $\\angle BHA$ are complementary to $\\angle AHD$ and $\\angle BHE$ respectively, both of which are $90^\\degree$. Therefore:\n\n$\\angle A",
+  "boxed_answers": [
+    "126",
+    "16",
+    "74^\\circ",
+    "91",
+    "16^\\circ"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 248.4589717388153,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "106"
+  },
+  "error": null
+}

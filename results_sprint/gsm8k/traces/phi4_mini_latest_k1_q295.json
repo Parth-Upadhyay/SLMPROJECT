@@ -1,0 +1,24 @@
+{
+  "sample_id": 295,
+  "dataset": "gsm8k",
+  "question": "Darren decides to do body exercises for a whole week. He does 100 pushups, 50 squats, and 20 dumbbell presses on the first day. On the second day, he does 20 more pushups than on the first day, ten fewer squats, and doubles the number of dumbbell presses. What's the total count of the activities he's done in the two days?",
+  "ground_truth": "370",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down Darren's activities for the first two days step by step.\n\n**Day 1:**\n- Pushups: 100\n- Squats: 50\n- Dumbbell presses: 20\n\n**Day 2:**\n- Pushups: 20 more than on the first day = 100 + 20 = 120\n- Squats: 10 fewer than on the first day = 50 - 10 = 40\n- Dumbbell presses: Doubles the number from the first day = 20 * 2 = 40\n\nNow, let's calculate the total count of activities for both days.\n\n**Total for Day 1:**\n- Pushups: 100\n- Squats: 50\n- Dumbbell presses: 20\n- Total for Day 1 = 100 + 50 + 20 = 170\n\n**Total for Day 2:**\n- Pushups: 120\n- Squats: 40\n- Dumbbell presses: 40\n- Total for Day 2 = 120 + 40 + 40 = 200\n\n**Total for both days:**\n- Total = Total for Day 1 + Total for Day 2 = 170 + 200 = 370\n\nThe total count of activities Darren has done in the two days is \\boxed{370}.",
+  "boxed_answers": [
+    "370"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.004236698150635,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "370",
+    "ground_truth_clean": "370"
+  },
+  "error": null
+}

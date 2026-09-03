@@ -1,0 +1,24 @@
+{
+  "sample_id": 293,
+  "dataset": "gsm8k",
+  "question": "Three friends: Mike, Jim, and Tony decided to play a game. After 3 rounds Mike has 21 points, Jim 3 points less than Mike, and Tony 2 times more than Mike. In the fourth round, every player gets an extra point if they have over 20 points. How many points do all three players have in total after the extra points had been distributed?",
+  "ground_truth": "83",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. After 3 rounds:\n   - Mike has 21 points.\n   - Jim has 3 points less than Mike, so Jim has 21 - 3 = 18 points.\n   - Tony has 2 times more than Mike, so Tony has 21 * 2 = 42 points.\n\n2. In the fourth round, every player gets an extra point if they have over 20 points:\n   - Mike already has 21 points, which is over 20, so he gets an extra point. Now Mike has 21 + 1 = 22 points.\n   - Jim has 18 points, which is not over 20, so he does not get an extra point. Jim still has 18 points.\n   - Tony already has 42 points, which is over 20, so he gets an extra point. Now Tony has 42 + 1 = 43 points.\n\n3. Now we add up the points of all three players after the extra points had been distributed:\n   - Mike has 22 points.\n   - Jim has 18 points.\n   - Tony has 43 points.\n\nTotal points = Mike's points + Jim's points + Tony's points\nTotal points = 22 + 18 + 43\nTotal points = 83\n\nThe total number of points all three players have after the extra points had been distributed is \\boxed{83}.",
+  "boxed_answers": [
+    "83"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 15.93071174621582,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "83",
+    "ground_truth_clean": "83"
+  },
+  "error": null
+}

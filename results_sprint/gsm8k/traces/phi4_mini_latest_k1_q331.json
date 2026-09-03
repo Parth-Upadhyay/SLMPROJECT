@@ -1,0 +1,24 @@
+{
+  "sample_id": 331,
+  "dataset": "gsm8k",
+  "question": "Nick is choosing between two jobs. Job A pays $15 an hour for 2000 hours a year, and is in a state with a 20% total tax rate. Job B pays $42,000 a year and is in a state that charges $6,000 in property tax and a 10% tax rate on net income after property tax. How much more money will Nick make at the job with a higher net pay rate, compared to the other job?",
+  "ground_truth": "8400",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's calculate the net pay for both jobs step by step.\n\n**Job A:**\n\n1. Gross pay = Hourly rate * Hours per year\n   Gross pay = $15/hour * 2000 hours/year = $30,000/year\n\n2. Tax = Gross pay * Tax rate\n   Tax = $30,000 * 20% = $30,000 * 0.20 = $6,000\n\n3. Net pay = Gross pay - Tax\n   Net pay = $30,000 - $6,000 = $24,000/year\n\n**Job B:**\n\n1. Gross pay = $42,000/year\n\n2. Property tax = $6,000/year\n\n3. Net income after property tax = Gross pay - Property tax\n   Net income after property tax = $42,000 - $6,000 = $36,000/year\n\n4. Tax = Net income after property tax * Tax rate\n   Tax = $36,000 * 10% = $36,000 * 0.10 = $3,600\n\n5. Net pay = Net income after property tax - Tax\n   Net pay = $36,000 - $3,600 = $32,400/year\n\n**Comparison:**\n\nNet pay difference = Net pay of Job B - Net pay of Job A\nNet pay difference = $32,400 - $24,000 = $8,400/year\n\nNick will make $8,400 more at Job B compared to Job A.\n\nThe answer is \\boxed{8400}.",
+  "boxed_answers": [
+    "8400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 18.992753982543945,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "8400",
+    "ground_truth_clean": "8400"
+  },
+  "error": null
+}

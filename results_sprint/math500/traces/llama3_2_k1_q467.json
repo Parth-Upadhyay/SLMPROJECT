@@ -1,0 +1,25 @@
+{
+  "sample_id": 467,
+  "dataset": "math500",
+  "question": "In the diagram, what is the area of the shaded triangle? [asy]\nfill((0,0)--(2,3)--(10,0)--cycle,gray);\ndraw((0,0)--(10,0)--(10,3)--(0,3)--cycle,linewidth(1));\ndraw((0,0)--(2,3)--(10,0),linewidth(1));\nlabel(\"10 cm\",(5,3),N);\nlabel(\"10 cm\",(5,0),S);\nlabel(\"3 cm\",(0,1.5),W);\nlabel(\"3 cm\",(10,1.5),E);\ndraw((0,2.5)--(.5,2.5)--(.5,3));\ndraw((10,2.5)--(9.5,2.5)--(9.5,3));\n[/asy]",
+  "ground_truth": "15\\mbox{ cm}^2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To find the area of the shaded triangle, we need to find the area of the entire triangle and then subtract the area of the smaller triangle.\n\nStep 1: Find the area of the entire triangle.\nThe base of the entire triangle is 10 cm and the height is 3 cm.\nArea = (base \u00d7 height) / 2\n= (10 \u00d7 3) / 2\n= 30 / 2\n= 15\n\nStep 2: Find the area of the smaller triangle.\nThe base of the smaller triangle is 3 cm and the height is 10 cm.\nArea = (base \u00d7 height) / 2\n= (3 \u00d7 10) / 2\n= 30 / 2\n= 15\n\nStep 3: Subtract the area of the smaller triangle from the area of the entire triangle.\nArea of shaded triangle = Area of entire triangle - Area of smaller triangle\n= 15 - 15\n= 0\n\nThe answer is \\boxed{0}.",
+  "boxed_answers": [
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 8.206538200378418,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "15\\mbox{ cm}^2"
+  },
+  "error": null
+}

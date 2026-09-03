@@ -1,0 +1,24 @@
+{
+  "sample_id": 198,
+  "dataset": "gsm8k",
+  "question": "Elaine initially had 20 Pokemon cards. After a month, she collected three times that number. In the second month, she collected 20 fewer cards than those she collected in the first month. In the third month, she collected twice the combined number of pokemon cards she collected in the first and second months. How many pokemon cards does she have now in total?",
+  "ground_truth": "320",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Elaine initially had 20 Pokemon cards.\n\n2. In the first month, she collected three times that number:\n   \\[\n   3 \\times 20 = 60 \\text{ cards}\n   \\]\n\n3. In the second month, she collected 20 fewer cards than those she collected in the first month:\n   \\[\n   60 - 20 = 40 \\text{ cards}\n   \\]\n\n4. In the third month, she collected twice the combined number of Pokemon cards she collected in the first and second months:\n   \\[\n   2 \\times (60 + 40) = 2 \\times 100 = 200 \\text{ cards}\n   \\]\n\nNow, let's sum up all the cards she collected over the three months and add them to her initial number of cards:\n\n- Initial cards: 20\n- First month: 60\n- Second month: 40\n- Third month: 200\n\nTotal number of cards:\n\\[\n20 + 60 + 40 + 200 = 320\n\\]\n\nThe total number of Pokemon cards Elaine has now is \\(\\boxed{320}\\).",
+  "boxed_answers": [
+    "320"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.903852462768555,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "320",
+    "ground_truth_clean": "320"
+  },
+  "error": null
+}

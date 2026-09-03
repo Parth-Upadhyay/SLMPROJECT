@@ -1,0 +1,25 @@
+{
+  "sample_id": 403,
+  "dataset": "gsm8k",
+  "question": "Mel uses a 900-watt air conditioner for 8 hours a day. This means that each hour the AC uses 900 watts of energy. If he reduces the time he uses the air conditioner by 5 hours a day, how many kilowatts of electric energy will he save in 30 days?",
+  "ground_truth": "81",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we first need to calculate the total energy consumption before and after reducing the usage time and then find the difference.\n\n1. Calculate the total energy consumption before reducing usage time:\n   - Power consumption per hour = 900 watts\n   - Usage time per day = 8 hours\n   - Total energy consumption per day = Power consumption per hour * Usage time per day\n   - Total energy consumption per day = 900 watts/hour * 8 hours = 7200 watt-hours\n   - Total energy consumption per month (30 days) = 7200 watt-hours/day * 30 days = 216000 watt-hours\n\n2. Calculate the total energy consumption after reducing usage time:\n   - New usage time per day = 8 hours - 5 hours = 3 hours\n   - Total energy consumption per day = Power consumption per hour * New usage time per day\n   - Total energy consumption per day = 900 watts/hour * 3 hours = 2700 watt-hours\n   - Total energy consumption per month (30 days) = 2700 watt-hours/day * 30 days = 81000 watt-hours\n\n3. Calculate the energy saved:\n   - Energy saved = Total energy consumption before reducing usage time - Total energy consumption after reducing usage time\n   - Energy saved = 216000 watt-hours - 81000 watt-hours = 135000 watt-hours\n\n4. Convert the energy saved to kilowatts (kWh):\n   - 1 kilowatt-hour (kWh) = 1000 watt-hours (Wh)\n   - Energy saved in kilowatt-hours = 135000 watt-hours / 1000 = 135 kWh\n\nTherefore, Mel will save \\(\\boxed{135}\\) kilowatt-hours of electric energy in 30 days.",
+  "boxed_answers": [
+    "135",
+    "135 \\text{ kilowatt-hours}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 32.584357261657715,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "135",
+    "ground_truth_clean": "81"
+  },
+  "error": null
+}

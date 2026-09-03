@@ -1,0 +1,15 @@
+{
+  "sample_id": 335,
+  "question": "The Fibonacci sequence is the sequence 1, 1, 2, 3, 5, $\\ldots$ where each term is the sum of the previous two terms. What is the remainder when the $100^{\\mathrm{th}}$ term of the sequence is divided by 4?",
+  "predicted_answer": "To find the remainder when the 100th Fibonacci number is divided by 4, we will first look at the Fibonacci sequence modulo 4 to identify any repeating patterns. We start by calculating the first few Fibonacci numbers modulo 4:\n\n\\[\n\\begin{align*}\nF_1 & = 1 \\equiv 1 \\pmod{4}, \\\\\nF_2 & = 1 \\equiv 1 \\pmod{4}, \\\\\nF_3 & = F_1 + F_2 = 1 + 1 = 2 \\equiv 2 \\pmod{4}, \\\\\nF_4 & = F_2 + F_3 = 1 + 2 = 3 \\equiv 3 \\pmod{4}, \\\\\nF_5 & = F_3 + F_4 = 2 + 3 = 5 \\equiv 1 \\pmod{4}, \\\\\nF_6 & = F_4 + F_5 = 3 + 1 = 4 \\equiv 0 \\pmod{4}, \\\\\nF_7 & = F_5 + F_6 = 1 + 0 = 1 \\equiv 1 \\pmod{4}, \\\\\nF_8 & = F_6 + F_7 = 0 + 1 = 1 \\equiv 1 \\pmod{4}, \\\\\nF_9 & = F_7 + F_8 = 1 + 1 = 2 \\equiv 2 \\pmod{4}, \\\\\nF_{10} & = F_8 + F_9 = 1 + 2 = 3 \\equiv 3 \\pmod{4}, \\\\\nF_{11} & = F_9 + F_{10} = 2 + 3 = 5 \\equiv 1 \\pmod{4}, \\\\\nF_{12} & = F_{10} + F_{11} = 3 + 1 = 4 \\equiv 0 \\pmod{4}.\n\\end{align*}\n\\]\n\nWe see that after \\( F_6 \\), the Fibonacci sequence repeats every 6 terms modulo 4. The repeating sequence modulo 4 is:\n\n\\[\n1, 1, 2, 3, 1, 0\n\\]\n\nSince the Fibonacci sequence modulo 4 has a period of 6, we can find the position of the 100th Fibonacci number within one period by calculating \\( 100 \\mod 6 \\):\n\n\\[\n100 \\div 6 = 16 \\text{ remainder } 4\n\\]\n\nTherefore, \\( 100 \\equiv 4 \\pmod{6} \\). This means that \\( F_{100} \\equiv F_4 \\pmod{4} \\).\n\nFrom our calculations above, we know that:\n\n\\[\nF_4 \\equiv 3 \\pmod{4}\n\\]\n\nThus, the remainder when the 100th Fibonacci number is divided by 4 is:\n\n\\[\n\\boxed{3}\n\\]",
+  "boxed_answer": "3",
+  "ground_truth": "3",
+  "correct": true,
+  "latency_seconds": 31.711017608642578,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

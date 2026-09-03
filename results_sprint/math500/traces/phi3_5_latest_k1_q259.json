@@ -1,0 +1,25 @@
+{
+  "sample_id": 259,
+  "dataset": "math500",
+  "question": "Compute the product of the number $5+\\sqrt{3}$ and its radical conjugate.",
+  "ground_truth": "22",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "To compute the product of a number and its radical conjugate, we use the formula (a + b)(a - b) = a^2 - b^2, where a is the real part and b is the radical part.\n\nHere, a = 5 and b = \u221a3.\n\nStep 1: Square the real part: 5^2 = 25\nStep 2: Square the radical part: (\u221a3)^2 = 3\nStep 3: Subtract the square of the radical part from the square of the real part: 25 - 3 = 22\n\nThe answer is \\boxed{22}.\n\nThe answer is: 22",
+  "boxed_answers": [
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.357371807098389,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

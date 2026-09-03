@@ -1,0 +1,26 @@
+{
+  "sample_id": 326,
+  "dataset": "math500",
+  "question": "Evaluate\n\\[\\sin (\\arcsin 0.4 + \\arcsin 0.5) \\cdot \\sin (\\arcsin 0.5 - \\arcsin 0.4).\\]",
+  "ground_truth": "\\frac{9}{100}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we can start by simplifying the expression inside the sine functions.\n\nLet's start with the first expression: \\(\\arcsin 0.4 + \\arcsin 0.5\\). We know that the range of the arcsine function is \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), so we can add the two angles inside the arcsine functions.\n\nStep 1: \\(\\arcsin 0.4 + \\arcsin 0.5 = \\arcsin (0.4 + 0.5) = \\arcsin 0.9\\)\n\nNow, let's move on to the second expression: \\(\\arcsin 0.5 - \\arcsin 0.4\\). Again, we can add the two angles inside the arcsine functions, but we need to be careful since the angles are being subtracted.\n\nStep 2: \\(\\arcsin 0.5 - \\arcsin 0.4 = \\arcsin (0.5 - 0.4) = \\arcsin 0.1\\)\n\nNow that we have simplified both expressions, we can substitute them back into the original expression.\n\nStep 3: \\(\\sin (\\arcsin 0.9) \\cdot \\sin (\\arcsin 0.1)\\)\n\nUsing the property of the sine function that \\(\\sin(\\arcsin x) = x\\), we can simplify the expression further.\n\nStep 4: \\(0.9 \\cdot 0.1 = 0.09\\)\n\nThe final answer is \\boxed{0.09}.",
+  "boxed_answers": [
+    "0.09",
+    "0.090"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 43.68111705780029,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "0.09",
+    "predicted_normalized": "0.09",
+    "gt_normalized": "\\frac{9}{100}"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 401,
+  "dataset": "gsm8k",
+  "question": "A builder works for 4 weeks every month and for 6 days every week. If he gets paid $50 every day, how much does he earn if he works for a year?",
+  "ground_truth": "14400",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how much the builder earns in a year, we'll break down the problem step by step:\n\n1. Determine how many days the builder works in a week:\n   \\[\n   \\text{Days per week} = 6\n   \\]\n\n2. Determine how many days he works in a month:\n   \\[\n   \\text{Days per month} = 6 \\text{ days/week} \\times 4 \\text{ weeks/month} = 24 \\text{ days/month}\n   \\]\n\n3. Determine how many days he works in a year:\n   \\[\n   \\text{Days per year} = 24 \\text{ days/month} \\times 12 \\text{ months/year} = 288 \\text{ days/year}\n   \\]\n\n4. Calculate his total earnings for a year:\n   \\[\n   \\text{Daily earnings} = \\$50\n   \\]\n   \\[\n   \\text{Total earnings} = \\text{Days per year} \\times \\text{Daily earnings} = 288 \\times 50 = \\$14,400\n   \\]\n\nThe builder earns \\(\\boxed{14,400}\\) dollars in a year.",
+  "boxed_answers": [
+    "14,400",
+    "14,400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.76043128967285,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "14400",
+    "ground_truth_clean": "14400"
+  },
+  "error": null
+}

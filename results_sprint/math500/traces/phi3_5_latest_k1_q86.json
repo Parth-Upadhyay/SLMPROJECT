@@ -1,0 +1,25 @@
+{
+  "sample_id": 86,
+  "dataset": "math500",
+  "question": "You have 5 shirts, 6 pairs of pants, and 8 hats.  How many outfits can you make consisting of one shirt, one pair of pants, and one hat?",
+  "ground_truth": "240",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis is another combination problem, but this time we are choosing one item from each category (shirt, pants, and hat) to make an outfit.\n\nStep 1: Choose one shirt out of 5: C(5, 1) = 5\nStep 2: Choose one pair of pants out of 6: C(6, 1) = 6\nStep 3: Choose one hat out of 8: C(8, 1) = 8\n\nSince these choices are independent, we multiply the number of ways to choose each item to get the total number of outfits.\n\nTotal outfits = 5 (shirts) * 6 (pants) * 8 (hats) = 240\n\nThe answer is \\boxed{240}.\n\n\n",
+  "boxed_answers": [
+    "240"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.19333028793335,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "240",
+    "predicted_normalized": "240",
+    "gt_normalized": "240"
+  },
+  "error": null
+}

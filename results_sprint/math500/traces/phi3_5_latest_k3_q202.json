@@ -1,0 +1,21 @@
+{
+  "sample_id": 202,
+  "question": "Alice and Bob are playing a game. Alice starts first. On Alice's turn, she flips a coin. If she gets a heads, she wins. If not, it becomes Bob's turn. On Bob's turn, he flips a coin. If he gets a tails, he wins. If not, it becomes Alice's turn. What is the probability that Alice wins the game?",
+  "predicted_answer": "\nThis problem is a geometric probability problem involving a sequence of coin flips. Let's break it down:\n\nStep 1: Alice gets a heads on her first turn.\n\nThe probability of getting a heads on a fair coin flip is 1/2.\n\nStep 2: If Alice doesn't get a heads on her first turn (which means she gets a tails), then Bob gets a turn. The probability of this happening is also 1/2.\n\nStep 3: Bob gets a tails on his first turn. The probability of this happening is again 1/2.\n\nAt this point, the game is back to Alice. This cycle (Alice flips, gets tails, Bob flips, gets tails) can repeat any number of times until Alice finally flips a heads, at which point she wins.\n\nTo find out the total probability that Alice wins, we sum an infinite geometric series where the first term is the probability of Alice winning on her first turn (1/2) and the common ratio is the probability of the cycle repeating itself twice (which is (1/2)*(1/2) = 1/4).\n\nThe sum of this geometric series is given by the formula a / (1 - r), where a is the first term and r is the common ratio.\n\nStep 4: Substitute the values into the formula: (1/2) / (1 - 1/4)\n\nStep 5: Simplify the expression: (1/2) / (3/4) = 2/3\n\nThe probability that Alice wins the game is 2/3.\n\nThe answer is \\boxed{\\frac{2}{3}}",
+  "ground_truth": "\\frac{2}{3}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{2}{3}",
+    "\\frac{1}{2}",
+    "\\frac{2}{3}"
+  ],
+  "latency_seconds": 67.0807638168335
+}

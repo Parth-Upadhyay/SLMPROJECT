@@ -1,0 +1,15 @@
+{
+  "sample_id": 94,
+  "question": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2);\ndraw( (0,0)--(2,4) -- (7,4) -- (7, -2)-- cycle);\nlabel(\"$A$\", A, SW);\nlabel(\"$B$\", B, NW);\nlabel(\"$C$\", C, NE);\nlabel(\"$D$\", D, SE);\npair E, F;\nE = (4.5-.2,1-.2); F = (5, 3);\ndraw(A--E--D); draw(A--F--D);\nlabel(\"$E$\", E, N); label(\"$F$\", F, NW);\ndot(A);dot(B);dot(C);dot(D);dot(E);dot(F);\nlabel(\"$x$\", (1, 1.5), S); label(\"$x$\", (2, 1), S+W); label(\"$x$\", (2, -1), N+N+N+W);\nlabel(\"$y$\", (5.5+.3, .5-.3), S); label(\"$y$\", (6.5+.3, 0)); label(\"$y$\", (5+.5, -1.5+.3));\nlabel(\"$110^{\\circ}$\",(2.5,3.5)); label(\"$100^{\\circ}$\",(6.5-.2,3.5));\n[/asy]",
+  "predicted_answer": "To solve for the measure of angle \\( AFD \\) in quadrilateral \\( ABCD \\) with trisected angles \\( BAD \\) and \\( CDA \\), follow these steps:\n\n1. **Label the trisected angles:**\n   - Since angle \\( BAD \\) is trisected, let the measures of the three parts be \\( x \\), \\( x \\), and \\( x \\).\n   - Similarly, angle \\( CDA \\) is trisected, so let the measures of the three parts be \\( y \\), \\( y \\), and \\( y \\).\n\n2. **Write equations for the sum of the angles:**\n   - The sum of the angles around point \\( A \\) is \\( 360^\\circ \\) because they form a full circle. Thus, we have:\n     \\[\n     2x + 2y = 360^\\circ\n     \\]\n\n3. **Simplify the equation:**\n   - Divide both sides by 2 to simplify:\n     \\[\n     x + y = 180^\\circ\n     \\]\n\n4. **Determine the specific values for angles:**\n   - We know from the diagram that angle \\( BAD = 110^\\circ \\) and angle \\( CDA = 100^\\circ \\). Thus,\n     \\[\n     2x = 110^\\circ \\quad \\text{and} \\quad 2y = 100^\\circ\n     \\]\n\n5. **Solve for \\( x \\) and \\( y \\):**\n   - Divide each equation by 2 to find \\( x \\) and \\( y \\):\n     \\[\n     x = 55^\\circ\n     \\]\n     \\[\n     y = 50^\\circ\n     \\]\n\n6. **Find the measure of angle \\( AFD \\):**\n   - Notice that angle \\( AFD \\) is an exterior angle of triangle \\( AFD \\). We know \\( AFD \\) forms a linear pair with angle \\( DAF \\) which measures the sum of the parts of angles \\( BAD \\) and \\( CDA \\):\n     \\[\n     \\angle AFD = x + y\n     \\]\n     Substituting the values of \\( x \\) and \\( y \\):\n     \\[\n     \\angle AFD = 55^\\circ + 50^\\circ = 105^\\circ\n     \\]\n\nTherefore, the degree measure of angle \\( AFD \\) is \\(\\boxed{105^\\circ}\\).",
+  "boxed_answer": "105^\\circ",
+  "ground_truth": "80",
+  "correct": false,
+  "latency_seconds": 26.54771327972412,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

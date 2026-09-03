@@ -1,0 +1,15 @@
+{
+  "sample_id": 359,
+  "question": "Suppose that $x,$ $y,$ and $z$ satisfy the equations\n\\begin{align*}\nxyz &= 4, \\\\\nx^3 + y^3 + z^3 &= 4, \\\\\nxy^2 + x^2 y + xz^2 + x^2 z + yz^2 + y^2 z &= 12.\n\\end{align*}Calculate the value of $xy + yz + zx.$",
+  "predicted_answer": "We can use Vieta's formulas to rewrite the given equations, which relate the roots of a polynomial to its coefficients. The first equation gives us that $xyz = 4$, which means that the product of the roots is $4$.\n\nThe second equation can be rewritten as $x^3 + y^3 + z^3 = (x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx) + 3xyz$. We know that $x^3 + y^3 + z^3 = 4$ and $xyz = 4$, so we can plug in those values and simplify to get $(x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx) = -8$.\n\nThe third equation can be rewritten as $xy^2 + x^2y + xz^2 + x^2z + yz^2 + y^2z = (xy + xz + yz)(x + y + z)$. We know that this is equal to $12$, so we can plug in that value and simplify to get $(xy + xz + yz)(x + y + z) = 12$.\n\nNow we have a system of two equations:\n\\begin{align*}\n(x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx) &= -8, \\\\\n(xy + xz + yz)(x + y + z) &= 12.\n\\end{align*}\n\nLet $s = x + y + z$. Then we can rewrite the equations as:\n\\begin{align*}\ns(x^2 + y^2 + z^2 - xy - yz - zx) &= -8, \\\\\ns(xy + xz + yz) &= 12.\n\\end{align*}\n\nWe can solve for $xy + xz + yz$ by dividing the second equation by $s$:\n\\begin{align*}\nxy + xz + yz &= \\frac{12}{s}.\n\\end{align*}\n\nNow we can plug this value into the first equation:\n\\begin{align*}\ns\\left(x^2 + y^2 + z^2 - \\frac{12}{s}\\right) &= -8.\n\\end{align*}\n\nExpanding and simplifying, we get $s^3 - 3s(xy + xz + yz) = -8s - 12$. Plugging in the value we found for $xy + xz + yz$, we get $s^3 - 36s = -8s - 12$. Solving for $s$, we find that $s^3 = 28s + 12$. This cubic equation has one real root and two complex roots, but we only need the real root.\n\nBy inspection, we can see that $s = -2$ is a root, so we can factor out $(s + 2)$ and get $(s + 2)(s^2 - 2s - 6) = 0$. Solving for $s$, we find that $s = -2$ or $s = 1 + \\sqrt{7}$.\n\nPlugging back in $s = x + y + z$ into $xy + xz + yz = \\frac{12}{s}$, we get two possible values for $xy + xz + yz$: $xy + xz + yz = -6$ or $xy + xz + yz = 4 + \\sqrt{7}$.\n\nFinally, we can check which value is correct by plugging back into the original equations. We find that $xy + xz + yz = -6$ satisfies all three equations, so the final answer is $\\boxed{-6}$. \n\nThe answer is: -6",
+  "boxed_answer": "-6",
+  "ground_truth": "6",
+  "correct": false,
+  "latency_seconds": 39.91922926902771,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

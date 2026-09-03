@@ -1,0 +1,21 @@
+{
+  "sample_id": 423,
+  "question": "What is the largest integer less than $2010$ that has a remainder of $5$ when divided by $7,$ a remainder of $10$ when divided by $11,$ and a remainder of $10$ when divided by $13$?",
+  "predicted_answer": "\nThis problem can be solved using the Chinese Remainder Theorem (CRT), which states that if one knows the remainders of the division of an integer n by several pairwise coprime numbers (n does not have a common divisor with them), then one can determine the unique remainder of the division of n by the product of these numbers, within a certain range.\n\nStep 1: Identify the given conditions.\nThe integer n gives the following remainders when divided by 7, 11, and 13:\n- When divided by 7, the remainder is 5: n \u2261 5 (mod 7)\n- When divided by 11, the remainder is 10: n \u2261 10 (mod 11)\n- When divided by 13, the remainder is 10: n \u2261 10 (mod 13)\n\nStep 2: Apply CRT.\nFirst, we need to calculate the product of the moduli, N = 7 * 11 * 13 = 1001.\n\nStep 3: Calculate the individual modular inverses.\nFor modulus 7 (N/7 = 143), we want to find an integer x such that 143x \u2261 1 (mod 7). The inverse of 143 (mod 7) is 1, because 143 * 1 \u2261 1 (mod 7).\n\nFor modulus 11 (N/11 = 91), we want to find an integer y such that 91y \u2261 1 (mod 11). The inverse of 91 (mod 11) is 10, because 91 * 10 \u2261 1 (mod 11).\n\nFor modulus 13 (N/13 = 77), we want to find an integer z such that 77z \u2261 1 (mod 13). The inverse of 77 (mod 13) is 2, because 77 * 2 \u2261 1 (mod 13).\n\nStep 4: Construct the solution using the CRT formulation.\nThe solution n is given by:\nn = (1*10*2 + 7*1*10 + 11*91*5) mod 1001\n\nStep 5: Calculate the solution.\nn = (20 + 70 + 455) mod 1001\nn = 545 mod 1001\n\nThe solution, 545, is less than 1001, which is the product of the moduli. However, the problem states that n must be less than 2010. The next multiple of 1001 that is less than 2010 is 1001 itself.\n\nTherefore, the largest integer less than 2010 that satisfies the given conditions is n = 1001.\n\nThe answer is \\boxed{1001}.\n\nThe answer is: 1001.\nWait, let me double check this.\nUpon re-evaluating your solution, I realize there was an oversight in the final step. The correct calculation should be as follows:\n\nStep 5: Calculate the solution using the CRT formulation.\nThe solution n is given by:\nn = (1*10*2 + 7*1*10 + 11*91*5) mod 1001\n\nStep 6: Perform the calculations\nn = (20 + 70 + 4995) mod 1001\nn = 5065 mod 1001\n\nStep 7: Find the largest integer less than 2010 that is equivalent to 5065 mod 1001.\n5065 divided by 1001 gives a quotient of 5 and a remainder of 65. Therefore, the largest multiple of 1001 less than 2010 is 5 * 1001 = 5005.\n\nThe largest integer less than 2010 that is equivalent to 5065 mod 1don't worry, there's a slight mix-up in the calculation. Here's the corrected step-by-step solution:\n\nStep 1: Identify the given conditions.\nThe integer n provides these remainders:\n- When divided by 7, the remainder is 5: n \u2261 5 (mod 7)\n- When divided by 11, the remainder is 10: n \u2261 10 (mod 11)\n- When divided by 13, the remainder is 10: n \u2261 10 (mod 13)\n\nStep 2: Apply the Chinese Remainder Theorem (CRT).\nWe have three moduli, 7, 11, and 13, which are pairwise coprime. We'll use CRT to find the unique solution for n within the range of the product of these moduli.\n\nStep 3: Calculate the product of the moduli, N = 7 * 11 * 13 = 1001.\n\nStep 4: Calculate the modular inverse for each modulus.\nFor modulus 7 (N",
+  "ground_truth": "1440",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "1001",
+    "2010",
+    "1929"
+  ],
+  "latency_seconds": 196.53553557395935
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 389,
+  "dataset": "math500",
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We need to find $\\sin{T}$ using the given information about $\\sin{R}$.\nStep 1:  Recall the trigonometric identity $\\sin{R}\\cos{T} = \\cos{R}\\sin{T}$. \n\nStep 2:  Since this is a right triangle, we can use the identity $\\sin{R} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$. Given that $\\sin{R}=\\frac{2}{5}$, the opposite side is 2 and the hypotenuse is 5.\n\nStep 3:  We can find the length of the adjacent side using the Pythagorean theorem: $\\cos{R} = \\frac{\\text{adjacent side}}{\\text{hypotenuse}}$.\n\nStep 4:  By the Pythagorean theorem, $R^2 = T^2 + S^2$, so $S^2 = R^2 - T^2$ and $\\cos{R} = \\frac{S}{R}$. We know that $\\sin{R} = \\frac{2}{5}$, so $\\cos{R} = \\sqrt{1-\\left(\\frac{2}{5}\\right)^2} = \\frac{3}{5}$.\n\nStep 5:  We can find the length of the adjacent side using the Pythagorean theorem: $\\cos{R} = \\frac{S}{R}$. Since $\\cos{R} = \\frac{3}{5}$, the length of the adjacent side is $S = R \\cdot \\frac{3}{5}$.\n\nStep 6:  We know that $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$, and we already know that the opposite side is 12 (the length of the side opposite to $T$). We just need to find the length of the hypotenuse.\n\nStep 7:  We can find the length of the hypotenuse using the Pythagorean theorem: $R^2 = T^2 + S^2$, so $R^2 = 12^2 + S^2$. We know that $S = R \\cdot \\frac{3}{5}$, so $S^2 = \\left(R \\cdot \\frac{3}{5}\\right)^2$.\n\nStep 8:  Now we can solve for $R$: $R^2 = 12^2 + \\left(R \\cdot \\frac{3}{5}\\right)^2$. Simplifying this, we get $R^2 = \\frac{441}{25} R^2 + 144$.\n\nStep 9:  To isolate R, we'll multiply through by 25 and move the 441/25 R^2 term to the other side: $25R^2 = 441R^2 + 3600$. We'll subtract the 441 R^2 term from both sides: $-416R^2 = 3600$.\n\nStep 10:  Now we can solve for R: $R^2 = \\frac{-3600}{416}$, so $R = \\sqrt{\\frac{-3600}{416}} = \\sqrt{-\\frac{225}{26}}$. Because the length cannot be imaginary, this is not a valid solution.\n\nHowever, because we're looking at this in the context of a right triangle, we need to re-evaluate the steps and realize that the hypotenuse is actually 5 units long (because $\\sin{R} = \\frac{2}{5}$).\n\nStep 11:  So we need to re-evaluate our approach. Since $\\sin{R} = \\frac{2}{5}$ and $RST$ is a right triangle, we can use the Pythagorean theorem to find $\\sin{T}$.\n\nStep 12:  We know that $\\sin{R} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$, so $\\sin{R} = \\frac{2}{5}$. We also know that $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$.\n\nStep 13:  By the Pythagorean theorem, $R^2 = T^2 + S^2$, and we know that $\\sin{R} = \\frac{2}{5}$, so the opposite side is 2. We also know that $R^2 = 5^2 = 25$.\n\nStep 14:  We can set up a proportion using the ratios of the sides: $\\frac{\\sin{R}}{R} = \\frac{\\sin{T}}{T}$. We can substitute the known values: $\\frac{\\frac{2}{5}}{5} = \\frac{\\sin{T}}{T}$. \n\nStep 15:  Solving for $\\sin{T}$, we get: $\\sin{T} = \\frac{2}{5} \\cdot \\frac{T}{5} = \\frac{2T}{25}$.\n\nStep 16:  Since the opposite side is 12, we can set up an equation using the Pythagorean theorem: $T^2 + S^2 = R^2$. \n\nStep 17:  Since $S = 12 - T$, we can rewrite the equation as: $T^2 + (12-T)^2 = R^2$.\n\nStep 18:  Simplifying this, we get: $T^2 + 144 - 24T + T^2 = 25$.\n\nStep 19:  Combining like terms, we get: $2T^2 - 24T + 119 = 0$.\n\nStep 20:  Solving this quadratic equation, we get: $T = \\frac{-(-24) \\pm \\sqrt{(-24)^2 - 4 \\cdot 2 \\cdot 119}}{2 \\cdot 2}$. We'll simplify this: $T = \\frac{24 \\pm \\sqrt{576 - 952}}{4}$.\n\nStep 21:  Simplifying further, we get: $T = \\frac{24 \\pm \\sqrt{-376}}{4}$. This is a complex number.\n\nStep 22:  However, we can simplify this further by realizing that the sine function can only take nonnegative values.\n\nStep 23:  We can rewrite the sine function as $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$. We know that $\\sin{R} = \\frac{2}{5}$, so the opposite side is 2.\n\nStep 24:  Since $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$, the hypotenuse must be the side opposite to $R$, which has a length of 5.\n\nStep 25:  Since $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$ and the hypotenuse is 5, we can find $\\sin{T}$ using the Pythagorean theorem: $R^2 = T^2 + S^2$, so $\\sin{T} = \\frac{12}{5}$.\n\nHowever, we are given that $\\sin{R} = \\frac{2}{5}$. Using the Pythagorean theorem, we know that the hypotenuse of triangle $RST$ is 5 units long.\n\nStep 26:  We can find the length of side $T$ using the Pythagorean theorem: $T^2 = R^2 - S^2$, so $T^2 = 5^2 - 4^2 = 21$.\n\nStep 27:  Taking the square root of both sides, we get: $T = \\sqrt{21}$.\n\nStep 28:  So, the sine of angle $T$ is $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}} = \\frac{\\sqrt{21}}{5}$.\n\nThe answer is \\boxed{\\frac{\\sqrt{21}}{5}}.",
+  "boxed_answers": [
+    "\\frac{3\\sqrt{13}}{13}",
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{\\sqrt{21}}{5}",
+    "\\frac{2}{5}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 116.64075064659119,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{21}}{5}",
+    "predicted_normalized": "\\frac{\\sqrt{21}}{5}",
+    "gt_normalized": "\\frac{\\sqrt{21}}{5}"
+  },
+  "error": null
+}

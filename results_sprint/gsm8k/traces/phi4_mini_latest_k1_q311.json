@@ -1,0 +1,24 @@
+{
+  "sample_id": 311,
+  "dataset": "gsm8k",
+  "question": "In a family of 5, three people eat three eggs each day while the rest eat two eggs each day. If they eat eggs every day, how many eggs will the family consume in a week?",
+  "ground_truth": "91",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total number of eggs consumed by the family in a week.\n\nStep 1: Determine the number of people who eat three eggs each day.\n- There are 3 people who eat 3 eggs each day.\n\nStep 2: Determine the number of people who eat two eggs each day.\n- There are 2 people who eat 2 eggs each day (since the total family size is 5).\n\nStep 3: Calculate the total number of eggs consumed by the 3 people who eat 3 eggs each day.\n- Total eggs consumed by these 3 people per day = 3 people * 3 eggs/person = 9 eggs/day\n\nStep 4: Calculate the total number of eggs consumed by the 2 people who eat 2 eggs each day.\n- Total eggs consumed by these 2 people per day = 2 people * 2 eggs/person = 4 eggs/day\n\nStep 5: Calculate the total number of eggs consumed by the entire family per day.\n- Total eggs consumed per day = 9 eggs/day + 4 eggs/day = 13 eggs/day\n\nStep 6: Calculate the total number of eggs consumed by the entire family in a week.\n- Total eggs consumed per week = 13 eggs/day * 7 days/week = 91 eggs/week\n\nThe answer is \\boxed{91}.",
+  "boxed_answers": [
+    "91"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.08668541908264,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "91",
+    "ground_truth_clean": "91"
+  },
+  "error": null
+}

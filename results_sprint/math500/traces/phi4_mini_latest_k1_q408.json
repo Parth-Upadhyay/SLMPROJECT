@@ -1,0 +1,25 @@
+{
+  "sample_id": 408,
+  "dataset": "math500",
+  "question": "A reflection takes $\\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix}$ to $\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}.$  Which vector does the reflection take $\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ to?",
+  "ground_truth": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to determine the reflection matrix that transforms \\(\\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix}\\) to \\(\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\\). Then, we will use this reflection matrix to find the image of \\(\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}\\).\n\n1. **Find the reflection matrix:**\n\n   Let the reflection matrix be \\( R \\). We know that:\n   \\[\n   R \\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   Let \\( R = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\). Then:\n   \\[\n   \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   This simplifies to:\n   \\[\n   \\begin{pmatrix} 5a \\\\ 5c \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   Therefore, we have:\n   \\[\n   5a = 4 \\quad \\text{and} \\quad 5c = 3\n   \\]\n\n   Solving these equations, we get:\n   \\[\n   a = \\frac{4}{5} \\quad \\text{and} \\quad c = \\frac{3}{5}\n   \\]\n\n   Next, we need to determine \\( b \\) and \\( d \\). We know that the reflection matrix must satisfy the property that it reflects across a line. For simplicity, let's assume the reflection line is the x-axis (which is a common reflection line). In this case, the reflection matrix would be:\n   \\[\n   R = \\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}\n   \\]\n\n   However, this does not match our given transformation. Instead, we need to find the correct reflection matrix that satisfies both conditions. We can use the fact that the reflection matrix \\( R \\) should satisfy:\n   \\[\n   R^2 = I\n   \\]\n   where \\( I \\) is the identity matrix.\n\n   Let's assume the reflection line is not necessarily the x-axis. We can use the general form of the reflection matrix across a line through the origin. The reflection matrix across a line making an angle \\(\\theta\\) with the x-axis is given by:\n   \\[\n   R = \\begin{pmatrix} \\cos(2\\theta) & \\sin(2\\theta) \\\\ \\sin(2\\theta) & -\\cos(2\\theta) \\end{pmatrix}\n   \\]\n\n   We need to find \\(\\theta\\) such that:\n   \\[\n   R \\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   This implies:\n   \\[\n   \\begin{pmatrix} \\cos(2\\theta) & \\sin(2\\theta) \\\\ \\sin(2\\theta) & -\\cos(2\\theta) \\end{pmatrix} \\begin{pmatrix} 5 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   Simplifying, we get:\n   \\[\n   \\begin{pmatrix} 5\\cos(2\\theta) \\\\ 5\\sin(2\\theta) \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   Therefore:\n   \\[\n   5\\cos(2\\theta) = 4 \\quad \\text{and} \\quad 5\\sin(2\\theta) = 3\n   \\]\n\n   Solving for \\(\\cos(2\\theta)\\) and \\(\\sin(2\\theta)\\):\n   \\[\n   \\cos(2\\theta) = \\frac{4}{5} \\quad \\text{and} \\quad \\sin(2\\theta) = \\frac{3}{5}\n   \\]\n\n   Thus, the reflection matrix \\( R \\) is:\n   \\[\n   R = \\begin{pmatrix} \\frac{4}{5} & \\frac{3}{5} \\\\ \\frac{3}{5} & -\\frac{4}{5} \\end{pmatrix}\n   \\]\n\n2. **Apply the reflection matrix to \\(\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}\\):**\n\n   \\[\n   R \\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} \\frac{4}{5} & \\frac{3}{5} \\\\ \\frac{3}{5} & -\\frac{4}{5} \\end{pmatrix} \\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}\n   \\]\n\n   Performing the matrix multiplication:\n   \\[\n   \\begin{pmatrix} \\frac{4}{5}(-2) + \\frac{3}{5}(3) \\\\ \\frac{3}{5}(-2) + -\\frac{4}{5}(3) \\end{pmatrix} = \\begin{pmatrix} -\\frac{8}{5} + \\frac{9}{5} \\\\ -\\frac{6}{5} - \\frac{12}{5} \\end{pmatrix} = \\begin{pmatrix} \\frac{1}{5} \\\\ -\\frac{18}{5} \\end{pmatrix}\n   \\]\n\n   Therefore, the reflection of \\(\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}\\) is:\n   \\[\n   \\boxed{\\begin{pmatrix} \\frac{1}{5} \\\\ -\\frac{18}{5} \\end{pmatrix}}\n   \\]",
+  "boxed_answers": [
+    "\\begin{pmatrix} \\frac{1}{5} \\\\ -\\frac{18}{5} \\end{pmatrix}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 77.35734987258911,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\begin{pmatrix} \\frac{1}{5} \\\\ -\\frac{18}{5} \\end{pmatrix}",
+    "predicted_normalized": "\\begin{pmatrix} \\frac{1}{5} \\\\ -\\frac{18}{5} \\end{pmatrix}",
+    "gt_normalized": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}"
+  },
+  "error": null
+}

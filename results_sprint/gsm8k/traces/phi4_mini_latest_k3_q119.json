@@ -1,0 +1,26 @@
+{
+  "sample_id": 119,
+  "dataset": "gsm8k",
+  "question": "Adrien's total salary was 30 percent higher than Lylah's. Four years later, his salary had increased, and he was earning 40% more than what he was making four years ago. If Adrien's and Lylah's salary increased simultaneously, and Adrien earned $40000 four years ago, calculate the total salary the two were receiving four years later?",
+  "ground_truth": "95200",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Solution: \n\nLet's denote Lylah's salary four years ago as \\( S_L \\).\n\nSince Adrien's salary was 30 percent higher than Lylah's four years ago, we can write:\n\\[ S_A = S_L + 0.30 \\cdot S_L = 1.30 \\cdot S_L \\]\n\nGiven that Adrien's salary four years ago ( \\( S_A \\) ) was $40,000, we can write:\n\\[ 1.30 \\cdot S_L = 40,000 \\]\n\nSolving for \\( S_L \\):\n\\[ S_L = \\frac{40,000}{1.30} \\]\n\\[ S_L = \\frac{40,000}{1.30} \\approx 30,769.23 \\]\n\nLylah's salary four years ago is approximately $30,769.23.\n\nNow, we are told Adrien's salary increased 40% more than what he was making four years ago. Thus, Adrien's new salary ( \\( S'_A \\) ) is:\n\\[ S'_A = 40,000 + 0.40 \\cdot 40,000 = 40,000 + 16,000 = 56,000 \\]\n\nSince Adrien and Lylah's salaries increased simultaneously, we need to find the percentage increase for Lylah's salary. Let us denote the percentage increase in Lylah's salary as \\( p \\).\n\nLylah's new salary ( \\( S'_L \\) ) is:\n\\[ S'_L = S_L + p \\cdot S_L = S_L \\cdot (1 + p) \\]\n\nAssuming Adrien and Lylah's salaries increased similarly (which means the percentage increase \\( p \\) is the same as Adrien's increase of 40%):\n\\[ S'_L = S_L \\cdot 1.40 \\]\n\\[ S'_L = 30,769.23 \\cdot 1.40 \\approx 43,076.92 \\]\n\nFinally, the total salary the two were receiving four years later is:\n\\[ S'_A + S'_L = 56,000 + 43,076.92 = 99,076.92 \\]\n\nThus, the total salary the two were receiving four years later is approximately \\( \\boxed{99,076.92} \\).",
+  "boxed_answers": [
+    "99,076.92",
+    "\\$99,076.92",
+    "99,076.92"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 74.83826160430908,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "99076.92",
+    "ground_truth_clean": "95200"
+  },
+  "error": null
+}

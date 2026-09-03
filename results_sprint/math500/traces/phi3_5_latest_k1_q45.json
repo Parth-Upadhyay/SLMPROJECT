@@ -1,0 +1,25 @@
+{
+  "sample_id": 45,
+  "dataset": "math500",
+  "question": "In right triangle $ABC$ with $\\angle B = 90^\\circ$, we have $\\sin A = 2\\cos A$.  What is $\\tan A$?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nSolution:\n\nStep 1: We know that $\\sin^2 A + \\cos^2 A = 1$ (Pythagorean identity).\n\nStep 2: Substitute $\\sin A = 2\\cos A$ into the identity: $(2\\cos A)^2 + \\cos^2 A = 1$.\n\nStep 3: Simplify the equation: $4\\cos^2 A + \\cos^2 A = 1$.\n\nStep 4: Combine like terms: $5\\cos^2 A = 1$.\n\nStep 5: Solve for $\\cos A$: $\\cos A = \\sqrt{\\frac{1}{5}}$.\n\nStep 6: Since $\\sin A = 2\\cos A$, we have $\\sin A = 2*\\sqrt{\\frac{1}{5}} = \\sqrt{\\frac{4}{5}}$.\n\nStep 7: Recall that $\\tan A = \\frac{\\sin A}{\\cos A}$.\n\nStep 8: Substitute the values of $\\sin A$ and $\\cos A$: $\\tan A = \\frac{\\sqrt{\\frac{4}{5}}}{\\sqrt{\\frac{1}{5}}}$.\n\nStep 9: Simplify the expression: $\\tan A = \\sqrt{\\frac{4}{1}} = 2$.\n\nThe answer is \\boxed{2}.\n\n\n",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.170348405838013,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

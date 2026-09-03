@@ -1,0 +1,21 @@
+{
+  "sample_id": 153,
+  "question": "A set of three points is chosen randomly from the grid shown. Each three-point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?\n\n[asy]\nsize(50);\nfor (int i=0; i<3; ++i) {\nfor (int j=0; j<3; ++j) {\ndot((i,j));};}\n[/asy]",
+  "predicted_answer": "To solve this problem, we first need to determine the total number of ways to choose 3 points from the given grid. The grid contains 9 points arranged in a 3x3 pattern.\n\nThe total number of ways to choose 3 points from 9 is given by the combination formula \\( C(n, k) = \\frac{n!}{k!(n-k)!} \\):\n\\[\nC(9, 3) = \\frac{9!}{3!(9-3)!} = \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84\n\\]\n\nNext, we need to determine the number of ways to choose 3 points that lie on the same straight line. The grid contains 2 horizontal lines, 2 vertical lines, and 2 diagonals.\n\n- Horizontal lines: There are 3 horizontal lines (each containing 3 points), and every combination of 3 points on a horizontal line lies on the same straight line. Thus, there are 3 ways.\n  \n- Vertical lines: Similarly, there are 3 vertical lines (each containing 3 points), and every combination of 3 points on a vertical line lies on the same straight line. Thus, there are 3 ways.\n  \n- Diagonals: There are 2 diagonals (one with 3 points and another with 2 points, which doesn't contribute). Thus, there are 2 ways.\n\nAdding these up, we get the total number of ways to choose 3 points that lie on the same straight line:\n\\[\n3 (\\text{horizontal lines}) + 3 (\\text{vertical lines}) + 2 (\\text{diagonals}) = 8\n\\]\n\nFinally, we calculate the probability that a randomly chosen set of 3 points lies on the same straight line by dividing the number of favorable outcomes by the total number of outcomes:\n\\[\n\\text{Probability} = \\frac{\\text{Number of favorable outcomes}}{\\text{Total number of outcomes}} = \\frac{8}{84} = \\frac{2}{21}\n\\]\n\nThe answer is \\boxed{\\frac{2}{21}}.",
+  "ground_truth": "\\frac{2}{21}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{2}{21}",
+    "\\frac{5}{42}",
+    "\\frac{2}{21}"
+  ],
+  "latency_seconds": 71.42619752883911
+}

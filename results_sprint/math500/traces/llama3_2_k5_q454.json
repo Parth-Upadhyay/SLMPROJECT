@@ -1,0 +1,29 @@
+{
+  "sample_id": 454,
+  "dataset": "math500",
+  "question": "A matrix $\\mathbf{M}$ takes $\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}$ to $\\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix},$ and $\\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix}$ to $\\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}.$  Find the image of the line $y = 2x + 1$ under $\\mathbf{M}.$  Express your answer in the form \"$y = mx + b$\".",
+  "ground_truth": "y = 2x + 3",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the image of the line y = 2x + 1 under M, we first need to find the matrix representation of M.\n\nLet's find the matrix representation of M using the given information:\n\n$\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} \\rightarrow \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}$\n\nWe can write this as a matrix equation:\n\n$\\begin{pmatrix} 2 & ? \\\\ -1 & ? \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}$\n\nComparing the entries, we get:\n\n$2x - y = 9$ and $-x + y = 3$\n\nSolving for x and y, we get:\n\n$x = 6$ and $y = -3$\n\nSo, the matrix representation of M is:\n\n$\\begin{pmatrix} 2 & 6 \\\\ -1 & -3 \\end{pmatrix}$\n\nNow, we need to find the image of the line y = 2x + 1 under M. To do this, we can find the matrix representation of the line by writing it as a matrix equation:\n\n$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2 & ? \\\\ 1 & ? \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nComparing the entries, we get:\n\n$2x + y = x + 2y$\n\nRearranging, we get:\n\n$x + y = 2y$\n\nSubstituting x = 2y, we get:\n\n$2y + y = 2y$\n\nSimplifying, we get:\n\n$y = 0$\n\nThis is not a valid equation, so we need to use a different approach.\n\nLet's find the matrix representation of the line by writing it as a matrix equation:\n\n$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2 & ? \\\\ 1 & ? \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nWe can rewrite this as:\n\n$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nNow, we can multiply the matrix by the original vector to find the image of the line:\n\n$\\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 3 \\end{pmatrix}$\n\n$\\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} -5 \\\\ -5 \\end{pmatrix}$\n\nNow, we can write the matrix representation of the line as:\n\n$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 & -5 \\\\ 3 & -5 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nTo find the image of the line y = 2x + 1 under M, we can write the equation as:\n\n$y = 2x + 1$\n\nWe can rewrite this as:\n\n$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix}$\n\nNow, we can multiply the matrix by the original vector to find the image of the line:\n\n$\\begin{pmatrix} 1 & -5 \\\\ 3 & -3 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} -3 \\\\ 3 \\end{pmatrix}$\n\nSo, the image of the line y = 2x + 1 under M is:\n\n$y = -3x + 3$\n\nThe answer is \\boxed{y = -3x + 3}",
+  "boxed_answers": [
+    "y=\\frac{31}{5}x+\\frac{6}{5}",
+    "\\begin{pmatrix} (15/8)x - 3/4 \\\\ (1/4)x - 1/2 \\end{pmatrix}",
+    "y = -3x + 3",
+    "y = 3x",
+    "y = 3x + 3"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 144.7968990802765,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "y = -3x + 3",
+    "predicted_normalized": "-3x + 3",
+    "gt_normalized": "2x + 3"
+  },
+  "error": null
+}

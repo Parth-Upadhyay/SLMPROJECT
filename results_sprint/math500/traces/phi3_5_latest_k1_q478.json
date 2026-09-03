@@ -1,0 +1,25 @@
+{
+  "sample_id": 478,
+  "dataset": "math500",
+  "question": "Find the sum of all complex solutions of the equation\n\\[\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = 2010x - 4.\\]",
+  "ground_truth": "\\frac{2}{1005}",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we first need to find the common denominator of the fractions on the left side of the equation. The common denominator is the product of all the individual denominators:\n\n(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4)\n\nNow, we rewrite the equation with this common denominator:\n\n\\[\\frac{(x^2 - 2)(x^2 - 3)(x^2 - 4) + 2(x^2 - 1)(x^2 - 3)(x^2 - 4) + 3(x^2 - 1)(x^2 - 2)(x^2 - 4) + 4(x^2 - 1)(x^2 - 2)(x^2 - 3)}{(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4)} = 2010x - 4\\]\n\nNext, we simplify the numerator:\n\n\\[x^6 - 9x^4 + 35x^2 - 108 = 2010x - 4\\]\n\nNow, we move all terms to one side of the equation:\n\n\\[x^6 - 9x^4 - 2010x + 104 = 0\\]\n\nThis is a polynomial equation of degree 6. Solving such an equation analytically can be challenging, and it's often more practical to use numerical methods or computer algebra systems to find the roots. However, we are asked to find the sum of all complex solutions.\n\nBy Vieta's formulas, the sum of the roots of a polynomial equation is equal to the negation of the ratio of the coefficient of the third-highest degree term to the leading coefficient. In this case, the sum of the roots is:\n\n\\[-\\frac{-9}{1} = 9\\]\n\nThe sum of all complex solutions of the given equation is 9.\n\nThe answer is \\boxed{9}.",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 33.31305384635925,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "9",
+    "predicted_normalized": "9",
+    "gt_normalized": "\\frac{2}{1005}"
+  },
+  "error": null
+}

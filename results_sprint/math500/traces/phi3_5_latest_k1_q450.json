@@ -1,0 +1,25 @@
+{
+  "sample_id": 450,
+  "dataset": "math500",
+  "question": "What is the average of the two smallest positive integer solutions to the congruence $$14u \\equiv 46 \\pmod{100}~?$$",
+  "ground_truth": "64",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this congruence, we first need to find the solutions for \\(u\\).\n\nStep 1: Simplify the congruence\nWe can divide both sides of the congruence by the greatest common divisor (GCD) of 14 and 100, which is 2.\n\n\\(7u \\equiv 23 \\pmod{50}\\)\n\nStep 2: Find the modular inverse of 7 modulo 50\nWe need to find a number \\(x\\) such that \\(7x \\equiv 1 \\pmod{50}\\). By trying different values, we find that \\(x = 53\\) satisfies this condition, as \\(7*53 = 371\\) and \\(371 \\equiv 1 \\pmod{50}\\).\n\nStep 3: Multiply both sides by the modular inverse\nMultiplying both sides by 53, we get:\n\n\\(u \\equiv 1219 \\pmod{50}\\)\n\nStep 4: Find the smallest positive integer solution\nWe can find the smallest positive integer solution by taking the remainder when 1219 is divided by 50:\n\n\\(u = 1219 \\mod 50 = 19\\)\n\nNow, we need to find the second smallest positive integer solution. Since the modulus is 50, we can add multiples of 50 to the first solution until we find the next smallest positive integer solution:\n\n\\(19 + 50 = 69\\)\n\nSo, the two smallest positive integer solutions are 19 and 69.\n\nStep 5: Calculate the average\nThe average of these two solutions is:\n\n\\(\\frac{19 + 69}{2} = \\frac{88}{2} = 44\\)\n\nThe answer is \\boxed{44}.\n\nNote: The average of two numbers is simply their sum divided by 2. In this case, the sum of the two smallest positive integer solutions (19 and 69) is 88, and dividing by 2 gives us the average of 44.",
+  "boxed_answers": [
+    "44"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.292524099349976,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "44",
+    "predicted_normalized": "44",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 453,
+  "dataset": "gsm8k",
+  "question": "Jenna starts out with 8 sapphires. She trades 3 sapphires for two rubies. If sapphires are worth $800 and rubies are worth $1200, how much money are all her jewels worth?",
+  "ground_truth": "6400",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Jenna starts with 8 sapphires.\n2. She trades 3 sapphires for 2 rubies.\n\nFirst, we need to determine how many sapphires and rubies Jenna has after the trade:\n- After trading 3 sapphires, Jenna has \\( 8 - 3 = 5 \\) sapphires left.\n- She receives 2 rubies in the trade.\n\nNext, we calculate the total value of her jewels:\n- Each sapphire is worth $800.\n- Each ruby is worth $1200.\n\nThe total value of the sapphires is:\n\\[ 5 \\text{ sapphires} \\times 800 \\text{ dollars/sapphire} = 4000 \\text{ dollars} \\]\n\nThe total value of the rubies is:\n\\[ 2 \\text{ rubies} \\times 1200 \\text{ dollars/ruby} = 2400 \\text{ dollars} \\]\n\nFinally, we add the values of the sapphires and rubies to get the total value of all her jewels:\n\\[ 4000 \\text{ dollars} + 2400 \\text{ dollars} = 6400 \\text{ dollars} \\]\n\nThe total value of all her jewels is \\(\\boxed{6400}\\) dollars.",
+  "boxed_answers": [
+    "6400"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.72257947921753,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "6400",
+    "ground_truth_clean": "6400"
+  },
+  "error": null
+}

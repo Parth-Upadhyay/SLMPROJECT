@@ -1,0 +1,25 @@
+{
+  "sample_id": 77,
+  "dataset": "gsm8k",
+  "question": "If Raymond does half as much laundry as Sarah, and Sarah does 4 times as much laundry as David, calculate the difference in the amount of laundry Raymond and David do if Sarah does 400 pounds of laundry.",
+  "ground_truth": "100",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step.\n\n1. Let the amount of laundry David does be \\( D \\) pounds.\n2. Sarah does 4 times as much laundry as David, so Sarah does \\( 4D \\) pounds of laundry.\n3. Raymond does half as much laundry as Sarah, so Raymond does \\( \\frac{1}{2} \\times 4D = 2D \\) pounds of laundry.\n\nWe know Sarah does 400 pounds of laundry, so:\n\\[ 4D = 400 \\]\n\nTo find \\( D \\), divide both sides of the equation by 4:\n\\[ D = \\frac{400}{4} = 100 \\]\n\nSo David does 100 pounds of laundry.\n\nRaymond does \\( 2D \\) pounds of laundry:\n\\[ 2D = 2 \\times 100 = 200 \\]\n\nThe difference in the amount of laundry Raymond and David do is:\n\\[ 200 - 100 = 100 \\]\n\nThe answer is \\boxed{100}.",
+  "boxed_answers": [
+    "100",
+    "100"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.896239280700684,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "100",
+    "ground_truth_clean": "100"
+  },
+  "error": null
+}

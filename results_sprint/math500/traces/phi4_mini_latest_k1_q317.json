@@ -1,0 +1,15 @@
+{
+  "sample_id": 317,
+  "question": "Let $a,$ $b,$ and $c$ be distinct real numbers.  Find the degree of the polynomial\n\\[p(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}.\\]",
+  "predicted_answer": "To determine the degree of the given polynomial \\( p(x) \\):\n\n\\[\np(x) = \\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}\n\\]\n\nwe first consider each term separately. Each term has a numerator that is a quadratic polynomial and a denominator that is a constant (since \\(a, b, c\\) are distinct real numbers).\n\n1. For the first term \\(\\frac{(x - b)(x - c)}{(a - b)(a - c)}\\):\n   - The numerator is \\((x - b)(x - c)\\), which is a quadratic polynomial of degree 2.\n   - The denominator is \\((a - b)(a - c)\\), which is a constant.\n\n   Thus, the degree of this term is 2 (since dividing by a constant doesn't change the degree of the polynomial).\n\n2. For the second term \\(\\frac{(x - a)(x - c)}{(b - a)(b - c)}\\):\n   - The numerator is \\((x - a)(x - c)\\), which is a quadratic polynomial of degree 2.\n   - The denominator is \\((b - a)(b - c)\\), which is a constant.\n\n   Thus, the degree of this term is 2.\n\n3. For the third term \\(\\frac{(x - a)(x - b)}{(c - a)(c - b)}\\):\n   - The numerator is \\((x - a)(x - b)\\), which is a quadratic polynomial of degree 2.\n   - The denominator is \\((c - a)(c - b)\\), which is a constant.\n\n   Thus, the degree of this term is 2.\n\nSince we have three terms, each of degree 2, we sum these terms:\n\n\\[\np(x) = \\left(\\frac{(x - b)(x - c)}{(a - b)(a - c)} + \\frac{(x - a)(x - c)}{(b - a)(b - c)} + \\frac{(x - a)(x - b)}{(c - a)(c - b)}\\right)\n\\]\n\nThe degree of the sum of polynomials is determined by the polynomial of the highest degree among the terms being summed. Each term contributes a polynomial of degree 2.\n\nTherefore, the degree of \\( p(x) \\) is:\n\n\\[\n\\boxed{2}\n\\]",
+  "boxed_answer": "2",
+  "ground_truth": "0",
+  "correct": false,
+  "latency_seconds": 27.748850107192993,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

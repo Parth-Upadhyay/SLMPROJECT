@@ -1,0 +1,25 @@
+{
+  "sample_id": 289,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]",
+  "ground_truth": "16",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We need to find the minimum value of the expression $(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right)$.\n\nStep 1: Apply the AM-HM inequality to the numbers $a,$ $b,$ $c,$ and $d$.\nThe AM-HM inequality states that for positive real numbers $x_1, x_2, \\ldots, x_n$, the following inequality holds: $\\frac{x_1 + x_2 + \\cdots + x_n}{n} \\geq \\frac{n}{\\frac{1}{x_1} + \\frac{1}{x_2} + \\cdots + \\frac{1}{x_n}}$.\n\nStep 2: Apply the AM-HM inequality to the numbers $a,$ $b,$ $c,$ and $d$.\nWe have $\\frac{a + b + c + d}{4} \\geq \\frac{4}{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d}}$.\n\nStep 3: Rearrange the inequality to get the desired expression.\n$(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right) \\geq \\frac{16}{4} = 4$.\n\nStep 4: Determine the equality condition.\nEquality occurs when $a = b = c = d$.\n\nStep 5: Find the minimum value of the expression.\nThe minimum value of the expression is 4.\n\nThe answer is \\boxed{4}.",
+  "boxed_answers": [
+    "4"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.127988338470459,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "4",
+    "predicted_normalized": "4",
+    "gt_normalized": "16"
+  },
+  "error": null
+}

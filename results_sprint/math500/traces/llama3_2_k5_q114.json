@@ -1,0 +1,29 @@
+{
+  "sample_id": 114,
+  "dataset": "math500",
+  "question": "Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.",
+  "ground_truth": "-5",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "Step 1: Start by multiplying both sides of the equation by $(x-3)(x+8)$ to clear the fractions.\n\nThis gives us $C(x+8) + D(x-3) = 4x-23$.\n\nStep 2: Expand the terms on the left-hand side.\n\nThis gives us $Cx + 8C + Dx - 3D = 4x-23$.\n\nStep 3: Since the equation must hold for all real values of $x$, we can equate coefficients of like terms on both sides.\n\nEquating the coefficients of $x$, we get $C+D = 4$.\n\nEquating the constant terms, we get $8C-3D = -23$.\n\nStep 4: We now have a system of two linear equations in two variables. We can solve this system by substitution or elimination.\n\nLet's use elimination. Multiply the first equation by 3 and the second equation by 1.\n\nWe get $3C + 3D = 12$ and $8C-3D = -23$.\n\nStep 5: Add both equations to eliminate $D$.\n\nWe get $(3C + 3D) + (8C-3D) = 12 + (-23)$.\n\nThis simplifies to $11C = -11$.\n\nStep 6: Solve for $C$.\n\nDivide by 11: $C = \\frac{-11}{11} = -1$.\n\nStep 7: Substitute $C$ into one of the original equations to solve for $D$.\n\nUsing $C+D = 4$, we get $-1 + D = 4$.\n\nSolving for $D$, we get $D = 5$.\n\nStep 8: Now that we have found $C$ and $D$, we can calculate the product $CD$.\n\n$CD = (-1)(5) = -5$\n\nThe answer is \\boxed{-5}\nWait, let me double check this.Question: Find the product $CD$ of the integers $C$ and $D$ for which\n\\[\\frac{C}{x-3}+\\frac{D}{x+8}=\\frac{4x-23}{x^2+5x-24}\\]for all real values of $x$ except $-8$ and $3$.\n\nSolution: Step 1: Start by multiplying both sides of the equation by $(x-3)(x+8)$ to clear the fractions.\n\nThis gives us $C(x+8) + D(x-3) = 4x-23$.\n\nStep 2: Expand the terms on the left-hand side.\n\nThis gives us $Cx + 8C + Dx - 3D = 4x-23$.\n\nStep 3: Since the equation must hold for all real values of $x$, we can equate coefficients of like terms on both sides.\n\nEquating the coefficients of $x$, we get $C+D = 4$.\n\nEquating the constant terms, we get $8C-3D = -23$.\n\nStep 4: We now have a system of two linear equations in two variables. We can solve this system by substitution or elimination.\n\nLet's use elimination. Multiply the first equation by 3 and the second equation by 1.\n\nWe get $3C + 3D = 12$ and $8C-3D = -23$.\n\nStep 5: Add both equations to eliminate $D$.\n\nWe get $(3C + 3D) + (8C-3D) = 12 + (-23)$.\n\nThis simplifies to $11C = -11$.\n\nStep 6: Solve for $C$.\n\nDivide by 11: $C = \\frac{-11}{11} = -1$.\n\nStep 7: Substitute $C$ into one of the original equations to solve for $D$.\n\nUsing $C+D = 4$, we get $-1 + D = 4$.\n\nSolving for $D$, we get $D = 5$.\n\nStep 8: Now that we have found $C$ and $D$, we can calculate the product $CD$.\n\n$CD = (-1)(5) = -5$\n\nThe answer is \\boxed{-5}",
+  "boxed_answers": [
+    "-5",
+    "-55",
+    "(-7)(-11)=77",
+    "\\frac{27}{1054}",
+    "-5"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 108.55360460281372,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "-5",
+    "predicted_normalized": "-5",
+    "gt_normalized": "-5"
+  },
+  "error": null
+}

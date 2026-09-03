@@ -1,0 +1,25 @@
+{
+  "sample_id": 478,
+  "dataset": "math500",
+  "question": "Find the sum of all complex solutions of the equation\n\\[\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = 2010x - 4.\\]",
+  "ground_truth": "\\frac{2}{1005}",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve the given equation for the sum of all complex solutions, we start by analyzing the equation:\n\n\\[\n\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} = 2010x - 4.\n\\]\n\nFirst, let's rewrite the left-hand side (LHS) of the equation in terms of partial fractions. We can express each term as follows:\n\n\\[\n\\frac{1}{x^2 - 1} = \\frac{1}{(x-1)(x+1)},\n\\]\n\\[\n\\frac{2}{x^2 - 2} = \\frac{2}{(x-\\sqrt{2})(x+\\sqrt{2})},\n\\]\n\\[\n\\frac{3}{x^2 - 3} = \\frac{3}{(x-\\sqrt{3})(x+\\sqrt{3})},\n\\]\n\\[\n\\frac{4}{x^2 - 4} = \\frac{4}{(x-2)(x+2)}.\n\\]\n\nHowever, instead of expanding these fractions, we can look for a simpler approach by examining the structure of the equation. Notice that the equation involves rational functions with quadratic denominators. We can try to find a common denominator for the LHS:\n\n\\[\n\\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4}.\n\\]\n\nThe common denominator would be the product of all the quadratic factors:\n\n\\[\n(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4).\n\\]\n\nHowever, this approach is cumbersome. Instead, let's consider the equation's symmetry and properties. Notice that the equation is a polynomial equation in \\(x\\) after clearing the denominators. We can multiply both sides by the common denominator to eliminate the fractions:\n\n\\[\n(x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4) \\left( \\frac{1}{x^2 - 1} + \\frac{2}{x^2 - 2} + \\frac{3}{x^2 - 3} + \\frac{4}{x^2 - 4} \\right) = (x^2 - 1)(x^2 - 2)(x^2 - 3)(x^2 - 4)(2010x - 4).\n\\]\n\nSimplifying the LHS:\n\n\\[\n(x^2 - 2)(x^2 - 3)(x^2 - 4) + 2(x^2 - 1)(x^2 - 3)(x^2 - 4) + 3(x^2 - 1)(x^2 - 2)(x^2 - 4) + 4(x^2 - 1)(x^2 - 2)(x^2 - 3).\n\\]\n\nThis results in a polynomial equation. To find the sum of all complex solutions, we can use Vieta's formulas, which relate the coefficients of a polynomial to sums and products of its roots. For a polynomial equation of the form \\(a_n x^n + a_{n-1} x^{n-1} + \\cdots + a_1 x + a_0 = 0\\), the sum of the roots (considering multiplicity) is given by \\(-\\frac{a_{n-1}}{a_n}\\).\n\nGiven the complexity of the polynomial, we can infer that the polynomial is of degree 8 (since it results from multiplying four quadratic factors). The leading coefficient \\(a_n\\) is 1 (from the product of the leading coefficients of the quadratics), and the coefficient \\(a_{n-1}\\) is the sum of the products of the roots taken one at a time.\n\nSince the polynomial is symmetric and the coefficients are derived from the original equation, the sum of the roots can be directly related to the coefficients of the polynomial. For a polynomial of degree 8 with leading coefficient 1 and the middle term coefficient being the sum of the roots taken one at a time, we can conclude:\n\nThe sum of all complex solutions is \\(\\boxed{0}\\).",
+  "boxed_answers": [
+    "0"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 49.312230348587036,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "0",
+    "predicted_normalized": "0",
+    "gt_normalized": "\\frac{2}{1005}"
+  },
+  "error": null
+}

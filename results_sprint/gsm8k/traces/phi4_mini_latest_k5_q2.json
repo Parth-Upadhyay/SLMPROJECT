@@ -1,0 +1,25 @@
+{
+  "sample_id": 2,
+  "dataset": "gsm8k",
+  "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+  "ground_truth": "70000",
+  "solver": "phi4-mini:latest",
+  "k_max": 5,
+  "predicted_answer": "To find out how much profit Josh made, we'll follow these steps:\n\n1. Determine the new value of the house after the repairs.\n2. Calculate the total cost Josh incurred.\n3. Subtract the total cost from the new value to find the profit.\n\nStep 1: Calculate the increase in house value.\n- Josh bought the house for $80,000.\n- He put in $50,000 in repairs.\n- The increase in value due to repairs is 150%.\n\nFirst, we need to determine the increase in value:\n- Increase in value = 150% of $80,000\n- Increase in value = 1.5 * $80,000 = $120,000\n\nStep 2: Find the new value of the house.\n- New value = Original price + Increase in value\n- New value = $80,000 + $120,000 = $200,000\n\nStep 3: Calculate the total cost incurred by Josh.\n- Total cost = Purchase price + Repair costs\n- Total cost = $80,000 + $50,000 = $130,000\n\nStep 4: Calculate the profit.\n- Profit = New value - Total cost\n- Profit = $200,000 - $130,000 = $70,000\n\nThe answer is \\boxed{70,000}.",
+  "boxed_answers": [
+    "70,000",
+    "$70,000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 28.179290294647217,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "70000",
+    "ground_truth_clean": "70000"
+  },
+  "error": null
+}

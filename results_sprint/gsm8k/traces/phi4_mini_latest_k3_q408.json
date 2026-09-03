@@ -1,0 +1,25 @@
+{
+  "sample_id": 408,
+  "dataset": "gsm8k",
+  "question": "Toby is reading a book that is 45 pages long. It averages 200 words a page. Toby can read at a rate of 300 words per minute. He has to be at the airport in 60 minutes and plans to leave as soon as he finishes the book. It takes 10 minutes to get to the airport. How many minutes early will Toby be?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To determine how many minutes early Toby will be, we need to calculate the total time it will take for him to read the book and compare it with the total time available until he needs to leave for the airport.\n\n### Step 1: Calculate the total number of words in the book.\nThe book is 45 pages long and has an average of 200 words per page.\n\\[\n\\text{Total words} = 45 \\text{ pages} \\times 200 \\text{ words/page} = 9000 \\text{ words}\n\\]\n\n### Step 2: Determine the total time Toby needs to read the book.\nToby reads at a rate of 300 words per minute.\n\\[\n\\text{Time to read} = \\frac{9000 \\text{ words}}{300 \\text{ words/minute}} = 30 \\text{ minutes}\n\\]\n\n### Step 3: Calculate the total time Toby needs, including travel time.\nToby needs 10 minutes to get to the airport.\n\\[\n\\text{Total time needed} = 30 \\text{ minutes} + 10 \\text{ minutes} = 40 \\text{ minutes}\n\\]\n\n### Step 4: Determine the total time available until Toby needs to leave for the airport.\nToby has 60 minutes until he needs to be at the airport.\n\n### Step 5: Calculate how many minutes early Toby will be.\n\\[\n\\text{Minutes early} = 60 \\text{ minutes} - 40 \\text{ minutes} = 20 \\text{ minutes}\n\\]\n\nToby will be 20 minutes early. The final answer is:\n\\[\n\\boxed{20}\n\\]",
+  "boxed_answers": [
+    "20",
+    "20"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 31.79997754096985,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

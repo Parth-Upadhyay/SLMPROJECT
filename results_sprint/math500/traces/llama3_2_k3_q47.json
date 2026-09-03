@@ -1,0 +1,26 @@
+{
+  "sample_id": 47,
+  "dataset": "math500",
+  "question": "The graph of $f(x)=\\frac{2x}{x^2-5x-14}$ has vertical asymptotes $x=a$ and $x=b$, and horizontal asymptote $y=c$.  Find $a+b+c$.",
+  "ground_truth": "5",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the vertical asymptotes, we need to find the values of x that make the denominator of the function equal to zero.\n\nThe denominator is x^2 - 5x - 14. We can factor this expression as:\n\nx^2 - 5x - 14 = (x - 7)(x + 2)\n\nTherefore, the vertical asymptotes occur when x - 7 = 0 or x + 2 = 0. Solving for x, we get:\n\nx = 7 or x = -2\n\nSo, a = 7 and b = -2.\n\nTo find the horizontal asymptote, we need to examine the behavior of the function as x approaches positive or negative infinity. Since the degree of the numerator (2x) is less than the degree of the denominator (x^2), the horizontal asymptote is y = 0.\n\nTherefore, c = 0.\n\nNow, we can add a, b, and c to find the final answer:\n\na + b + c = 7 + (-2) + 0 = 5\n\nThe answer is \\boxed{5}.",
+  "boxed_answers": [
+    "5",
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 17.521401166915894,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "5"
+  },
+  "error": null
+}

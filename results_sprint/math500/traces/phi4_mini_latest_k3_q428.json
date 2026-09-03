@@ -1,0 +1,21 @@
+{
+  "sample_id": 428,
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "predicted_answer": "We need to minimize the given expression under the constraint \\(a + b + c + d = 1\\).\n\nLet's define:\n\\[ S = \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}. \\]\n\nTo minimize \\( S \\), we will use the method of Lagrange multipliers. Define the function\n\\[ f(a, b, c, d) = \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}, \\]\nand the constraint\n\\[ g(a, b, c, d) = a + b + c + d - 1. \\]\n\nThe gradients are:\n\\[ \\nabla f = \\left( -\\frac{1}{a^2}, -\\frac{1}{b^2}, -\\frac{4}{c^2}, -\\frac{16}{d^2} \\right), \\]\n\\[ \\nabla g = (1, 1, 1, 1). \\]\n\nUsing Lagrange multipliers, we set up the equations\n\\[ -\\frac{1}{a^2} = \\lambda, \\]\n\\[ -\\frac{1}{b^2} = \\lambda, \\]\n\\[ -\\frac{4}{c^2} = \\lambda, \\]\n\\[ -\\frac{16}{d^2} = \\lambda. \\]\n\nFrom these equations, we see:\n\\[ -\\frac{1}{a^2} = -\\frac{1}{b^2} \\implies a^2 = b^2 \\implies a = b, \\]\n\\[ -\\frac{1}{a^2} = -\\frac{4}{c^2} \\implies c^2 = 4a^2 \\implies c = 2a, \\]\n\\[ -\\frac{1}{a^2} = -\\frac{16}{d^2} \\implies d^2 = 16a^2 \\implies d = 4a. \\]\n\nSubstituting \\(a, b, c, d\\) into the constraint \\(a + b + c + d = 1\\):\n\\[ a + a + 2a + 4a = 1, \\]\n\\[ 8a = 1, \\]\n\\[ a = \\frac{1}{8}. \\]\n\nThus, we have:\n\\[ a = \\frac{1}{8}, \\]\n\\[ b = \\frac{1}{8}, \\]\n\\[ c = 2 \\left( \\frac{1}{8} \\right) = \\frac{1}{4}, \\]\n\\[ d = 4 \\left( \\frac{1}{8} \\right) = \\frac{1}{2}. \\]\n\nSubstitute these values back into the expression for \\( S \\):\n\\[ S = \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} = \\frac{1}{\\frac{1}{8}} + \\frac{1}{\\frac{1}{8}} + \\frac{4}{\\frac{1}{4}} + \\frac{16}{\\frac{1}{2}} = 8 + 8 + 16 + 32 = 64. \\]\n\nThe minimum value of \\( S \\) is \\(\\boxed{64}\\).",
+  "ground_truth": "64",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "64",
+    "20",
+    "64"
+  ],
+  "latency_seconds": 138.56902813911438
+}

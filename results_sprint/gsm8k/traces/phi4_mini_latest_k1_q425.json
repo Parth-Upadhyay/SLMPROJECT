@@ -1,0 +1,24 @@
+{
+  "sample_id": 425,
+  "dataset": "gsm8k",
+  "question": "Lillian's garden doesn't have any bird feeders in it so she wants to add some. She builds 3 and buys 3 others. Each bird feeder seems to attract 20 birds throughout the day until Lillian notices that the birds seem to prefer the feeders she made herself which attract 10 more birds each than the store-bought ones. How many birds can Lillian expect to see in her garden each day if the same amount keep coming to her bird feeders?",
+  "ground_truth": "150",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Lillian builds 3 bird feeders herself.\n2. She buys 3 more bird feeders.\n3. Each store-bought bird feeder attracts 20 birds throughout the day.\n4. Each bird feeder Lillian built attracts 10 more birds than the store-bought ones.\n\nFirst, let's determine how many birds each of Lillian's built bird feeders attract:\n- Each store-bought feeder attracts 20 birds.\n- Each of Lillian's built feeders attracts 20 + 10 = 30 birds.\n\nNext, let's calculate the total number of birds attracted by all the bird feeders:\n- Lillian built 3 bird feeders, and each attracts 30 birds: 3 * 30 = 90 birds.\n- Lillian bought 3 bird feeders, and each attracts 20 birds: 3 * 20 = 60 birds.\n\nFinally, let's add the number of birds attracted by both types of feeders:\n- Total birds attracted = 90 (from Lillian's built feeders) + 60 (from store-bought feeders) = 150 birds.\n\nTherefore, Lillian can expect to see \\boxed{150} birds in her garden each day.",
+  "boxed_answers": [
+    "150"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.761505365371704,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "150",
+    "ground_truth_clean": "150"
+  },
+  "error": null
+}

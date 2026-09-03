@@ -1,0 +1,25 @@
+{
+  "sample_id": 389,
+  "dataset": "math500",
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We are given that $\\sin{R}=\\frac{2}{5}$ in $\\triangle{RST}$.\n\nStep 1: Recall the definition of the sine function: $\\sin{\\theta} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$.\n\nStep 2: In $\\triangle{RST}$, the side opposite angle $R$ is $RS = 2$ and the hypotenuse is $RT = 5$.\n\nStep 3: Since $\\sin{R} = \\frac{2}{5}$, we know that $\\frac{RS}{RT} = \\frac{2}{5}$.\n\nStep 4: Now, we need to find $\\sin{T}$. Recall that in a right triangle, $\\sin{T} = \\frac{\\text{opposite side}}{\\text{hypotenuse}}$.\n\nStep 5: In $\\triangle{RST}$, the side opposite angle $T$ is $ST = \\sqrt{RT^2 - RS^2} = \\sqrt{5^2 - 2^2} = \\sqrt{21}$.\n\nStep 6: Therefore, $\\sin{T} = \\frac{ST}{RT} = \\frac{\\sqrt{21}}{5}$.\n\nThe answer is \\boxed{\\frac{\\sqrt{21}}{5}}.",
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.248365879058838,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "string_exact_clean",
+    "predicted_extracted": "\\frac{\\sqrt{21}}{5}",
+    "predicted_normalized": "\\frac{\\sqrt{21}}{5}",
+    "gt_normalized": "\\frac{\\sqrt{21}}{5}"
+  },
+  "error": null
+}

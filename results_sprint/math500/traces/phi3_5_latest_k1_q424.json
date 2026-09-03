@@ -1,0 +1,25 @@
+{
+  "sample_id": 424,
+  "dataset": "math500",
+  "question": "The value of $y$ varies inversely as $\\sqrt x$ and when $x=24$, $y=15$. What is $x$ when $y=3$?",
+  "ground_truth": "600",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo solve this problem, we need to understand the concept of inverse variation. In this case, we have $y$ varying inversely as $\\sqrt{x}$. This can be written as:\n\n$y = \\frac{k}{\\sqrt{x}}$\n\nwhere $k$ is the constant of variation.\n\nStep 1: Find the constant of variation ($k$) using the given values of $x$ and $y$.\n$15 = \\frac{k}{\\sqrt{24}}$\n\nStep 2: Solve for $k$.\n$k = 15 * \\sqrt{24}$\n\nStep 3: Now that we have $k$, we can use it to find $x$ when $y=3$.\n$3 = \\frac{15 * \\sqrt{24}}{\\sqrt{x}}$\n\nStep 4: Solve for $x$.\n$x = (\\frac{15 * \\sqrt{24}}{3})^2$\n\nStep 5: Simplify the expression.\n$x = (5 * \\sqrt{24})^2$\n$x = 25 * 24$\n$x = 600$\n\nThe answer is \\boxed{600}.",
+  "boxed_answers": [
+    "600"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 20.9430730342865,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "600",
+    "predicted_normalized": "600",
+    "gt_normalized": "600"
+  },
+  "error": null
+}

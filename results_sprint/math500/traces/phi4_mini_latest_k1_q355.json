@@ -1,0 +1,15 @@
+{
+  "sample_id": 355,
+  "question": "Let $a,$ $b,$ and $c$ be positive real numbers.  Find the minimum value of\n\\[\\frac{(a + b + c)[(a + b)^2 + (a + b + 4c)^2]}{abc}.\\]",
+  "predicted_answer": "We start by expanding the expression in the numerator, and simplifying:\n\\begin{align*}\\frac{(a + b + c)[(a + b)^2 + (a + b + 4c)^2]}{abc} &= \\frac{(a + b + c)(a^2 + 2ab + b^2 + a^2 + 2ab + 8ac + 8bc + b^2 + 16c^2)}{abc} \\\\ &= \\frac{(a + b + c)(2a^2 + 4ab + 2b^2 + 8ac + 8bc + 16c^2)}{abc} \\\\ &= \\frac{2(a + b + c)(a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2)}{abc} \\\\ &= \\frac{2(a + b + c)(a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2)}{abc} \\\\ &= \\frac{2(a + b + c)(a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2)}{abc}.\\end{align*}Next, we can factor out $a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2$ from the numerator:\n\\begin{align*}\\frac{2(a + b + c)(a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2)}{abc} &= \\frac{2(a + b + c)(a^2 + 2ab + b^2 + 4ac + 4bc + 8c^2)}{abc} \\\\ &= \\frac{2(a + b + c)(a + b + 4c)^2}{abc} \\\\ &= \\frac{2(a + b + c)(a + b + 4c)^2}{abc}.\\end{align*}Now, we can apply the AM-GM inequality to the denominator $abc$:\n\\[abc \\le \\left(\\frac{a + b + c}{3}\\right)^3.\\]Substituting this inequality into the expression, we have\n\\begin{align*}\\frac{2(a + b + c)(a + b + 4c)^2}{abc} &\\ge \\frac{2(a + b + c)(a + b + 4c)^2}{\\left(\\frac{a + b + c}{3}\\right)^3} \\\\ &= 2\\cdot 27 \\cdot \\frac{(a + b + 4c)^2}{(a + b + c)^3} \\\\ &= 54 \\cdot \\frac{(a + b + 4c)^2}{(a + b + c)^3}.\\end{align*}Finally, we can rewrite this expression as\n\\[\\boxed{54 \\cdot \\frac{(a + b + 4c)^2}{(a + b + c)^3}}.\\]The answer is: 54\\cdot\\frac{(a+b+4c)^2}{(a+b+c)^3}.",
+  "boxed_answer": "54 \\cdot \\frac{(a + b + 4c)^2}{(a + b + c)^3}",
+  "ground_truth": "100",
+  "correct": false,
+  "latency_seconds": 37.69127321243286,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

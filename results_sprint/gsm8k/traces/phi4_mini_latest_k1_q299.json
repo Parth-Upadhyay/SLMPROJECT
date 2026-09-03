@@ -1,0 +1,24 @@
+{
+  "sample_id": 299,
+  "dataset": "gsm8k",
+  "question": "John hires a driving service to get him to work each day.  His work is 30 miles away and he has to go there and back each day.  He goes to work 5 days a week for 50 weeks a year.  He gets charged $2 per mile driven and he also gives his driver a $150 bonus per month.  How much does he pay a year for driving?",
+  "ground_truth": "31800",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total cost for John's driving service for a year. We'll break it down step by step.\n\n1. Calculate the total miles driven per day:\n   - John drives 30 miles to work and 30 miles back home each day.\n   - Total miles per day = 30 miles (to work) + 30 miles (back home) = 60 miles per day.\n\n2. Calculate the total miles driven per week:\n   - John goes to work 5 days a week.\n   - Total miles per week = 60 miles per day * 5 days per week = 300 miles per week.\n\n3. Calculate the total miles driven per year:\n   - John works 50 weeks a year.\n   - Total miles per year = 300 miles per week * 50 weeks per year = 15,000 miles per year.\n\n4. Calculate the cost per mile:\n   - John is charged $2 per mile.\n   - Total cost for miles per year = 15,000 miles per year * $2 per mile = $30,000.\n\n5. Calculate the total bonus paid per year:\n   - John gives his driver a $150 bonus per month.\n   - Total bonus per year = $150 per month * 12 months per year = $1,800 per year.\n\n6. Calculate the total cost for driving per year:\n   - Total cost per year = Cost for miles per year + Total bonus per year.\n   - Total cost per year = $30,000 + $1,800 = $31,800.\n\nThe final answer is \\boxed{31800}.",
+  "boxed_answers": [
+    "31800"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.750496864318848,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "31800",
+    "ground_truth_clean": "31800"
+  },
+  "error": null
+}

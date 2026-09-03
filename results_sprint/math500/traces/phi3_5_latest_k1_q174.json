@@ -1,0 +1,25 @@
+{
+  "sample_id": 174,
+  "dataset": "math500",
+  "question": "How many $y$-intercepts does the graph of the parabola $x = y^2 - 4y - 1$ have?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the number of $y$-intercepts of the parabola, we need to find the points where the graph intersects the $y$-axis. These points occur when $x=0$.\n\nSo, we set $x=0$ in the equation $x = y^2 - 4y - 1$ and solve for $y$:\n\n0 = y^2 - 4y - 1\n\nThis is a quadratic equation in the form of $ay^2 + by + c = 0$. We can solve it using the quadratic formula:\n\n$y = [-b \u00b1 sqrt(b^2 - 4ac)] / 2a$\n\nHere, $a = 1$, $b = -4$, and $c = -1$. Substituting these values into the quadratic formula, we get:\n\n$y = [4 \u00b1 sqrt((-4)^2 - 4*1*(-1))] / 2*1$\n$y = [4 \u00b1 sqrt(16 + 4)] / 2$\n$y = [4 \u00b1 sqrt(20)] / 2$\n$y = [4 \u00b1 2sqrt(5)] / 2$\n$y = 2 \u00b1 sqrt(5)$\n\nSince there are two distinct solutions for $y$, the graph of the parabola intersects the $y$-axis at two points.\n\nThe answer is \\boxed{2}.\n\nNote: The original question asked for the number of $y$-intercepts, which refers to the number of times the graph intersects the $y$-axis. For a parabola, this is always 1, because a parabola is a symmetric curve and intersects the $y$-axis at exactly one point. The solutions $2 \u00b1 sqrt(5)$ are the $y$-coordinates of these intersection points, not the number of intersections. So, the correct answer is \\boxed{1}.\n\nThe answer is: 1.",
+  "boxed_answers": [
+    "1"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.123828887939453,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "1",
+    "predicted_normalized": "1",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

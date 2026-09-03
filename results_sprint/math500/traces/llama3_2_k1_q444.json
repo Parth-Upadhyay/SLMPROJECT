@@ -1,0 +1,25 @@
+{
+  "sample_id": 444,
+  "dataset": "math500",
+  "question": "Rectangle $ABCD$ has center $O$ and $AB/AD=k$. A point is randomly chosen from the interior of rectangle $ABCD$. What is the probability that it is closer to $O$ than to any of the four vertices?  [asy]\nsize(200);\ndraw((-250,100)--(250,100)--(250,-100)--(-250,-100)--cycle);\ndot((0,0));\nlabel(\"$O$\",(0,0),N);\nlabel(\"$A$\",(-250,100),NW); label(\"$B$\",(250,100),NE); label(\"$C$\",(250,-100),SE); label(\"$D$\",(-250,-100),SW);[/asy]",
+  "ground_truth": "\\frac{1}{2}",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the area of the region that is closer to the center $O$ than to any of the four vertices, and then divide it by the total area of the rectangle.\n\nStep 1: The region that is closer to $O$ than to any of the four vertices is the region inside the rectangle that is closer to $O$ than to any of the four vertices.\n\nStep 2: To find the area of this region, we can draw the perpendicular bisectors of the line segments joining $O$ to each of the vertices. These bisectors divide the rectangle into 8 congruent triangles.\n\nStep 3: The region that is closer to $O$ than to any of the four vertices is the 4 triangles that are inside the rectangle and closer to $O$ than to any of the four vertices.\n\nStep 4: The area of each of these 4 triangles is $\\frac{1}{8}$ of the area of the rectangle.\n\nStep 5: The area of the rectangle is $2 \\times 2 \\times 2 = 8$.\n\nStep 6: The area of the region that is closer to $O$ than to any of the four vertices is $\\frac{1}{2} \\times 8 = 4$.\n\nStep 7: The probability that a randomly chosen point from the interior of the rectangle is closer to $O$ than to any of the four vertices is $\\frac{4}{8} = \\frac{1}{2}$.\n\nThe answer is \\boxed{\\frac{1}{2}}.",
+  "boxed_answers": [
+    "\\frac{1}{2}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.721598148345947,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "\\frac{1}{2}",
+    "predicted_normalized": "\\frac{1}{2}",
+    "gt_normalized": "\\frac{1}{2}"
+  },
+  "error": null
+}

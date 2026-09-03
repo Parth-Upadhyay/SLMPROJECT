@@ -1,0 +1,24 @@
+{
+  "sample_id": 291,
+  "dataset": "gsm8k",
+  "question": "4 adults and 8 children are to share 8 packets of chocolate bars. Each packet contains 5 chocolate bars. If each adult gets 6 chocolate bars and the rest are to be shared equally among the children, how many will each child get?",
+  "ground_truth": "2",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step:\n\n1. First, calculate the total number of chocolate bars available:\n   \\[\n   8 \\text{ packets} \\times 5 \\text{ chocolate bars per packet} = 40 \\text{ chocolate bars}\n   \\]\n\n2. Calculate the total number of chocolate bars that the 4 adults will receive:\n   \\[\n   4 \\text{ adults} \\times 6 \\text{ chocolate bars per adult} = 24 \\text{ chocolate bars}\n   \\]\n\n3. Subtract the chocolate bars given to the adults from the total number of chocolate bars to find out how many chocolate bars are left for the children:\n   \\[\n   40 \\text{ chocolate bars} - 24 \\text{ chocolate bars} = 16 \\text{ chocolate bars}\n   \\]\n\n4. Divide the remaining chocolate bars equally among the 8 children:\n   \\[\n   \\frac{16 \\text{ chocolate bars}}{8 \\text{ children}} = 2 \\text{ chocolate bars per child}\n   \\]\n\nThe answer is \\boxed{2}. Each child will get 2 chocolate bars.",
+  "boxed_answers": [
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.036282777786255,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "2",
+    "ground_truth_clean": "2"
+  },
+  "error": null
+}

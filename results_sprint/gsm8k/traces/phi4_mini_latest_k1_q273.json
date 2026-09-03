@@ -1,0 +1,24 @@
+{
+  "sample_id": 273,
+  "dataset": "gsm8k",
+  "question": "Terri is knitting a sweater with two sleeves, a collar, and a decorative rosette. The body of the sweater takes 900 stitches to complete, the collar takes a tenth of that number of stitches, and the rosette takes twice as many as the collar. The whole sweater is an 1800-stitch project. How many stitches does each sleeve take?",
+  "ground_truth": "315",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. The body of the sweater takes 900 stitches.\n2. The collar takes a tenth of the number of stitches for the body:\n   \\[\n   \\text{Stitches for the collar} = \\frac{900}{10} = 90\n   \\]\n3. The rosette takes twice as many stitches as the collar:\n   \\[\n   \\text{Stitches for the rosette} = 2 \\times 90 = 180\n   \\]\n4. The total number of stitches for the whole sweater is 1800 stitches.\n\nWe need to find the total number of stitches used for the sleeves. Let's denote the number of stitches for each sleeve as \\( S \\).\n\nThe total stitches for the sweater can be expressed as:\n\\[\n900 + 90 + 180 + 2S = 1800\n\\]\n\nFirst, let's sum up the stitches for the body, collar, and rosette:\n\\[\n900 + 90 + 180 = 1170\n\\]\n\nNow, we can set up the equation for the total stitches:\n\\[\n1170 + 2S = 1800\n\\]\n\nSubtract 1170 from both sides to isolate \\( 2S \\):\n\\[\n2S = 1800 - 1170 = 630\n\\]\n\nDivide both sides by 2 to solve for \\( S \\):\n\\[\nS = \\frac{630}{2} = 315\n\\]\n\nTherefore, each sleeve takes \\( 315 \\) stitches.\n\nThe answer is \\boxed{315}.",
+  "boxed_answers": [
+    "315"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 17.395065784454346,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "315",
+    "ground_truth_clean": "315"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 391,
+  "dataset": "gsm8k",
+  "question": "The ratio of popsicles that Betty and Sam have is 5:6. If the total number of popsicles they have together is 165, how many more popsicles does Sam have more than Betty?",
+  "ground_truth": "15",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, let's denote the number of popsicles Betty has as \\( B \\) and the number of popsicles Sam has as \\( S \\). According to the problem, the ratio of popsicles Betty has to the popsicles Sam has is 5:6. This can be written as:\n\n\\[\n\\frac{B}{S} = \\frac{5}{6}\n\\]\n\nWe also know that the total number of popsicles they have together is 165:\n\n\\[\nB + S = 165\n\\]\n\nFirst, we can express \\( B \\) in terms of \\( S \\) using the ratio:\n\n\\[\nB = \\frac{5}{6} S\n\\]\n\nNext, substitute this expression for \\( B \\) into the total popsicles equation:\n\n\\[\n\\frac{5}{6} S + S = 165\n\\]\n\nCombine the terms on the left side:\n\n\\[\n\\frac{5}{6} S + \\frac{6}{6} S = 165\n\\]\n\n\\[\n\\frac{11}{6} S = 165\n\\]\n\nTo solve for \\( S \\), multiply both sides by \\(\\frac{6}{11}\\):\n\n\\[\nS = 165 \\times \\frac{6}{11}\n\\]\n\n\\[\nS = 165 \\times \\frac{6}{11} = 165 \\times 0.545454545 = 90\n\\]\n\nSo, Sam has 90 popsicles. Now, substitute \\( S = 90 \\) back into the equation for \\( B \\):\n\n\\[\nB = \\frac{5}{6} \\times 90 = 75\n\\]\n\nBetty has 75 popsicles. To find out how many more popsicles Sam has compared to Betty:\n\n\\[\nS - B = 90 - 75 = 15\n\\]\n\nTherefore, Sam has 15 more popsicles than Betty. The final answer is:\n\n\\[\n\\boxed{15}\n\\]",
+  "boxed_answers": [
+    "15"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 21.733005046844482,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "15",
+    "ground_truth_clean": "15"
+  },
+  "error": null
+}

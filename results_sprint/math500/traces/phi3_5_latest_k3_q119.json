@@ -1,0 +1,21 @@
+{
+  "sample_id": 119,
+  "question": "The expression $$1 + 2 + 3 - 4 + 5 + 6$$is equivalent to 13. If we add parentheses in various locations, we can change this value. For example, $1+2+3-(4+5)+6=1+2+3-9+6=6-9+6=3$. If we only add parentheses (and not rearrange the order of the terms), what is the minimum possible value this expression can obtain? (For the purposes of this problem, we cannot change addition or subtraction into multiplication. For example, $ (1+2+3)(-4)+5+6 $ is not a valid placement of parentheses.)\n\nEnter your answer as a single value.",
+  "predicted_answer": "\nSolution:\n\nWe can place parentheses as follows:\n\n1. $(1 + 2 + 3) - (4 + (5 + 6))$\n\nStep 1: Calculate inside each parenthesis:\n\n= $6 - (4 + 11)$\n\nStep 2: Continue with the operation within the parentheses:\n\n= $6 - 15$\n\nStep 3: Subt0t the result:\n\n= $-9$\n\nSo, by placing parentheses in various locations, we can minimize the value of the expression to -9.\n\nThe answer is \\boxed{-9}\n\n\n",
+  "ground_truth": "-9",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "13",
+    "-9",
+    "-9"
+  ],
+  "latency_seconds": 85.91785049438477
+}

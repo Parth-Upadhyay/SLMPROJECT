@@ -1,0 +1,25 @@
+{
+  "sample_id": 81,
+  "dataset": "gsm8k",
+  "question": "Charlie had 10 stickers. He bought 21 stickers from a store in the mall and got 23 stickers for his birthday. Then Charlie gave 9 of the stickers to his sister and used 28 to decorate a greeting card. How many stickers does Charlie have left?",
+  "ground_truth": "17",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To find out how many stickers Charlie has left, we need to follow these steps:\n\n1. Determine the total number of stickers Charlie had initially.\n2. Add the stickers he bought from the store.\n3. Add the stickers he received for his birthday.\n4. Subtract the stickers he gave to his sister.\n5. Subtract the stickers he used to decorate a greeting card.\n\nStep 1: Charlie initially had 10 stickers.\nStep 2: He bought 21 stickers.\nStep 3: He received 23 stickers for his birthday.\nStep 4: He gave 9 stickers to his sister.\nStep 5: He used 28 stickers to decorate a greeting card.\n\nNow, let's calculate the total number of stickers step by step.\n\nInitial stickers: \\( 10 \\)\nBrought from the store: \\( 21 \\)\nReceived for birthday: \\( 23 \\)\n\nTotal stickers Charlie had before giving or using some:\n\\[\n10 + 21 + 23 = 54\n\\]\n\nNow, subtract the stickers given to his sister and used for decorating:\n\\[\n54 - 9 - 28 = 54 - 37 = 17\n\\]\n\nTherefore, Charlie has \\(\\boxed{17}\\) stickers left.",
+  "boxed_answers": [
+    "17",
+    "17"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 24.178577423095703,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "17",
+    "ground_truth_clean": "17"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16,
+  "dataset": "math500",
+  "question": "Compute: $1-2+3-4+5- \\dots +99-100$.",
+  "ground_truth": "-50",
+  "solver": "mistral:7b",
+  "k_max": 1,
+  "predicted_answer": " Solution: We can solve this problem using the formula for the sum of an arithmetic series:\n\nS(n) = n * (a_1 + a_n) / 2, where n is the number of terms, and a_1 and a_n are the first and last terms respectively.\n\nStep 1: The number of terms is 100, and the first and last terms are 1 and -100 respectively.\n\nStep 2: S(100) = 100 * (1 - (-100)) / 2 = 100 * (1 + 100) / 2 = 100 * 101 / 2 = 5050.\n\nThe answer is \\boxed{5050}",
+  "boxed_answers": [
+    "5050"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 26.7319974899292,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5050",
+    "predicted_normalized": "5050",
+    "gt_normalized": "-50"
+  },
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 368,
+  "dataset": "math500",
+  "question": "Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?",
+  "ground_truth": "31",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?\n\nSolution: By the triangle inequality theorem, the sum of the lengths of any two sides of a triangle must be greater than the length of the third side.\n\nStep 1: Let x be the length of the third side. Then, according to the triangle inequality theorem, we must have: \n8 + 8 > x => x < 16\n8 + x > 8 => x > 0\nx + 8 > 8 => x > 0\nWe also know that the length of the third side has a whole number length, so x must be a whole number.\n\nStep 2: The greatest whole number less than 16 is 15. If we let x = 15, then we can calculate the perimeter:\nPerimeter = 8 + 8 + 15 = 31\n\nThe answer is \\boxed{31}\nWait, let me double check this.Question: Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?\n\nSolution: By the triangle inequality theorem, the sum of the lengths of any two sides of a triangle must be greater than the length of the third side.\n\nStep 1: Let x be the length of the third side. Then, according to the triangle inequality theorem, we must have:\n8 + 8 > x => x < 16\n8 + x > 8 => x > 0\nx + 8 > 8 => x > 0\nWe also know that the length of the third side has a whole number length, so x must be a whole number.\n\nStep 2: Since x must be less than 16, the largest whole number x can be is 15. If we let x = 15, then we can calculate the perimeter:\nPerimeter = 8 + 8 + 15 = 31\n\nHowever, we also know that x must be greater than 0. Therefore, we need to check if x = 15 satisfies the condition x > 0.\n\nSince 15 is indeed greater than 0, the condition x > 0 is satisfied.\n\nBut we also need to check the condition 8 + x > 8. If x = 15, then 8 + x = 8 + 15 = 23. Since 23 is indeed greater than 8, the condition 8 + x > 8 is satisfied.\n\nTherefore, the value x = 15 does satisfy all three conditions of the triangle inequality theorem.\n\nSince x = 15 is the greatest whole number less than 16, the greatest possible perimeter is indeed 31.\n\nThe answer is \\boxed{31}",
+  "boxed_answers": [
+    "31",
+    "23",
+    "---"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 30.933176279067993,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "31",
+    "predicted_normalized": "31",
+    "gt_normalized": "31"
+  },
+  "error": null
+}

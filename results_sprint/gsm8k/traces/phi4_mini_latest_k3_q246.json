@@ -1,0 +1,25 @@
+{
+  "sample_id": 246,
+  "dataset": "gsm8k",
+  "question": "Jeans makeup artist charges her $250 an hour.  She requires very expensive makeup for a movie she is in and it takes 6 hours to do each day and she needs it done 4 times a week.  The movie takes 5 weeks to finish.  After the movie is done the makeup artist gives Jean a 10% discount because of the amount of work done.  How much did Jean pay?",
+  "ground_truth": "27000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step to find out how much Jean paid for the makeup artist's services after the discount.\n\nFirst, we calculate the total hours worked:\n- Each session takes 6 hours.\n- She needs it done 4 times a week.\n- The movie takes 5 weeks to finish.\n\nTotal hours worked = 6 hours/session * 4 sessions/week * 5 weeks\nTotal hours worked = 24 hours/week * 5 weeks\nTotal hours worked = 120 hours\n\nNext, we calculate the total cost before the discount:\nCost per hour = $250\nTotal cost before discount = Total hours worked * Cost per hour\nTotal cost before discount = 120 hours * $250/hour\nTotal cost before discount = $30,000\n\nNow we calculate the discount:\nDiscount = 10% of the total cost before discount\nDiscount = 10/100 * $30,000\nDiscount = $3,000\n\nFinally, we subtract the discount from the total cost before discount to get the total cost after the discount:\nTotal cost after discount = Total cost before discount - Discount\nTotal cost after discount = $30,000 - $3,000\nTotal cost after discount = $27,000\n\nJean paid \\boxed{27000} dollars for the makeup artist's services after the discount.",
+  "boxed_answers": [
+    "27000",
+    "27000"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 29.30884623527527,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "27000",
+    "ground_truth_clean": "27000"
+  },
+  "error": null
+}

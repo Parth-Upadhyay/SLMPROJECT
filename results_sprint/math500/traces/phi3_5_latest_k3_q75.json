@@ -1,0 +1,21 @@
+{
+  "sample_id": 75,
+  "question": "Two fair, 6-sided dice are thrown.  What is the probability that the product of the two numbers is a multiple of 5?  Express your answer as a common fraction.",
+  "predicted_answer": "To solve this problem, we need to find the number of favorable outcomes (product of two numbers is a multiple of 5) and divide it by the total number of possible outcomes when two dice are thrown.\n\nStep 1: Find the total number of possible outcomes.\nSince each die has 6 sides, and both dice are thrown independently, the total number of possible outcomes is:\n6 sides (for the first die) * 6 sides (for the second die) = 36 possible outcomes.\n\nStep 2: Find the number of favorable outcomes.\nFor the product of the two numbers to be a multiple of 5, at least one of the numbers must be 5.\n\nCase 1: The first die shows 5.\nThe second die can show any number from 1 to 6. So, there are 6 favorable outcomes in this case (5,1), (5,2), (5,3), (5,4), (5,5), and (5,6).\n\nCase 2: The second die shows 5.\nThe first die can show any number from 1 to 6 except for 5 (since we counted it in Case 1). So, there are another 5 favorable outcomes in this case (1,5), (2,5), (3,5), (4,5), and (6,5).\n\nTotal number of favorable outcomes = 6 (from Case 1) + 5 (from Case 2) = 11 favorable outcomes.\n\nStep 3: Calculate the probability.\nProbability = (Number of favorable outcomes) / (Total number of possible outcomes)\nProbability = 11 / 36\n\nThe answer is \\boxed{\\frac{11}{36}}\n\nNote that the probability remains the same regardless of which die shows a 5, as we have counted each outcome only once.",
+  "ground_truth": "\\frac{11}{36}",
+  "correct": true,
+  "agreement_rate": 0.6666666666666666,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{11}{36}",
+    "\\frac{1}{36}",
+    "\\frac{11}{36}"
+  ],
+  "latency_seconds": 66.71755075454712
+}

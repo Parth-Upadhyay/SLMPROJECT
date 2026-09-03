@@ -1,0 +1,25 @@
+{
+  "sample_id": 435,
+  "dataset": "math500",
+  "question": "What is the domain of the real-valued function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$?",
+  "ground_truth": "(-\\infty, 2) \\cup (3, \\infty)",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nTo find the domain of the function $f(x)=\\frac{2x-7}{\\sqrt{x^2-5x+6}}$, we need to determine the values of x for which the function is defined.\n\nThe function is undefined when the denominator is equal to zero or when the expression under the square root is negative (since we are dealing with real numbers).\n\nStep 1: Set the expression under the square root to be greater than zero:\n\n$x^2 - 5x + 6 > 0$\n\nStep 2: Factor the quadratic expression:\n\n$(x - 2)(x - 3) > 0$\n\nStep 3: Find the critical points by setting each factor equal to zero:\n\n$x - 2 = 0 \\Rightarrow x = 2$\n\n$x - 3 = 0 \\Rightarrow x = 3$\n\nStep 4: Determine the intervals where the expression is positive:\n\nWe have three intervals to test: (-\u221e, 2), (2, 3), and (3, \u221e).\n\n1. For x in (-\u221e, 2), both factors are negative, so their product is positive.\n2. For x in (2, 3), the first factor is positive and the second is negative, so their product is negative.\n3. For x in (3, \u221e), both factors are positive, so their product is positive.\n\nThus, the expression under the square root is positive for x in (-\u221e, 2) and (3, \u221e).\n\nStep 5: Combine the intervals:\n\nThe domain of the function is $(-\\infty, 2) \\cup (3, \\infty)$.\n\nThe answer is \\boxed{(-\\infty, 2) \\cup (3, \\infty)}.\n\nNote: The intervals are open because the function is undefined at x = 2 and x = 3.",
+  "boxed_answers": [
+    "(-\\infty, 2) \\cup (3, \\infty)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 23.265498638153076,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "(-\\infty, 2) \\cup (3, \\infty)",
+    "predicted_normalized": "(-\\infty, 2) \\cup (3, \\infty)",
+    "gt_normalized": "(-\\infty, 2) \\cup (3, \\infty)"
+  },
+  "error": null
+}

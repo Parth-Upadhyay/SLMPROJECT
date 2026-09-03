@@ -1,0 +1,24 @@
+{
+  "sample_id": 418,
+  "dataset": "gsm8k",
+  "question": "Zack's locker is half as big as Timothy's locker. Peter's locker is 1/4 as big as Zack's locker. If Peter's locker is 5 cubic inches, how big is Timothy's locker in cubic inches?",
+  "ground_truth": "40",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's solve this step by step.\n\n1. Let \\( Z \\) represent the volume of Zack's locker.\n2. Let \\( T \\) represent the volume of Timothy's locker.\n3. Let \\( P \\) represent the volume of Peter's locker.\n\nWe are given the following information:\n- Peter's locker is 1/4 as big as Zack's locker: \\( P = \\frac{1}{4}Z \\)\n- Peter's locker is 5 cubic inches: \\( P = 5 \\)\n\nFirst, we can find the volume of Zack's locker using the given information about Peter's locker:\n\\[ P = \\frac{1}{4}Z \\]\n\\[ 5 = \\frac{1}{4}Z \\]\n\nTo find \\( Z \\), multiply both sides by 4:\n\\[ Z = 5 \\times 4 \\]\n\\[ Z = 20 \\]\n\nNow we know that Zack's locker is 20 cubic inches.\n\nNext, we know that Zack's locker is half as big as Timothy's locker:\n\\[ Z = \\frac{1}{2}T \\]\n\nSubstitute \\( Z = 20 \\) into the equation:\n\\[ 20 = \\frac{1}{2}T \\]\n\nTo find \\( T \\), multiply both sides by 2:\n\\[ T = 20 \\times 2 \\]\n\\[ T = 40 \\]\n\nTherefore, Timothy's locker is 40 cubic inches.\n\nThe final answer is \\(\\boxed{40}\\).",
+  "boxed_answers": [
+    "40"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 16.13810658454895,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "40",
+    "ground_truth_clean": "40"
+  },
+  "error": null
+}

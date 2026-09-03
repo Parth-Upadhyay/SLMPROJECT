@@ -1,0 +1,26 @@
+{
+  "sample_id": 164,
+  "dataset": "math500",
+  "question": "Simplify $\\tan 100^\\circ + 4 \\sin 100^\\circ.$",
+  "ground_truth": "-\\sqrt{3}",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To simplify the expression $\\tan 100^\\circ + 4 \\sin 100^\\circ,$ we can use the trigonometric identity $\\tan x = \\frac{\\sin x}{\\cos x}.$\n\nStep 1: Rewrite the expression using the identity:\n$\\tan 100^\\circ + 4 \\sin 100^\\circ = \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + 4 \\sin 100^\\circ$\n\nStep 2: Factor out $\\sin 100^\\circ$:\n$= \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} + \\frac{4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}$\n\nStep 3: Combine the fractions:\n$= \\frac{\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ}{\\cos 100^\\circ}$\n\nStep 4: Use the angle addition formula to simplify the numerator:\n$\\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ = \\sin 100^\\circ + 4 \\cdot \\frac{\\sin 100^\\circ}{\\cos 100^\\circ} \\cdot \\cos 100^\\circ$\n$= \\sin 100^\\circ + 4 \\sin 100^\\circ \\cos 100^\\circ$\n\nStep 5: Factor out $\\sin 100^\\circ$:\n$= \\sin 100^\\circ (1 + 4 \\cos 100^\\circ)$\n\nStep 6: Substitute back into the expression:\n$= \\frac{\\sin 100^\\circ (1 + 4 \\cos 100^\\circ)}{\\cos 100^\\circ}$\n\nStep 7: Use the identity $\\cos 100^\\circ = -\\cos (180^\\circ - 100^\\circ) = -\\cos 80^\\circ$:\n$= \\frac{\\sin 100^\\circ (1 + 4 (-\\cos 80^\\circ))}{\\cos 100^\\circ}$\n$= \\frac{\\sin 100^\\circ (1 - 4 \\cos 80^\\circ)}{\\cos 100^\\circ}$\n\nStep 8: Use the identity $\\sin 100^\\circ = \\sin (180^\\circ - 80^\\circ) = \\sin 80^\\circ$:\n$= \\frac{\\sin 80^\\circ (1 - 4 \\cos 80^\\circ)}{\\cos 100^\\circ}$\n\nStep 9: Use the identity $\\cos 100^\\circ = -\\cos 80^\\circ$:\n$= \\frac{\\sin 80^\\circ (1 - 4 \\cos 80^\\circ)}{-\\cos 80^\\circ}$\n\nStep 10: Rewrite the expression using the identity $\\tan x = \\frac{\\sin x}{\\cos x}$:\n$= -\\frac{\\sin 80^\\circ}{\\cos 80^\\circ} + 4$\n\nStep 11: Simplify the expression:\n$= -\\tan 80^\\circ + 4$\n\nStep 12: Since $\\tan 80^\\circ$ is not a simple value, the expression cannot be simplified further.\n\n\\boxed{-\\tan 80^\\circ + 4}",
+  "boxed_answers": [
+    "-\\tan 80^\\circ + 4",
+    "\\sin 100^\\circ(\\sec 100^\\circ + 4)"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 34.4411780834198,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "-\\tan 80^\\circ + 4",
+    "predicted_normalized": "-\\tan 80 + 4",
+    "gt_normalized": "-\\sqrt{3}"
+  },
+  "error": null
+}

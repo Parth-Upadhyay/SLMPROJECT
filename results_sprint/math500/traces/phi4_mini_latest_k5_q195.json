@@ -1,0 +1,23 @@
+{
+  "sample_id": 195,
+  "question": "Let $p(x)$ be a monic polynomial of degree 4.  Three of the roots of $p(x)$ are 1, 2, and 3.  Find $p(0) + p(4).$",
+  "predicted_answer": "Solution: A monic polynomial of degree 4 with roots 1, 2, and 3 will have the form $p(x) = (x-1)(x-2)(x-3)(x-r)$ for some root $r$.\n\nSince we are told that the polynomial is monic, the leading coefficient is 1. We can find $r$ by noting that the polynomial is of degree 4, so it must have 4 roots. Since 1, 2, and 3 are roots, $r$ must be the fourth root.\n\nTo find $r$, we can use Vieta's formulas, which state that the sum of the roots of a polynomial is equal to the negation of the coefficient of the $x^{n-1}$ term divided by the leading coefficient.\n\nIn this case, the sum of the roots is $1 + 2 + 3 + r = -b/a = 0$, so $r = -6 + 6 = 0$.\n\nNow we can write $p(x)$ as $p(x) = (x-1)(x-2)(x-3)x$.\n\nWe want to find $p(0) + p(4)$. We can plug in 0 and 4 into the polynomial to find these values:\n\n$p(0) = (0-1)(0-2)(0-3)(0) = 0$ (since one of the factors is 0)\n\n$p(4) = (4-1)(4-2)(4-3)(4) = 3*2*1*4 = 24$.\n\nSo $p(0) + p(4) = 0 + 24 = 24$.\n\nThe answer is $\\boxed{24}$.",
+  "ground_truth": "24",
+  "correct": true,
+  "agreement_rate": 0.6,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "24",
+    "24 - 12r",
+    "24",
+    "88",
+    "24"
+  ],
+  "latency_seconds": 104.59147191047668
+}

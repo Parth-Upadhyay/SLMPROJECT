@@ -1,0 +1,25 @@
+{
+  "sample_id": 411,
+  "dataset": "gsm8k",
+  "question": "Tim decides to light off some fireworks for the fourth of July.  He buys a package of fireworks worth $400 and another pack worth twice that much.  He gets a 20% discount on them.  He also buys a finale firework that costs $150.  How much did he spend in total?",
+  "ground_truth": "1110",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down Tim's purchases step by step to find out the total amount he spent.\n\n1. Tim buys a package of fireworks worth $400.\n2. He buys another package worth twice that much, which is \\(2 \\times 400 = 800\\) dollars.\n3. He gets a 20% discount on the total cost of these two packages. First, calculate the total cost before the discount:\n   \\[\n   \\text{Total cost before discount} = 400 + 800 = 1200 \\text{ dollars}\n   \\]\n4. Apply the 20% discount to this total cost. A 20% discount means Tim pays 80% of the total cost:\n   \\[\n   \\text{Discounted cost} = 1200 \\times 0.80 = 960 \\text{ dollars}\n   \\]\n5. Tim also buys a finale firework that costs $150.\n6. Add the cost of the finale firework to the discounted cost of the two packages:\n   \\[\n   \\text{Total cost} = 960 + 150 = 1110 \\text{ dollars}\n   \\]\n\nTherefore, Tim spent a total of \\(\\boxed{1110}\\) dollars.",
+  "boxed_answers": [
+    "1110",
+    "1110"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 26.839704036712646,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1110",
+    "ground_truth_clean": "1110"
+  },
+  "error": null
+}

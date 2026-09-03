@@ -1,0 +1,25 @@
+{
+  "sample_id": 140,
+  "dataset": "gsm8k",
+  "question": "Of the 20 available cars for rent, 12 are automatic cars, 4 are manual cars, and the rest are semi-automatic. What percentage of the cars are semi-automatic?",
+  "ground_truth": "20",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's solve the problem step by step.\n\n1. Determine the number of semi-automatic cars:\n   Total cars = 20\n   Automatic cars = 12\n   Manual cars = 4\n   Semi-automatic cars = Total cars - Automatic cars - Manual cars\n   Semi-automatic cars = 20 - 12 - 4 = 4\n\n2. Calculate the percentage of semi-automatic cars:\n   Percentage of semi-automatic cars = (Number of semi-automatic cars / Total cars) * 100\n   Percentage = (4 / 20) * 100\n   Percentage = 0.2 * 100\n   Percentage = 20%\n\nThe answer is \\boxed{20\\%}",
+  "boxed_answers": [
+    "20\\%",
+    "20\\%"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.432175397872925,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "20",
+    "ground_truth_clean": "20"
+  },
+  "error": null
+}

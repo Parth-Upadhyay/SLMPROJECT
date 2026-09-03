@@ -1,0 +1,25 @@
+{
+  "sample_id": 405,
+  "dataset": "math500",
+  "question": "If no one shares an office, in how many ways can 3 people be assigned to 5 different offices? (Each person gets exactly one office).",
+  "ground_truth": "60",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "\nThis problem is a permutation problem because the order in which the people are assigned to the offices matters.\n\nStep 1: We need to find the number of ways to assign 3 people to 5 offices.\nStep 2: This can be calculated using the permutation formula: P(n, k) = n! / (n-k)!\nStep 3: Here, n = 5 (offices) and k = 3 (people).\nStep 4: P(5, 3) = 5! / (5-3)!\nStep 5: = (5 * 4 * 3 * 2 * 1) / (2 * 1) = 60\n\nThe answer is \\boxed{60}.\n\n\n",
+  "boxed_answers": [
+    "60"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 9.906509399414062,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "60"
+  },
+  "error": null
+}

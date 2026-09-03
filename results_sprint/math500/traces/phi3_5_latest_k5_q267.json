@@ -1,0 +1,26 @@
+{
+  "sample_id": 267,
+  "dataset": "math500",
+  "question": "In circle $J$, $HO$ and $HN$ are tangent to the circle at $O$ and $N$. Find the number of degrees in the sum of $m\\angle J$ and $m\\angle H$. [asy]\nsize(150);\nimport graph;\npair J = (0,0), H = (6,0), O, N;\npath circ = Circle(J,3);\npair M = midpoint(J--H);\npath secCirc = Circle(M,3);\npair[] tangentPoints = intersectionpoints(circ,secCirc);\nO = tangentPoints[0]; N = tangentPoints[1];\ndraw(J--N--H--O--cycle);\ndraw(circ);\nlabel(\"$H$\",H,E);\nlabel(\"$J$\",J,W);\nlabel(\"$N$\",N,S);\nlabel(\"$O$\",O,NE);\n[/asy]",
+  "ground_truth": "180^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "Solution:\n\nStep 1: Observe that triangle $HON$ is a right triangle because it is inscribed in a semicircle. According to Thales' theorem, the angle in a semicircle (angle $H$) is always a right angle (90 degrees).\n\nStep 2: Note that the angles at points $O$ and $N$ are tangential angles, meaning that they are half of the angles of the corresponding central angles of the circle. Therefore, both angles $m\\angle HO$ and $m\\angle HN$ are half of 90 degrees, i.e., 45 degrees each.\n\nStep 3: To find the sum of $m\\angle J$ and $m\\angle H$, we need to add $m\\angle J$ and $m\\angle H$. Since we know $m\\angle H$ is 90 degrees, and we've found that both $m\\angle HO$ and $m\\angle HN$ are 45 degrees, we can add these together: $45 + 45 = 90$.\n\nStep 4: Finally, we add $m\\angle J$ and $m\\angle H$ together: $90 + 90 = 180$.\n\nThe answer is \\boxed{180}.\n\nThe answer is: 180.",
+  "boxed_answers": [
+    "180",
+    "180"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 35.771456241607666,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "180",
+    "predicted_normalized": "180",
+    "gt_normalized": "180"
+  },
+  "error": null
+}

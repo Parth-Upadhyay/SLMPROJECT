@@ -1,0 +1,21 @@
+{
+  "sample_id": 389,
+  "question": "In $\\triangle{RST}$, shown, $\\sin{R}=\\frac{2}{5}$.  What is $\\sin{T}$?\n\n[asy]\npair R,S,T;\nT = (0,0);\nS = (2,0);\nR = (2,sqrt(21));\ndraw(R--S--T--R);\ndraw(rightanglemark(R,S,T,10));\nlabel(\"$T$\",T,SW);\nlabel(\"$S$\",S,SE);\nlabel(\"$R$\",R,NE);\nlabel(\"$5$\",(R+T)/2,NW);\n[/asy]",
+  "predicted_answer": "\nTo solve this problem, we can use the fact that in a right triangle, the sum of the squares of the two legs is equal to the square of the hypotenuse (Pythagorean theorem).\n\nStep 1: Identify the given information\nWe are given that $\\sin{R}=\\frac{2}{5}$, and we know that in a right triangle, $\\sin{\\theta}$ = $\\frac{\\text{opposite side}}{\\text{hypotenuse}}$.\n\nStep 2: Express the opposite and hypotenuse sides in terms of the given sine ratio\nLet's denote the side opposite angle R as \"a\" and the hypotenuse as \"c\". According to the given sine ratio, we have $\\frac{a}{c} = \\frac{2}{5}$.\n\nStep 3: Find the length of side a using the Pythagorean theorem\nLet's denote the remaining leg as \"b\". According to the Pythagorean theorem, we have $a^2 + b^2 = c^2$. Since we know that $\\frac{a}{c} = \\frac{2}{5}$, we can rewrite this as $a = \\frac{2}{5}c$. Substituting this into the Pythagorean theorem equation, we get:\n\n$(\\frac{2}{5}c)^2 + b^2 = c^2$\n\nSolving for b, we get:\n\n$b^2 = c^2 - (\\frac{2}{5}c)^2 = c^2 - \\frac{4}{25}c^2 = \\frac{21}{25}c^2$\n\n$b = \\sqrt{\\frac{21}{25}c^2} = \\frac{\\sqrt{21}}{5}c$\n\nStep 4: Identify angle T\nIn a right triangle, angles T and R are complementary, which means that their sine values multiply to 1 (since $\\sin{T} = \\cos{R}$). Therefore, $\\sin{T} = \\frac{25}{5\\sqrt{21}} = \\frac{5}{\\sqrt{21}}$.\n\nStep 5: Rationalize the denominator\nTo rationalize the denominator, we can multiply the numerator and denominator by $\\sqrt{21}$:\n\n$\\sin{T} = \\frac{5\\sqrt{21}}{21} = \\frac{\\sqrt{21}}{3}$\n\nThe answer is $\\boxed{\\frac{\\sqrt{21}}{3}}$.\n\nNote: As this is a trigonometry problem, it's important to simplify the answer as much as possible. The final answer is in its simplest radical form.\nWait, let me double check this.\nUpon reviewing the steps, it seems there was a mistake in the final simplification. Let's correct that:\n\nGiven $\\sin{R} = \\frac{2}{5}$, we correctly found that $a = \\frac{2}{5}c$ and $b = \\frac{\\sqrt{21}}{5}c$.\n\nNow, to find $\\sin{T}$, we use the fact that in a right triangle, $\\sin{\\theta} = \\cos{90 - \\theta}$. So, $\\sin{T} = \\cos{R}$.\n\nSince we have $a$ and $c$, we can find $\\cos{R}$ using the definition of cosine in a right triangle, which is $\\frac{\\text{adjacent side}}{\\text04. How many ways can you choose 4 items from a set of 10 distinct items?\n\nSolution:\n\nThis is another combination problem, where order does not matter. We want to find the number of ways to choose 4 items out of 10, which is expressed as \"10 choose 4\".\n\nThe formula for combinations is:\n\n\\[ \\binom{n}{k} = \\frac{n!}{k!(n-k)!} \\]\n\nIn this case, \\( n = 10 \\) (the total number of items) and \\( k = 4 \\) (the number of items to choose).\n\nSo, we calculate it as:\n\n\\[ \\binom{10}{4} = \\frac{10!}{4!(10-4)!} = \\frac{10!}{4!6!} \\]\n\nWe can simplify the factorial expressions by expanding the topmost part and canceling out the common terms with the bottom:\n\n\\[ \\frac{10!}{4!6!} = \\frac{10 \\times 9 \\times 8 \\times 7 \\times 6!}{4 \\times 3 \\times 2 \\times 1 \\times 6!} \\]\n\nThe \\( 6! \\) terms cancel out:\n\n\\[ \\frac{10 \\times 9 \\times 8 \\times 7}{4 \\times 3 \\times 2 \\times 1} \\]\n\nNow we simplify by canceling common factors:\n\n\\[ \\frac{5 \\times",
+  "ground_truth": "\\frac{\\sqrt{21}}{5}",
+  "correct": false,
+  "agreement_rate": 0.3333333333333333,
+  "k_max": 3,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "\\frac{\\sqrt{21}}{3}",
+    "\\sqrt{3} * \\sqrt{7}",
+    "\\frac{\\sqrt{21}}{5}"
+  ],
+  "latency_seconds": 135.80107998847961
+}

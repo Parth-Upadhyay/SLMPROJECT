@@ -1,0 +1,23 @@
+{
+  "sample_id": 100,
+  "question": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+  "predicted_answer": "\nThis problem involves a regular hexagon inscribed in a circle. In a regular hexagon, all interior angles are equal.\n\nStep 1: Calculate the sum of interior angles of a hexagon.\nThe sum of interior angles of a hexagon can be calculated using the formula (n-2) * 180 degrees, where n is the number of sides. For a hexagon, n = 6.\nSum of interior angles = (6-2) * 180 = 4 * 180 = 720 degrees.\n\nStep 2: Calculate the measure of each interior angle.\nSince all interior angles of a regular hexagon are equal, we can divide the total sum of interior angles by the number of angles (6).\nMeasure of each interior angle = 720 / 6 = 120 degrees.\n\nStep 3: Find the relationship between the given angle and the unknown angle $\\alpha$.\nIn a regular hexagon, opposite angles are equal. The given angle is 105 degrees, and its opposite angle is also 105 degrees. The angle adjacent to these two angles is $\\alpha$, and its opposite angle is also $\\alpha$. So, we have:\n\n105 + 120 + $\\alpha$ + $\\alpha$ = 720\n225 + 2$\\alpha$ = 720\n\nStep 4: Solve for $\\alpha$.\n2$\\alpha$ = 720 - 225 = 495\n$\\alpha$ = 495 / 2 = 247.5\n\nThe measure of $\\alpha$ is 247.5 degrees.\n\nThe answer is \\boxed{247.5}\n\n\nWait, let me double check this.\nUpon reevaluation, we realize that the sum of interior angles for a hexagon should indeed be 720 degrees, as initially calculated. However, we must remember that a regular hexagon has all angles equal, and these angles must add up to 720 degrees.\n\nStep 1 (corrected): The sum of interior angles of a hexagon is (n-2) * 180 degrees, where n is the number of sides. For a hexagon, n = 6.\nSum of interior angles = (6-2) * 180 = 4 * 180 = 720 degrees.\n\nStep 2 (corrected): Since all interior angles of a regular hexagon are equal, we divide the total sum of interior angles by the number of angles (6).\nMeasure of each interior angle = 720 / 6 = 120 degrees.\n\nStep 3 (corrected): Now, we consider the given angle of 105 degrees. Since this angle is not equal to the interior angle of 120 degrees, it is not an angle within the hexagon itself but rather its exterior angle. The exterior angle of a polygon is supplementary to its interior angle.\n\nTherefore, the exterior angle adjacent to the given angle is:\nExterior angle = 180 degrees - Interior angle = 180 - 120 = 60 degrees.\n\nStep 4 (corrected): The angle $\\alpha$ is also an exterior angle of the hexagon. Since the exterior angles of a hexagon add up to 360 degrees, we have:\nExterior angle (given) + Exterior angle (unknown) + Exterior angle (unknown) = 360 degrees\n60 + $\\alpha$ + $\\alpha$ = 360\n\nCombining like terms:\n60 + 2$\\alpha$ = 360\n2$\\alpha$ = 360 - 60\n2$\\alpha$ = 300\n\nSolving for $\\alpha$ gives us:\n$\\alpha$ = 300 / 2\n$\\alpha$ = 150 degrees.\n\nThe corrected answer for the measure of $\\alpha$ is 150 degrees.\n\nThe answer is \\boxed{1",
+  "ground_truth": "145^\\circ",
+  "correct": false,
+  "agreement_rate": 0.2,
+  "k_max": 5,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "tie_break_applied": true,
+  "force_continue_applied": true,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "247.5",
+    "The answer cannot be determined with the provided information.",
+    "120",
+    "\\text{No valid measure for } \\alpha",
+    "84.1666666667"
+  ],
+  "latency_seconds": 174.83317875862122
+}

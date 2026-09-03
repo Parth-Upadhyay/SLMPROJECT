@@ -1,0 +1,25 @@
+{
+  "sample_id": 86,
+  "dataset": "gsm8k",
+  "question": "Greg has an alarm set to ring three times a day as a reminder. When the alarm goes off, it continues to ring until Greg turns it off. The first time it went off today, it rang four times. The second time it went off, it rang for three times as long as the first time. The third time, it rang for half as long as the second time. How many times did the alarm ring in all?",
+  "ground_truth": "22",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. **First time it went off**: It rang 4 times.\n2. **Second time it went off**: It rang for three times as long as the first time. If the first time it rang 4 times, the second time it rang \\( 4 \\times 3 = 12 \\) times.\n3. **Third time it went off**: It rang for half as long as the second time. Since the second time it rang 12 times, the third time it rang \\( \\frac{12}{2} = 6 \\) times.\n\nNow, we sum up all the times it rang:\n- First time: 4 times\n- Second time: 12 times\n- Third time: 6 times\n\nTotal times the alarm rang in all:\n\\[ 4 + 12 + 6 = 22 \\]\n\nThe final answer is \\boxed{22}.",
+  "boxed_answers": [
+    "22",
+    "22"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 19.33805203437805,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "22",
+    "ground_truth_clean": "22"
+  },
+  "error": null
+}

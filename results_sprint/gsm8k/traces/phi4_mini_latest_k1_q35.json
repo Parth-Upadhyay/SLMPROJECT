@@ -1,0 +1,24 @@
+{
+  "sample_id": 35,
+  "dataset": "gsm8k",
+  "question": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 points.  In the second 20 minutes, he scores 25% more points.  How many total points did he score?",
+  "ground_truth": "9",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to calculate the total points Mike scored in both 20-minute intervals and then sum them up.\n\nStep 1: Calculate the points scored in the first 20 minutes.\nMike scores 4 points in the first 20 minutes.\n\nStep 2: Calculate the points scored in the second 20 minutes.\nMike scores 25% more points in the second 20 minutes compared to the first 20 minutes.\nFirst, find 25% of 4 points:\n\\[ 0.25 \\times 4 = 1 \\]\nSo, Mike scores 1 more point in the second 20 minutes.\nTherefore, the points scored in the second 20 minutes are:\n\\[ 4 + 1 = 5 \\]\n\nStep 3: Sum the points scored in both intervals.\nTotal points scored = points scored in the first 20 minutes + points scored in the second 20 minutes\n\\[ 4 + 5 = 9 \\]\n\nThe total points Mike scored is \\boxed{9}.",
+  "boxed_answers": [
+    "9"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.028073072433472,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "9",
+    "ground_truth_clean": "9"
+  },
+  "error": null
+}

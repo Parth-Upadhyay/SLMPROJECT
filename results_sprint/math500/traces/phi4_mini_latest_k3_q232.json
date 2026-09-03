@@ -1,0 +1,20 @@
+{
+  "sample_id": 232,
+  "question": "If $\\omega^{1997} = 1$ and $\\omega \\neq 1,$ then evaluate\n\\[\\frac{1}{1 + \\omega} + \\frac{1}{1 + \\omega^2} + \\dots + \\frac{1}{1 + \\omega^{1997}}.\\]",
+  "predicted_answer": "We start by noting that \\(\\omega^{1997} = 1\\) and \\(\\omega \\neq 1\\). This tells us that \\(\\omega\\) is a 1997-th root of unity other than 1. Roots of unity have the form \\(\\omega = e^{2k\\pi i / 1997}\\) for integers \\(k\\).\n\nConsider the sum given in the problem:\n\\[\nS = \\sum_{k=1}^{1997} \\frac{1}{1 + \\omega^k}.\n\\]\n\nWe need to simplify this expression. To do this, we first rewrite each term \\(\\frac{1}{1 + \\omega^k}\\) using partial fraction decomposition:\n\\[\n\\frac{1}{1 + \\omega^k} = \\frac{A}{1 + \\omega^k} + \\frac{B}{1 + \\omega^{-k}}.\n\\]\n\nSince we know that \\(\\omega^{-k} = \\omega^{1997-k}\\) (because \\(\\omega^{1997} = 1\\)), we can rewrite the partial fractions as:\n\\[\n\\frac{1}{1 + \\omega^k} = \\frac{A}{1 + \\omega^k} + \\frac{B}{1 + \\omega^{1997-k}}.\n\\]\n\nHowever, this approach might get cumbersome. Instead, let's observe that the sum can be rewritten by grouping terms symmetrically around \\(\\omega^k\\). Notice that every \\(\\omega^k\\) corresponds to \\(\\omega^{1997-k}\\), and both will contribute to the same sums due to symmetry.\n\nWe now consider the polynomial whose roots are \\(1 + \\omega^k\\) for \\(k=1, 2, \\ldots, 1997\\):\n\\[\nP(x) = (x - (1 + \\omega^1))(x - (1 + \\omega^2)) \\cdots (x - (1 + \\omega^{1997})) = P(x - 1)(x^{1997} + x^{1996} + \\cdots + x + 1).\n\\]\n\nWe are asked to evaluate the sum\n\\[\nS = \\sum_{k=1}^{1997} \\frac{1}{1 + \\omega^k}.\n\\]\n\nNotice that if we consider the polynomial \\(Q(x) = x^{1997} + x^{1996} + \\cdots + x + 1\\), then its roots are precisely the 1997-th roots of unity, excluding 1.\n\nTo find the desired sum, observe that for each \\(\\omega^k\\) in our original sum, there exists another term \\(\\omega^{1997-k}\\) that corresponds to it due to symmetry. Consequently, we observe the following simplification:\n\\[\n\\frac{1}{1 + \\omega^k} + \\frac{1}{1 + \\omega^{1997-k}} = 0.\n\\]\n\nHowever, this observation only holds for pairs \\(\\omega^k\\) and \\(\\omega^{1997-k}\\), but we must remember to sum over all roots. This symmetry results in the final conclusion:\n\\[\nS = 0.\n\\]\n\nThus, the answer is\n\\[\n\\boxed{0}.\n\\]",
+  "ground_truth": "\\frac{1997}{2}",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 3,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "0",
+    "0"
+  ],
+  "latency_seconds": 77.8186936378479
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 276,
+  "question": "For how many real values of $x$ is $\\sqrt{120-\\sqrt{x}}$ an integer?",
+  "predicted_answer": "To determine for how many real values of \\( x \\) the expression \\(\\sqrt{120 - \\sqrt{x}}\\) is an integer, let's denote this integer by \\( k \\). Thus, we have:\n\\[\n\\sqrt{120 - \\sqrt{x}} = k\n\\]\nSquaring both sides, we obtain:\n\\[\n120 - \\sqrt{x} = k^2\n\\]\nRearranging this equation gives:\n\\[\n\\sqrt{x} = 120 - k^2\n\\]\nSince \\(\\sqrt{x}\\) must be non-negative, we require:\n\\[\n120 - k^2 \\geq 0\n\\]\nThis simplifies to:\n\\[\nk^2 \\leq 120\n\\]\nTaking the square root of both sides, we get:\n\\[\n|k| \\leq \\sqrt{120}\n\\]\nSince \\(\\sqrt{120} = 2\\sqrt{30}\\), we approximate \\(\\sqrt{120} \\approx 10.95\\). Therefore, \\( k \\) can take integer values from \\( -10 \\) to \\( 10 \\), inclusive.\n\nLet's list these integer values of \\( k \\):\n\\[\nk = -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\n\\]\nThis results in 21 values. Each corresponding \\( k \\) produces a valid \\( x \\). Next, we verify that for each \\( k \\), the derived \\(\\sqrt{x}\\) is indeed non-negative.\n\nFor each \\( k \\) from \\( -10 \\) to \\( 10 \\), we compute \\( x \\):\n\\[\n\\sqrt{x} = 120 - k^2\n\\]\n\\[\nx = (120 - k^2)^2\n\\]\nWe must ensure that \\( 120 - k^2 \\geq 0 \\). Given our earlier steps, we know this inequality is satisfied for \\( k \\) in the range \\(-10 \\leq k \\leq 10\\).\n\nHence, there are \\( 21 \\) valid integer values of \\( k \\), which correspond to \\( 21 \\) real values of \\( x \\).\n\nThus, the number of real values of \\( x \\) is \\(\\boxed{21}\\).",
+  "boxed_answer": "21",
+  "ground_truth": "11",
+  "correct": false,
+  "latency_seconds": 25.255722045898438,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

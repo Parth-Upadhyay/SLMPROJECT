@@ -1,0 +1,26 @@
+{
+  "sample_id": 491,
+  "dataset": "math500",
+  "question": "Tom got a Mr. Potato Head for his birthday. It came with 3 hairstyles, 2 sets of eyebrows, 1 pair of googly eyes, 2 sets of ears, and 2 sets of lips, a pair of regular shoes, and a bonus pair of clown shoes. If a complete Mr. Potato Head personality includes eyebrows, eyes, ears, lips, shoes and optionally hair, how many different wacky personalities can Tom come up with? Note that Mr. Potato Head can be bald.\n\nNote: You cannot \"mix and match\".  For example, you cannot take the left eyebrow from one pair and the right eyebrow from the other pair.",
+  "ground_truth": "64",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To find the total number of different wacky personalities Tom can come up with, we need to calculate the number of ways to choose each set of parts.\n\nStep 1: Eyebrows - There are 2 sets of eyebrows, so Tom can choose 1 pair of eyebrows in 2 ways (both left or both right).\n\nStep 2: Eyes - There is 1 pair of googly eyes, so Tom can choose 1 pair of eyes in 1 way.\n\nStep 3: Ears - There are 2 sets of ears, so Tom can choose 1 pair of ears in 2 ways (both left or both right).\n\nStep 4: Lips - There are 2 sets of lips, so Tom can choose 1 pair of lips in 2 ways (both left or both right).\n\nStep 5: Shoes - There are 2 pairs of shoes, but the clown shoes are a bonus, so Tom can choose 1 pair of regular shoes in 1 way.\n\nStep 6: Hair - There are 3 hairstyles, but Tom can be bald, so he has 4 options (hair on one side, hair on the other side, or no hair at all).\n\nStep 7: Total number of personalities - Multiply the number of options for each set of parts: 2 * 1 * 2 * 2 * 1 * 4 = 16\n\nThe answer is \\boxed{16}.",
+  "boxed_answers": [
+    "16",
+    "16"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 21.875027418136597,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "16",
+    "predicted_normalized": "16",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

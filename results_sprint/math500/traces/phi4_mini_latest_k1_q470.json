@@ -1,0 +1,25 @@
+{
+  "sample_id": 470,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ and $d$ be positive real numbers such that $a + b + c + d = 10.$  Find the maximum value of $ab^2 c^3 d^4.$",
+  "ground_truth": "27648",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To find the maximum value of \\( ab^2 c^3 d^4 \\) given that \\( a + b + c + d = 10 \\), we can use the method of Lagrange multipliers or the AM-GM inequality. Here, we'll use the AM-GM inequality for simplicity.\n\nThe AM-GM inequality states that for non-negative real numbers \\( x_1, x_2, \\ldots, x_n \\),\n\n\\[\n\\frac{x_1 + x_2 + \\cdots + x_n}{n} \\geq \\sqrt[n]{x_1 x_2 \\cdots x_n}\n\\]\n\nEquality holds if and only if \\( x_1 = x_2 = \\cdots = x_n \\).\n\nLet \\( x_1 = a \\), \\( x_2 = b \\), \\( x_3 = c \\), and \\( x_4 = d \\). We want to maximize \\( ab^2 c^3 d^4 \\) under the constraint \\( a + b + c + d = 10 \\).\n\nApplying the AM-GM inequality:\n\n\\[\n\\frac{a + b + c + d}{4} \\geq \\sqrt[4]{a b^2 c^3 d^4}\n\\]\n\nGiven \\( a + b + c + d = 10 \\), we have:\n\n\\[\n\\frac{10}{4} \\geq \\sqrt[4]{a b^2 c^3 d^4}\n\\]\n\n\\[\n2.5 \\geq \\sqrt[4]{a b^2 c^3 d^4}\n\\]\n\nRaise both sides to the fourth power:\n\n\\[\n(2.5)^4 \\geq a b^2 c^3 d^4\n\\]\n\nCalculate \\( (2.5)^4 \\):\n\n\\[\n(2.5)^4 = (2.5 \\times 2.5) \\times (2.5 \\times 2.5) = 6.25 \\times 6.25 = 39.0625\n\\]\n\nThus, the maximum value of \\( ab^2 c^3 d^4 \\) is \\( 39.0625 \\).\n\nThe answer is \\(\\boxed{39.0625}\\).",
+  "boxed_answers": [
+    "39.0625"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 24.547363758087158,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "39.0625",
+    "predicted_normalized": "39.0625",
+    "gt_normalized": "27648"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 121,
+  "dataset": "math500",
+  "question": "Solve for $x$: $\\frac{x}2 + \\frac{x}3 = 5$",
+  "ground_truth": "6",
+  "solver": "phi3.5:latest",
+  "k_max": 1,
+  "predicted_answer": "Solution: We need to isolate x.\nStep 1: Find a common denominator for the fractions: The common denominator for 2 and 3 is 6.\nStep 2: Rewrite the equation with the common denominator: $\\frac{3x}{6} + \\frac{2x}{6} = 5$\nStep 3: Combine the fractions: $\\frac{5x}{6} = 5$\nStep 4: Multiply both sides by 6 to eliminate the denominator: 5x = 30\nStep 5: Divide both sides by 5 to solve for x: x = 30/5 = 6\n\nThe answer is \\boxed{6}\n\n\n",
+  "boxed_answers": [
+    "6"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.810985803604126,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "6",
+    "predicted_normalized": "6",
+    "gt_normalized": "6"
+  },
+  "error": null
+}

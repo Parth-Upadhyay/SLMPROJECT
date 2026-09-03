@@ -1,0 +1,25 @@
+{
+  "sample_id": 254,
+  "dataset": "math500",
+  "question": "Pat is to select six cookies from a tray containing only chocolate chip, oatmeal, and peanut butter cookies. There are at least six of each of these three kinds of cookies on the tray. How many different assortments of six cookies can be selected? (Note that cookies of the same type are not distinguishable.)",
+  "ground_truth": "28",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Question: Pat is to select six cookies from a tray containing only chocolate chip, oatmeal, and peanut butter cookies. There are at least six of each of these three kinds of cookies on the tray. How many different assortments of six cookies can be selected?\n\nSolution: This is a combination with repetition problem. We can think of this as distributing 6 identical items (cookies) into 3 distinct bins (types of cookies). We can use the formula for combinations with repetition:\n\nC(n + k - 1, k)\n\nwhere n is the number of types (3) and k is the number of items (6).\n\nStep 1: C(3 + 6 - 1, 6) = C(8, 6)\n\nStep 2: = 8! / (6! * 2!)\n= (8 * 7) / (2 * 1) = 56 / 2 = 28\n\nThe answer is \\boxed{28}",
+  "boxed_answers": [
+    "28"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 7.827378749847412,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "28",
+    "predicted_normalized": "28",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

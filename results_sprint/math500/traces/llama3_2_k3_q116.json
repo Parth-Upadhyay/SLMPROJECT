@@ -1,0 +1,26 @@
+{
+  "sample_id": 116,
+  "dataset": "math500",
+  "question": "Solve for $x$: $2^{2x} = 256^\\frac{1}{2}$.",
+  "ground_truth": "2",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve for x, we need to isolate x.\nStep 1: Rewrite 256 as 4^4 and simplify the right side: $2^{2x} = (4^4)^\\frac{1}{2}$\nStep 2: $2^{2x} = 4^2$\nStep 3: Take the log base 2 of both sides: $2x = log_2(4^2)$\nStep 4: $2x = 2 * log_2(4)$\nStep 5: $2x = 2 * 2$\nStep 6: $2x = 4$\nStep 7: Divide both sides by 2: $x = 4/2$\nStep 8: $x = 2$\n\nThe answer is \\boxed{2}.",
+  "boxed_answers": [
+    "2",
+    "2"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 15.979736566543579,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

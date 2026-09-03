@@ -1,0 +1,29 @@
+{
+  "sample_id": 264,
+  "dataset": "math500",
+  "question": "In the figure below, quadrilateral $CDEG$ is a square with $CD = 3$, and quadrilateral $BEFH$ is a rectangle. If $BE = 5$, how many units is $BH$? Express your answer as a mixed number. [asy]\nunitsize(5mm);\ndefaultpen(linewidth(.7pt)+fontsize(8pt));\n\npair A=(0,0), B=(3,0), C=(6,0), D=(9,0), Ep=(9,3), G=(6,3);\npair F0=bisectorpoint(B,2*Ep-B), H0=bisectorpoint(Ep,2*B-Ep);\npair H=extension(B,H0,A,G);\npair F=extension(Ep,F0,A,G);\n\ndraw(H--B--Ep--F--A--D--Ep--G--C);\nlabel(\"$A$\",A,S);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,S);\nlabel(\"$E$\",Ep,E);\nlabel(\"$F$\",F,N);\nlabel(\"$G$\",G,NW);\nlabel(\"$H$\",H,NW);\n[/asy]",
+  "ground_truth": "1\\frac{4}{5}",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "We are given a figure with a square $CDEG$ and a rectangle $BEFH$. The square $CDEG$ has a side length of $3$, and the rectangle $BEFH$ has a side length of $5$. We want to find the length of $BH$.\n\nStep 1: Notice that $\\triangle BEG \\sim \\triangle BAH$, since they share an angle and both have a right angle. This means that their corresponding sides are proportional.\n\nStep 2: Set up a proportion using the similarity of the triangles: $\\frac{BE}{BA} = \\frac{BG}{BH}$.\nStep 3: Substitute the known values into the proportion: $\\frac{5}{x+3} = \\frac{3}{BH}$.\nStep 4: Cross-multiply to solve for $BH$: $5 \\times BH = 3 \\times (x + 3)$.\nStep 5: Expand and simplify the equation: $5BH = 3x + 9$.\nStep 6: Solve for $BH$: $BH = \\frac{3x + 9}{5}$.\n\nWe need to find $BH$. Since $CD = 3$ and $CDEG$ is a square, $DE = 3$. Also, $BF = 2 \\times BH$ since $BFH$ is a rectangle, and $FH = 2 \\times DE$ since $DEFG$ is a square. \n\n$3 = BF = 2 \\times BH \\Rightarrow BH = \\frac{3}{2}$. Also, $FH = 2 \\times DE = 2 \\times 3 = 6$. We can also see that $EF = 3$. Now we have two right triangles, $\\triangle FGH$ and $\\triangle HBG$.\n\nWe can use the Pythagorean theorem to solve for $HG$: $HG^2 = FH^2 + GH^2 = 6^2 + (\\frac{3}{2})^2 = 36 + \\frac{9}{4} = \\frac{153}{4}$.\n$HG = \\sqrt{\\frac{153}{4}} = \\frac{\\sqrt{153}}{2} = \\frac{\\sqrt{9 \\cdot 17}}{2} = \\frac{3\\sqrt{17}}{2}$.\n\nNow, we can use the Pythagorean theorem to solve for $FG$: $FG^2 = GH^2 + HF^2 = (\\frac{3\\sqrt{17}}{2})^2 + (\\frac{3}{2})^2 = \\frac{153}{4} + \\frac{9}{4} = \\frac{162}{4} = \\frac{81}{2}$.\n$FG = \\sqrt{\\frac{81}{2}} = \\frac{\\sqrt{81}}{\\sqrt{2}} = \\frac{9}{\\sqrt{2}} = \\frac{9\\sqrt{2}}{2}$.\n\nSince $FG = 9$, and $\\triangle EFG \\sim \\triangle EBA$, we can set up a proportion: $\\frac{FG}{BA} = \\frac{EF}{BE}$.\nStep 1: Substitute the known values into the proportion: $\\frac{\\frac{9\\sqrt{2}}{2}}{x+3} = \\frac{3}{5}$.\n\nStep 2: Cross-multiply to solve for $x$: $5\\frac{9\\sqrt{2}}{2} = 3(x+3)$.\n\nStep 3: Expand and simplify the equation: $\\frac{45\\sqrt{2}}{2} = 3x + 9$.\n\nStep 4: Solve for $x$: $3x = \\frac{45\\sqrt{2}}{2} - 9$.\n\nStep 5: Divide by $3$ to isolate $x$: $x = \\frac{45\\sqrt{2}}{6} - 3 = \\frac{15\\sqrt{2}}{2} - 3$.\n\nStep 6: Now that we have $x$, substitute $x$ into the equation $BH = \\frac{3x + 9}{5}$.\nStep 7: Substitute $x = \\frac{15\\sqrt{2}}{2} - 3$ into $BH = \\frac{3x + 9}{5}$.\n\nStep 8:  Solve for $BH$: $BH = \\frac{3(\\frac{15\\sqrt{2}}{2} - 3) + 9}{5}$.\n\nStep 9: Expand and simplify the equation: $BH = \\frac{45\\sqrt{2}}{10} - \\frac{9}{2} + \\frac{9}{5}$.\n\nStep 10: Convert the fractions to have a common denominator of $10$: $BH = \\frac{45\\sqrt{2}}{10} - \\frac{45}{10} + \\frac{18}{10}$.\n\nStep 11: Combine the fractions: $BH = \\frac{45\\sqrt{2} - 45 + 18}{10}$.\n\nStep 12: Simplify the numerator: $BH = \\frac{45\\sqrt{2} - 27}{10}$.\n\n$BH = \\frac{9\\sqrt{2} - 9}{2}$\n\nThe answer is $\\boxed{\\frac{9\\sqrt{2}-9}{2}}$.\nWait, let me double check this.---Step 1: Notice that $\\triangle BEG \\sim \\triangle BAH$, since they share an angle and both have a right angle. This means that their corresponding sides are proportional.\n\nStep 2: Set up a proportion using the similarity of the triangles: $\\frac{BE}{BA} = \\frac{BG}{BH}$.\nStep 3: Substitute the known values into the proportion: $\\frac{5}{x+3} = \\frac{3}{BH}$.\nStep 4: Cross-multiply to solve for $BH$: $5 \\times BH = 3 \\times (x + 3)$.\nStep 5: Expand and simplify the equation: $5BH = 3x + 9$.\nStep 6: Solve for $BH$: $BH = \\frac{3x + 9}{5}$.\n\nStep 7: We can also see that $EF = 3$. Now we have two right triangles, $\\triangle FGH$ and $\\triangle HBG$.\n\nWe can use the Pythagorean theorem to solve for $HG$: $HG^2 = FH^2 + GH^2 = 6^2 + (\\frac{3}{2})^2 = 36 + \\frac{9}{4} = \\frac{153}{4}$.\n$HG = \\sqrt{\\frac{153}{4}} = \\frac{\\sqrt{153}}{2} = \\frac{\\sqrt{9 \\cdot 17}}{2} = \\frac{3\\sqrt{17}}{2}$.\n\nNow, we can use the Pythagorean theorem to solve for $FG$: $FG^2 = GH^2 + HF^2 = (\\frac{3\\sqrt{17}}{2})^2 + (\\frac{3}{2})^2 = \\frac{153}{4} + \\frac{9}{4} = \\frac{162}{4} = \\frac{81}{2}$.\n$FG = \\sqrt{\\frac{81}{2}} = \\frac{\\sqrt{81}}{\\sqrt{2}} = \\frac{9}{\\sqrt{2}} = \\frac{9\\sqrt{2}}{2}$.\n\nSince $FG = 9$, and $\\triangle EFG \\sim \\triangle EBA$, we can set up a proportion: $\\frac{FG}{BA} = \\frac{EF}{BE}$.\nStep 1: Substitute the known values into the proportion",
+  "boxed_answers": [
+    "\\frac{9\\sqrt{2}-9}{2}",
+    "2",
+    "4",
+    "2\\frac{1}{8}",
+    "---"
+  ],
+  "agreement_rate": 0.2,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 136.9466347694397,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{9\\sqrt{2}-9}{2}",
+    "predicted_normalized": "\\frac{9\\sqrt{2}-9}{2}",
+    "gt_normalized": "1\\frac{4}{5}"
+  },
+  "error": null
+}

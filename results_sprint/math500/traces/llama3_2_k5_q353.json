@@ -1,0 +1,29 @@
+{
+  "sample_id": 353,
+  "dataset": "math500",
+  "question": "Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?",
+  "ground_truth": "480",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "This is a problem of arranging items with restrictions. We can solve this by considering the total number of arrangements and subtracting the number of arrangements where the math books are next to each other.\n\nStep 1: Find the total number of ways to arrange the 6 books without any restrictions. This is a permutation problem, as the order matters. So, there are 6! = 6 * 5 * 4 * 3 * 2 * 1 = 720 ways.\n\nStep 2: Now, let's count the number of ways to arrange the books where the math books are next to each other. We can treat the two math books as one single unit, leaving us with 5 \"books\" to arrange. This can be done in 5! = 5 * 4 * 3 * 2 * 1 = 120 ways. However, we can also arrange the two math books between themselves in 2! = 2 ways. Therefore, the total number of ways to arrange the books where the math books are next to each other is 120 * 2 = 240 ways.\n\nStep 3: To find the number of ways to arrange the books without the math books next to each other, subtract the number of restricted arrangements from the total number of arrangements: 720 - 240 = 480\n\nThe answer is \\boxed{480}\nWait, let me double check this.Question: Suppose that I have $6$ different books, $2$ of which are math books. In how many ways can I stack my $6$ books on a shelf if I do not want the math books to be next to each other?\n\nSolution: We can solve this by considering the total number of arrangements and subtracting the number of arrangements where the math books are next to each other.\n\nStep 1: Find the total number of ways to arrange the 6 books without any restrictions. This is a permutation problem, as the order matters. So, there are 6! = 6 * 5 * 4 * 3 * 2 * 1 = 720 ways.\n\nStep 2: Now, let's count the number of ways to arrange the books where the math books are next to each other. We can treat the two math books as one single unit, leaving us with 5 \"books\" to arrange. This can be done in 5! = 5 * 4 * 3 * 2 * 1 = 120 ways. However, we can also arrange the two math books between themselves in 2! = 2 ways. Therefore, the total number of ways to arrange the books where the math books are next to each other is 120 * 2 = 240 ways.\n\nStep 3: To find the number of ways to arrange the books without the math books next to each other, we will use complementary counting. Let's count the ways to arrange the books where the two math books *are* next to each other. There are 5 positions where the math books can be placed next to each other, and for each position, the math books can be arranged among themselves in 2 ways, while the other 4 books can be arranged in 4! ways.\n\nStep 4: First, let's count the number of ways to arrange the 4 books that are not math books. There are 4! = 4 * 3 * 2 * 1 = 24 ways.\n\nStep 5: Now, let's count the number of ways to arrange the books where the math books are next to each other. There are 5 positions where the math books can be placed next to each other, and for each position, the math books can be arranged among themselves in 2 ways. Therefore, the total number of ways to arrange the books where the math books are next to each other is 5 * 2 * 24 =",
+  "boxed_answers": [
+    "240",
+    "480",
+    "= 480",
+    "---",
+    "---"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 53.52202343940735,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "480",
+    "predicted_normalized": "480",
+    "gt_normalized": "480"
+  },
+  "error": null
+}

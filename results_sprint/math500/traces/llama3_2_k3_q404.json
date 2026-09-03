@@ -1,0 +1,27 @@
+{
+  "sample_id": 404,
+  "dataset": "math500",
+  "question": "Roslyn has ten boxes. Five of the boxes contain pencils, four of the boxes contain pens, and two of the boxes contain both pens and pencils. How many boxes contain neither pens nor pencils?",
+  "ground_truth": "3",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "Question: Roslyn has ten boxes. Five of the boxes contain pencils, four of the boxes contain pens, and two of the boxes contain both pens and pencils.\n\nSolution: To solve this problem, we will use the principle of inclusion-exclusion. This means that the total number of boxes that contain pens or pencils can be calculated by adding the number of boxes that contain pens to the number of boxes that contain pencils, then subtracting the number of boxes that contain both.\n\nStep 1: Add the number of boxes that contain pens to the number of boxes that contain pencils: 4 (boxes with pens) + 5 (boxes with pencils) = 9\nStep 2: Subtract the number of boxes that contain both pens and pencils from this total, since we counted those boxes twice: 9 - 2 = 7\n\nStep 3: Since there are a total of 10 boxes, the number of boxes that contain neither pens nor pencils can be found by subtracting the number of boxes that contain pens or pencils from the total: 10 - 7 = 3\n\nThe answer is \\boxed{3}.",
+  "boxed_answers": [
+    "3",
+    "4",
+    "3"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 26.305567741394043,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "3",
+    "predicted_normalized": "3",
+    "gt_normalized": "3"
+  },
+  "error": null
+}

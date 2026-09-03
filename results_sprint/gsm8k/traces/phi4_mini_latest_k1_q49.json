@@ -1,0 +1,24 @@
+{
+  "sample_id": 49,
+  "dataset": "gsm8k",
+  "question": "Richard lives in an apartment building with 15 floors. Each floor contains 8 units, and 3/4 of the building is occupied. What's the total number of unoccupied units In the building?",
+  "ground_truth": "30",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of units in the building.\n2. Determine the number of occupied units.\n3. Subtract the number of occupied units from the total number of units to find the number of unoccupied units.\n\nLet's go through these steps one by one.\n\n**Step 1: Calculate the total number of units in the building.**\n\nThe building has 15 floors, and each floor contains 8 units.\nTotal units = Number of floors \u00d7 Number of units per floor\nTotal units = 15 \u00d7 8 = 120 units\n\n**Step 2: Determine the number of occupied units.**\n\nWe know that 3/4 of the building is occupied.\nOccupied units = Total units \u00d7 (3/4)\nOccupied units = 120 \u00d7 (3/4) = 120 \u00d7 0.75 = 90 units\n\n**Step 3: Calculate the number of unoccupied units.**\n\nUnoccupied units = Total units - Occupied units\nUnoccupied units = 120 - 90 = 30 units\n\nThe total number of unoccupied units in the building is \\boxed{30}.",
+  "boxed_answers": [
+    "30"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 13.84778618812561,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "30",
+    "ground_truth_clean": "30"
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": 99,
+  "dataset": "gsm8k",
+  "question": "Mary is an avid gardener. Yesterday, she received 18 new potted plants from her favorite plant nursery. She already has 2 potted plants on each of the 40 window ledges of her large country home. Feeling generous, she has decided that she will give 1 potted plant from each ledge to friends and family tomorrow. How many potted plants will Mary remain with?",
+  "ground_truth": "58",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step:\n\n1. Mary already has 2 potted plants on each of the 40 window ledges.\n   - Total number of potted plants she currently has: \\( 2 \\times 40 = 80 \\)\n\n2. Mary received 18 new potted plants from the nursery.\n   - Total number of potted plants she now has: \\( 80 + 18 = 98 \\)\n\n3. Mary plans to give away 1 potted plant from each ledge.\n   - Total number of potted plants she will give away: \\( 1 \\times 40 = 40 \\)\n\n4. Subtract the number of potted plants she will give away from her current total.\n   - Number of potted plants she will remain with: \\( 98 - 40 = 58 \\)\n\nThe final answer is \\(\\boxed{58}\\).",
+  "boxed_answers": [
+    "58"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 11.471305847167969,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "58",
+    "ground_truth_clean": "58"
+  },
+  "error": null
+}

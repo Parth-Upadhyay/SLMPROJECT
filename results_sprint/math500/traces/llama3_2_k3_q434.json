@@ -1,0 +1,27 @@
+{
+  "sample_id": 434,
+  "dataset": "math500",
+  "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+  "ground_truth": "32",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "---\nWait, let me double check this.Question: In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?\n\nSolution: We know that the altitude to the hypotenuse of an isosceles right triangle is half the length of the hypotenuse. So, let's call the length of the hypotenuse c.\nStep 1: c/2 = 4\\sqrt{2}\nStep 2: Multiply both sides by 2: c = 8\\sqrt{2}\n\nNow we can find the area of the triangle. Since it is an isosceles right triangle, the two legs are congruent, so let's call the length of each leg x.\nStep 1: Since it is an isosceles right triangle, x^2 + x^2 = (8\\sqrt{2})^2\nStep 2: Simplifying: 2x^2 = 128\nStep 3: Divide both sides by 2: x^2 = 64\nStep 4: Take the square root of both sides: x = 8\n\nStep 1: Now that we have the lengths of the legs, we can find the area of the triangle: Area = (1/2) * base * height\nStep 2: Substitute in values: Area = (1/2) * 8 * 8\nStep 3: Simplify: Area = 32\n\nThe answer is \\boxed{32}",
+  "boxed_answers": [
+    "---",
+    "8",
+    "16"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 35.652772665023804,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "32",
+    "predicted_normalized": "32",
+    "gt_normalized": "32"
+  },
+  "error": null
+}

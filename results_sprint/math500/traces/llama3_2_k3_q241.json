@@ -1,0 +1,27 @@
+{
+  "sample_id": 241,
+  "dataset": "math500",
+  "question": "The smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ can be expressed as $a$.  Find $a^2$.",
+  "ground_truth": "17",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To find the smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$, we can use calculus. \n\nThe distance from the origin to any point $(x,y)$ on the graph is given by $d = \\sqrt{x^2+y^2}$. We can express $y$ in terms of $x$ using the given equation:\n\n$y = \\frac{1}{2}x^2-9$\n\nWe can write the distance as a function of $x$:\n\n$d(x) = \\sqrt{x^2 + (\\frac{1}{2}x^2-9)^2}$\n\nTaking the derivative of $d(x)$ with respect to $x$, we get:\n\n$d'(x) = \\frac{1}{2\\sqrt{x^2 + (\\frac{1}{2}x^2-9)^2}}(2x + x(\\frac{1}{2}x^2-9))$\n\nSetting the derivative equal to zero, we get:\n\n$\\frac{1}{2\\sqrt{x^2 + (\\frac{1}{2}x^2-9)^2}}(2x + x(\\frac{1}{2}x^2-9)) = 0$\n\nMultiplying both sides by $2\\sqrt{x^2 + (\\frac{1}{2}x^2-9)^2}$, we get:\n\n$2x + x(\\frac{1}{2}x^2-9) = 0$\n\nExpanding the equation, we get:\n\n$2x + \\frac{1}{2}x^3 - 9x = 0$\n\nSimplifying the equation, we get:\n\n$\\frac{1}{2}x^3 - 7x = 0$\n\nFactoring out an $x$, we get:\n\n$x(\\frac{1}{2}x^2 - 7) = 0$\n\nThis gives us two possible values for $x$: $x = 0$ and $\\frac{1}{2}x^2 - 7 = 0$.\n\nSolving for $x$ in the second equation, we get:\n\n$\\frac{1}{2}x^2 - 7 = 0$\n\n$\\frac{1}{2}x^2 = 7$\n\n$x^2 = 14$\n\n$x = \\pm \\sqrt{14}$\n\nSince we are looking for the smallest distance, we take the positive value of $x$, which is $x = \\sqrt{14}$.\n\nNow that we have the value of $x$, we can find the corresponding value of $y$ by plugging it into the original equation:\n\n$y = \\frac{1}{2}(\\sqrt{14})^2-9$\n\n$y = \\frac{1}{2}(14)-9$\n\n$y = 7-9$\n\n$y = -2$\n\nNow that we have the values of $x$ and $y$, we can find the distance using the distance formula:\n\n$d = \\sqrt{x^2+y^2}$\n\n$d = \\sqrt{(\\sqrt{14})^2+(-2)^2}$\n\n$d = \\sqrt{14+4}$\n\n$d = \\sqrt{18}$\n\n$d = \\sqrt{9 \\cdot 2}$\n\n$d = 3\\sqrt{2}$\n\nSo, the smallest distance between the origin and a point on the graph of $y=\\frac{1}{2}x^2-9$ is $d = 3\\sqrt{2}$.\n\nThe problem asks for $a^2$, where $a$ is the smallest distance. So, we need to find $a^2$:\n\n$a^2 = (3\\sqrt{2})^2$\n\n$a^2 = 3^2 \\cdot (\\sqrt{2})^2$\n\n$a^2 = 9 \\cdot 2$\n\n$a^2 = 18$\n\nThe answer is \\boxed{18}.",
+  "boxed_answers": [
+    "18",
+    "32",
+    "18"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 67.28042316436768,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "18",
+    "predicted_normalized": "18",
+    "gt_normalized": "17"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 304,
+  "dataset": "gsm8k",
+  "question": "Watson works a 10-hour shift each day, five days a week. He earns $10 per hour and gets a $300 bonus each week if the company performs well. How much money did Watson make in April if the company performed very well for the whole month?",
+  "ground_truth": "3200",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, we first need to determine Watson's total earnings from his hourly wage and then add his bonus.\n\nStep 1: Calculate Watson's weekly earnings from his hourly wage.\n- Watson works 10 hours per day.\n- He works 5 days a week.\n- He earns $10 per hour.\n\nWeekly earnings = 10 hours/day * 5 days/week * $10/hour\n               = 50 hours/week * $10/hour\n               = $500/week\n\nStep 2: Calculate Watson's total earnings for the month (April) assuming there are 4 weeks in April.\n- Watson's weekly earnings are $500.\n- He gets a $300 bonus each week if the company performs well.\n\nTotal weekly earnings = $500 + $300 (bonus)\n                      = $800\n\nTotal monthly earnings (April) = $800/week * 4 weeks\n                               = $3200\n\nThe answer is \\boxed{3200}. Watson made $3200 in April.",
+  "boxed_answers": [
+    "3200",
+    "3200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 25.274088621139526,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "3200",
+    "ground_truth_clean": "3200"
+  },
+  "error": null
+}

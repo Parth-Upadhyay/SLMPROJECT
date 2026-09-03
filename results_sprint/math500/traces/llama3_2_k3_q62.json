@@ -1,0 +1,27 @@
+{
+  "sample_id": 62,
+  "dataset": "math500",
+  "question": "Find the smallest positive real number $C$ for which\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| \\le C \\|\\bold{v}\\|\\]for all two-dimensional vectors $\\bold{v}.$\n\nNote that for a two-dimensional vector $\\mathbf{a},$ $\\|\\mathbf{a}\\|$ is the magnitude of $\\mathbf{a}.$",
+  "ground_truth": "4",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "To solve the problem, we need to find the smallest positive real number $C$ for which the given inequality holds for all two-dimensional vectors $\\bold{v}.$\n\nLet $\\bold{v} = (x, y).$ Then, we have:\n\n\\[\\left\\| \\begin{pmatrix} 2 & 3 \\\\ 0 & -2 \\end{pmatrix} \\bold{v} \\right\\| = \\left\\| \\begin{pmatrix} 2x + 3y \\\\ -2y \\end{pmatrix} \\right\\| = \\sqrt{(2x + 3y)^2 + (-2y)^2} = \\sqrt{4x^2 + 12xy + 9y^2 + 4y^2} = \\sqrt{4x^2 + 12xy + 13y^2}\\]\n\nand\n\n\\[\\|\\bold{v}\\| = \\sqrt{x^2 + y^2}.\\]\n\nThe inequality becomes:\n\n\\[\\sqrt{4x^2 + 12xy + 13y^2} \\le C \\sqrt{x^2 + y^2}.\\]\n\nSquaring both sides and simplifying, we get:\n\n\\[4x^2 + 12xy + 13y^2 \\le C^2 (x^2 + y^2).\\]\n\nTo find the smallest possible value of $C,$ we need to find the maximum possible value of the left-hand side.\n\nThis is equivalent to finding the maximum value of the quadratic function $f(x, y) = 4x^2 + 12xy + 13y^2$ over the unit circle $x^2 + y^2 = 1.$\n\nUsing the method of Lagrange multipliers or other optimization techniques, it can be shown that the maximum value of $f(x, y)$ over the unit circle is 13.\n\nTherefore, we have:\n\n\\[4x^2 + 12xy + 13y^2 \\le 13(x^2 + y^2).\\]\n\nComparing the coefficients of $x^2$ and $y^2$ on both sides, we see that $C^2 = 13.$\n\nTaking the square root of both sides, we get:\n\n\\[C = \\sqrt{13}.\\]\n\nThe answer is \\boxed{\\sqrt{13}}",
+  "boxed_answers": [
+    "\\sqrt{13}",
+    "\\[\\left(v_1^2 + v_",
+    "\\sqrt{13}"
+  ],
+  "agreement_rate": 0.6666666666666666,
+  "samples_used": 3,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 103.5793342590332,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\sqrt{13}",
+    "predicted_normalized": "\\sqrt{13}",
+    "gt_normalized": "4"
+  },
+  "error": null
+}

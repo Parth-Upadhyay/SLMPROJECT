@@ -1,0 +1,27 @@
+{
+  "sample_id": 24,
+  "dataset": "math500",
+  "question": "A worker receives an annual wage of $\\$20{,}000$, which he always deposits into a savings account at the end of the year. By the end of the third year (when he makes the third deposit), he wants to have at least $\\$66,200$ in the account to finance the purchase of a house. What is the minimal compound interest rate that the savings account must provide? Express your answer as a percentage, but do not include the percent sign.",
+  "ground_truth": "10",
+  "solver": "llama3.2",
+  "k_max": 3,
+  "predicted_answer": "The question asks us to find the minimal compound interest rate that a savings account must provide, given that an annual wage of $\\$20{,}000$ is always deposited into the account at the end of the year. The worker wants to have at least $\\$66{,}200$ in the account by the end of the third year.\n\nTo solve this, we need to set up an equation that models the growth of the account balance over time. Let's assume the interest rate is $r$ percent per year, or in decimal form, $r/100$.\n\nLet $P$ be the amount of money in the account at the end of the year. The interest earned in the first year is $P\\left(\\frac{r}{100}\\right)$. At the end of the first year, the total amount in the account is $P\\left(1 + \\frac{r}{100}\\right)$.\n\nAt the end of the second year, the amount in the account is $P\\left(1 + \\frac{r}{100}\\right)\\left(1 + \\frac{r}{100}\\right) = P\\left(1 + \\frac{r}{50}\\right)$.\n\nAt the end of the third year, the amount in the account is $P\\left(1 + \\frac{r}{50}\\right)\\left(1 + \\frac{r}{100}\\right)$.\n\nSince the worker deposits $\\$20{,}000$ at the end of each year, the amount in the account will be $20{,}000$ more than the expression found in the previous step.\n\nTherefore, we can set up the following equation to model the situation:\n\n$$20{,}000\\left(1 + \\frac{r}{50}\\right)\\left(1 + \\frac{r}{100}\\right) = 66{,}200$$\n\nStep 1: Divide both sides by 20,000\n$$\\left(1 + \\frac{r}{50}\\right)\\left(1 + \\frac{r}{100}\\right) = \\frac{66{,}200}{20{,}000}$$\n\nStep 2: Simplify the fraction\n$$\\left(1 + \\frac{r}{50}\\right)\\left(1 + \\frac{r}{100}\\right) = \\frac{33}{10}$$\n\nStep 3: Expand the product on the left side\n$$1 + \\frac{r}{50} + \\frac{r}{100} + \\frac{r^2}{5000} = \\frac{33}{10}$$\n\nStep 4: Convert the fractions to equivalent decimals\n$$1 + 0.02 + 0.01 + \\frac{r^2}{5000} = \\frac{33}{10}$$\n\nStep 5: Convert the fractions to equivalent decimals\n$$1 + 0.02 + 0.01 + \\frac{r^2}{5000} = 3.3$$\n\nStep 6: Subtract 1.03 from both sides\n$$\\frac{r^2}{5000} = 3.3 - 1.03$$\n\nStep 7: Subtract 2.3 from both sides\n$$\\frac{r^2}{5000} = 1.3$$\n\nStep 8: Multiply both sides by 5000\n$$r^2 = 6500$$\n\nStep 9: Take the square root of both sides\n$$r = \\sqrt{6500}$$\n\nStep 10: Evaluate the square root\n$$r = 80.60$$\n\nThe interest rate is approximately $80.60\\%$.\n\nThe answer is \\boxed{80.60}\nWait, let me double check this.To double-check, let's re-evaluate the steps.\n\nStep 6: Subtract 1.03 from both sides\n$$\\frac{r^2}{5000} = 3.3 - 1.03 = 2.27$$\n\nStep 7: Multiply both sides by 5000\n$$r^2 = 5000 * 2.27 = 11350$$\n\nStep 8: Take the square root of both sides\n$$r = \\sqrt{11350}$$\n\nStep 9: Evaluate the square root\n$$r = 106.06$$\n\nThe interest rate is approximately $106.06\\%$.\n\nThe answer is \\boxed{106.06}",
+  "boxed_answers": [
+    "80.60",
+    "---",
+    "3.1"
+  ],
+  "agreement_rate": 0.3333333333333333,
+  "samples_used": 3,
+  "confidence_tier": "LOW",
+  "latency_seconds": 61.15642285346985,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "106.06",
+    "predicted_normalized": "106.06",
+    "gt_normalized": "10"
+  },
+  "error": null
+}

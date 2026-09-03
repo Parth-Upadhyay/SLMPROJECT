@@ -1,0 +1,29 @@
+{
+  "sample_id": 177,
+  "dataset": "math500",
+  "question": "In the diagram, four circles of radius 1 with centres $P$, $Q$, $R$, and $S$ are tangent to one another and to the sides of $\\triangle ABC$, as shown. [asy]\nsize(200);\npair A, B, C, P, Q, R, S;\nR=(0,0);\nQ=(-2,0);\nS=(2,0);\nP=(1,1.732);\nB=(-5.73,-1);\nC=(3.732,-1);\nA=(1.366,3.098);\ndraw(A--B--C--A);\ndraw(circle(P, 1));\ndraw(circle(Q, 1));\ndraw(circle(R, 1));\ndraw(circle(S, 1));\nlabel(\"A\", A, N);\nlabel(\"B\", B, SW);\nlabel(\"C\", C, SE);\ndot(P);\ndot(Q);\ndot(R);\ndot(S);\nlabel(\"P\", P, N);\nlabel(\"Q\", Q, SW);\nlabel(\"R\", R, SW);\nlabel(\"S\", S, SE);\n[/asy]\n\n\nWhat is the degree measure of the smallest angle in triangle $PQS$?",
+  "ground_truth": "30^\\circ",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nStep 1: Identify the radii of the circles\nEach circle has a radius of 1 unit.\n\nStep 2: Recognize the properties of the triangle\nSince the circles are tangent to each other and the sides of triangle $PQS$, we can deduce that triangle $PQS$ is an equilateral triangle (all sides are equal).\n\nStep 3: Use the properties of an equilateral triangle\nIn an equilateral triangle, all angles are equal. The sum of the angles in any triangle is 180 degrees, so each angle in triangle $PQS$ is 180/3 = 60 degrees.\n\nThe degree measure of the smallest angle in triangle $PQS$ is \\boxed{60}.\n\nThe answer is: 60",
+  "boxed_answers": [
+    "45",
+    "60",
+    "60",
+    "60",
+    "The answer is: 60"
+  ],
+  "agreement_rate": 0.8,
+  "samples_used": 5,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 82.10377955436707,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "60",
+    "predicted_normalized": "60",
+    "gt_normalized": "30"
+  },
+  "error": null
+}

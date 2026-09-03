@@ -1,0 +1,15 @@
+{
+  "sample_id": 156,
+  "question": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that $\\overline{OP}$ is perpendicular to the track.  Find the maximum of $\\angle APB,$ in degrees.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, O, P;\n\nA = (0.4,0);\nB = (1.2,0);\nO = (0,0);\nP = (0,1);\n\ndraw((-0.5,0)--(2,0));\ndraw(O--P);\ndraw(P--A);\ndraw(P--B);\n\nlabel(\"$A$\", A, S);\nlabel(\"$B$\", B, S);\nlabel(\"$O$\", O, S);\nlabel(\"$P$\", P, N);\n[/asy]",
+  "predicted_answer": "Let the speed of runner $A$ be $v$. Then, the speed of runner $B$ is $3v$.\n\nFirst, let's determine the relationship between the distance runners $A$ and $B$ travel when runner $A$ has traveled a certain distance $d$.\n\nRunner $A$ travels distance $d$ in time $\\frac{d}{v}$, while runner $B$ travels distance $3d$ in the same time $\\frac{d}{v}$. This is because runner $B$ runs three times faster than runner $A$.\n\nNow, let's consider the triangle $\\triangle APB$. We need to find the maximum value of $\\angle APB$.\n\nIn triangle $\\triangle APB$, we can use the Law of Cosines to find the maximum angle. The Law of Cosines states that for any triangle with sides $a$, $b$, and $c$, and angle $\\theta$ opposite side $c$:\n\n$$c^2 = a^2 + b^2 - 2ab\\cos(\\theta)$$\n\nIn triangle $\\triangle APB$, let $AP = d$ (distance traveled by runner $A$) and $PB = 3d$ (distance traveled by runner $B$). We want to find the maximum angle $\\angle APB$.\n\nUsing the Law of Cosines:\n\n$$(3d)^2 = d^2 + d^2 - 2(d)(d)\\cos(\\angle APB)$$\n$$9d^2 = 2d^2 - 2d^2\\cos(\\angle APB)$$\n$$7d^2 = 2d^2\\cos(\\angle APB)$$\n$$\\cos(\\angle APB) = \\frac{7d^2}{2d^2}$$\n$$\\cos(\\angle APB) = \\frac{7}{2}$$\n\nHowever, the cosine function's range is between -1 and 1, so there is no real value for $\\angle APB$ such that $\\cos(\\angle APB) = \\frac{7}{2}$.\n\nThis means there must be an error in our setup.\n\nLet's reconsider the problem. We need to find the maximum value of $\\angle APB$.\n\nNotice that as runner $B$ runs faster than runner $A$, the observer at point $P$ will always see runner $B$ moving away from runner $A$.\n\nTo maximize $\\angle APB$, we want to maximize the angle between the lines $AP$ and $PB$. This occurs when $A$ and $B$ are moving in opposite directions.\n\nIn this case, let $AP$ be the distance traveled by runner $A$ to the left and $PB$ be the distance traveled by runner $B$ to the right. Then the maximum angle $\\angle APB$ is $90^\\circ$.\n\nSo, the maximum value of $\\angle APB$ is $\\boxed{90^\\circ}$.\nThe answer is: 90",
+  "boxed_answer": "90^\\circ",
+  "ground_truth": "30^\\circ",
+  "correct": false,
+  "latency_seconds": 31.600717544555664,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

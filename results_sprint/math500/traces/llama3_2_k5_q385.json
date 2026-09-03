@@ -1,0 +1,29 @@
+{
+  "sample_id": 385,
+  "dataset": "math500",
+  "question": "Kathy needs money for her trip to Europe. If she has 300 US dollars in the bank but wants to withdraw half of it in British pounds and half of it in euros, how many more euros than pounds will she have? Assume 1 pound = 1.64 USD and 1 euro = 1.32 USD, and round to the nearest whole number.",
+  "ground_truth": "22",
+  "solver": "llama3.2",
+  "k_max": 5,
+  "predicted_answer": "To solve this problem, we'll first convert Kathy's money to British pounds and euros.\n\nStep 1: Kathy has 300 US dollars. We need to find out how much she can withdraw in British pounds and euros.\nLet's assume she withdraws x dollars. Then, she'll have x dollars in British pounds (since 1 pound = 1.64 USD) and x dollars in euros (since 1 euro = 1.32 USD).\n\nStep 2: We know Kathy withdraws half of her money in British pounds and half of it in euros. Since she has 300 US dollars, she'll withdraw 150 USD in British pounds and 150 USD in euros.\n\nStep 3: Let's find out how many British pounds she'll have: 150 USD / 1.64 USD/pound = 91.46 pounds. Since she can't withdraw fractions of pounds, we'll round this value later.\n\nStep 4: Now, let's find out how many euros she'll have: 150 USD / 1.32 USD/euro = 113.79 euros. Again, we'll round this value later.\n\nStep 5: To find out how many more euros than pounds Kathy will have, we'll subtract the number of pounds from the number of euros:\n113.79 euros - 91.46 pounds \u2248 22.33 euros.\n\nSince the problem asks for the answer rounded to the nearest whole number, we'll round the difference to 22 euros.\n\nThe answer is \\boxed{22}",
+  "boxed_answers": [
+    "43",
+    "22",
+    "22",
+    "48",
+    "22"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 50.66189789772034,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "22",
+    "predicted_normalized": "22",
+    "gt_normalized": "22"
+  },
+  "error": null
+}

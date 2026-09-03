@@ -1,0 +1,25 @@
+{
+  "sample_id": 448,
+  "dataset": "math500",
+  "question": "Compute $17^{-1}\\pmod{83}$. Express your answer as a residue from $0$ to $82$, inclusive.\n\n(You may find it helpful to consider the fact that $17\\cdot 5=85$.)",
+  "ground_truth": "44",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "To solve this problem, we need to find the modular multiplicative inverse of 17 modulo 83.\n\nStep 1: We are given that $17\\cdot 5=85$. We can rewrite this as $17\\cdot 5 \\equiv 2 \\pmod{83}$.\n\nStep 2: Since $17\\cdot 5 \\equiv 2 \\pmod{83}$, we know that $5$ is the modular multiplicative inverse of $17$ modulo $83$.\n\nStep 3: Therefore, $17^{-1} \\equiv 5 \\pmod{83}$.\n\nThe answer is \\boxed{5}.",
+  "boxed_answers": [
+    "5"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 5.893209934234619,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "5",
+    "predicted_normalized": "5",
+    "gt_normalized": "44"
+  },
+  "error": null
+}

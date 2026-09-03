@@ -1,0 +1,25 @@
+{
+  "sample_id": 425,
+  "dataset": "math500",
+  "question": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively.   Let $F$ be the midpoint of $\\overline{GH}.$  Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+  "ground_truth": "3R^2",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "Step 1: Recall the definition of the centroid and orthocenter of a triangle. The centroid is the point of intersection of the three medians of a triangle, and the orthocenter is the point of intersection of the three altitudes of a triangle.\n\nStep 2: Recall the property that the centroid divides each median into segments with a 2:1 ratio, with the longer segment being closer to the vertex.\n\nStep 3: Recall the property that the orthocenter lies on the same line as the centroid and the circumcenter of the triangle.\n\nStep 4: Recall the property that the circumradius of a triangle is the distance from the circumcenter to any vertex of the triangle.\n\nStep 5: Let $G$ be the centroid of triangle $ABC$, $H$ be the orthocenter of triangle $ABC$, and $F$ be the midpoint of $\\overline{GH}$. We can express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC$.\n\nStep 6: Using the property that the centroid divides each median into segments with a 2:1 ratio, we can express $AG = \\frac{2}{3}a$, $BG = \\frac{2}{3}b$, and $CG = \\frac{2}{3}c$.\n\nStep 7: Using the property that the orthocenter lies on the same line as the centroid and the circumcenter of the triangle, we can express $GH = 2R$.\n\nStep 8: Since $F$ is the midpoint of $\\overline{GH}$, we can express $GF = \\frac{1}{2}GH = R$.\n\nStep 9: Using the Pythagorean theorem, we can express $AF^2 = AG^2 + GF^2 = (\\frac{2}{3}a)^2 + R^2 = \\frac{4}{9}a^2 + R^2$.\n\nStep 10: Similarly, we can express $BF^2 = BG^2 + GF^2 = (\\frac{2}{3}b)^2 + R^2 = \\frac{4}{9}b^2 + R^2$.\n\nStep 11: Similarly, we can express $CF^2 = CG^2 + GF^2 = (\\frac{2}{3}c)^2 + R^2 = \\frac{4}{9}c^2 + R^2$.\n\nStep 12: Now, we can express $AF^2 + BF^2 + CF^2 = (\\frac{4}{9}a^2 + R^2) + (\\frac{4}{9}b^2 + R^2) + (\\frac{4}{9}c^2 + R^2)$.\n\nStep 13: Simplifying the expression, we get $AF^2 + BF^2 + CF^2 = \\frac{4}{9}(a^2 + b^2 + c^2) + 3R^2$.\n\nStep 14: Recall that $a$, $b$, and $c$ are the side lengths of triangle $ABC$, and $R$ is the circumradius of triangle $ABC$.\n\nStep 15: Using the property that the circumradius of a triangle is the distance from the circumcenter to any vertex of the triangle, we can express $R = \\frac{abc}{4\\Delta}$, where $\\Delta$ is the area of triangle $ABC$.\n\nStep 16: Since $a$, $b$, and $c$ are the side lengths of triangle $ABC$, we can express $\\Delta = \\sqrt{s(s-a)(s-b)(s-c)}$, where $s = \\frac{a+b+c}{2}$ is the semi-perimeter of triangle $ABC$.\n\nStep 17: Substituting the expression for $R$ into the expression for $AF^2 + BF^2 + CF^2$, we get $AF^2 + BF^2 + CF^2 = \\frac{4}{9}(a^2 + b^2 + c^2) + 3(\\frac{abc}{4\\Delta})^2$.\n\nStep 18: Simplifying the expression, we get $AF^2 + BF^2 + CF^2 = \\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16\\Delta^2}$.\n\nStep 19: Simplifying the expression further, we get $AF^2 + BF^2 + CF^2 = \\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}$.\n\nStep 20: Simplifying the expression even further, we get $AF^2 + BF^2 + CF^2 = \\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}$.\n\nThe final answer is: $\\boxed{\\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}}$",
+  "boxed_answers": [
+    "\\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 35.65638875961304,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}",
+    "predicted_normalized": "\\frac{4}{9}(a^2 + b^2 + c^2) + \\frac{3abc^2}{16(s-a)(s-b)(s-c)}",
+    "gt_normalized": "3R^2"
+  },
+  "error": null
+}

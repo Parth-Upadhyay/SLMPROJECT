@@ -1,0 +1,29 @@
+{
+  "sample_id": 174,
+  "dataset": "math500",
+  "question": "How many $y$-intercepts does the graph of the parabola $x = y^2 - 4y - 1$ have?",
+  "ground_truth": "2",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nSolution: The $y$-intercept of a graph is the point where the graph crosses the y-axis. This occurs when the value of $x$ is 0.\n\nSo, we need to solve the equation $0 = y^2 - 4y - 1$ for $y$.\n\nWe can rewrite this as a quadratic equation in the standard form: $y^2 - 4y + 1 = 0$.\n\nWe can use the quadratic formula to solve for $y$: $y = [4 \u00b1 sqrt((4)^2 - 4*1*(-1))] / 2*1$.\n\nStep 1: Calculate the discriminant: $(4)^2 - 4*1*(-1) = 16 + 4 = 20$.\n\nStep 2: Substitute the discriminant into the quadratic formula: $y = [4 \u00b1 sqrt(20)] / 2$.\n\nStep 3: Simplify the expression: $y = 2 \u00b1 sqrt(5)$.\n\nSo, the solutions to the equation are $2 + sqrt(5)$ and $2 - sqrt(5)$, both of which are real numbers.\n\nSince these are real solutions, there are two points on the y-axis where the parabola intersects.\n\nThe answer is \\boxed{2}.\n\nNote: The answer provided in the initial question seems to be incorrect as there are two real solutions to the equation, indicating two $y$-intercepts.\n\n\n",
+  "boxed_answers": [
+    "2",
+    "1",
+    "[2 + \\sqrt{5}, 2 - \\sqrt{5}]",
+    "To find the number of $y$-intercepts of a parabola, we need to understand where the graph crosses the y-axis. A $y$-intercept occurs where $x=0$.",
+    "2"
+  ],
+  "agreement_rate": 0.6,
+  "samples_used": 5,
+  "confidence_tier": "MEDIUM",
+  "latency_seconds": 110.75880265235901,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "math_verify_normalized",
+    "predicted_extracted": "2",
+    "predicted_normalized": "2",
+    "gt_normalized": "2"
+  },
+  "error": null
+}

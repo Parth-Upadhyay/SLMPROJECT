@@ -1,0 +1,15 @@
+{
+  "sample_id": 284,
+  "question": "Find all solutions to\n\\[\\sin \\left( \\tan^{-1} (x) + \\cot^{-1} \\left( \\frac{1}{x} \\right) \\right) = \\frac{1}{3}.\\]Enter all the solutions, separated by commas.",
+  "predicted_answer": "To solve the given equation\n\\[\\sin \\left( \\tan^{-1} (x) + \\cot^{-1} \\left( \\frac{1}{x} \\right) \\right) = \\frac{1}{3},\\]\nwe'll start by analyzing the terms inside the sine function.\n\nFirst, consider the inverse tangent and cotangent functions. We have:\n\\[\\tan^{-1} (x)\\] and \\[\\cot^{-1} \\left( \\frac{1}{x} \\right).\\]\n\nRecall that:\n\\[\\cot^{-1} \\left( \\frac{1}{x} \\right) = \\tan^{-1} (x).\\]\n\nUsing this property, we can rewrite the original equation as:\n\\[\\sin \\left( \\tan^{-1} (x) + \\tan^{-1} (x) \\right) = \\frac{1}{3}.\\]\n\nSimplify the angle inside the sine function:\n\\[\\sin \\left( 2 \\tan^{-1} (x) \\right) = \\frac{1}{3}.\\]\n\nTo solve this, we need to use the double-angle formula for sine. The double-angle formula states:\n\\[\\sin(2\\theta) = 2 \\sin(\\theta) \\cos(\\theta).\\]\n\nLet \\(\\theta = \\tan^{-1} (x)\\). Then:\n\\[\\sin(2\\theta) = 2 \\sin(\\theta) \\cos(\\theta).\\]\n\nWe know:\n\\[\\sin(\\theta) = x,\\]\nand\n\\[\\cos(\\theta) = \\frac{1}{\\sqrt{1 + x^2}}.\\]\n\nThus,\n\\[2 \\sin(\\theta) \\cos(\\theta) = 2 \\left( \\frac{x}{\\sqrt{1 + x^2}} \\right) \\left( \\frac{1}{\\sqrt{1 + x^2}} \\right) = \\frac{2x}{1 + x^2}.\\]\n\nTherefore:\n\\[\\sin \\left( 2 \\tan^{-1} (x) \\right) = \\frac{2x}{1 + x^2}.\\]\n\nEquating this to \\(\\frac{1}{3}\\), we get:\n\\[\\frac{2x}{1 + x^2} = \\frac{1}{3}.\\]\n\nTo solve for \\(x\\), cross-multiply to get:\n\\[6x = 1 + x^2.\\]\n\nRearrange to form a quadratic equation:\n\\[x^2 - 6x + 1 = 0.\\]\n\nSolve this quadratic equation using the quadratic formula:\n\\[x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a},\\]\nwhere \\(a = 1\\), \\(b = -6\\), and \\(c = 1\\).\n\nSubstitute these values into the formula:\n\\[x = \\frac{6 \\pm \\sqrt{36 - 4}}{2} = \\frac{6 \\pm \\sqrt{32}}{2} = \\frac{6 \\pm 4\\sqrt{2}}{2} = 3 \\pm 2\\sqrt{2}.\\]\n\nTherefore, the solutions to the equation are:\n\\[x = 3 + 2\\sqrt{2}, \\quad x = 3 - 2\\sqrt{2}.\\]\n\nFinally, we box the answers:\n\\[\\boxed{3 + 2\\sqrt{2}}, \\boxed{3 - 2\\sqrt{2}}.\\]",
+  "boxed_answer": "3 - 2\\sqrt{2}",
+  "ground_truth": "3 \\pm 2 \\sqrt{2}",
+  "correct": false,
+  "latency_seconds": 36.46241545677185,
+  "k": 1,
+  "dataset": "math500",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "agreement_rate": 1.0,
+  "confidence_tier": "BASELINE"
+}

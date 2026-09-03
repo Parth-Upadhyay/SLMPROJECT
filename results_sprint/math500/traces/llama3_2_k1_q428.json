@@ -1,0 +1,25 @@
+{
+  "sample_id": 428,
+  "dataset": "math500",
+  "question": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers such that $a + b + c + d = 1.$  Find the minimum value of\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}.\\]",
+  "ground_truth": "64",
+  "solver": "llama3.2",
+  "k_max": 1,
+  "predicted_answer": "We can use the Cauchy-Schwarz inequality to solve this problem. The Cauchy-Schwarz inequality states that for all vectors u and v in an inner product space, we have\n\n\\[\\left| \\langle u, v \\rangle \\right|^2 \\leq \\langle u, u \\rangle \\langle v, v \\rangle.\\]\n\nIn this case, we can let u = (1, 1, 2, 4) and v = (1/a, 1/b, 1/c, 1/d).\n\nStep 1: Apply the Cauchy-Schwarz inequality:\n\n\\[\\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} \\right) (1 + 1 + 4 + 16) \\geq (1 + 1 + 2 + 4)^2.\\]\n\nStep 2: Simplify the inequality:\n\n\\[\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d} \\geq \\frac{(8)^2}{22} = \\frac{64}{22} = \\frac{32}{11}.\\]\n\nThe final answer is \\boxed{\\frac{32}{11}}.",
+  "boxed_answers": [
+    "\\frac{32}{11}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 10.214598655700684,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "\\frac{32}{11}",
+    "predicted_normalized": "\\frac{32}{11}",
+    "gt_normalized": "64"
+  },
+  "error": null
+}

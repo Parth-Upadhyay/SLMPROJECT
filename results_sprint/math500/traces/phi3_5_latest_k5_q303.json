@@ -1,0 +1,29 @@
+{
+  "sample_id": 303,
+  "dataset": "math500",
+  "question": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\triangle ACD]$.",
+  "ground_truth": "28",
+  "solver": "phi3.5:latest",
+  "k_max": 5,
+  "predicted_answer": "\nTo solve this problem, we need to understand the properties of the trapezoid and the given information. \n\n1. We have a trapezoid $ABCD$ with $AD||BC$.\n2. $\\overline{AC}$ is perpendicular to $\\overline{CD}$.\n3. $\\overline{AC}$ bisects angle $\\angle BAD$.\n4. The area of the trapezoid $ABCD$ is 42.\n\nFrom the given information, we can conclude that $\\triangle ACD$ and $\\triangle BAD$ are right triangles, since $\\overline{AC}$ is perpendicular to $\\overline{CD}$ and bisects $\\angle BAD$. \n\nLet's denote the height of $\\triangle ACD$ as $h$ and the bases of $\\triangle ACD$ and $\\triangle BAD$ as $h_1$ and $h_2$ respectively. Since $\\overline{AC}$ bisects $\\angle BAD$, we have $h_1 = h_2$.\n\nWe know that the area of a trapezoid is given by:\n$Area = \\frac{1}{2}(b_1 + b_2) \\cdot h$\n\nHere, $b_1 = AD$, $b_2 = BC$, and $h = AC$.\n\nSince $\\triangle ACD$ and $\\triangle BAD$ are right triangles with the same height ($h$), we can write:\n$Area = \\frac{1}{2}(h_1 + h_2) \\cdot h = Area_{ACD} + Area_{BAD}$\n\nGiven that $Area_{ABCD} = 42$, we have:\n$Area_{ACD} + Area_{BAD} = 42$\n\nNow, let's denote the area of $\\triangle ACD$ as $Area_{ACD}$ and the area of $\\triangle BAD$ as $Area_{BAD}$.\n\nWe can write the following equations:\n\n$Area_{ACD} = \\frac{1}{2} \\cdot h \\cdot h_1$\n$Area_{BAD} = \\frac{1}{2} \\cdot h \\cdot h_2$\n\nSince $h_1 = h_2$, we have:\n$Area_{ACD} = Area_{BAD}$\n\nSo, we can write:\n$2 \\cdot Area_{ACD} = 42$\n\nNow, let's solve for $Area_{ACD}$:\n$Area_{ACD} = \\frac{42}{2} = 21$\n\nThe answer is \\boxed{21}.\n\nNote: The height $h$ is not provided in the problem statement, but it is not necessary to compute the area of $\\triangle ACD$. We only need the fact that the two triangles are congruent (equal in area) to conclude that $Area_{ACD} = 21$.\n\n\nThe answer is: 21\nWait, let me double check this.\nUpon reviewing the solution, it's clear that the initial approach was incorrect. The fact that $\\overline{AC}$ bisects $\\angle BAD$ does not imply that $h_1 = h_2$. Instead, it means that $\\triangle ACD$ and $\\triangle BAD$ are similar right triangles, with their hypotenuses being the same. However, this does not provide enough information to calculate their individual areas.\n\nWe need to correct this by considering the properties of the trapezoid and the right triangles formed within it. Here is the correct approach:\n\n1. We have trapezoid $ABCD$ with $AD||BC$.\n2. $\\overline{AC}$ is perpendicular to $\\overline{CD}$.\n3. $\\overline{AC}$ bisects $\\angle BAD$.\n4. The area of trapezoid $ABCD$ is 42.\n\nLet's denote the bases of the trapezoid as $b_1 = AD$ and $b_2 = BC$, and the height as $h_2 = AC$. Since $\\overline{AC}$ is perpendicular to both $CD$ and $BD$, it means that $\\triangle ACD$ and $\\triangle BAC$ are right triangles.\n\nThe area of the trapezoid can be calculated as follows:\n$Area_{ABCD} = \\frac{1}{2}(b_1 + b_2) \\cdot h_2$\n\nGiven that $Area_{ABCD} = 42$, we have:\n$42 = \\frac{1}{2}(AD + BC) \\cdot AC$\n\nNow, we need to find the area of $\\triangle ACD$ (let's call it $Area_{ACD}$).\n\n$Area_{ACD} = \\frac{1s}{2} \\cdot AD \\cdot AC$\n\nWe can express $AD$ in terms of $BC$ and $AC$ using the area of the trapezoid:\n\n$42 = \\frac{1}{2}(BC + AD) \\cdot AC$\n\n$84 = (BC + AD) \\cdot AC$\n\n$84 = (BC + \\frac{42}{AC}) \\cdot AC$\n\n$84 = AC \\cdot BC + 4",
+  "boxed_answers": [
+    "\\text{Answer}",
+    "21",
+    "\\frac{21}{2}",
+    "10.5",
+    "21"
+  ],
+  "agreement_rate": 0.4,
+  "samples_used": 5,
+  "confidence_tier": "LOW",
+  "latency_seconds": 315.29523944854736,
+  "correct": false,
+  "grading_detail": {
+    "correct": false,
+    "grading_method": "all_failed",
+    "predicted_extracted": "21",
+    "predicted_normalized": "21",
+    "gt_normalized": "28"
+  },
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 409,
+  "dataset": "gsm8k",
+  "question": "Carolyn works for a delivery service company that hires on a contract basis. In May, they hired 40 employees, paying each employee $15 per hour for a 40-hour workweek. In June, 1/4 of the employees' contracts expired. Calculate the total amount of money the company paid to the employees in the two months.",
+  "ground_truth": "168000",
+  "solver": "phi4-mini:latest",
+  "k_max": 3,
+  "predicted_answer": "To solve this problem, let's break it down step by step.\n\nFirst, we need to calculate the total amount paid to employees in May.\n\n1. Number of employees in May = 40\n2. Hourly wage per employee = $15\n3. Hours worked per week = 40\n4. Weeks in May = 4 (assuming May has 4 full weeks for simplicity)\n\nTotal hours worked by each employee in May = 40 hours/week * 4 weeks = 160 hours\nTotal amount paid to each employee in May = 160 hours * $15/hour = $2400\nTotal amount paid to all employees in May = $2400/employee * 40 employees = $96,000\n\nNext, we calculate the total amount paid to employees in June.\n\n1. In June, 1/4 of the employees' contracts expired, so the number of employees remaining = 3/4 * 40 = 30 employees.\n2. Hourly wage per employee remains the same = $15\n3. Hours worked per week remains the same = 40\n4. Weeks in June = 4 (assuming June also has 4 full weeks for simplicity)\n\nTotal hours worked by each employee in June = 40 hours/week * 4 weeks = 160 hours\nTotal amount paid to each employee in June = 160 hours * $15/hour = $2400\nTotal amount paid to all employees in June = $2400/employee * 30 employees = $72,000\n\nFinally, we add the total amounts paid in May and June to get the total amount paid over the two months.\n\nTotal amount paid in May = $96,000\nTotal amount paid in June = $72,000\nTotal amount paid over two months = $96,000 + $72,000 = $168,000\n\nThe answer is \\boxed{168000}.",
+  "boxed_answers": [
+    "168000",
+    "168,000 \\text{ dollars}"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "latency_seconds": 43.42783284187317,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "168000",
+    "ground_truth_clean": "168000"
+  },
+  "error": null
+}

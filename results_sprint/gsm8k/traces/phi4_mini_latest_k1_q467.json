@@ -1,0 +1,24 @@
+{
+  "sample_id": 467,
+  "dataset": "gsm8k",
+  "question": "Bob is in charge of doing laundry for a large hotel. Each room has two sheets, one comforter, twice as many pillow cases as sheets and twice as many towels as pillow cases. How many pieces of laundry are there in 80 rooms?",
+  "ground_truth": "1200",
+  "solver": "phi4-mini:latest",
+  "k_max": 1,
+  "predicted_answer": "Let's break down the problem step by step.\n\n1. Each room has:\n   - 2 sheets\n   - 1 comforter\n   - Twice as many pillow cases as sheets\n   - Twice as many towels as pillow cases\n\n2. First, calculate the number of pillow cases per room:\n   - Number of pillow cases = 2 * Number of sheets\n   - Number of pillow cases = 2 * 2 = 4\n\n3. Next, calculate the number of towels per room:\n   - Number of towels = 2 * Number of pillow cases\n   - Number of towels = 2 * 4 = 8\n\n4. Now, sum up all the pieces of laundry per room:\n   - Total pieces of laundry per room = Number of sheets + Number of comforters + Number of pillow cases + Number of towels\n   - Total pieces of laundry per room = 2 + 1 + 4 + 8 = 15\n\n5. Finally, calculate the total number of pieces of laundry for 80 rooms:\n   - Total pieces of laundry for 80 rooms = Total pieces of laundry per room * Number of rooms\n   - Total pieces of laundry for 80 rooms = 15 * 80 = 1200\n\nThe answer is \\boxed{1200}.",
+  "boxed_answers": [
+    "1200"
+  ],
+  "agreement_rate": 1.0,
+  "samples_used": 1,
+  "confidence_tier": "BASELINE",
+  "latency_seconds": 14.72763466835022,
+  "correct": true,
+  "grading_detail": {
+    "correct": true,
+    "grading_method": "float_match",
+    "predicted_extracted": "1200",
+    "ground_truth_clean": "1200"
+  },
+  "error": null
+}

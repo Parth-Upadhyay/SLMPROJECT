@@ -1,0 +1,20 @@
+{
+  "sample_id": 303,
+  "question": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\triangle ACD]$.",
+  "predicted_answer": "Given:\n- Trapezoid \\(ABCD\\) with \\(AD \\parallel BC\\)\n- \\(\\overline{AC} \\perp \\overline{CD}\\)\n- \\(\\overline{AC}\\) bisects \\(\\angle BAD\\)\n- Area of trapezoid \\([ABCD] = 42\\)\n\nWe need to find the area of \\(\\triangle ACD\\).\n\nSince \\(\\overline{AC} \\perp \\overline{CD}\\), \\(\\triangle ACD\\) is a right triangle. Let \\(AD = a\\), \\(BC = b\\), and let \\(\\overline{AC} = h\\).\n\nThe area of trapezoid \\(ABCD\\) can be given by the formula:\n\\[\n[ABCD] = \\frac{1}{2} (a + b) \\cdot h\n\\]\n\nGiven that the area of \\(ABCD\\) is 42, we have:\n\\[\n42 = \\frac{1}{2} (a + b) \\cdot h\n\\]\n\nThe area of \\(\\triangle ACD\\) can be given by:\n\\[\n[\\triangle ACD] = \\frac{1}{2} \\cdot a \\cdot h\n\\]\n\nSince \\(\\overline{AC}\\) bisects \\(\\angle BAD\\), \\(\\triangle ACD\\) is a 45-45-90 triangle and thus:\n\\[\na = h\n\\]\n\nSubstituting \\(h\\) for \\(a\\) in the equation for the area of the trapezoid:\n\\[\n42 = \\frac{1}{2} (h + b) \\cdot h\n\\]\n\\[\n42 = \\frac{1}{2} h^2 + \\frac{1}{2} b \\cdot h\n\\]\nMultiplying both sides by 2 to clear the fraction:\n\\[\n84 = h^2 + b \\cdot h\n\\]\n\nWe now want to find the area of \\(\\triangle ACD\\):\n\\[\n[\\triangle ACD] = \\frac{1}{2} h \\cdot h = \\frac{1}{2} h^2\n\\]\n\nTo find \\(h^2\\), we need to solve the equation \\(h^2 + bh = 84\\). Given that \\(\\triangle ACD\\) is a right triangle with equal legs, the equation can simplify as follows:\n\\[\nh^2 + bh = 84\n\\]\n\nSince \\(b\\) is not given explicitly, let us substitute \\(h = c\\) where \\(c\\) represents the height of the triangle:\n\\[\nc^2 + bc = 84\n\\]\n\nFrom the trapezoid's area equation, we know that \\(b\\) must equal \\(a\\) (since \\(AD = BC\\)). Hence, substituting back:\n\\[\nc^2 + c^2 = 84\n\\]\n\\[\n2c^2 = 84\n\\]\n\\[\nc^2 = 42\n\\]\n\nTherefore, the area of \\(\\triangle ACD\\) is:\n\\[\n[\\triangle ACD] = \\frac{1}{2} h^2 = \\frac{1}{2} \\cdot 42 = 21\n\\]\n\nThus, the area of \\(\\triangle ACD\\) is:\n\\[\n\\boxed{21}\n\\]",
+  "ground_truth": "28",
+  "correct": false,
+  "agreement_rate": 1.0,
+  "k_max": 5,
+  "samples_used": 2,
+  "confidence_tier": "HIGH",
+  "tie_break_applied": false,
+  "force_continue_applied": false,
+  "prm_mode": "off",
+  "prm_calls_made": 0,
+  "boxed_answers": [
+    "21",
+    "21"
+  ],
+  "latency_seconds": 59.66755771636963
+}
