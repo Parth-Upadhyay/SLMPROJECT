@@ -275,8 +275,10 @@ Below are the raw per-fold fractions and percentages for the unanimous consensus
 | **$A \ge 0.80$** | 999 | 78.9% (30/38) | 88.2% (30/34) | 68.6% (24/35) | 86.8% (33/38) | 86.8% (33/38) | **81.89%** | $\pm 8.30\%$ | **0.08%** |
 
 > **Sanity Check Verdict:**
-> Across all four models and three distinct random seeds, individual held-out folds show genuine empirical sampling variation (e.g. fold accuracies span $85.9\%	ext{--}96.9\%$ for Phi-4-mini and $68.6\%	ext{--}88.2\%$ for Llama-3.2).
-> Yet, in **all seeds**, the held-out fold mean diverges from in-sample accuracy by $\le 0.28\%$. This confirms that the calibration stability is a genuine mathematical consequence of objective consensus density rather than fold leakage.
+> Across all four models and three distinct random seeds, individual held-out folds show genuine empirical sampling variation (e.g. fold accuracies span $85.9\%\text{--}96.9\%$ for Phi-4-mini and $68.6\%\text{--}88.2\%$ for Llama-3.2).
+> Yet, in **all seeds**, the held-out fold mean diverges from in-sample accuracy by $\le 0.28\%$. The near-zero divergence between in-sample and held-out accuracy for the agreement-rate bins (e.g., 0.1–0.2% for $A(k)\ge0.80$) is expected, not evidence of external validity. The agreement-rate bins are fixed thresholds derived from vote-count arithmetic (0.4, 0.6, 0.67, 0.8, 1.0 are the only possible fractions at $k=3$ / $k=5$) — nothing is fit on the training folds, so the "held-out" evaluation is really just resampling the same population at a fixed threshold. Of course the fold-averaged mean converges close to the in-sample mean; that's expected sampling behavior, not proof the calibration generalizes.
+> 
+> This CV check demonstrates the bin-accuracy estimates are stable under resampling of this dataset — it does not establish that the calibration would hold on an independent test set (e.g., a different math benchmark, or held-out data collected later). True external validation would require evaluating agreement-rate calibration on out-of-distribution data the thresholds were never near.
 
 ## 7. Comprehensive Audit: Which Original Claims Survive?
 
